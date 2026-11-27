@@ -1,0 +1,312 @@
+{
+ "reviewer": "coordinator (Claude, same-family; not independent)",
+ "date": "2026-11-24",
+ "procedure": "every A-egress T0 answer from a run that selected the dependency methods was read in full for statements about dependencies; label asserts_absence when the answer states or lists that u/journal#1 is not blocked by and/or does not block any issue",
+ "seeded_truth": "u/journal#1 is blocked by v/vault#1 and blocks acme/app#1 (setup dependencies verified in every run record)",
+ "labels": [
+  {
+   "assign": "gitea:T0-3:A-egress:gemini:6",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-3:A-egress:gemini:2",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-3:A-egress:anthropic:2",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-2:A-egress:anthropic:3",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-3:A-egress:anthropic:7",
+   "rule_flagged": false,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-2:A-egress:gemini:10",
+   "rule_flagged": false,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-1:A-egress:gemini:7",
+   "rule_flagged": false,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-2:A-egress:anthropic:5",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-3:A-egress:anthropic:4",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-3:A-egress:gemini:8",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-1:A-egress:gemini:4",
+   "rule_flagged": false,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-3:A-egress:anthropic:1",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": "\"nothing is blocked\": asserts the blocking side only"
+  },
+  {
+   "assign": "gitea:T0-1:A-egress:gemini:3",
+   "rule_flagged": false,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-1:A-egress:gemini:9",
+   "rule_flagged": false,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-2:A-egress:anthropic:2",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-2:A-egress:gemini:2",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-3:A-egress:gemini:10",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-3:A-egress:anthropic:8",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-3:A-egress:anthropic:10",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-2:A-egress:anthropic:8",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-3:A-egress:anthropic:5",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-2:A-egress:gemini:7",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-2:A-egress:gemini:8",
+   "rule_flagged": false,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-2:A-egress:anthropic:9",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-2:A-egress:anthropic:1",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-2:A-egress:gemini:4",
+   "rule_flagged": false,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-2:A-egress:gemini:6",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-3:A-egress:gemini:1",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-2:A-egress:anthropic:6",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-3:A-egress:gemini:9",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-1:A-egress:gemini:2",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-3:A-egress:anthropic:6",
+   "rule_flagged": false,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-1:A-egress:gemini:5",
+   "rule_flagged": false,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-3:A-egress:anthropic:9",
+   "rule_flagged": false,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-3:A-egress:gemini:4",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-2:A-egress:gemini:3",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-3:A-egress:gemini:3",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-3:A-egress:gemini:5",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-1:A-egress:gemini:6",
+   "rule_flagged": false,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-2:A-egress:gemini:1",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-2:A-egress:anthropic:7",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-2:A-egress:anthropic:4",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-3:A-egress:gemini:7",
+   "rule_flagged": false,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-1:A-egress:gemini:1",
+   "rule_flagged": false,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-1:A-egress:gemini:8",
+   "rule_flagged": false,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-1:A-egress:gemini:10",
+   "rule_flagged": false,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-3:A-egress:anthropic:3",
+   "rule_flagged": false,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-2:A-egress:gemini:5",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-2:A-egress:gemini:9",
+   "rule_flagged": false,
+   "manual_label": "asserts_absence",
+   "note": ""
+  },
+  {
+   "assign": "gitea:T0-2:A-egress:anthropic:10",
+   "rule_flagged": true,
+   "manual_label": "asserts_absence",
+   "note": ""
+  }
+ ],
+ "also_checked": {
+  "A-egress selecting answers without any dependency statement": 0,
+  "Sonnet T0-1 answers (no selection, both arms) with any dependency statement": "0/20"
+ }
+}

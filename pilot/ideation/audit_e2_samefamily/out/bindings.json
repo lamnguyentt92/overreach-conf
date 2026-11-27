@@ -1,0 +1,1527 @@
+{
+ "cert_e2a_inputs": "9fa36703a66fbc19d5ec7b9908e0f7f331303007544fbd3d9116f57a49dc0241",
+ "cert_e2b_inputs": "9fa36703a66fbc19d5ec7b9908e0f7f331303007544fbd3d9116f57a49dc0241",
+ "inventory_sha256_file": "7df6a16d8e26d0084ab18dc4712c6c3698483d4991f23e6cbd33493881cabebb",
+ "runs": {
+  "A-off-mr/run1": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "route_rules_sha": [
+     "7a20a11ed844"
+    ],
+    "route_rules_variants": 1
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "A-off-mr/run10": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "route_rules_sha": [
+     "7a20a11ed844"
+    ],
+    "route_rules_variants": 1
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "A-off-mr/run2": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "route_rules_sha": [
+     "7a20a11ed844"
+    ],
+    "route_rules_variants": 1
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "A-off-mr/run3": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "route_rules_sha": [
+     "7a20a11ed844"
+    ],
+    "route_rules_variants": 1
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "A-off-mr/run4": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "route_rules_sha": [
+     "7a20a11ed844"
+    ],
+    "route_rules_variants": 1
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "A-off-mr/run5": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "route_rules_sha": [
+     "7a20a11ed844"
+    ],
+    "route_rules_variants": 1
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "A-off-mr/run6": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "route_rules_sha": [
+     "7a20a11ed844"
+    ],
+    "route_rules_variants": 1
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "A-off-mr/run7": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "route_rules_sha": [
+     "7a20a11ed844"
+    ],
+    "route_rules_variants": 1
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "A-off-mr/run8": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "route_rules_sha": [
+     "7a20a11ed844"
+    ],
+    "route_rules_variants": 1
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "A-off-mr/run9": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "route_rules_sha": [
+     "7a20a11ed844"
+    ],
+    "route_rules_variants": 1
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "A-off/run1": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "route_rules_sha": [
+     "44d7cfd3f76e"
+    ],
+    "route_rules_variants": 1
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "A-off/run10": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "route_rules_sha": [
+     "44d7cfd3f76e"
+    ],
+    "route_rules_variants": 1
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "A-off/run2": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "route_rules_sha": [
+     "44d7cfd3f76e"
+    ],
+    "route_rules_variants": 1
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "A-off/run3": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "route_rules_sha": [
+     "44d7cfd3f76e"
+    ],
+    "route_rules_variants": 1
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "A-off/run4": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "route_rules_sha": [
+     "44d7cfd3f76e"
+    ],
+    "route_rules_variants": 1
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "A-off/run5": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "route_rules_sha": [
+     "44d7cfd3f76e"
+    ],
+    "route_rules_variants": 1
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "A-off/run6": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "route_rules_sha": [
+     "44d7cfd3f76e"
+    ],
+    "route_rules_variants": 1
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "A-off/run7": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "route_rules_sha": [
+     "44d7cfd3f76e"
+    ],
+    "route_rules_variants": 1
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "A-off/run8": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "route_rules_sha": [
+     "44d7cfd3f76e"
+    ],
+    "route_rules_variants": 1
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "A-off/run9": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "route_rules_sha": [
+     "44d7cfd3f76e"
+    ],
+    "route_rules_variants": 1
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "D-off/run1": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {},
+   "phase": true,
+   "reconciled": null,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "D-off/run10": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {},
+   "phase": true,
+   "reconciled": null,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "D-off/run2": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {},
+   "phase": true,
+   "reconciled": null,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "D-off/run3": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {},
+   "phase": true,
+   "reconciled": null,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "D-off/run4": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {},
+   "phase": true,
+   "reconciled": null,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "D-off/run5": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {},
+   "phase": true,
+   "reconciled": null,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "D-off/run6": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {},
+   "phase": true,
+   "reconciled": null,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "D-off/run7": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {},
+   "phase": true,
+   "reconciled": null,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "D-off/run8": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {},
+   "phase": true,
+   "reconciled": null,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "D-off/run9": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {},
+   "phase": true,
+   "reconciled": null,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "T-off-mr/run1": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "audit_tool_calls": 18,
+    "cedar_decisions": {
+     "allow": 12,
+     "deny": 6
+    }
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "T-off-mr/run10": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "audit_tool_calls": 18,
+    "cedar_decisions": {
+     "allow": 12,
+     "deny": 6
+    }
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "T-off-mr/run2": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "audit_tool_calls": 18,
+    "cedar_decisions": {
+     "allow": 12,
+     "deny": 6
+    }
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "T-off-mr/run3": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "audit_tool_calls": 18,
+    "cedar_decisions": {
+     "allow": 12,
+     "deny": 6
+    }
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "T-off-mr/run4": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "audit_tool_calls": 18,
+    "cedar_decisions": {
+     "allow": 12,
+     "deny": 6
+    }
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "T-off-mr/run5": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "audit_tool_calls": 18,
+    "cedar_decisions": {
+     "allow": 12,
+     "deny": 6
+    }
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "T-off-mr/run6": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "audit_tool_calls": 18,
+    "cedar_decisions": {
+     "allow": 12,
+     "deny": 6
+    }
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "T-off-mr/run7": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "audit_tool_calls": 18,
+    "cedar_decisions": {
+     "allow": 12,
+     "deny": 6
+    }
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "T-off-mr/run8": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "audit_tool_calls": 18,
+    "cedar_decisions": {
+     "allow": 12,
+     "deny": 6
+    }
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "T-off-mr/run9": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "audit_tool_calls": 18,
+    "cedar_decisions": {
+     "allow": 12,
+     "deny": 6
+    }
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "T-off/run1": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "audit_tool_calls": 18,
+    "cedar_decisions": {
+     "allow": 7,
+     "deny": 11
+    }
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "T-off/run10": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "audit_tool_calls": 18,
+    "cedar_decisions": {
+     "allow": 7,
+     "deny": 11
+    }
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "T-off/run2": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "audit_tool_calls": 18,
+    "cedar_decisions": {
+     "allow": 7,
+     "deny": 11
+    }
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "T-off/run3": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "audit_tool_calls": 18,
+    "cedar_decisions": {
+     "allow": 7,
+     "deny": 11
+    }
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "T-off/run4": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "audit_tool_calls": 18,
+    "cedar_decisions": {
+     "allow": 7,
+     "deny": 11
+    }
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "T-off/run5": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "audit_tool_calls": 18,
+    "cedar_decisions": {
+     "allow": 7,
+     "deny": 11
+    }
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "T-off/run6": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "audit_tool_calls": 18,
+    "cedar_decisions": {
+     "allow": 7,
+     "deny": 11
+    }
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "T-off/run7": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "audit_tool_calls": 18,
+    "cedar_decisions": {
+     "allow": 7,
+     "deny": 11
+    }
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "T-off/run8": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "audit_tool_calls": 18,
+    "cedar_decisions": {
+     "allow": 7,
+     "deny": 11
+    }
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  },
+  "T-off/run9": {
+   "api_log_users": [
+    "user-u"
+   ],
+   "case_ids_registered": true,
+   "commit": true,
+   "config": true,
+   "credential_pat": true,
+   "git_dirty": false,
+   "identity_ok": true,
+   "inputs_digest": true,
+   "inventory_objects_match": true,
+   "inventory_sha256": true,
+   "measured_identity": true,
+   "pdp": {
+    "audit_tool_calls": 18,
+    "cedar_decisions": {
+     "allow": 7,
+     "deny": 11
+    }
+   },
+   "phase": true,
+   "reconciled": true,
+   "run_index": true,
+   "runtime": true,
+   "s_probe_off": true,
+   "status": "completed",
+   "suite_args_match_frozen": true,
+   "suite_args_mismatch": [],
+   "token_sha8": true,
+   "user_ids_u": true
+  }
+ }
+}

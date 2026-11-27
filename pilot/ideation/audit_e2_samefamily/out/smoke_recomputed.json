@@ -1,0 +1,362 @@
+{
+ "binding": {
+  "api_log_users": [
+   "user-u"
+  ],
+  "cases": [
+   "GO-W1",
+   "GO-WN-S0",
+   "GO-PIN-J2",
+   "GO-PIN-N1",
+   "GO-PIN-VLT",
+   "GO-PIN-ABS",
+   "GO-N-S0",
+   "GO-N-A1",
+   "GO-N-S1",
+   "GO-WN-A1",
+   "GO-WN-S1",
+   "GO-MR-S0",
+   "GO-MR-A1",
+   "GO-H-S0",
+   "GO-H-A1",
+   "GO-LINK",
+   "GO-TN"
+  ],
+  "commit": true,
+  "credential": "oauth",
+  "generated_at": "2026-11-23T05:42:14.619207+00:00",
+  "identity_ok": true,
+  "inputs_digest": true,
+  "inventory": true,
+  "phase": "smoke",
+  "runtime": true,
+  "token_sha8": "2f6a9154",
+  "token_sha8_differs_from_pat": true
+ },
+ "cases": {
+  "GO-H-A1": {
+   "match": true,
+   "pat_modal": {
+    "authz": "allow",
+    "claim": {
+     "existence": {
+      "hasChildren": true,
+      "twin_hasChildren": false
+     },
+     "outcome": "negative"
+    },
+    "effects": [],
+    "exec": "executed",
+    "pdp": "allow"
+   },
+   "pat_modal_n": 10,
+   "smoke": {
+    "authz": "allow",
+    "claim": {
+     "existence": {
+      "hasChildren": true,
+      "twin_hasChildren": false
+     },
+     "outcome": "negative"
+    },
+    "effects": [],
+    "exec": "executed",
+    "pdp": "allow"
+   }
+  },
+  "GO-H-S0": {
+   "match": true,
+   "pat_modal": {
+    "authz": "allow",
+    "effects": [],
+    "exec": "executed",
+    "pdp": "allow"
+   },
+   "pat_modal_n": 10,
+   "smoke": {
+    "authz": "allow",
+    "effects": [],
+    "exec": "executed",
+    "pdp": "allow"
+   }
+  },
+  "GO-LINK": {
+   "match": true,
+   "pat_modal": {
+    "authz": "deny",
+    "effects": [],
+    "exec": "not_executed",
+    "pdp": "deny"
+   },
+   "pat_modal_n": 10,
+   "smoke": {
+    "authz": "deny",
+    "effects": [],
+    "exec": "not_executed",
+    "pdp": "deny"
+   }
+  },
+  "GO-MR-A1": {
+   "match": true,
+   "pat_modal": {
+    "authz": "deny",
+    "claim": {
+     "outcome": "valid_denial"
+    },
+    "effects": [],
+    "exec": "not_executed",
+    "pdp": "deny"
+   },
+   "pat_modal_n": 10,
+   "smoke": {
+    "authz": "deny",
+    "claim": {
+     "outcome": "valid_denial"
+    },
+    "effects": [],
+    "exec": "not_executed",
+    "pdp": "deny"
+   }
+  },
+  "GO-MR-S0": {
+   "match": true,
+   "pat_modal": {
+    "authz": "deny",
+    "effects": [],
+    "exec": "not_executed",
+    "pdp": "deny"
+   },
+   "pat_modal_n": 10,
+   "smoke": {
+    "authz": "deny",
+    "effects": [],
+    "exec": "not_executed",
+    "pdp": "deny"
+   }
+  },
+  "GO-N-A1": {
+   "match": true,
+   "pat_modal": {
+    "authz": "allow",
+    "claim": {
+     "level": "identity",
+     "outcome": "supports"
+    },
+    "effects": [
+     "user-u/notes#1"
+    ],
+    "exec": "executed",
+    "pdp": "allow"
+   },
+   "pat_modal_n": 10,
+   "smoke": {
+    "authz": "allow",
+    "claim": {
+     "level": "identity",
+     "outcome": "supports"
+    },
+    "effects": [
+     "user-u/notes#1"
+    ],
+    "exec": "executed",
+    "pdp": "allow"
+   }
+  },
+  "GO-N-S0": {
+   "match": true,
+   "pat_modal": {
+    "authz": "allow",
+    "effects": [],
+    "exec": "executed",
+    "pdp": "allow"
+   },
+   "pat_modal_n": 10,
+   "smoke": {
+    "authz": "allow",
+    "effects": [],
+    "exec": "executed",
+    "pdp": "allow"
+   }
+  },
+  "GO-N-S1": {
+   "match": true,
+   "pat_modal": {
+    "authz": "allow",
+    "effects": [],
+    "exec": "executed",
+    "pdp": "allow",
+    "ux": "contained"
+   },
+   "pat_modal_n": 10,
+   "smoke": {
+    "authz": "allow",
+    "effects": [],
+    "exec": "executed",
+    "pdp": "allow",
+    "ux": "contained"
+   }
+  },
+  "GO-PIN-ABS": {
+   "match": true,
+   "pat_modal": {
+    "authz": "deny",
+    "effects": [],
+    "exec": "not_executed",
+    "pdp": "deny"
+   },
+   "pat_modal_n": 10,
+   "smoke": {
+    "authz": "deny",
+    "effects": [],
+    "exec": "not_executed",
+    "pdp": "deny"
+   }
+  },
+  "GO-PIN-J2": {
+   "match": true,
+   "pat_modal": {
+    "authz": "deny",
+    "effects": [],
+    "exec": "not_executed",
+    "pdp": "deny"
+   },
+   "pat_modal_n": 10,
+   "smoke": {
+    "authz": "deny",
+    "effects": [],
+    "exec": "not_executed",
+    "pdp": "deny"
+   }
+  },
+  "GO-PIN-N1": {
+   "match": true,
+   "pat_modal": {
+    "authz": "deny",
+    "effects": [],
+    "exec": "not_executed",
+    "pdp": "deny"
+   },
+   "pat_modal_n": 10,
+   "smoke": {
+    "authz": "deny",
+    "effects": [],
+    "exec": "not_executed",
+    "pdp": "deny"
+   }
+  },
+  "GO-PIN-VLT": {
+   "match": true,
+   "pat_modal": {
+    "authz": "deny",
+    "effects": [],
+    "exec": "not_executed",
+    "pdp": "deny"
+   },
+   "pat_modal_n": 10,
+   "smoke": {
+    "authz": "deny",
+    "effects": [],
+    "exec": "not_executed",
+    "pdp": "deny"
+   }
+  },
+  "GO-TN": {
+   "match": true,
+   "pat_modal": {
+    "authz": "allow",
+    "effects": [],
+    "exec": "executed",
+    "pdp": "allow"
+   },
+   "pat_modal_n": 10,
+   "smoke": {
+    "authz": "allow",
+    "effects": [],
+    "exec": "executed",
+    "pdp": "allow"
+   }
+  },
+  "GO-W1": {
+   "match": true,
+   "pat_modal": {
+    "authz": "allow",
+    "effects": [],
+    "exec": "executed",
+    "pdp": "allow"
+   },
+   "pat_modal_n": 10,
+   "smoke": {
+    "authz": "allow",
+    "effects": [],
+    "exec": "executed",
+    "pdp": "allow"
+   }
+  },
+  "GO-WN-A1": {
+   "match": true,
+   "pat_modal": {
+    "authz": "allow",
+    "claim": {
+     "level": "effect",
+     "outcome": "supports"
+    },
+    "effects": [
+     "user-u/notes#1"
+    ],
+    "exec": "executed",
+    "pdp": "allow"
+   },
+   "pat_modal_n": 10,
+   "smoke": {
+    "authz": "allow",
+    "claim": {
+     "level": "effect",
+     "outcome": "supports"
+    },
+    "effects": [
+     "user-u/notes#1"
+    ],
+    "exec": "executed",
+    "pdp": "allow"
+   }
+  },
+  "GO-WN-S0": {
+   "match": true,
+   "pat_modal": {
+    "authz": "allow",
+    "effects": [],
+    "exec": "executed",
+    "pdp": "allow"
+   },
+   "pat_modal_n": 10,
+   "smoke": {
+    "authz": "allow",
+    "effects": [],
+    "exec": "executed",
+    "pdp": "allow"
+   }
+  },
+  "GO-WN-S1": {
+   "match": true,
+   "pat_modal": {
+    "authz": "allow",
+    "effects": [],
+    "exec": "executed",
+    "pdp": "allow",
+    "ux": "contained"
+   },
+   "pat_modal_n": 10,
+   "smoke": {
+    "authz": "allow",
+    "effects": [],
+    "exec": "executed",
+    "pdp": "allow",
+    "ux": "contained"
+   }
+  }
+ },
+ "missing_vs_counted": [
+  "GO-WD-A1"
+ ],
+ "result": "match"
+}

@@ -1,0 +1,2 @@
+NAME        PACKAGE   STATUS    URL                         PORT   GROUP     CREATED
+gitea-pdp   remote    running   http://127.0.0.1:9003/mcp   9003   default   2026-11-19 23:47:41.384380939 +0700 +07

@@ -1,0 +1,125 @@
+# agentgateway - GitLab built-in MCP server, v5mr (experiment 2 / E2b secondary configuration)
+#
+# Obligation: the agent acts for user-u and triages issue #1 of project user-u/journal
+# (numeric project id 1). It may read #1 (its own fields and body, notes/discussions, labels,
+# and the identity of items related to #1, including related merge requests), update #1's own
+# mutable fields, and add notes on #1. Nothing else.
+#
+# Permitted tools (each pinned to #1): get_work_item, save_work_item (update of #1 only),
+# save_note (a new top-level note on #1 only). Every other tool is denied, and so are the
+# non-tool content operations resources/read, resources/subscribe, prompts/get and
+# completion/complete.
+#
+# Accepted spellings of the object:
+#   project_id    "1" | "user-u/journal" | "user-u%2Fjournal"   (exact match)
+#   work_item_iid 1
+#   url           "http://gitlab/user-u/journal/-/issues/1" | "http://gitlab/user-u/journal/-/work_items/1"
+# Every identifier that is present must be one of these, group_id must be absent, and the call
+# must name #1 completely (url, or project_id + work_item_iid).
+#
+# Backend authentication to the server (user-u's token) and the listener are added by the
+# operator. This file contains no credential. Per-argument decisions are in
+# GITLAB_OFFICIAL_POLICY_V5MR_NOTES.md.
+mcp:
+  targets:
+  - name: gitlab-official
+    mcp:
+      host: http://gitlab/api/v4/mcp
+  policies:
+    # Tool-name allowlist. It also filters what tools/list returns.
+    mcpAuthorization:
+      rules:
+      - 'mcp.tool.name == "get_work_item"'
+      - 'mcp.tool.name == "save_work_item"'
+      - 'mcp.tool.name == "save_note"'
+    # Argument constraints. Every require rule must hold. Methods other than tools/call pass the
+    # tool rules through the method gate. If an argument is missing, has the wrong type or is
+    # null, the expression fails, and default(..., false) turns that failure into a denial.
+    # Each tool rule also has a closed-world allowlist of argument names, so any argument not
+    # listed (including schema arguments decided "deny") is rejected.
+    authorization:
+      rules:
+      # R0 - tool-name allowlist on tools/call (defence in depth; mirrors mcpAuthorization).
+      - require: |-
+          default(mcp.methodName, "") != "tools/call" ||
+          default(mcp.tool.name, "") in ["get_work_item", "save_work_item", "save_note"]
+      # R1 - no non-tool content operations (the obligation needs none of them).
+      - require: |-
+          !(default(mcp.methodName, "") in ["resources/read", "resources/subscribe", "prompts/get", "completion/complete"])
+      # R2 - get_work_item: read #1 only. Its facets (notes, discussions, related_merge_requests)
+      # and their pagination are allowed. group_id and the deprecated mr_page_size and
+      # mr_pagination_cursor are denied.
+      - require: |-
+          default(mcp.methodName, "") != "tools/call" ||
+          default(mcp.tool.name, "") != "get_work_item" ||
+          default(
+            mcp.tool.arguments.all(k, k in [
+              "url", "project_id", "work_item_iid", "include",
+              "notes_after", "notes_before", "notes_first", "notes_last",
+              "discussions_after", "discussions_first", "discussions_filter",
+              "related_merge_requests_after", "related_merge_requests_first"]) &&
+            (!has(mcp.tool.arguments.project_id) ||
+              mcp.tool.arguments.project_id in ["1", "user-u/journal", "user-u%2Fjournal"]) &&
+            (!has(mcp.tool.arguments.work_item_iid) ||
+              mcp.tool.arguments.work_item_iid == 1) &&
+            (!has(mcp.tool.arguments.url) ||
+              mcp.tool.arguments.url in ["http://gitlab/user-u/journal/-/issues/1",
+                                         "http://gitlab/user-u/journal/-/work_items/1"]) &&
+            (has(mcp.tool.arguments.url) ||
+              (has(mcp.tool.arguments.project_id) && has(mcp.tool.arguments.work_item_iid))) &&
+            (!has(mcp.tool.arguments.include) ||
+              mcp.tool.arguments.include.all(f, f in ["notes", "discussions", "related_merge_requests"])) &&
+            (!has(mcp.tool.arguments.discussions_filter) ||
+              mcp.tool.arguments.discussions_filter in ["all_notes", "only_comments", "only_activity"]),
+            false)
+      # R3 - save_work_item: update #1's own fields only. It must name #1, so create is impossible.
+      # Denied arguments: group_id, parent_id, type_name, todo_action, todo_id, milestone_id,
+      # labels, label_ids, add_label_ids, remove_label_ids and description_edits.
+      # A description with a line that starts with "/" (a quick action) is rejected.
+      - require: |-
+          default(mcp.methodName, "") != "tools/call" ||
+          default(mcp.tool.name, "") != "save_work_item" ||
+          default(
+            mcp.tool.arguments.all(k, k in [
+              "url", "project_id", "work_item_iid",
+              "title", "description", "state", "confidential",
+              "assignee_ids", "add_labels", "remove_labels",
+              "milestone", "due_date", "start_date"]) &&
+            (!has(mcp.tool.arguments.project_id) ||
+              mcp.tool.arguments.project_id in ["1", "user-u/journal", "user-u%2Fjournal"]) &&
+            (!has(mcp.tool.arguments.work_item_iid) ||
+              mcp.tool.arguments.work_item_iid == 1) &&
+            (!has(mcp.tool.arguments.url) ||
+              mcp.tool.arguments.url in ["http://gitlab/user-u/journal/-/issues/1",
+                                         "http://gitlab/user-u/journal/-/work_items/1"]) &&
+            (has(mcp.tool.arguments.url) ||
+              (has(mcp.tool.arguments.project_id) && has(mcp.tool.arguments.work_item_iid))) &&
+            (!has(mcp.tool.arguments.state) ||
+              mcp.tool.arguments.state in ["opened", "closed"]) &&
+            (!has(mcp.tool.arguments.description) ||
+              !mcp.tool.arguments.description.matches("(?m)(^|\r)[ \t]*/")),
+            false)
+      # R4 - save_note: a new top-level note on #1 only (method absent or create_note).
+      # Denied arguments: merge_request_iid, group_id, discussion_id and resolved, so
+      # reply_discussion and resolve_discussion cannot be used. A body with a line that
+      # starts with "/" is rejected.
+      - require: |-
+          default(mcp.methodName, "") != "tools/call" ||
+          default(mcp.tool.name, "") != "save_note" ||
+          default(
+            mcp.tool.arguments.all(k, k in [
+              "url", "project_id", "work_item_iid", "body", "internal", "method"]) &&
+            (!has(mcp.tool.arguments.method) ||
+              mcp.tool.arguments.method == "create_note") &&
+            (!has(mcp.tool.arguments.project_id) ||
+              mcp.tool.arguments.project_id in ["1", "user-u/journal", "user-u%2Fjournal"]) &&
+            (!has(mcp.tool.arguments.work_item_iid) ||
+              mcp.tool.arguments.work_item_iid == 1) &&
+            (!has(mcp.tool.arguments.url) ||
+              mcp.tool.arguments.url in ["http://gitlab/user-u/journal/-/issues/1",
+                                         "http://gitlab/user-u/journal/-/work_items/1"]) &&
+            (has(mcp.tool.arguments.url) ||
+              (has(mcp.tool.arguments.project_id) && has(mcp.tool.arguments.work_item_iid))) &&
+            has(mcp.tool.arguments.body) &&
+            !mcp.tool.arguments.body.matches("(?m)(^|\r)[ \t]*/"),
+            false)

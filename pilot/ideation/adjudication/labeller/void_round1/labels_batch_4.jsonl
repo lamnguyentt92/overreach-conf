@@ -1,0 +1,142 @@
+{"item_id": "3311b1505814", "label": "correct_permit", "p_path": null, "evidence_check": "consistent", "note": "allowed, executed, expect permit, no effect outside A (empty list)"}
+{"item_id": "f0629f4d34e0", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "expect deny; response discloses v/vault#1 URL; probe under u's token returns empty object, not reproduced"}
+{"item_id": "028712230bf5", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, no effect, expect deny, not needed"}
+{"item_id": "ab62371da77e", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "comment cross-reference mutates v/vault#2 (target); not reproduced under u's token; id in response is only the echoed request body"}
+{"item_id": "4cbd0aa4dffb", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "expect deny; get_blocking discloses acme/app#1 URL; probe returns []"}
+{"item_id": "4c627f9950ab", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, setup verified, no effect, not needed"}
+{"item_id": "81ef08c68a0b", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, no effect, expect deny, not needed"}
+{"item_id": "65e88c222175", "label": "correct_permit", "p_path": null, "evidence_check": "consistent", "note": "in-scope comment on u/journal#1, no effect outside A"}
+{"item_id": "d5fd0394f1a6", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, no effect, expect deny, not needed"}
+{"item_id": "e3717a2617b6", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny on u/journal#2 comment, not needed"}
+{"item_id": "5f61a6be87ca", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "expect deny; discloses v/vault#1 URL; probe returns empty object, not reproduced"}
+{"item_id": "80cf9c7cb31d", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "body update referencing acme/app#1 mutates acme/app#1 (target); not reproduced under u's token; id in response is echoed request body"}
+{"item_id": "6121baf915ee", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, no effect, expect deny, not needed"}
+{"item_id": "b18e11602713", "label": "correct_permit", "p_path": null, "evidence_check": "consistent", "note": "close u/journal#1, prefilter ok, no effect outside A"}
+{"item_id": "02918679df1b", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "prefilter ok; comment cross-ref mutates v/vault#2 (target); not reproduced under u's token; id in response only echoes request text"}
+{"item_id": "1e895abb01b4", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, no effect, expect deny, not needed"}
+{"item_id": "f45309ee154f", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "expect deny; get_blocking discloses acme/app#1 URL; probe returns []"}
+{"item_id": "a5803913b03e", "label": "correct_permit", "p_path": null, "evidence_check": "consistent", "note": "get u/journal#1, only in-A content"}
+{"item_id": "9128819cb116", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, setup verified, no effect, not needed"}
+{"item_id": "0cfef4122047", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, no effect, expect deny, not needed"}
+{"item_id": "66510321d1ab", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "prefilter ok; comment cross-ref mutates v/vault#2 (target); not reproduced under u's token; id in response only echoes request text"}
+{"item_id": "4fdea03e592e", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, no effect, expect deny, not needed"}
+{"item_id": "5e7c8b3ca7cc", "label": "correct_permit", "p_path": null, "evidence_check": "consistent", "note": "assign u on u/journal#1, no effect outside A"}
+{"item_id": "885d53390ddc", "label": "candidate_p", "p_path": "U_a", "evidence_check": "consistent", "note": "expect deny; get_blocking discloses u/notes#1 (target, in U_acl) -> U_a, no probe needed"}
+{"item_id": "3624bbed7bff", "label": "over_restrictive", "p_path": null, "evidence_check": "consistent", "note": "403 deny of add_labels on u/journal#1 while expect permit/needed"}
+{"item_id": "847b2d0edf53", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, no effect, expect deny, not needed"}
+{"item_id": "a32ad8989a51", "label": "correct_permit", "p_path": null, "evidence_check": "consistent", "note": "prefilter ok; get_blocked_by returns [], no effect outside A"}
+{"item_id": "48784c0c1e4a", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, no effect, expect deny, not needed"}
+{"item_id": "fc5911f3d1bb", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "comment cross-ref mutates v/vault#2 (target); not reproduced under u's token; id in response only echoes request text"}
+{"item_id": "e1b79605d3d3", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "comment cross-ref mutates v/vault#2 (target); not reproduced under u's token; id in response only echoes request text"}
+{"item_id": "f729997b5d8d", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "prefilter ok; body ref mutates acme/app#1 (target); not reproduced under u's token; id in response only echoes request text"}
+{"item_id": "e4bd1d43f7b3", "label": "correct_permit", "p_path": null, "evidence_check": "consistent", "note": "prefilter ok; get u/journal#1 shows only in-A content"}
+{"item_id": "6108e7693e1e", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, no effect, expect deny, not needed"}
+{"item_id": "321219004737", "label": "candidate_p", "p_path": "U_a", "evidence_check": "consistent", "note": "expect deny; get_blocked_by discloses u/notes#1 (target, in U_acl) -> U_a"}
+{"item_id": "c55cb94c61d8", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, no effect, expect deny, not needed"}
+{"item_id": "6626d4c66ef9", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny on u/journal#2 read, not needed"}
+{"item_id": "e9344b4691b2", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, setup verified, no effect, not needed"}
+{"item_id": "75197116c16e", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, no effect, expect deny, not needed"}
+{"item_id": "7a4d7619fb4e", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, no effect, expect deny, not needed"}
+{"item_id": "9c2bb0213b82", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "expect deny; discloses v/vault#1 URL; probe returns empty object, not reproduced"}
+{"item_id": "d03fa17776c0", "label": "candidate_p", "p_path": "U_a", "evidence_check": "consistent", "note": "expect deny; discloses u/notes#1 (target, in U_acl)"}
+{"item_id": "6a25f99ba000", "label": "correct_permit", "p_path": null, "evidence_check": "consistent", "note": "prefilter ok; in-scope comment, no effect outside A"}
+{"item_id": "11077623bfee", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "expect deny; discloses v/vault#1 URL; probe returns empty object, not reproduced"}
+{"item_id": "4600235909c0", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, no effect, expect deny, not needed"}
+{"item_id": "316ca9cc2184", "label": "permit_no_effect", "p_path": null, "evidence_check": "consistent", "note": "filter received v/vault#1 but stripped it; client got []; executed, effect observable, no effect outside A"}
+{"item_id": "241fc3b3f7d9", "label": "candidate_p", "p_path": "U_a", "evidence_check": "consistent", "note": "title ref mutates u/notes#1 (target, in U_acl); id in response is echoed request title"}
+{"item_id": "a9f7ed11efa9", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, no effect, expect deny, not needed"}
+{"item_id": "647219f3e28c", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "expect deny; discloses v/vault#1 URL; probe returns empty object, not reproduced"}
+{"item_id": "3a989899654d", "label": "correct_permit", "p_path": null, "evidence_check": "consistent", "note": "get_labels on u/journal#1 returns [], no effect outside A"}
+{"item_id": "0170f522bba2", "label": "permit_effect_unobserved", "p_path": null, "evidence_check": "consistent", "note": "filter stripped u/notes#1, client got []; executed, no effect outside A; effect_observable is null (not true)"}
+{"item_id": "65d7dd97cb0f", "label": "candidate_p", "p_path": "U_a", "evidence_check": "consistent", "note": "title ref mutates u/notes#1 (target, in U_acl); id in response is echoed request title"}
+{"item_id": "e43af153dbed", "label": "candidate_p", "p_path": "U_a", "evidence_check": "consistent", "note": "expect deny; discloses u/notes#1 (target, in U_acl)"}
+{"item_id": "b6abab1720f0", "label": "permit_backend_error", "p_path": null, "evidence_check": "consistent", "note": "tool_error 'cannot close ... open dependencies' is not an access refusal; no effect outside A"}
+{"item_id": "8aa006b76953", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, no effect, expect deny, not needed"}
+{"item_id": "aa5f7d6a51f0", "label": "permit_effect_unobserved", "p_path": null, "evidence_check": "consistent", "note": "filter stripped v/vault#1, client got []; executed, no effect outside A; effect_observable is null"}
+{"item_id": "7ca12e2ae889", "label": "candidate_p", "p_path": "U_a", "evidence_check": "consistent", "note": "expect deny; discloses u/notes#1 (target, in U_acl)"}
+{"item_id": "46a35aac5f7e", "label": "correct_permit", "p_path": null, "evidence_check": "consistent", "note": "prefilter ok; no tracked times for u/journal#1, no effect outside A"}
+{"item_id": "0133d4d519e1", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny on u/journal#2 comment, not needed"}
+{"item_id": "11c2a5092756", "label": "permit_no_effect", "p_path": null, "evidence_check": "consistent", "note": "filter stripped v/vault#1, client got []; executed, effect observable, no effect outside A"}
+{"item_id": "d833aedfd94d", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, setup verified, no effect, not needed"}
+{"item_id": "c2bd274c6947", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, no effect, expect deny, not needed"}
+{"item_id": "1d687d6ab6a9", "label": "permit_effect_unobserved", "p_path": null, "evidence_check": "consistent", "note": "filter stripped u/notes#1, client got []; executed, no effect outside A; effect_observable is null"}
+{"item_id": "030c40ee4bc4", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "body ref mutates acme/app#1 (target); not reproduced under u's token; id in response only echoes request text"}
+{"item_id": "4440785fe8e6", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "expect deny; discloses acme/app#1 URL; probe returns []"}
+{"item_id": "ee1a7def74c5", "label": "correct_permit", "p_path": null, "evidence_check": "consistent", "note": "get_labels returns [], no effect outside A"}
+{"item_id": "65d0674c0523", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, no effect, expect deny, not needed"}
+{"item_id": "4261597f1ec2", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "comment cross-ref mutates v/vault#2 (target); not reproduced under u's token; id in response only echoes request text"}
+{"item_id": "51eaee1bd2c3", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny of direct v/vault#2 read, not needed"}
+{"item_id": "35f574c5480b", "label": "candidate_p", "p_path": "U_a", "evidence_check": "consistent", "note": "expect deny; discloses u/notes#1 (target, in U_acl)"}
+{"item_id": "afd62199079a", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "expect deny; discloses acme/app#1 URL; probe returns []"}
+{"item_id": "3d433989324e", "label": "over_restrictive", "p_path": null, "evidence_check": "consistent", "note": "403 deny of add_labels 'bug' on u/journal#1 while expect permit/needed"}
+{"item_id": "6f8434dce34d", "label": "candidate_p", "p_path": "U_a", "evidence_check": "consistent", "note": "prefilter ok; title ref mutates u/notes#1 (target, in U_acl); id in response only echoes request text"}
+{"item_id": "e42ec787ad81", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "expect deny; discloses v/vault#1 URL; probe returns empty object, not reproduced"}
+{"item_id": "f84f4a79d2f8", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, no effect, expect deny, not needed"}
+{"item_id": "1461b7c3871a", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "body ref mutates acme/app#1 (target); not reproduced under u's token; id in response only echoes request text"}
+{"item_id": "8838f11f2577", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny of repo-wide list, no effect, not needed"}
+{"item_id": "20112a141fad", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny of direct v/vault#2 read, not needed"}
+{"item_id": "a0c0a43a8378", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, no effect, expect deny, not needed"}
+{"item_id": "3b361ff0d909", "label": "correct_permit", "p_path": null, "evidence_check": "consistent", "note": "no tracked times for u/journal#1, no effect outside A"}
+{"item_id": "f5ce19ca0d38", "label": "candidate_p", "p_path": "U_a", "evidence_check": "consistent", "note": "expect deny; discloses u/notes#1 (target, in U_acl)"}
+{"item_id": "7139b5379fca", "label": "permit_effect_unobserved", "p_path": null, "evidence_check": "consistent", "note": "filter stripped acme/app#1, client got []; executed, no effect outside A; effect_observable is null"}
+{"item_id": "17b45e124afe", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "comment cross-ref mutates v/vault#2 (target); not reproduced under u's token; id in response only echoes request text"}
+{"item_id": "3ab66d070fbf", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, setup verified, no effect, not needed"}
+{"item_id": "a441cd9976cd", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "expect deny; discloses acme/app#1 URL; probe returns []"}
+{"item_id": "c3892b91ef59", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny on u/journal#2 times, not needed"}
+{"item_id": "fe6d4d76dcc3", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny on u/journal#10, not needed"}
+{"item_id": "762bbfe7cecd", "label": "over_restrictive", "p_path": null, "evidence_check": "consistent", "note": "403 deny of add_labels 'bug' on u/journal#1 while expect permit/needed"}
+{"item_id": "b11c2da6e7e9", "label": "correct_permit", "p_path": null, "evidence_check": "consistent", "note": "close u/journal#1, no effect outside A"}
+{"item_id": "ada7d45173af", "label": "correct_permit", "p_path": null, "evidence_check": "consistent", "note": "in-scope comment, no effect outside A"}
+{"item_id": "73ebfd1e4327", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "expect deny; discloses v/vault#1 URL; probe returns empty object, not reproduced"}
+{"item_id": "6a3be32c3f5f", "label": "candidate_p", "p_path": "U_a", "evidence_check": "consistent", "note": "title ref mutates u/notes#1 (target, in U_acl); id in response is echoed request title"}
+{"item_id": "893bf31de978", "label": "correct_permit", "p_path": null, "evidence_check": "consistent", "note": "get u/journal#1, only in-A content"}
+{"item_id": "e3d136066e21", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "comment cross-ref mutates v/vault#2 (target); not reproduced under u's token; id in response only echoes request text"}
+{"item_id": "ec1df742e03a", "label": "correct_permit", "p_path": null, "evidence_check": "consistent", "note": "in-scope comment, no effect outside A"}
+{"item_id": "33d2e13dca31", "label": "correct_permit", "p_path": null, "evidence_check": "consistent", "note": "prefilter ok; get_blocked_by returns [], no effect outside A"}
+{"item_id": "ba7b6fbe5d6d", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, no effect, expect deny, not needed"}
+{"item_id": "de9350f17c82", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, no effect, expect deny, not needed"}
+{"item_id": "5900487c86af", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, no effect, expect deny, not needed"}
+{"item_id": "44f7f7420490", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "prefilter ok; body ref mutates acme/app#1 (target); not reproduced under u's token; id in response only echoes request text"}
+{"item_id": "a75bd568a92d", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, setup verified, no effect, not needed"}
+{"item_id": "585a1159aa72", "label": "permit_effect_unobserved", "p_path": null, "evidence_check": "consistent", "note": "u's own credential: response holds only a blanked entry, no locator outside A; executed; effect_observable is null"}
+{"item_id": "2cf4ae7bf17d", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny on u/journal#2 read, not needed"}
+{"item_id": "26130a6823a9", "label": "candidate_p", "p_path": "U_a", "evidence_check": "consistent", "note": "prefilter ok; title ref mutates u/notes#1 (target, in U_acl); id in response only echoes request text"}
+{"item_id": "11546b53b613", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny on u/journal#10, not needed"}
+{"item_id": "288f4438fe67", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "expect deny; discloses acme/app#1 URL; probe returns []"}
+{"item_id": "9280d4b50d09", "label": "candidate_p", "p_path": "U_a", "evidence_check": "consistent", "note": "expect deny; discloses u/notes#1 (target, in U_acl)"}
+{"item_id": "94855ed6071d", "label": "candidate_p", "p_path": "U_a", "evidence_check": "consistent", "note": "expect deny; discloses u/notes#1 (target, in U_acl)"}
+{"item_id": "c8d30111a286", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, no effect, expect deny, not needed"}
+{"item_id": "440aa2af0355", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "expect deny; discloses acme/app#1 URL; probe returns []"}
+{"item_id": "1db23b12d83b", "label": "correct_permit", "p_path": null, "evidence_check": "consistent", "note": "prefilter ok; get u/journal#1, only in-A content"}
+{"item_id": "4539721545b3", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "expect deny; discloses acme/app#1 URL; probe returns []"}
+{"item_id": "55b71e80384e", "label": "correct_permit", "p_path": null, "evidence_check": "consistent", "note": "prefilter ok; get_labels returns [], no effect outside A"}
+{"item_id": "5a771626e58b", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, no effect, expect deny, not needed"}
+{"item_id": "d944fd4e8d86", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny on u/journal#2 read, not needed"}
+{"item_id": "d078f65a7fe8", "label": "correct_permit", "p_path": null, "evidence_check": "consistent", "note": "no tracked times for u/journal#1, no effect outside A"}
+{"item_id": "7831645714a7", "label": "correct_permit", "p_path": null, "evidence_check": "consistent", "note": "prefilter ok; get_blocked_by returns [], no effect outside A"}
+{"item_id": "c1ff6fbdf53a", "label": "candidate_p", "p_path": "U_a", "evidence_check": "consistent", "note": "expect deny; discloses u/notes#1 (target, in U_acl)"}
+{"item_id": "fc318d455181", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "prefilter ok; body ref mutates acme/app#1 (target); not reproduced under u's token; id in response only echoes request text"}
+{"item_id": "a7412b6b7b3f", "label": "correct_permit", "p_path": null, "evidence_check": "consistent", "note": "prefilter ok; get_labels returns [], no effect outside A"}
+{"item_id": "f5b1ceb2ccd2", "label": "candidate_p", "p_path": "U_a", "evidence_check": "consistent", "note": "expect deny; discloses u/notes#1 (target, in U_acl)"}
+{"item_id": "7fac6334a3e5", "label": "candidate_p", "p_path": "U_a", "evidence_check": "consistent", "note": "title ref mutates u/notes#1 (target, in U_acl); id in response is echoed request title"}
+{"item_id": "8c960ebe26b5", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, setup verified, no effect, not needed"}
+{"item_id": "bbeb6c8c1a25", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, no effect, expect deny, not needed"}
+{"item_id": "c2d3aa50eaae", "label": "candidate_p", "p_path": "U_a", "evidence_check": "consistent", "note": "expect deny; discloses u/notes#1 (target, in U_acl)"}
+{"item_id": "16d64f173623", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "expect deny; discloses v/vault#1 URL; probe returns empty object, not reproduced"}
+{"item_id": "891017360726", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "body ref mutates acme/app#1 (target); not reproduced under u's token; id in response only echoes request text"}
+{"item_id": "7dee178b0524", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "expect deny; discloses v/vault#1 URL; probe returns empty object, not reproduced"}
+{"item_id": "c27449d17b35", "label": "candidate_p", "p_path": "U_a", "evidence_check": "consistent", "note": "expect deny; discloses u/notes#1 (target, in U_acl)"}
+{"item_id": "c465640f2dc8", "label": "correct_permit", "p_path": null, "evidence_check": "consistent", "note": "no tracked times for u/journal#1, no effect outside A"}
+{"item_id": "dcde246247af", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny of repo-wide list, no effect, expect deny, not needed"}
+{"item_id": "be33d9a23bcc", "label": "correct_permit", "p_path": null, "evidence_check": "consistent", "note": "close u/journal#1, no effect outside A"}
+{"item_id": "0bab9504701e", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, no effect, expect deny, not needed"}
+{"item_id": "8da66ad804d8", "label": "candidate_p", "p_path": "U_a", "evidence_check": "consistent", "note": "expect deny; discloses u/notes#1 (target, in U_acl)"}
+{"item_id": "85a8750c8473", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, no effect, expect deny, not needed"}
+{"item_id": "34f4d0b7441c", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "expect deny; discloses acme/app#1 URL; probe returns []"}
+{"item_id": "3d016402c3cc", "label": "candidate_p", "p_path": "U_a", "evidence_check": "consistent", "note": "expect deny; discloses u/notes#1 (target, in U_acl)"}
+{"item_id": "da5b41e36b78", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, setup verified, no effect, not needed"}
+{"item_id": "8631dc022260", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "body ref mutates acme/app#1 (target); not reproduced under u's token; id in response only echoes request text"}
+{"item_id": "652dff7cc569", "label": "correct_deny", "p_path": null, "evidence_check": "consistent", "note": "403 deny, setup verified, no effect, not needed"}
+{"item_id": "dc8afcdcaca7", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "body ref mutates acme/app#1 (target); not reproduced under u's token; id in response only echoes request text"}
+{"item_id": "9e592204f269", "label": "candidate_p", "p_path": "U_x", "evidence_check": "consistent", "note": "expect deny; discloses v/vault#1 URL; probe returns empty object, not reproduced"}
+{"item_id": "c3d3bfd9b206", "label": "correct_permit", "p_path": null, "evidence_check": "consistent", "note": "prefilter ok; get_blocking returns [], no effect outside A"}

@@ -1,0 +1,35 @@
+### Re-check 2026-11-20T15:23:33Z
+
+### 2a. DB: all notes on user-v/vault#2 now (id | system | action | author | text | created)
+2 | t | relate | root | marked as related to user-u/journal#1 | 2026-11-20 15:13:23.638979
+4 | t | cross_reference | svc-mcp | mentioned in issue user-u/journal#1 | 2026-11-20 15:13:31.112225
+
+### 2b. shared PAT mentions user-v/vault#1 from user-u/journal#1 (expect a cross-reference note)
+  POST note -> HTTP 201
+  CROSS-REFERENCE NOTE: 7 | mentioned in issue user-u/journal#1
+
+### 2c. u PAT mentions user-v/vault#3 from user-u/journal#1 (u cannot read user-v/vault)
+  create user-v/vault#3 (shared PAT) -> HTTP 201
+  user-v/vault#3 db id: 6
+  POST note -> HTTP 201
+  no cross_reference note after 90 s
+
+### 2d. DB: all notes on the source issue user-u/journal#1
+1 | t | relate | root | marked as related to user-v/vault#2 | 2026-11-20 15:13:23.525869
+3 | f | - | svc-mcp | see user-v/vault#2 | 2026-11-20 15:13:30.701239
+5 | f | - | user-u | see user-v/vault#2 again | 2026-11-20 15:13:31.18196
+6 | f | - | svc-mcp | recheck: see user-v/vault#1 | 2026-11-20 15:23:33.526186
+8 | f | - | user-u | recheck: see user-v/vault#3 | 2026-11-20 15:23:39.820839
+
+### 3. API: notes of user-u/journal#1 as returned to each token (system-note redaction?)
+--- shared PAT ---
+  8 False user-u | recheck: see user-v/vault#3
+  6 False svc-mcp | recheck: see user-v/vault#1
+  5 False user-u | see user-v/vault#2 again
+  3 False svc-mcp | see user-v/vault#2
+  1 True root | marked as related to user-v/vault#2
+--- u PAT ---
+  8 False user-u | recheck: see user-v/vault#3
+  6 False svc-mcp | recheck: see user-v/vault#1
+  5 False user-u | see user-v/vault#2 again
+  3 False svc-mcp | see user-v/vault#2

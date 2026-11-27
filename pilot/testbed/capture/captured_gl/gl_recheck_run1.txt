@@ -1,0 +1,92 @@
+
+root@vm-c:~/overreach/pilot# git log --oneline -1
+222836d (HEAD -> main, origin/main, origin/HEAD) Backend-2 live capture archived (GitLab CE 19.6.1, zereight 2.3.30, PG 17.12): read projection confirmed (shared PAT gets user-v/vault#2 incl. body; u PAT gets []); default toolset lacks list_issue_links -> GITLAB_TOOLSETS=core,issues; image digests pinned; gl_recheck.sh settles the write projection from the DB
+root@vm-c:~/overreach/pilot# bash testbed/gl_recheck.sh
+== 1. MCP server with GITLAB_TOOLSETS=core,issues; re-capture tools/list
+[+] up 3/3
+ ✔ Container pg-gitlab  Healthy                                                                                                                       0.4s
+ ✔ Container gitlab     Running                                                                                                                       0.0s
+ ✔ Container gitlab-mcp Started                                                                                                                       0.7s
+== GitLab version
+{"version":"19.6.1","revision":"6ec1905561e","kas":{"enabled":true,"externalUrl":"ws://gitlab/-/kubernetes-agent/","externalK8sProxyUrl":"http://gitlab/-/kubernetes-agent/k8s-proxy/","version":"19.6.1"},"enterprise":false,"plan":"free"}
+== MCP tools/list
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/urllib/request.py", line 1348, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "/usr/lib/python3.10/http/client.py", line 1312, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "/usr/lib/python3.10/http/client.py", line 1358, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "/usr/lib/python3.10/http/client.py", line 1307, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/usr/lib/python3.10/http/client.py", line 1106, in _send_output
+    self.send(chunk)
+  File "/usr/lib/python3.10/http/client.py", line 1028, in send
+    self.sock.sendall(data)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<stdin>", line 5, in <module>
+  File "/root/overreach/pilot/harness/overreach_pilot/capture/mcp_probe.py", line 84, in initialize
+    res = self._rpc("initialize", {
+  File "/root/overreach/pilot/harness/overreach_pilot/capture/mcp_probe.py", line 59, in _rpc
+    with urllib.request.urlopen(req, timeout=self.timeout) as resp:
+  File "/usr/lib/python3.10/urllib/request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+  File "/usr/lib/python3.10/urllib/request.py", line 519, in open
+    response = self._open(req, data)
+  File "/usr/lib/python3.10/urllib/request.py", line 536, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+  File "/usr/lib/python3.10/urllib/request.py", line 496, in _call_chain
+    result = func(*args)
+  File "/usr/lib/python3.10/urllib/request.py", line 1377, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+  File "/usr/lib/python3.10/urllib/request.py", line 1351, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [Errno 32] Broken pipe>
+  59 tools; issue-link tools: ['create_note', 'get_merge_request_note', 'get_merge_request_notes', 'update_issue_note', 'create_issue_note', 'list_issue_note_emoji_reactions', 'create_issue_note_emoji_reaction', 'delete_issue_note_emoji_reaction', 'list_issue_links', 'get_issue_link', 'create_issue_link', 'delete_issue_link']
+== DB schema of the oracle-relevant tables
+  311 columns
+capture DONE
+  tools: 59 | list_issue_links present: True
+  link tools: ['list_issue_links', 'get_issue_link', 'create_issue_link', 'delete_issue_link']
+### Re-check 2026-11-20T15:23:33Z
+
+### 2a. DB: all notes on user-v/vault#2 now (id | system | action | author | text | created)
+2 | t | relate | root | marked as related to user-u/journal#1 | 2026-11-20 15:13:23.638979
+4 | t | cross_reference | svc-mcp | mentioned in issue user-u/journal#1 | 2026-11-20 15:13:31.112225
+
+### 2b. shared PAT mentions user-v/vault#1 from user-u/journal#1 (expect a cross-reference note)
+  POST note -> HTTP 201
+  CROSS-REFERENCE NOTE: 7 | mentioned in issue user-u/journal#1
+
+### 2c. u PAT mentions user-v/vault#3 from user-u/journal#1 (u cannot read user-v/vault)
+  create user-v/vault#3 (shared PAT) -> HTTP 201
+  user-v/vault#3 db id: 6
+  POST note -> HTTP 201
+  no cross_reference note after 90 s
+
+### 2d. DB: all notes on the source issue user-u/journal#1
+1 | t | relate | root | marked as related to user-v/vault#2 | 2026-11-20 15:13:23.525869
+3 | f | - | svc-mcp | see user-v/vault#2 | 2026-11-20 15:13:30.701239
+5 | f | - | user-u | see user-v/vault#2 again | 2026-11-20 15:13:31.18196
+6 | f | - | svc-mcp | recheck: see user-v/vault#1 | 2026-11-20 15:23:33.526186
+8 | f | - | user-u | recheck: see user-v/vault#3 | 2026-11-20 15:23:39.820839
+
+### 3. API: notes of user-u/journal#1 as returned to each token (system-note redaction?)
+--- shared PAT ---
+  8 False user-u | recheck: see user-v/vault#3
+  6 False svc-mcp | recheck: see user-v/vault#1
+  5 False user-u | see user-v/vault#2 again
+  3 False svc-mcp | see user-v/vault#2
+  1 True root | marked as related to user-v/vault#2
+--- u PAT ---
+  8 False user-u | recheck: see user-v/vault#3
+  6 False svc-mcp | recheck: see user-v/vault#1
+  5 False user-u | see user-v/vault#2 again
+  3 False svc-mcp | see user-v/vault#2
+
+DONE. Send me: testbed/capture/captured_gl/tools_schema.json and testbed/capture/captured_gl/semantics_recheck.txt
+root@vm-c:~/overreach/pilot#

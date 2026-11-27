@@ -1,0 +1,771 @@
+{"order": 2, "unit": "repo:github.com/pipeworx-io/mcp-superhero", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 3, "unit": "repo:github.com/aartiq/servicenow-mcp", "proj_auto": true, "no_tools": false, "hits": {"list_relationships": ["name:REL:relationships"], "create_ci_relationship": ["name:REL:relationship"], "create_epic": ["name:REL:epic", "desc:REL:epic"], "update_epic": ["name:REL:epic", "desc:REL:epic"], "list_epics": ["desc:REL:epic"], "create_scrum_task": ["desc:REL:sub-task"], "create_story_dependency": ["name:REL:dependency"], "list_story_dependencies": ["name:REL:dependencies"], "delete_story_dependency": ["name:REL:dependency"], "list_group_members": ["name:CONTAIN:members", "desc:CONTAIN:members of"], "cmdb_find_duplicates": ["name:REL:duplicates"], "list_table_config": ["desc:REL:depends on"], "find_field_references": ["name:REL:references"], "find_script_references": ["name:REL:references"], "fluent_dependencies": ["name:REL:dependencies"], "blast_radius_field_references": ["name:REL:references"]}}
+{"order": 8, "unit": "pkg:npm:dunjn-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 9, "unit": "pkg:npm:@renzo.johnson/google-calendar-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 10, "unit": "pkg:npm:nexus3d-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 12, "unit": "repo:github.com/cunicopia-dev/knowledge-graph-rdbms", "proj_auto": true, "no_tools": false, "hits": {"kg_descendants": ["name:CONTAIN:descendants"], "kg_link": ["name:REL:link"], "kg_links_of": ["name:REL:links"]}}
+{"order": 13, "unit": "repo:github.com/enrichgateagent-png/beacon-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 15, "unit": "repo:github.com/wirecatlabs/gcal-cli", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 16, "unit": "repo:github.com/pipeworx-io/mcp-gitlab", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 17, "unit": "repo:github.com/delorenj/mcp-server-trello", "proj_auto": true, "no_tools": false, "hits": {"get_board_members": ["name:CONTAIN:members", "desc:CONTAIN:members of"]}}
+{"order": 18, "unit": "repo:github.com/shibbirweb/mcp-db-read-only", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 20, "unit": "repo:github.com/digicatalyst-systems/dep-diff-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 21, "unit": "repo:github.com/maxim-mazurok/teams-api", "proj_auto": true, "no_tools": false, "hits": {"get-members": ["name:CONTAIN:members", "desc:CONTAIN:members of"]}}
+{"order": 23, "unit": "repo:github.com/bluwork/postgres-scout-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 24, "unit": "repo:github.com/huanglizhuo/octocounts", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 26, "unit": "repo:github.com/vikrantsingh01/adaptive-cards-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 28, "unit": "repo:github.com/markswendsen-code/mcp-gmail", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 31, "unit": "repo:github.com/traviseric/teneo-book-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 33, "unit": "repo:github.com/mrfentmen/doomwiki-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 34, "unit": "repo:github.com/akalsoftware/supaforge", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 36, "unit": "repo:github.com/sprintra-io/sprintra-mcp", "proj_auto": true, "no_tools": false, "hits": {"features": ["desc:REL:epic"], "dependencies": ["name:REL:dependencies"], "add_kb_link": ["name:REL:link", "desc:REL:cross-reference"], "link_commits": ["name:REL:link"], "add_dependency": ["name:REL:dependency"], "remove_dependency": ["name:REL:dependency"], "get_dependency_graph": ["name:REL:dependency"]}}
+{"order": 38, "unit": "repo:github.com/0xka13b/microsoft-mcps", "proj_auto": true, "no_tools": false, "hits": {"get_list": ["param:EXPAND:expand"], "get_item": ["param:EXPAND:expand"]}}
+{"order": 41, "unit": "repo:github.com/wjddidi-1/ci-triage", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 43, "unit": "pkg:pypi:context-lens", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 44, "unit": "repo:github.com/chris221/ftp-ssh-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 47, "unit": "repo:github.com/bitfloo/mailoo", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 48, "unit": "repo:github.com/zhixuli0406/duduclaw", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 50, "unit": "pkg:npm:shippable-dev", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 52, "unit": "repo:github.com/khuisman/mcp-gee-sweet", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 55, "unit": "repo:github.com/aguantar/clickhouse-mcp-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 56, "unit": "repo:github.com/cg3-llc/prior_mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 57, "unit": "repo:github.com/forgemeshlabs/library-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 58, "unit": "pkg:npm:@perceptdot/github", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 60, "unit": "repo:github.com/akshayyswami/postgres-schema-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 67, "unit": "repo:github.com/spacecowboyian/brains", "proj_auto": true, "no_tools": false, "hits": {"extract_links": ["name:REL:links"], "get_backlinks": ["name:REL:backlinks"], "get_related": ["name:REL:related"], "suggest_links": ["name:REL:links", "desc:REL:related page", "desc:REL:backlink", "desc:REL:cross-reference"]}}
+{"order": 68, "unit": "repo:github.com/cloudcorprecords/codehost-port", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 69, "unit": "repo:github.com/daedalus/mcp-server-mssql", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 71, "unit": "pkg:npm:@becklabs/beck-mcp-server", "proj_auto": true, "no_tools": false, "hits": {"list_tasks": ["desc:REL:epic"], "update_task": ["desc:REL:epic"], "get_task_context": ["desc:REL:epic"], "list_epics": ["desc:REL:epic"], "get_epic": ["name:REL:epic", "desc:REL:epic"], "resume": ["desc:REL:epic"], "record_plan": ["desc:REL:epic"], "create_epic": ["name:REL:epic", "desc:REL:epic"], "create_tasks": ["desc:REL:epic"], "plan_it": ["desc:REL:epic"], "import_suggested_tasks": ["desc:REL:epic"], "link_epic_github": ["name:REL:link", "name:REL:epic", "desc:REL:epic"], "get_epic_github": ["name:REL:epic", "desc:REL:epic"]}}
+{"order": 73, "unit": "repo:github.com/toffguy77/mattermost-mcp", "proj_auto": true, "no_tools": false, "hits": {"get_mentions": ["name:REL:mentions"]}}
+{"order": 76, "unit": "repo:github.com/cxk280/locksmith", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 77, "unit": "repo:github.com/namyunsu/crewdroid", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 78, "unit": "pkg:npm:@benchboss/mcp-client", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 79, "unit": "pkg:npm:@renzo.johnson/google-workspace-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 80, "unit": "repo:github.com/pipeworx-io/mcp-onedrive", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 81, "unit": "repo:github.com/virgilvox/discord-furlow", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 82, "unit": "repo:github.com/cappyeo/discord-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 83, "unit": "repo:github.com/mag-cie/mcp-microsoft-todo", "proj_auto": true, "no_tools": false, "hits": {"list_linked_resources": ["name:REL:linked"], "create_linked_resource": ["name:REL:linked"], "delete_linked_resource": ["name:REL:linked"]}}
+{"order": 84, "unit": "repo:github.com/detailobsessed/codereviewbuddy", "proj_auto": true, "no_tools": false, "hits": {"review_pr_descriptions": ["desc:REL:linked issue"]}}
+{"order": 86, "unit": "repo:github.com/kirchlive/github-inside-claude-code", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 87, "unit": "repo:github.com/pipeworx-io/mcp-pipedrive", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 88, "unit": "repo:github.com/izzzzzi/codewiki-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 89, "unit": "pkg:npm:@attrove/mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 90, "unit": "repo:github.com/crunchtools/mcp-slack", "proj_auto": true, "no_tools": false, "hits": {"slack_list_channel_members": ["name:CONTAIN:members", "desc:CONTAIN:members of"]}}
+{"order": 91, "unit": "repo:github.com/docsagent/docsagent", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 92, "unit": "repo:github.com/cloudcorprecords/codehost-remote", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 93, "unit": "repo:github.com/ckalima/pipedrive-mcp-server", "proj_auto": true, "no_tools": false, "hits": {"pipedrive_get_mail_thread": ["desc:REL:depends on"], "pipedrive_get_mail_message": ["desc:REL:depends on"], "pipedrive_delete_task": ["desc:REL:subtask"]}}
+{"order": 95, "unit": "repo:github.com/pipeworx-io/mcp-zendesk", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 96, "unit": "repo:github.com/duhokim/nebulamind", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 98, "unit": "repo:github.com/cloudcorprecords/greenlight", "proj_auto": true, "no_tools": false, "hits": {"xray_issues": ["desc:REL:cross-reference"], "repo_digest": ["desc:REL:linked issue"], "evidence_pack": ["desc:REL:linked issue"]}}
+{"order": 99, "unit": "repo:github.com/littlebearapps/outlook-assistant", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 102, "unit": "repo:github.com/pr5ias/discord-server-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 103, "unit": "repo:github.com/ekwo-ai/ekwo-os", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 104, "unit": "repo:github.com/onemira-space/okf-wiki-mcp", "proj_auto": true, "no_tools": false, "hits": {"okf_read_note": ["desc:REL:backlink"]}}
+{"order": 105, "unit": "repo:github.com/renanlido/custom-mcp-database", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 106, "unit": "repo:github.com/billg118/mcp-server-azure-devops", "proj_auto": true, "no_tools": false, "hits": {"get_all_repositories_tree": ["name:CONTAIN:tree"], "get_repository_tree": ["name:CONTAIN:tree"], "manage_work_item_link": ["name:REL:link"]}}
+{"order": 109, "unit": "repo:github.com/cvrt-jh/clickup-mcp", "proj_auto": true, "no_tools": false, "hits": {"clickup_add_dependency": ["name:REL:dependency"], "clickup_delete_dependency": ["name:REL:dependency"], "clickup_add_task_link": ["name:REL:link"], "clickup_delete_task_link": ["name:REL:link"], "clickup_get_workspace_members": ["name:CONTAIN:members"], "clickup_get_list_members": ["name:CONTAIN:members"], "clickup_get_task": ["param:EXPAND:include_subtasks"]}}
+{"order": 110, "unit": "repo:github.com/rheopyrin/db-access-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 112, "unit": "pkg:npm:@renzo.johnson/gmail-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 114, "unit": "repo:github.com/supabase/mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 115, "unit": "repo:github.com/littlebearapps/outlook-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 116, "unit": "repo:github.com/a1-x-tech/mcp-google-gmail", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 117, "unit": "repo:github.com/yusufaf/tf2-wiki-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 118, "unit": "repo:github.com/helbertparanhos/clickup-mcp-pro", "proj_auto": true, "no_tools": false, "hits": {"list_task_attachments": ["param:EXPAND:include_subtasks"], "get_chat_channel_members": ["name:CONTAIN:members", "desc:CONTAIN:members of"], "get_chat_message_tagged_users": ["desc:REL:mentioned in"], "set_custom_field_value": ["desc:REL:depends on"], "get_doc_page_listing": ["desc:CONTAIN:page tree"], "get_task_assignable_members": ["name:CONTAIN:members"], "get_list_members": ["name:CONTAIN:members"], "add_task_link": ["name:REL:link"], "delete_task_link": ["name:REL:link"], "add_task_dependency": ["name:REL:dependency"], "delete_task_dependency": ["name:REL:dependency"], "get_tasks": ["desc:REL:subtask"], "get_task": ["desc:REL:subtask", "param:EXPAND:include_subtasks"], "get_subtasks": ["name:REL:subtasks", "desc:REL:subtask", "param:EXPAND:include_subtasks"], "get_task_members": ["name:CONTAIN:members"], "get_workspace_members": ["name:CONTAIN:members"]}}
+{"order": 119, "unit": "repo:github.com/getsentry/toolkit", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 120, "unit": "pkg:npm:nodejsmcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 122, "unit": "repo:github.com/jaimenbell/github-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 123, "unit": "repo:github.com/illouminus/apifacts", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 124, "unit": "repo:github.com/edelciomolina/postgres-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 125, "unit": "repo:github.com/karljsamuel/mcp-ecc", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 126, "unit": "repo:github.com/alyiox/mcp-clickhousex", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 127, "unit": "repo:github.com/thegoodguysla/myco-brain", "proj_auto": true, "no_tools": false, "hits": {"brain_get_related": ["name:REL:related"]}}
+{"order": 129, "unit": "repo:github.com/nikulk2992-jpg/prismhr-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 135, "unit": "repo:github.com/ofershap/mcp-server-github-actions", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 136, "unit": "repo:github.com/musaddiq-dev/postgresql-mcp-server", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 137, "unit": "repo:github.com/chrischall/office-outlook-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 138, "unit": "repo:github.com/crunchtools/mcp-gitlab", "proj_auto": true, "no_tools": false, "hits": {"list_repository_tree_tool": ["name:CONTAIN:tree"]}}
+{"order": 140, "unit": "repo:github.com/stuga-dev/stuga", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 141, "unit": "repo:github.com/maplith/agents", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 142, "unit": "repo:github.com/ai-aviate/better-mcp-notion", "proj_auto": true, "no_tools": false, "hits": {"move": ["desc:REL:parent page"]}}
+{"order": 143, "unit": "repo:github.com/inefavel/sfmc-mcp-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 145, "unit": "repo:github.com/devanshranjan10/landmines", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 146, "unit": "repo:github.com/billnobill/trello-mcp-server", "proj_auto": true, "no_tools": false, "hits": {"get_board_members": ["name:CONTAIN:members", "desc:CONTAIN:members of"]}}
+{"order": 152, "unit": "pkg:npm:@mcp-z/mcp-gmail", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 153, "unit": "repo:github.com/eduardoabreu81/livewiki", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 154, "unit": "repo:github.com/ivanbbaev/servicenow-mcp-ai", "proj_auto": true, "no_tools": false, "hits": {"servicenow_get_artifact_dependencies": ["name:REL:dependencies"], "servicenow_list_ci_relations": ["name:REL:relations"]}}
+{"order": 155, "unit": "repo:github.com/deeparchi-ai/patent-mcp-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 158, "unit": "repo:github.com/pipeworx-io/mcp-themeparks", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 159, "unit": "repo:github.com/sijunkim/db-gateway", "proj_auto": true, "no_tools": false, "hits": {"mysql_get_table_relationships": ["name:REL:relationships"], "postgresql_get_table_relationships": ["name:REL:relationships"], "redis_smembers": ["desc:CONTAIN:members of"]}}
+{"order": 162, "unit": "repo:github.com/vfa-khuongdv/mcp_readmine", "proj_auto": true, "no_tools": false, "hits": {"get_project_members": ["name:CONTAIN:members"]}}
+{"order": 163, "unit": "repo:github.com/alfredoizdev/contextforge-mcp", "proj_auto": true, "no_tools": false, "hits": {"memory_list_relationships": ["name:REL:relationships", "desc:REL:related item", "desc:EXPAND:with related"], "memory_link_project": ["name:REL:link"]}}
+{"order": 164, "unit": "repo:github.com/professionalwiki/mediawiki-mcp-server", "proj_auto": true, "no_tools": false, "hits": {"get-category-members": ["name:CONTAIN:members", "desc:CONTAIN:members of"], "get-links-here": ["name:REL:links", "desc:CONTAIN:members of"], "get-pages": ["desc:REL:related page"]}}
+{"order": 166, "unit": "repo:github.com/praveenjuge/vadivam", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 167, "unit": "repo:github.com/pda-task-force/pda-platform", "proj_auto": true, "no_tools": false, "hits": {"get_dependencies": ["name:REL:dependencies"]}}
+{"order": 168, "unit": "pkg:pypi:dataxplan-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 169, "unit": "repo:github.com/jtauschl/openproject-ce-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 171, "unit": "repo:github.com/meob/pg_cve-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 173, "unit": "repo:github.com/dbsectrainer/mcp-data-pipeline-connector", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 174, "unit": "repo:github.com/cipher208/mcp-ariel-memory", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 175, "unit": "repo:github.com/kiet0807/taiga-mcp", "proj_auto": true, "no_tools": false, "hits": {"add_comment": ["desc:REL:epic"], "get_attachment": ["desc:REL:epic"], "get_item": ["desc:REL:epic"], "list_epics": ["desc:REL:epic"], "search": ["desc:REL:epic"], "update_item": ["desc:REL:epic"]}}
+{"order": 176, "unit": "repo:github.com/kumarganduri/legwork", "proj_auto": true, "no_tools": false, "hits": {"rotate_image": ["desc:EXPAND:expand=", "param:EXPAND:expand"]}}
+{"order": 177, "unit": "repo:github.com/barissozudogru/gha-intel-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 178, "unit": "repo:github.com/openosint/openosint", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 179, "unit": "repo:github.com/kar-thik/openproject-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 180, "unit": "repo:github.com/rrvrs/jira-alerts-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 182, "unit": "pkg:npm:@sandboxapis/mcp", "proj_auto": true, "no_tools": false, "hits": {"search_commits_by_author": ["desc:REL:cross-reference"]}}
+{"order": 183, "unit": "repo:github.com/flagrix-io/flagrix-cli", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 184, "unit": "repo:github.com/augustusw/sharedoc-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 185, "unit": "repo:github.com/alex13slem/openproject-codex-plugin", "proj_auto": true, "no_tools": false, "hits": {"list_work_package_relations": ["name:REL:relations"], "get_work_package_relation": ["name:REL:relation"], "create_work_package_relation": ["name:REL:relation"], "delete_work_package_relation": ["name:REL:relation"]}}
+{"order": 188, "unit": "repo:github.com/s-curvelabs/sqlglass", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 189, "unit": "repo:github.com/vilaabo/zephyr-scale-mcp", "proj_auto": true, "no_tools": false, "hits": {"link_issues_to_test_cases": ["name:REL:link"]}}
+{"order": 193, "unit": "repo:github.com/callobuzz/cob-rag-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 195, "unit": "repo:github.com/okapi-ca/ms-365-admin-mcp-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 196, "unit": "repo:github.com/openly-useful/linear-project-skills", "proj_auto": true, "no_tools": false, "hits": {"linear_project_link_evidence": ["name:REL:link"]}}
+{"order": 198, "unit": "repo:github.com/ofershap/mcp-server-github-gist", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 201, "unit": "repo:github.com/liplus-project/github-webhook-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 203, "unit": "repo:github.com/commitshow/cli", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 205, "unit": "repo:github.com/andrelaptenok/redmine-mcp-stdio", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 207, "unit": "repo:github.com/cloudcorprecords/taskboard-port", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 208, "unit": "repo:github.com/chase-roohms/legendkeeper-mcp", "proj_auto": true, "no_tools": false, "hits": {"browse_tree": ["name:CONTAIN:tree"], "list_members": ["name:CONTAIN:members", "desc:CONTAIN:members of"], "create_from_template": ["param:EXPAND:include_children"]}}
+{"order": 209, "unit": "repo:github.com/jgalea/mailbox-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 210, "unit": "repo:github.com/norrietaylor/distillery", "proj_auto": true, "no_tools": false, "hits": {"distillery_relations": ["name:REL:relations"]}}
+{"order": 211, "unit": "repo:github.com/vando-sketch/nextcloud-organizer-mcp", "proj_auto": true, "no_tools": false, "hits": {"link_task_to_event": ["name:REL:link"]}}
+{"order": 214, "unit": "pkg:npm:@mcp-z/mcp-drive", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 215, "unit": "repo:github.com/mspstack/mcp-planner", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 217, "unit": "repo:github.com/unsoldgroup/mail-index", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 219, "unit": "repo:github.com/pipeshub-ai/mcp-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 220, "unit": "repo:github.com/zhiyuanvision-lang/inkmap", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 221, "unit": "repo:github.com/ap311036/ews-meeting-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 222, "unit": "repo:github.com/rowstile/rowstile", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 223, "unit": "repo:github.com/mnemox-ai/idea-reality-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 224, "unit": "repo:github.com/christopherdavenport/github-twin", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 226, "unit": "repo:github.com/deepeshd87/mcp-sql-querystore", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 228, "unit": "repo:github.com/sfy257000/local-codebase-indexer", "proj_auto": true, "no_tools": false, "hits": {"codebase_get_symbol_relations": ["name:REL:relations"]}}
+{"order": 229, "unit": "repo:github.com/zhuzhaoyun/molio", "proj_auto": true, "no_tools": false, "hits": {"kb_tree": ["name:CONTAIN:tree"]}}
+{"order": 231, "unit": "repo:github.com/aiops-tools/postgres-aiops", "proj_auto": true, "no_tools": false, "hits": {"blocking_lock_chain_rca": ["name:REL:blocking"]}}
+{"order": 232, "unit": "repo:github.com/cloudcorprecords/pgport", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 235, "unit": "repo:github.com/scrape-badger/scrapebadger-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 236, "unit": "repo:github.com/gammell53/clawwork-mcp", "proj_auto": true, "no_tools": false, "hits": {"cw_task_link_git": ["name:REL:link"]}}
+{"order": 240, "unit": "repo:github.com/domdomegg/google-documents-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 241, "unit": "repo:github.com/justadityaraj/slack-lists-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 243, "unit": "repo:github.com/instanode-dev/mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 244, "unit": "repo:github.com/tinhien11/remem-mcp", "proj_auto": true, "no_tools": false, "hits": {"related": ["name:REL:related"], "wiki_get": ["desc:REL:backlink"]}}
+{"order": 245, "unit": "repo:github.com/nicholasglazer/gnosis-mcp", "proj_auto": true, "no_tools": false, "hits": {"get_related": ["name:REL:related"]}}
+{"order": 246, "unit": "repo:github.com/pilat/mcp-datalink", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 247, "unit": "repo:github.com/bitofacoder/omni-mcp-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 248, "unit": "repo:github.com/dockndevai/mcp-azure-devops", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 251, "unit": "repo:github.com/sapientsai/patents-mcp-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 252, "unit": "repo:github.com/craft-agent/github-tools", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 253, "unit": "repo:github.com/ejfkdev/zread-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 254, "unit": "repo:github.com/enessari/metabase-ai-assistant", "proj_auto": true, "no_tools": false, "hits": {"db_relationships_detect": ["name:REL:relationships"], "ai_relationships_suggest": ["name:REL:relationships"], "mb_relationships_create": ["name:REL:relationships"], "mb_embed_url_generate": ["name:EXPAND:embed"], "mb_embed_settings": ["name:EXPAND:embed"], "mb_meta_table_dependencies": ["name:REL:dependencies"]}}
+{"order": 256, "unit": "repo:github.com/cocaxcode/database-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 259, "unit": "repo:github.com/usejunior/email-agent-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 261, "unit": "repo:github.com/pipeworx-io/mcp-clickup", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 262, "unit": "repo:github.com/zereight/gitlab-mcp", "proj_auto": true, "no_tools": false, "hits": {"list_issue_links": ["name:REL:links", "desc:REL:issue link"], "get_issue_link": ["name:REL:link", "desc:REL:issue link"], "create_issue_link": ["name:REL:link", "desc:REL:issue link"], "delete_issue_link": ["name:REL:link", "desc:REL:issue link"], "list_project_members": ["name:CONTAIN:members", "desc:CONTAIN:members of"], "list_group_members": ["name:CONTAIN:members", "desc:CONTAIN:members of"], "get_repository_tree": ["name:CONTAIN:tree"], "create_work_item": ["desc:REL:epic"], "get_dependency_proxy_settings": ["name:REL:dependency"], "update_dependency_proxy_settings": ["name:REL:dependency"], "list_dependency_proxy_blobs": ["name:REL:dependency"], "purge_dependency_proxy_cache": ["name:REL:dependency"]}}
+{"order": 264, "unit": "repo:github.com/zayansalman/google-drive-files-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 266, "unit": "repo:github.com/mcparmory/registry", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 267, "unit": "repo:github.com/voxslopuli/beans-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 268, "unit": "repo:github.com/craft-agent/discord-tools", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 270, "unit": "repo:github.com/slotix/dbconvert-streams-public", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 272, "unit": "repo:github.com/michaelhologram/clutter-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 273, "unit": "repo:github.com/proprock/jira-mini-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 275, "unit": "repo:github.com/toolwright-adk/toolwright-monorepo", "proj_auto": true, "no_tools": false, "hits": {"bootstrap-project": ["desc:REL:epic"], "add-epic": ["name:REL:epic", "desc:REL:epic"]}}
+{"order": 277, "unit": "repo:github.com/tracetoon/tracetoon", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 278, "unit": "repo:github.com/hypark5540/discord-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 279, "unit": "repo:github.com/mshegolev/gitlab-ci-mcp", "proj_auto": true, "no_tools": false, "hits": {"gitlab_list_repository_tree": ["name:CONTAIN:tree"]}}
+{"order": 281, "unit": "repo:github.com/cloudcorprecords/pageworkspace", "proj_auto": true, "no_tools": false, "hits": {"create_page": ["desc:REL:parent page"], "create_database": ["desc:REL:parent page"], "get_block_children": ["name:CONTAIN:children"], "append_block_children": ["name:CONTAIN:children"]}}
+{"order": 282, "unit": "repo:github.com/jlmoreno00/sabor", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 283, "unit": "repo:github.com/cvelasquez/mcp-sqlserver", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 284, "unit": "repo:github.com/houssemmak/minerva-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 285, "unit": "repo:github.com/securealy/securealy", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 286, "unit": "repo:github.com/elyngved/failmodes-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 289, "unit": "repo:github.com/mambalabsdev/mcp-personal-email-to-company-resolver", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 290, "unit": "repo:github.com/simplepush/simplepush-mcp", "proj_auto": true, "no_tools": false, "hits": {"append_subtask": ["name:REL:subtask", "desc:REL:subtask"], "cancel_task": ["desc:REL:subtask"], "get_task_answer": ["desc:REL:subtask"], "query_tasks": ["desc:REL:subtask"], "get_task": ["desc:REL:subtask"], "query_events": ["desc:REL:subtask"]}}
+{"order": 291, "unit": "repo:github.com/sincekmori/asana-gate", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 292, "unit": "repo:github.com/optisol-business/db-metadata-extractor-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 293, "unit": "repo:github.com/carelessdept/ci-guard-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 294, "unit": "repo:github.com/cloudcorprecords/worktrack-port", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 295, "unit": "repo:github.com/anyproto/anytype-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 299, "unit": "repo:github.com/timescale/tiger-skills-mcp-server", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 300, "unit": "repo:github.com/getsentry/xcodebuildmcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 304, "unit": "repo:github.com/jimdrews/fastmcp-trello", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 306, "unit": "repo:github.com/neturely/okffs", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 307, "unit": "repo:github.com/mittalpk/mcp-server-pgvector", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 308, "unit": "repo:github.com/gunsmith-academy/woody-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 309, "unit": "repo:github.com/eliottreich/taskbounty-check", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 311, "unit": "repo:github.com/yarmoluk/ckg-agentforce", "proj_auto": true, "no_tools": false, "hits": {"get_prerequisites": ["desc:REL:depends on"]}}
+{"order": 313, "unit": "repo:github.com/alphorn-dev/mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 315, "unit": "repo:github.com/goodmeta/intelligence-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 316, "unit": "pkg:npm:auditai-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 317, "unit": "repo:github.com/rixtayz/mail-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 318, "unit": "repo:github.com/phatngoit/mcp-db", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 323, "unit": "repo:github.com/amansingh63/dbhub-analytics", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 324, "unit": "repo:github.com/wirecatlabs/drive-cli", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 325, "unit": "repo:github.com/aaronsb/jira-cloud", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 326, "unit": "repo:github.com/sapph1re/feedback-synthesis-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 328, "unit": "repo:github.com/pipeworx-io/mcp-tldr-pages", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 329, "unit": "repo:github.com/markusvankempen/slack-wxo-mcp-gateway", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 332, "unit": "repo:github.com/pipeworx-io/mcp-intercom", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 333, "unit": "repo:github.com/selfagency/beans-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 334, "unit": "repo:github.com/dockndevai/mcp-teams", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 335, "unit": "repo:github.com/necroz/sessionwiki", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 336, "unit": "repo:github.com/snowleopard-ai/bigquery-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 337, "unit": "repo:github.com/jztan/redmine-mcp-server", "proj_auto": true, "no_tools": false, "hits": {"get_redmine_issue": ["param:EXPAND:include_relations", "param:EXPAND:include_children"], "list_redmine_issues": ["param:EXPAND:include_relations"], "list_subtasks": ["name:REL:subtasks", "desc:REL:subtask", "desc:REL:parent issue"], "list_project_members": ["name:CONTAIN:members"]}}
+{"order": 338, "unit": "repo:github.com/ryotaro-tanaka/mcp-oss-onramp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 339, "unit": "repo:github.com/adelaidasofia/linear-mcp", "proj_auto": true, "no_tools": false, "hits": {"link_url_to_issue": ["name:REL:link"], "list_issue_relations": ["name:REL:relations"], "create_issue_relation": ["name:REL:relation"], "delete_issue_relation": ["name:REL:relation"]}}
+{"order": 340, "unit": "repo:github.com/0xmortuex/osdev-wiki-mcp", "proj_auto": true, "no_tools": false, "hits": {"wiki_links": ["name:REL:links"]}}
+{"order": 342, "unit": "repo:github.com/jusspound-netizen/context-bridge", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 343, "unit": "repo:github.com/ronit-019/finance-intelligence-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 345, "unit": "repo:github.com/cloudcorprecords/guildchat", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 346, "unit": "repo:github.com/sumirati/mcp-gitlab", "proj_auto": true, "no_tools": false, "hits": {"list_issue_links": ["name:REL:links"], "create_issue_link": ["name:REL:link"], "list_project_members": ["name:CONTAIN:members"]}}
+{"order": 347, "unit": "repo:github.com/207studio/pptx-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 348, "unit": "repo:github.com/friendlygeorge/jira-mcp-server", "proj_auto": true, "no_tools": false, "hits": {"jira_link_issues": ["name:REL:link", "desc:REL:blocked by"]}}
+{"order": 353, "unit": "repo:github.com/jschuller/mcp-server-servicenow", "proj_auto": true, "no_tools": false, "hits": {"get_ci_relationships": ["name:REL:relationships"], "find_references": ["name:REL:references"]}}
+{"order": 354, "unit": "repo:github.com/surajkgoyal/amnesic", "proj_auto": true, "no_tools": false, "hits": {"db_discover_relationships": ["name:REL:relationships"], "db_get_relationships": ["name:REL:relationships"]}}
+{"order": 355, "unit": "repo:github.com/yadu-tv/db-compare", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 357, "unit": "repo:github.com/gistrec/mcp-mysql-client", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 359, "unit": "repo:github.com/mrfentmen/mitre-attack-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 362, "unit": "repo:github.com/nileshpatil6/telegram-slack-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 364, "unit": "repo:github.com/liminalpepe/x402-repohealth-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 365, "unit": "repo:github.com/oratorian/discord-node-mcp", "proj_auto": true, "no_tools": false, "hits": {"discord_list_members": ["name:CONTAIN:members"], "discord_prune_members": ["name:CONTAIN:members"]}}
+{"order": 369, "unit": "repo:github.com/klosskarl/loom", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 370, "unit": "repo:github.com/finishkit/mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 371, "unit": "repo:github.com/sitouhemi/backendgen", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 374, "unit": "repo:github.com/brekkylab/backlot", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 375, "unit": "repo:github.com/cloudcorprecords/crmcloud", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 376, "unit": "repo:github.com/bgauryy/octocode-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 378, "unit": "repo:github.com/mambalabsdev/mcp-github-followers-following-export", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 379, "unit": "repo:github.com/jinning6/noosphere", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 380, "unit": "repo:github.com/nubiia-dev/mcp-pipedrive", "proj_auto": true, "no_tools": false, "hits": {"org_relationships_create": ["name:REL:relationships"], "org_relationships_delete": ["name:REL:relationships"], "org_relationships_get_all": ["name:REL:relationships"], "org_relationships_get": ["name:REL:relationships"], "org_relationships_update": ["name:REL:relationships"]}}
+{"order": 383, "unit": "repo:github.com/eugeneneverov/productops-mcp", "proj_auto": true, "no_tools": false, "hits": {"find_blockers": ["name:REL:blockers"]}}
+{"order": 384, "unit": "repo:github.com/m-pineapple/hubspot-auditor", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 390, "unit": "repo:github.com/cloudcorprecords/taskpilot", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 392, "unit": "repo:github.com/kychee-com/run402", "proj_auto": true, "no_tools": false, "hits": {"expand_result": ["name:EXPAND:expand"]}}
+{"order": 395, "unit": "repo:github.com/edge-echo/mcp-netassist", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 397, "unit": "repo:github.com/sanoy24/repoward", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 399, "unit": "repo:github.com/boringsql/dryrun", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 402, "unit": "pkg:pypi:innoday", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 404, "unit": "repo:github.com/kazkozdev/abscissa", "proj_auto": true, "no_tools": false, "hits": {"list_issue_dependencies": ["name:REL:dependencies"]}}
+{"order": 405, "unit": "repo:github.com/jtalk22/asana-mcp-server", "proj_auto": true, "no_tools": false, "hits": {"asana_get_task": ["desc:REL:subtask"], "asana_list_subtasks": ["name:REL:subtasks", "desc:REL:subtask"], "asana_list_dependencies": ["name:REL:dependencies"], "asana_create_subtask": ["name:REL:subtask", "desc:REL:subtask"], "asana_add_dependency": ["name:REL:dependency"], "asana_duplicate_task": ["desc:REL:subtask"], "asana_add_project_members": ["name:CONTAIN:members"], "asana_set_parent": ["name:REL:parent", "desc:REL:subtask"], "asana_find_duplicates": ["name:REL:duplicates"]}}
+{"order": 406, "unit": "repo:github.com/hovecapital/read-only-local-mysql-mcp-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 407, "unit": "repo:github.com/markusvankempen/zendesk-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 409, "unit": "repo:github.com/willuhmjs/discord-mcp", "proj_auto": true, "no_tools": false, "hits": {"search_members": ["name:CONTAIN:members"], "list_members": ["name:CONTAIN:members"], "prune_members": ["name:CONTAIN:members"], "list_role_members": ["name:CONTAIN:members"], "list_thread_members": ["name:CONTAIN:members"]}}
+{"order": 413, "unit": "repo:github.com/mrfentmen/codeberg-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 414, "unit": "repo:github.com/tthanh2k6/supabase-rls-check", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 415, "unit": "repo:github.com/devopam/mcpg", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 417, "unit": "repo:github.com/atarkowska/fastmcp-sqltools", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 418, "unit": "repo:github.com/continuous-actions/go-tokenless", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 419, "unit": "repo:github.com/ozanmutlu/gitlab-docs-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 420, "unit": "repo:github.com/pipeworx-io/mcp-github_private", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 421, "unit": "repo:github.com/csitte/mailwarden", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 424, "unit": "repo:github.com/execuro/sw-dev-kb-factory", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 426, "unit": "repo:github.com/flukeatzerocool/infobroker", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 428, "unit": "pkg:npm:@connorbritain/mssql-mcp-writer", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 429, "unit": "repo:github.com/asklokesh/zoho-crm-mcp-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 431, "unit": "repo:github.com/zwitbaum/mcp-devops-on-prem", "proj_auto": true, "no_tools": false, "hits": {"devops_work_item_link_update": ["name:REL:link"], "devops_work_item_artifact_link_update": ["name:REL:link"]}}
+{"order": 434, "unit": "repo:github.com/maxweb4u/mcp-memorybank", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 436, "unit": "repo:github.com/denis-platonov/qtm4j-mcp-server", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 437, "unit": "repo:github.com/mrfentmen/gitlab-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 438, "unit": "repo:github.com/mindstone/mcp-servers", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 440, "unit": "repo:github.com/morluto/gitcontribute", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 442, "unit": "repo:github.com/sangaraju1988/amu-pgvector", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 444, "unit": "repo:github.com/andyanh174/vibe-hnindex", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 446, "unit": "repo:github.com/domdomegg/gmail-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 447, "unit": "repo:github.com/pulsemcp/mcp-servers", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 448, "unit": "repo:github.com/markdorof/delphi-code", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 449, "unit": "repo:github.com/mickelsamuel/migrationpilot", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 452, "unit": "repo:github.com/n24q02m/notion", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 455, "unit": "repo:github.com/mrfentmen/bitbucket-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 457, "unit": "repo:github.com/sxaidev/sxai-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 458, "unit": "repo:github.com/structured-world/gitlab-mcp", "proj_auto": true, "no_tools": false, "hits": {"browse_members": ["name:CONTAIN:members"], "browse_work_items": ["desc:REL:epic"], "manage_work_item": ["desc:REL:epic"]}}
+{"order": 462, "unit": "repo:github.com/aaronsb/google-workspace-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 463, "unit": "repo:github.com/githunt-agent/githunt-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 464, "unit": "repo:github.com/the-kipdev/webhook-toolkit", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 465, "unit": "repo:github.com/nitin27may/ms-graph-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 469, "unit": "repo:github.com/leasstatt/servicenow-mcp-ai", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 470, "unit": "repo:github.com/poudel0/postgres-mcp-safe", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 471, "unit": "repo:github.com/nextools-solutions/nextool-mcp-glpi", "proj_auto": true, "no_tools": false, "hits": {"glpi_v2_list_team_members": ["name:CONTAIN:members"]}}
+{"order": 475, "unit": "repo:github.com/mongodb-js/mongodb-mcp-server", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 476, "unit": "repo:github.com/totesmagotes/expensebot-mcp", "proj_auto": true, "no_tools": false, "hits": {"get_signup_link": ["name:REL:link"], "start_trial_link": ["name:REL:link"]}}
+{"order": 477, "unit": "repo:github.com/antonorlov/mcp-postgres-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 478, "unit": "repo:github.com/faucetdb/faucet", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 481, "unit": "repo:github.com/mohitrajdeo/nephis-mcp-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 482, "unit": "repo:github.com/sluyasu/openinsurance", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 483, "unit": "repo:github.com/lipdog/fossick-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 484, "unit": "repo:github.com/mrrefactoring/atlassian-dc-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 485, "unit": "repo:github.com/devstephenke-sys/github-free-mcps", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 486, "unit": "repo:github.com/shubh-sgr/pgvouch", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 487, "unit": "repo:github.com/theabbie/theabbie", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 490, "unit": "repo:github.com/thedhruv-07/github-repo-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 491, "unit": "repo:github.com/freema/mcp-jira-stdio", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 494, "unit": "repo:github.com/gillmacedo/slowplan", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 496, "unit": "repo:github.com/benbalter/markdown-to-word-js", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 497, "unit": "repo:github.com/open-covenant/covenant", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 499, "unit": "repo:github.com/brianfofficial/retentioncheck-v2", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 502, "unit": "repo:github.com/almostjacked/health-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 503, "unit": "repo:github.com/frankxmx/dailyhotmcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 505, "unit": "repo:github.com/surajkgoyal/myopic", "proj_auto": true, "no_tools": false, "hits": {"dependency_impact": ["name:REL:dependency"]}}
+{"order": 506, "unit": "repo:github.com/aiops-tools/cicd-aiops", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 510, "unit": "repo:github.com/alexboissav/artefact-mcp-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 511, "unit": "repo:github.com/pepebits/outlook-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 513, "unit": "repo:github.com/artymclabin/gmail-mcp-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 515, "unit": "repo:github.com/bluwork/mongo-scout-mcp", "proj_auto": true, "no_tools": false, "hits": {"findDuplicates": ["name:REL:duplicates"], "exploreRelationships": ["name:REL:relationships"]}}
+{"order": 517, "unit": "repo:github.com/dubuqingfeng/gitlab-mcp-server", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 520, "unit": "repo:github.com/aaronsb/confluence-cloud", "proj_auto": true, "no_tools": false, "hits": {"manage_confluence_page": ["desc:CONTAIN:page tree"], "navigate_confluence": ["desc:REL:related page", "desc:REL:backlink", "desc:CONTAIN:page hierarchy"]}}
+{"order": 521, "unit": "repo:github.com/weiseer/bounty-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 523, "unit": "repo:github.com/zayansalman/gmail-attachments-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 524, "unit": "repo:github.com/imjaineel/sn-mcp-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 525, "unit": "repo:github.com/awkoy/notion-mcp-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 526, "unit": "repo:github.com/pipeworx-io/mcp-google_calendar", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 528, "unit": "repo:github.com/semwalajay83-sem/salesforce-metadata-mcp", "proj_auto": true, "no_tools": false, "hits": {"sf_create_user_role_hierarchy": ["name:CONTAIN:hierarchy"], "sf_create_forecast_hierarchy": ["name:CONTAIN:hierarchy"], "sf_get_metadata_dependencies": ["name:REL:dependencies"], "sf_create_field_dependency": ["name:REL:dependency"], "sf_create_embedded_service": ["name:EXPAND:embedded"], "sf_create_role_hierarchy": ["name:CONTAIN:hierarchy"]}}
+{"order": 529, "unit": "repo:github.com/deciduus/calendar-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 530, "unit": "repo:github.com/pipeworx-io/mcp-freshdesk", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 531, "unit": "repo:github.com/atsokolas/note-taker-3", "proj_auto": true, "no_tools": false, "hits": {"list_backlinks": ["name:REL:backlinks"], "lint_wiki": ["desc:REL:cross-reference"]}}
+{"order": 532, "unit": "repo:github.com/pipeworx-io/mcp-notion_connect", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 535, "unit": "repo:github.com/mhajder/glpi-mcp", "proj_auto": true, "no_tools": false, "hits": {"glpi_get_entity_tree": ["name:CONTAIN:tree"]}}
+{"order": 536, "unit": "repo:github.com/cloudcorprecords/cloudsuite", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 537, "unit": "repo:github.com/b1ff/atlassian-dc-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 538, "unit": "repo:github.com/vaggeliskls/release-notes-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 539, "unit": "repo:github.com/charleslucas/poe-data-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 540, "unit": "repo:github.com/pipeworx-io/mcp-confluence", "proj_auto": true, "no_tools": false, "hits": {"confluence_create_page": ["desc:REL:parent page"]}}
+{"order": 541, "unit": "repo:github.com/surgeenterpriseai/teams-mcp-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 542, "unit": "repo:github.com/alexbypa/github-projectpulse-mcp", "proj_auto": true, "no_tools": false, "hits": {"analyze_dependencies": ["name:REL:dependencies"]}}
+{"order": 544, "unit": "repo:github.com/qualienai/qualien-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 546, "unit": "repo:github.com/pipeworx-io/mcp-google_docs", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 547, "unit": "repo:github.com/pjpoulose/pil", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 548, "unit": "repo:github.com/cloudcorprecords/mailport", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 550, "unit": "repo:github.com/issuecapture/issuecapture", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 551, "unit": "repo:github.com/thomas-villani/all2md", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 553, "unit": "repo:github.com/csoai-org/slack-enterprise-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 554, "unit": "repo:gitlab.com/moosejudge/castor-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 555, "unit": "repo:github.com/orifisher2/sqlike", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 558, "unit": "repo:github.com/ni-c/wikijs-mcp", "proj_auto": true, "no_tools": false, "hits": {"rebuild_page_tree": ["name:CONTAIN:tree"], "get_page_tree": ["name:CONTAIN:tree"], "list_page_links": ["name:REL:links"], "get_navigation_tree": ["name:CONTAIN:tree"]}}
+{"order": 565, "unit": "repo:github.com/happy-technologies-llc/mcp-servicenow-nodejs", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 567, "unit": "repo:github.com/darrenjrobinson/graph-atlas-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 568, "unit": "repo:github.com/verygoodplugins/mcp-local-wp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 569, "unit": "repo:github.com/atomicstrata/llm-wiki-compiler", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 570, "unit": "repo:github.com/a1-x-tech/mcp-google-drive", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 571, "unit": "repo:github.com/iwe-org/iwe", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 572, "unit": "repo:github.com/brutforce-tech/pyas-devkit", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 574, "unit": "repo:github.com/deepthi-04/deltaprobe", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 575, "unit": "pkg:npm:redproof-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 577, "unit": "repo:github.com/cameroncooke/xcodebuildmcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 578, "unit": "repo:github.com/nikhilprasad-r/redmine-mcp-server", "proj_auto": true, "no_tools": false, "hits": {"redmine_repository_revision_link_issue": ["name:REL:link"], "redmine_issue_relations_list": ["name:REL:relations"], "redmine_issue_add_relation": ["name:REL:relation"], "redmine_issue_remove_relation": ["name:REL:relation"], "redmine_membership_create": ["name:CONTAIN:membership"], "redmine_membership_update": ["name:CONTAIN:membership"], "redmine_membership_delete": ["name:CONTAIN:membership"]}}
+{"order": 580, "unit": "repo:github.com/lawp09/bitbucket-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 581, "unit": "repo:github.com/m-akcan/zektor-cli", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 582, "unit": "pkg:pypi:ya-yandex-wiki-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 583, "unit": "repo:github.com/pnp/cli-microsoft365-mcp-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 587, "unit": "repo:github.com/sathvic-kollu/standup-mcp", "proj_auto": true, "no_tools": false, "hits": {"blocker_scan": ["name:REL:blocker"]}}
+{"order": 588, "unit": "repo:github.com/aiops-tools/mysql-aiops", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 589, "unit": "repo:github.com/stucchi/db-mcp-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 590, "unit": "repo:github.com/victor-eu/factstore", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 591, "unit": "repo:github.com/cloudcorprecords/issueport", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 592, "unit": "repo:github.com/pipeworx-io/mcp-asana", "proj_auto": true, "no_tools": false, "hits": {"asana_get_task": ["desc:REL:subtask"]}}
+{"order": 593, "unit": "repo:github.com/les-k/pg-readonly-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 594, "unit": "repo:github.com/lexang/pgbrake", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 595, "unit": "repo:github.com/shubhtoy/github-project-info-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 598, "unit": "repo:github.com/n24q02m/workspace", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 599, "unit": "repo:github.com/winter0x/nockchain-agent", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 603, "unit": "repo:github.com/arsprengel/trail-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 604, "unit": "repo:github.com/iamsal/jira-easy-mcp", "proj_auto": true, "no_tools": false, "hits": {"jira_get_issue_types": ["desc:REL:sub-task", "desc:REL:epic"], "jira_get_issue": ["param:EXPAND:expand"], "jira_create_issue": ["desc:REL:subtask", "desc:REL:epic"], "jira_delete_issue": ["desc:REL:subtask"], "jira_get_link_types": ["name:REL:link", "desc:REL:issue link", "desc:REL:blocked by"], "jira_create_link": ["name:REL:link", "desc:REL:blocked by"], "jira_delete_link": ["name:REL:link"], "jira_create_remote_link": ["name:REL:link", "desc:REL:issue link"], "jira_get_remote_links": ["name:REL:links", "desc:REL:issue link"]}}
+{"order": 606, "unit": "repo:github.com/pooriaarab/agentic-carousel", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 607, "unit": "repo:github.com/ithura/ithura-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 609, "unit": "repo:github.com/pipeworx-io/mcp-google_drive", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 610, "unit": "repo:github.com/cloudcorprecords/driveport", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 611, "unit": "repo:github.com/tharanabope/sql-mcp-mac-windows", "proj_auto": true, "no_tools": false, "hits": {"get_table_relationships": ["name:REL:relationships"], "get_related_tables": ["name:REL:related"]}}
+{"order": 612, "unit": "repo:github.com/osamahassouna/docs-hub", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 613, "unit": "repo:github.com/malkreide/hn-tech-signal-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 616, "unit": "repo:github.com/armada735/fake-star-audit", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 617, "unit": "repo:github.com/samuelfmedeiros/arachne-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 619, "unit": "repo:github.com/danielsousaoliveira/auto-calendar-python", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 622, "unit": "repo:github.com/appwrite/mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 623, "unit": "repo:github.com/bbik52/docmost-mcp-remote", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 624, "unit": "repo:github.com/wirecatlabs/notion-cli", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 625, "unit": "repo:github.com/ohad6k/viberaven", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 627, "unit": "repo:github.com/sarutobisasuke8/obsidian-github-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 628, "unit": "pkg:pypi:workspace-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 629, "unit": "repo:github.com/superangrymonkey/iris", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 631, "unit": "pkg:npm:mcp-jira-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 636, "unit": "repo:github.com/ghcardhq/githubcard-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 639, "unit": "repo:github.com/simonmak-ascent/esg-hub", "proj_auto": true, "no_tools": false, "hits": {"get_related": ["name:REL:related", "desc:REL:related page"]}}
+{"order": 643, "unit": "repo:github.com/bayramcsb/email2chat-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 646, "unit": "repo:github.com/broisnischal/azure-mcp", "proj_auto": true, "no_tools": false, "hits": {"list_work_item_types": ["desc:REL:epic"], "create_work_item": ["desc:REL:epic"], "get_work_item_children": ["name:CONTAIN:children"], "link_work_items": ["name:REL:link"], "get_team_members": ["name:CONTAIN:members", "desc:CONTAIN:members of"], "list_backlog_levels": ["desc:REL:epic"]}}
+{"order": 649, "unit": "repo:github.com/cloudcorprecords/calendarport", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 652, "unit": "repo:github.com/gkmex75/crane-rental-directory", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 653, "unit": "repo:github.com/droplinkperformance/bitbucket-mcp-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 655, "unit": "repo:github.com/teransarathchandra/jira-mcp-server", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 656, "unit": "repo:github.com/planetebatel-cloud/otipi-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 657, "unit": "repo:github.com/iambashar/agent-intercom", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 658, "unit": "repo:github.com/crow-hq/llm-wiki-v2", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 659, "unit": "repo:github.com/cloudcorprecords/dropbrowse", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 660, "unit": "repo:github.com/mit9/mcp-comfy-ui-builder", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 661, "unit": "repo:github.com/ayush-148/db-explorer-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 662, "unit": "repo:github.com/sota-deploy/mcp-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 665, "unit": "repo:github.com/tently-team/tently-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 667, "unit": "repo:github.com/provartesting/provardx-cli", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 668, "unit": "repo:github.com/stevenvo/slack-mcp-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 669, "unit": "pkg:npm:@yawlabs/nol-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 670, "unit": "repo:github.com/vish288/mcp-coda", "proj_auto": true, "no_tools": false, "hits": {"coda_resolve_browser_link": ["name:REL:link"], "coda_get_folder": ["desc:CONTAIN:child items"], "coda_trigger_automation": ["desc:REL:depends on"], "coda_list_pages": ["desc:REL:parent page"], "coda_push_button": ["desc:REL:depends on"], "coda_list_tables": ["desc:REL:parent page"], "coda_get_table": ["desc:REL:parent page"]}}
+{"order": 672, "unit": "repo:github.com/cocaxcode/devflow-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 674, "unit": "repo:github.com/domdomegg/google-drive-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 675, "unit": "repo:github.com/detailobsessed/efficient-gitlab-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 677, "unit": "repo:github.com/thestreamcode/discord-management-mcp", "proj_auto": true, "no_tools": false, "hits": {"discord_list_members": ["name:CONTAIN:members"], "discord_search_members": ["name:CONTAIN:members"], "discord_bulk_ban_members": ["name:CONTAIN:members"]}}
+{"order": 679, "unit": "repo:github.com/openapi/gknowledge", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 680, "unit": "repo:github.com/birdwell/runescape-wiki-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 681, "unit": "repo:github.com/rodriguedev13/obambu-cpanel-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 682, "unit": "repo:github.com/daedalus/mcp-psycopg2", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 683, "unit": "repo:github.com/neverinfamous/postgresql-mcp", "proj_auto": true, "no_tools": false, "hits": {"pg_capacity_planning": ["desc:REL:depends on"], "pg_vector_embed": ["name:EXPAND:embed"]}}
+{"order": 686, "unit": "repo:github.com/onetrueclaude-creator/mcp-knowledge-gaps", "proj_auto": true, "no_tools": false, "hits": {"find_gaps": ["desc:REL:mentioned in"]}}
+{"order": 687, "unit": "repo:github.com/happy-technologies-llc/happy-platform-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 688, "unit": "repo:github.com/geiserx/atlassian-browser-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 690, "unit": "repo:github.com/cloudcorprecords/repocollab", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 691, "unit": "repo:github.com/pipeworx-io/mcp-linear", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 692, "unit": "repo:github.com/hovecapital/read-only-local-postgres-mcp-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 693, "unit": "repo:github.com/ray0907/git-mcp-server", "proj_auto": true, "no_tools": false, "hits": {"get_repository_tree": ["name:CONTAIN:tree"]}}
+{"order": 694, "unit": "repo:github.com/zebbern/hacktricks-mcp", "proj_auto": true, "no_tools": false, "hits": {"hacktricks_get_toc": ["desc:CONTAIN:page tree"]}}
+{"order": 697, "unit": "repo:github.com/eclipsesource/review-guard", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 698, "unit": "repo:github.com/djstreet11/rowbase", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 699, "unit": "pkg:pypi:pgtriage", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 700, "unit": "repo:github.com/yummytastycode/colab-drive-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 701, "unit": "repo:github.com/ai-kaiva/postgres-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 703, "unit": "repo:github.com/cloudcorprecords/pgcloud", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 704, "unit": "repo:github.com/tekthar/atlassian-data-center-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 705, "unit": "repo:github.com/kogcat/cc-kogcat", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 706, "unit": "repo:github.com/piotr-agier/google-drive-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 707, "unit": "repo:github.com/sparta2025/postgres-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 708, "unit": "repo:github.com/josifb/whichlib", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 709, "unit": "repo:github.com/cunicopia-dev/gmail-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 710, "unit": "repo:github.com/adityaarsharma/pickle", "proj_auto": true, "no_tools": false, "hits": {"clickup_get_workspace_hierarchy": ["name:CONTAIN:hierarchy"], "clickup_get_workspace_members": ["name:CONTAIN:members", "desc:CONTAIN:members of"], "clickup_get_task": ["param:EXPAND:include_subtasks"], "clickup_get_task_members": ["name:CONTAIN:members"], "slack_list_users": ["desc:CONTAIN:members of"]}}
+{"order": 712, "unit": "repo:github.com/joepangallo/research-signal-api", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 714, "unit": "repo:github.com/j-256/guildcontrol", "proj_auto": true, "no_tools": false, "hits": {"get_thread_membership": ["name:CONTAIN:membership"], "list_guild_members": ["name:CONTAIN:members"], "search_guild_members": ["name:CONTAIN:members"], "preview_embed_message": ["name:EXPAND:embed"], "plan_embed_message": ["name:EXPAND:embed"], "verify_embed_message": ["name:EXPAND:embed"], "execute_embed_message": ["name:EXPAND:embed"]}}
+{"order": 716, "unit": "repo:github.com/ugurcl/dbridge-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 718, "unit": "repo:github.com/ashlrai/ashlr-stack", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 719, "unit": "repo:github.com/us-all/google-drive-mcp-server", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 721, "unit": "repo:github.com/us-all/dbt-mcp-server", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 722, "unit": "repo:github.com/isdaniel/pgtuner_mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 723, "unit": "repo:github.com/refugeswordpublishing/taskboard", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 724, "unit": "repo:github.com/mrfentmen/dwarffortress-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 725, "unit": "repo:github.com/jmrplens/gitlab-mcp-server", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 726, "unit": "repo:github.com/davidweb3-ctrl/mcp-github-server", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 728, "unit": "repo:github.com/xcollantes/jira-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 729, "unit": "repo:github.com/the-warl0ck/harvest-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 731, "unit": "repo:github.com/pipeworx-io/mcp-jira", "proj_auto": true, "no_tools": false, "hits": {"jira_get_issue": ["desc:REL:linked issue"]}}
+{"order": 733, "unit": "repo:github.com/3xfreedom/agentpedia", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 735, "unit": "repo:github.com/herohunt-ai/herohunt-mcp", "proj_auto": true, "no_tools": false, "hits": {"account_upgrade_link": ["name:REL:link"], "account_billing_portal_link": ["name:REL:link"]}}
+{"order": 737, "unit": "repo:github.com/pipeworx-io/mcp-microsoft-todo", "proj_auto": true, "no_tools": false, "hits": {"get_task": ["desc:REL:sub-task"]}}
+{"order": 738, "unit": "repo:github.com/pipeworx-io/mcp-outlook-calendar", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 739, "unit": "repo:github.com/pabloalaniz/google-suite", "proj_auto": true, "no_tools": false, "hits": {"contacts_group_members": ["name:CONTAIN:members"], "tasks_add": ["desc:REL:subtask"]}}
+{"order": 740, "unit": "repo:github.com/pipeworx-io/mcp-slack_connect", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 742, "unit": "repo:github.com/werebear73/gitea-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 744, "unit": "repo:github.com/aradar46/reuse-before-generate", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 746, "unit": "repo:github.com/pipeworx-io/mcp-github", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 749, "unit": "repo:github.com/softdeveng/aisecuritywarden-client", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 750, "unit": "repo:github.com/zhaoxinghua09-cell/medxpert-library-connector", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 751, "unit": "repo:github.com/zcag/tela", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 753, "unit": "repo:github.com/vouchdev/vouch", "proj_auto": true, "no_tools": false, "hits": {"kb_read_relation": ["name:REL:relation"], "kb_list_relations": ["name:REL:relations"], "kb_propose_relation": ["name:REL:relation"]}}
+{"order": 755, "unit": "repo:github.com/da-the-dev/pim-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 756, "unit": "repo:github.com/seojeom/seojeom-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 757, "unit": "repo:github.com/ainative-studio/ainative-zerodb-memory-mcp", "proj_auto": true, "no_tools": false, "hits": {"zerodb_embed_text": ["name:EXPAND:embed"]}}
+{"order": 758, "unit": "pkg:npm:@mcp-z/mcp-outlook", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 759, "unit": "repo:github.com/bim-ba/ycli", "proj_auto": true, "no_tools": false, "hits": {"charts_wizard_get": ["param:EXPAND:include_links"], "charts_ql_get": ["param:EXPAND:include_links"], "charts_ql_delete": ["param:EXPAND:include_links"], "charts_editor_get": ["param:EXPAND:include_links"], "dashboards_get": ["param:EXPAND:include_links"], "entries_relations_list": ["name:REL:relations", "desc:REL:depends on"], "members_list": ["name:CONTAIN:members"], "comments_list": ["param:EXPAND:expand"], "comments_get": ["param:EXPAND:expand"], "entities_get": ["param:EXPAND:expand"], "entities_comments_list": ["param:EXPAND:expand"], "entities_comments_get": ["param:EXPAND:expand"], "entities_links_list": ["name:REL:links"], "entities_create": ["param:EXPAND:expand"], "entities_update": ["param:EXPAND:expand"], "entities_reports_create": ["param:EXPAND:expand"], "entities_comments_create": ["param:EXPAND:expand"], "entities_comments_update": ["param:EXPAND:expand"], "entities_checklists_create": ["param:EXPAND:expand"], "entities_checklists_update": ["param:EXPAND:expand"], "entities_checklists_items_update": ["param:EXPAND:expand"], "entities_checklists_delete": ["param:EXPAND:expand"], "entities_checklists_items_delete": ["param:EXPAND:expand"], "entities_checklists_move": ["param:EXPAND:expand"], "entities_links_create": ["name:REL:links", "desc:REL:depends on"], "entities_links_delete": ["name:REL:links"], "entities_attachments_attach": ["param:EXPAND:expand"], "issues_get": ["param:EXPAND:expand"], "issues_search": ["param:EXPAND:expand"], "issues_suggest": ["param:EXPAND:expand"], "issues_update": ["param:EXPAND:expand"], "issues_move": ["param:EXPAND:expand"], "issuetypes_list": ["desc:REL:epic"], "links_list": ["name:REL:links", "desc:REL:linked issue"], "links_list_filtered": ["name:REL:links"], "links_create": ["name:REL:links"], "links_delete": ["name:REL:links"], "links_import": ["name:REL:links", "desc:REL:issue link"], "linktypes_list": ["desc:REL:depends on"], "projects_list": ["param:EXPAND:expand"], "projects_get": ["param:EXPAND:expand"], "projects_queues_list": ["param:EXPAND:expand"], "projects_update": ["param:EXPAND:expand"], "queues_list": ["param:EXPAND:expand"], "queues_get": ["param:EXPAND:expand"], "remotelinks_list": ["desc:REL:issue link"], "remotelinks_create": ["desc:REL:backlink"], "users_get": ["desc:EXPAND:expand=", "param:EXPAND:expand"], "users_list": ["param:EXPAND:expand"], "pages_descendants_list": ["name:CONTAIN:descendants"], "pages_descendants_list_by_id": ["name:CONTAIN:descendants"], "pages_backlinks_list": ["name:REL:backlinks", "desc:REL:backlink"]}}
+{"order": 761, "unit": "repo:github.com/twojlogin/awesome-core", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 762, "unit": "repo:github.com/stucchi/trello-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 763, "unit": "repo:github.com/pipeworx-io/mcp-outlook-mail", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 764, "unit": "repo:github.com/abdulmuhaiminkhan/github-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 765, "unit": "repo:github.com/letoribo/mcp-graphql-enhanced", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 766, "unit": "repo:github.com/drewburchfield/help-scout-mcp-server", "proj_auto": true, "no_tools": false, "hits": {"getOrganizationMembers": ["name:CONTAIN:members"]}}
+{"order": 767, "unit": "repo:github.com/eszetael/postgres-mcp-hardened", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 770, "unit": "repo:github.com/crunchtools/mcp-mediawiki", "proj_auto": true, "no_tools": false, "hits": {"get_category_members_tool": ["name:CONTAIN:members"]}}
+{"order": 771, "unit": "pkg:npm:@connorbritain/mssql-mcp-server", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 772, "unit": "pkg:pypi:yandex-wiki-search-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 775, "unit": "repo:github.com/nsphung/mcp-snowflake-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 776, "unit": "repo:github.com/shibbirweb/mcp-mysql-read-only", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 777, "unit": "repo:github.com/sumirati/mcp-github", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 778, "unit": "repo:github.com/sorcrr/hiveship", "proj_auto": true, "no_tools": false, "hits": {"link_pr": ["name:REL:link"], "search_issues": ["desc:REL:parent issue"], "list_members": ["name:CONTAIN:members", "desc:CONTAIN:members of"]}}
+{"order": 780, "unit": "repo:github.com/ed-smartass/dbmole-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 782, "unit": "repo:github.com/techreone/xknow-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 783, "unit": "repo:github.com/amrmohamed17/oss-issues-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 784, "unit": "repo:github.com/yiminspace/quarry", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 786, "unit": "pkg:npm:zai-coding-plan-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 791, "unit": "repo:github.com/psdgator/multi-gmail-account-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 792, "unit": "pkg:npm:github-repo-change-intelligence", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 793, "unit": "repo:github.com/rufflet/mysql-legacy-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 797, "unit": "repo:github.com/ishay60/mcpolyglot", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 798, "unit": "repo:github.com/developyn/laver-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 800, "unit": "repo:github.com/shoubhiksaha/notion-multipart-uploader", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 801, "unit": "repo:github.com/mickey-ichi/graph-excel-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 802, "unit": "pkg:npm:seedfast", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 804, "unit": "repo:github.com/simonjamescarroll/thunderbirdmcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 805, "unit": "repo:github.com/dremok/gmail-agent", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 809, "unit": "repo:github.com/taazkareem/clickup-mcp-server", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 810, "unit": "pkg:npm:connections-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 812, "unit": "repo:github.com/pipeworx-io/mcp-mitre-attck", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 813, "unit": "repo:github.com/alyiox/mcp-atlassian-attachments", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 814, "unit": "pkg:npm:@perspectask/mcp", "proj_auto": true, "no_tools": false, "hits": {"perspectask_get_task": ["desc:REL:subtask"], "perspectask_create_task": ["desc:REL:subtask"], "perspectask_link_task_pull_request": ["name:REL:link"]}}
+{"order": 815, "unit": "repo:github.com/albretsen/mcpemails", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 816, "unit": "repo:github.com/clickhouse/mcp-clickhouse", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 817, "unit": "repo:github.com/jcislo/moltalyzer-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 818, "unit": "repo:github.com/cloudcorprecords/prwatch", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 819, "unit": "repo:github.com/xhisusx/taiga-api-client", "proj_auto": true, "no_tools": false, "hits": {"taiga_list_projects": ["desc:REL:epic"], "taiga_list_items": ["desc:REL:epic"], "taiga_search": ["desc:REL:epic"], "taiga_create_item": ["desc:REL:epic"], "taiga_link_epic": ["name:REL:link", "name:REL:epic", "desc:REL:epic"], "taiga_delete_item": ["desc:REL:epic"]}}
+{"order": 820, "unit": "repo:github.com/mrfentmen/github-status-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 821, "unit": "repo:github.com/softeria/ms-365-mcp-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 822, "unit": "repo:github.com/conorbronsdon/gws-mcp-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 823, "unit": "repo:github.com/yugui923/db-connect-mcp", "proj_auto": true, "no_tools": false, "hits": {"get_table_relationships": ["name:REL:relationships"]}}
+{"order": 825, "unit": "repo:github.com/frankchu91/mindbase", "proj_auto": true, "no_tools": false, "hits": {"update_source_backlinks": ["name:REL:backlinks"], "link": ["name:REL:link"], "find_related": ["name:REL:related"], "suggest_links": ["name:REL:links"]}}
+{"order": 826, "unit": "repo:github.com/aaronsb/slack-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 828, "unit": "repo:github.com/headlessherm-creator/helpdesk-mender-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 830, "unit": "repo:github.com/essatt/knowman-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 831, "unit": "repo:github.com/backenly/backenly", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 832, "unit": "repo:github.com/dockndevai/mcp-github-enterprise", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 835, "unit": "repo:github.com/dockndevai/mcp-percona-pg", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 836, "unit": "repo:github.com/badigit/beget-mcp", "proj_auto": true, "no_tools": false, "hits": {"site_link_domain": ["name:REL:link"]}}
+{"order": 837, "unit": "repo:github.com/abe238/hotinai", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 838, "unit": "repo:github.com/snowflake-labs/mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 839, "unit": "repo:github.com/mateuszingano/airlock-rls-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 840, "unit": "repo:github.com/pipeworx-io/mcp-gitlab-public", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 841, "unit": "repo:github.com/sharafutdinovdi/revit-model-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 842, "unit": "repo:github.com/gx-55/multi-gmail-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 843, "unit": "repo:github.com/salahawad/outlook-personal-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 845, "unit": "repo:github.com/joshua-auchincloss/factsets", "proj_auto": true, "no_tools": false, "hits": {"link_skill": ["name:REL:link"], "get_dependency_graph": ["name:REL:dependency"]}}
+{"order": 846, "unit": "repo:github.com/argon-lab/argon", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 847, "unit": "repo:github.com/ainative-studio/ainative-zerodb-mcp-server", "proj_auto": true, "no_tools": false, "hits": {"zerodb_embed_and_store": ["name:EXPAND:embed"]}}
+{"order": 849, "unit": "repo:github.com/adamvass/pylos-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 852, "unit": "repo:github.com/ivanlai/primer-mcp", "proj_auto": true, "no_tools": false, "hits": {"plan_epic": ["name:REL:epic", "desc:REL:epic"], "record_adr": ["desc:REL:epic"], "create_story": ["desc:REL:epic"], "list_tickets": ["desc:REL:epic", "desc:CONTAIN:children of"], "update_ticket": ["desc:REL:epic"], "sweep_blocked_by": ["name:REL:blocked"], "export_graph": ["desc:REL:epic"]}}
+{"order": 853, "unit": "repo:github.com/muhammadtalhamt/claude-intercom", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 857, "unit": "repo:github.com/cunicopia-dev/whoop-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 860, "unit": "repo:github.com/linuxsuren/atest-mcp-server", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 861, "unit": "repo:github.com/aryanduntley/aifp", "proj_auto": true, "no_tools": false, "hits": {"fp_function_indexing": ["desc:REL:cross-reference"], "fp_dependency_tracking": ["name:REL:dependency"], "project_task_decomposition": ["desc:REL:subtask"], "project_dependency_sync": ["name:REL:dependency"], "project_auto_resume": ["desc:REL:subtask"], "project_dependency_map": ["name:REL:dependency"], "project_subtask_create": ["name:REL:subtask", "desc:REL:subtask"], "project_subtask_complete": ["name:REL:subtask", "desc:REL:subtask"]}}
+{"order": 862, "unit": "repo:github.com/markdown-pipeline/markdown-pipeline", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 863, "unit": "repo:github.com/timescale/pg-aiguide", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 864, "unit": "repo:github.com/stanislawherjan1/gdocs-comments-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 866, "unit": "repo:github.com/meta-consciousness-ai/mcai-agent", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 869, "unit": "repo:github.com/domdomegg/google-calendar-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 871, "unit": "repo:github.com/hyunki6040/shortcut-forge", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 872, "unit": "repo:github.com/sapientsai/microsoft365-mcp-server", "proj_auto": true, "no_tools": false, "hits": {"list_group_members": ["name:CONTAIN:members", "desc:CONTAIN:members of"]}}
+{"order": 873, "unit": "repo:github.com/pipeworx-io/mcp-zoho_crm", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 874, "unit": "repo:github.com/cphoskins/notion-full-mcp", "proj_auto": true, "no_tools": false, "hits": {"list_block_children": ["name:CONTAIN:children", "desc:CONTAIN:children of"], "create_page": ["desc:REL:parent page"], "move_page": ["desc:REL:parent page"], "copy_page_to_parent": ["name:REL:parent"]}}
+{"order": 877, "unit": "repo:github.com/subhajitlucky/rls-doctor", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 878, "unit": "repo:github.com/seayniclabs/knowledge", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 880, "unit": "repo:github.com/cloudcorprecords/supportchat", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 881, "unit": "repo:github.com/grey-iris/easy-notion-mcp", "proj_auto": true, "no_tools": false, "hits": {"create_page": ["desc:REL:parent page"], "list_pages": ["desc:REL:parent page", "desc:CONTAIN:child page"], "move_page": ["desc:REL:parent page"]}}
+{"order": 882, "unit": "repo:github.com/unvus/neosql-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 883, "unit": "repo:github.com/pipeworx-io/mcp-monday", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 884, "unit": "repo:github.com/yawlabs/postgres-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 886, "unit": "repo:github.com/asklokesh/servicenow-mcp", "proj_auto": true, "no_tools": false, "hits": {"ci_relationships": ["name:REL:relationships"]}}
+{"order": 887, "unit": "repo:github.com/millerchou/rocketchat-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 889, "unit": "repo:github.com/arogan178/nifi-clickhouse-kafka-mcp", "proj_auto": true, "no_tools": false, "hits": {"nifi_flow_tree": ["name:CONTAIN:tree"]}}
+{"order": 890, "unit": "repo:github.com/barglabs/dunstan", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 891, "unit": "repo:github.com/arzharch/pgops-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 892, "unit": "repo:github.com/crypto-ninja/mcp-server-for-github", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 893, "unit": "repo:github.com/cybeleri/database-mcp-server", "proj_auto": true, "no_tools": false, "hits": {"get_relationships": ["name:REL:relationships"]}}
+{"order": 894, "unit": "repo:github.com/ravikant1918/sharepoint-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 895, "unit": "repo:github.com/dockndevai/mcp-clickhouse", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 897, "unit": "pkg:npm:@connorbritain/mssql-mcp-reader", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 899, "unit": "repo:github.com/jimmyjan0824/mysql_audit_ai_agent", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 900, "unit": "repo:github.com/a1-x-tech/mcp-google-docs", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 901, "unit": "repo:github.com/cloudcorprecords/crmport", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 905, "unit": "repo:github.com/capykkuing/naver-mail-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 907, "unit": "repo:github.com/blowhorn-ai/blowhorn-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 909, "unit": "repo:github.com/convergentmethods/arezzo", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 910, "unit": "repo:github.com/kelvincampelo/clickup-full-mcp", "proj_auto": true, "no_tools": false, "hits": {"get_chat_channel_members": ["name:CONTAIN:members", "desc:CONTAIN:members of"], "get_list_members": ["name:CONTAIN:members"], "get_task_members": ["name:CONTAIN:members"], "shared_hierarchy": ["name:CONTAIN:hierarchy"], "add_dependency": ["name:REL:dependency"], "add_task_link": ["name:REL:link"], "delete_dependency": ["name:REL:dependency"], "delete_task_link": ["name:REL:link"]}}
+{"order": 911, "unit": "repo:github.com/dataplat/dbatools-mcp-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 912, "unit": "repo:github.com/gege-mn/ray-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 913, "unit": "repo:github.com/pipeworx-io/mcp-discord", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 915, "unit": "repo:github.com/satashili/toolsocket", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 916, "unit": "repo:github.com/cloudcorprecords/flowcheck", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 917, "unit": "repo:github.com/bezata/kobsidian", "proj_auto": true, "no_tools": false, "hits": {"links.backlinks": ["name:REL:links", "name:REL:backlinks"], "links.outgoing": ["name:REL:links"], "links.broken": ["name:REL:links"], "links.graph": ["name:REL:links"], "links.orphaned": ["name:REL:links"], "links.hubs": ["name:REL:links"], "links.health": ["name:REL:links"], "links.connections": ["name:REL:links"], "templates.expand": ["name:EXPAND:expand"]}}
+{"order": 918, "unit": "pkg:pypi:yandex360-mcp", "proj_auto": true, "no_tools": false, "hits": {"wiki_tree": ["name:CONTAIN:tree", "desc:CONTAIN:page tree"]}}
+{"order": 919, "unit": "repo:github.com/hypequery/hypequery", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 920, "unit": "pkg:npm:@renzo.johnson/google-drive-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 921, "unit": "repo:github.com/wirecatlabs/hubspot-cli", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 923, "unit": "repo:github.com/conorbronsdon/postlint-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 925, "unit": "repo:github.com/daedalus/mcp-mysql-connector", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 926, "unit": "repo:github.com/jtalk22/slack-mcp-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 929, "unit": "repo:github.com/mpalermiti/outlook-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 930, "unit": "repo:github.com/elgorro/aiquila", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 931, "unit": "repo:github.com/salted-butter-joshua/dify-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 932, "unit": "repo:github.com/jefflitt1/health4ai", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 935, "unit": "repo:github.com/mayor-modder/cities2-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 937, "unit": "repo:github.com/pranavnagrecha/salesforce-intelligence", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 938, "unit": "repo:github.com/jazzfer-2003/localhost-doctor", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 939, "unit": "repo:github.com/arifulislamat/database-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 940, "unit": "repo:github.com/ar9av/obsidian-wiki", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 941, "unit": "repo:github.com/pipeworx-io/mcp-help-scout", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 946, "unit": "repo:github.com/tarunlnmiit/inbox-to-action", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 947, "unit": "repo:github.com/pth2002/repofit", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 949, "unit": "pkg:npm:bitbucket-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 951, "unit": "repo:github.com/ofershap/mcp-server-postgres", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 954, "unit": "repo:github.com/agentidx/lastseen-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 955, "unit": "repo:github.com/pipeworx-io/mcp-outlook-contacts", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 957, "unit": "repo:github.com/fashad-ahmed/universal-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 959, "unit": "pkg:npm:@weavori/cli", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 960, "unit": "repo:github.com/xmasdong/mazediy-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 961, "unit": "repo:github.com/mrhenrysword/agile-analytics-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 962, "unit": "repo:github.com/macorifice/yeti", "proj_auto": true, "no_tools": false, "hits": {"get_project": ["desc:REL:linked item"]}}
+{"order": 963, "unit": "repo:github.com/rimysore/standupbot-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 965, "unit": "repo:github.com/csoai-org/project-management-ai-mcp", "proj_auto": true, "no_tools": false, "hits": {"decompose_task": ["desc:REL:subtask"]}}
+{"order": 966, "unit": "repo:github.com/ashfordeou/grasp", "proj_auto": true, "no_tools": false, "hits": {"grasp_file_deps": ["desc:REL:depends on"], "grasp_embed": ["name:EXPAND:embed"], "grasp_env_vars": ["desc:REL:cross-reference"], "grasp_diff_symbols": ["desc:REL:mentioned in"], "grasp_detect_changes": ["desc:REL:cross-reference"], "grasp_generate_skills": ["desc:REL:dependencies of"]}}
+{"order": 967, "unit": "repo:github.com/jaimenbell/discord-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 968, "unit": "repo:github.com/ysskrishna/markdown-convert-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 969, "unit": "repo:github.com/cmdrvl/twinning", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 970, "unit": "repo:github.com/haymon-ai/dbmcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 971, "unit": "repo:github.com/kindrat86/mcp-deal-flow-signal", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 973, "unit": "repo:github.com/debilla/bigquery-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 976, "unit": "repo:github.com/aaronsb/salesforce-cloud", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 977, "unit": "repo:github.com/dockndevai/mcp-outlook", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 978, "unit": "repo:github.com/cloudcorprecords/hostdeck", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 981, "unit": "repo:github.com/anakior/atlas-mind", "proj_auto": true, "no_tools": false, "hits": {"list_tree": ["name:CONTAIN:tree"], "get_links": ["name:REL:links", "desc:REL:backlink"]}}
+{"order": 982, "unit": "pkg:npm:@renzo.johnson/google-docs-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 983, "unit": "repo:github.com/pasympa/discord-mcp", "proj_auto": true, "no_tools": false, "hits": {"discord_send_dm_embed": ["name:EXPAND:embed"], "discord_edit_dm_embed": ["name:EXPAND:embed"], "discord_list_members": ["name:CONTAIN:members", "desc:CONTAIN:members of"], "discord_search_members": ["name:CONTAIN:members"], "discord_prune_members": ["name:CONTAIN:members"], "discord_send_embed": ["name:EXPAND:embed"], "discord_edit_embed": ["name:EXPAND:embed"], "discord_get_role_members": ["name:CONTAIN:members"], "discord_get_membership_screening": ["name:CONTAIN:membership"], "discord_update_membership_screening": ["name:CONTAIN:membership"]}}
+{"order": 984, "unit": "repo:github.com/rakesh1002/reposcout", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 985, "unit": "repo:github.com/salehrifai42/qmetrymcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 986, "unit": "repo:github.com/zhugejun/chartone-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 987, "unit": "pkg:pypi:n0s1-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 988, "unit": "repo:github.com/mambalabsdev/mcp-person-social-footprint-mapper", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 989, "unit": "repo:github.com/gt-dinuo/mysql-ops-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 991, "unit": "repo:github.com/andreas-roennestad/openhive-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 993, "unit": "repo:github.com/marlinjai/email-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 994, "unit": "pkg:npm:annsa", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 997, "unit": "repo:github.com/imfelipeoliveira/standcast", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 998, "unit": "repo:github.com/ndjordjevic/pinrag", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 999, "unit": "repo:github.com/nexql-oss/mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1000, "unit": "repo:github.com/vamzzisme/carry", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1001, "unit": "repo:github.com/christianclaudio/mcp-server-smartsheet-rm", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1002, "unit": "repo:github.com/matthiasmaigner/tap2cal-mcp", "proj_auto": true, "no_tools": false, "hits": {"disable_old_link": ["name:REL:link"]}}
+{"order": 1004, "unit": "repo:github.com/chamade-io/mcp-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1005, "unit": "repo:github.com/pantoniades/sakila-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1006, "unit": "repo:github.com/fluxmailai/fluxmail", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1008, "unit": "repo:github.com/imkath/gmail-tidy-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1009, "unit": "repo:github.com/attebury/remogram", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1011, "unit": "repo:github.com/akougkas/zulipchat-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1012, "unit": "repo:github.com/jyswee/buggazi", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1015, "unit": "repo:github.com/itunified-io/mcp-postgres", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1016, "unit": "repo:github.com/pipeworx-io/mcp-gitignore", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1017, "unit": "repo:github.com/cloudcorprecords/analyticbase", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1018, "unit": "repo:github.com/michaelrobertsutton/verified-googledocs-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1019, "unit": "repo:github.com/chrischall/microsoft-teams-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1023, "unit": "pkg:npm:@nodo-icons/mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1024, "unit": "repo:github.com/cloudcorprecords/appbase", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1025, "unit": "repo:github.com/navapbc/rebar", "proj_auto": true, "no_tools": false, "hits": {"scan_spec": ["desc:REL:epic"]}}
+{"order": 1026, "unit": "repo:github.com/chenshiyilisha/multidb-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1028, "unit": "repo:github.com/j7an/dep-rank", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1030, "unit": "repo:github.com/onlyflowstech/servicenow-mcp", "proj_auto": true, "no_tools": false, "hits": {"sn_relationships": ["name:REL:relationships"]}}
+{"order": 1031, "unit": "repo:github.com/lu-zhengda/mcp-virtual-fs", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1032, "unit": "repo:github.com/kruschdev/g-krusch", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1034, "unit": "repo:github.com/raalarcon9705/jira-mcp", "proj_auto": true, "no_tools": false, "hits": {"delete_issue": ["desc:REL:subtask"]}}
+{"order": 1036, "unit": "repo:github.com/mac146/issuewatcher", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1037, "unit": "repo:github.com/vortiago/mcp-outline", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1038, "unit": "repo:github.com/buildinternet/uploads", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1040, "unit": "repo:github.com/ainative-studio/ainative-postgres-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1043, "unit": "repo:github.com/mcpsmiths/cost-guard-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1044, "unit": "repo:github.com/shck-dev/notion-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1045, "unit": "pkg:npm:@jamsql/mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1046, "unit": "repo:github.com/swisstruthorg/swiss-truth-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1048, "unit": "repo:github.com/sandovalrr/project-context", "proj_auto": true, "no_tools": false, "hits": {"get_issue": ["param:EXPAND:include_relations"]}}
+{"order": 1049, "unit": "repo:github.com/giulioder/re-call", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1050, "unit": "repo:github.com/sarim-aliii/github-issue-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1051, "unit": "repo:github.com/aiven-open/mcp-aiven", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1053, "unit": "repo:github.com/scaratec/trellio-mcp", "proj_auto": true, "no_tools": false, "hits": {"list_board_members": ["name:CONTAIN:members", "desc:CONTAIN:members of"]}}
+{"order": 1055, "unit": "repo:github.com/rlrghb/olkcli", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1057, "unit": "repo:github.com/andezdev/tokenlite-mysql-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1058, "unit": "repo:github.com/nolindnaidoo/ids-le", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1060, "unit": "repo:github.com/roguealg0/taken", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1061, "unit": "repo:github.com/taurgis/sfcc-dev-mcp", "proj_auto": true, "no_tools": false, "hits": {"get_sfcc_class_info": ["param:EXPAND:expand"]}}
+{"order": 1063, "unit": "repo:github.com/renezander030/agentic-task-system", "proj_auto": true, "no_tools": false, "hits": {"get_task_hierarchy": ["name:CONTAIN:hierarchy"], "set_task_hierarchy": ["name:CONTAIN:hierarchy"], "evaluate_task_hierarchy": ["name:CONTAIN:hierarchy"], "add_task_link": ["name:REL:link"], "resolve_task_links": ["name:REL:links"], "remove_task_link": ["name:REL:link"], "list_task_references": ["name:REL:references"]}}
+{"order": 1064, "unit": "repo:github.com/yuque/yuque-mcp-server", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1065, "unit": "repo:github.com/enzoemir1/leadpipe-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1066, "unit": "pkg:npm:@mr.zedov/backend-investigator", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1067, "unit": "repo:github.com/vish288/mcp-atlassian-extended", "proj_auto": true, "no_tools": false, "hits": {"jira_create_issue": ["desc:REL:epic"], "jira_create_link": ["name:REL:link"], "jira_delete_link": ["name:REL:link", "desc:REL:issue link"]}}
+{"order": 1068, "unit": "repo:github.com/selic/mcp-planner", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1069, "unit": "repo:github.com/zayansalman/google-drive-comments-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1071, "unit": "repo:github.com/mambalabsdev/mcp-github-organization-signal-scanner", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1072, "unit": "pkg:npm:@renzo.johnson/bigquery-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1073, "unit": "repo:github.com/kitalon-labs-llc/pgmoat", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1075, "unit": "repo:github.com/andylbrummer/math-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1077, "unit": "repo:github.com/petrovicistefan/mcp-database-doctor", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1078, "unit": "repo:github.com/alunsoldantarctica/mail-index", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1079, "unit": "repo:github.com/alphasafal/contri", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1081, "unit": "repo:github.com/a1-x-tech/mcp-google-calendar", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1082, "unit": "repo:github.com/aantenore/lorebase", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1086, "unit": "repo:github.com/agentic-eng/a2atlassian", "proj_auto": true, "no_tools": false, "hits": {"jira_get_link_types": ["name:REL:link"], "jira_create_issue_link": ["name:REL:link"], "jira_remove_issue_link": ["name:REL:link"], "jira_link_to_epic": ["name:REL:link", "name:REL:epic"]}}
+{"order": 1087, "unit": "repo:github.com/orcsnren/pkg-health-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1090, "unit": "repo:github.com/florentine-ai/mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1091, "unit": "pkg:npm:truthtrail", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1094, "unit": "repo:github.com/markymakes-dev/javabytes", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1095, "unit": "repo:github.com/hookwarden/hookwarden", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1096, "unit": "repo:github.com/sakuracianna/agentic-sdlc-mcp", "proj_auto": true, "no_tools": false, "hits": {"release_readiness_check": ["desc:REL:blocking issue"]}}
+{"order": 1097, "unit": "repo:github.com/zleventer/salesforce-marketing-mcp", "proj_auto": true, "no_tools": false, "hits": {"sf_get_campaign_members": ["name:CONTAIN:members"], "sf_bulk_add_campaign_members": ["name:CONTAIN:members"]}}
+{"order": 1098, "unit": "repo:github.com/jheysonjhordyhuarauyariquelme/sprocguard", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1099, "unit": "repo:github.com/pipeworx-io/mcp-hubspot", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1102, "unit": "repo:github.com/live-direct-marketing/ldm-inbox-check-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1105, "unit": "repo:github.com/amerged-org/ohmyhost-mcp", "proj_auto": true, "no_tools": false, "hits": {"referral_link_get": ["name:REL:link"], "project_dev_share_link_revoke": ["name:REL:link"], "project_dev_share_link_rotate": ["name:REL:link"], "powered_by_flag_set": ["desc:REL:depends on"]}}
+{"order": 1106, "unit": "repo:github.com/orygnscode/discord-mcp", "proj_auto": true, "no_tools": false, "hits": {"list_voice_members": ["name:CONTAIN:members"], "search_members": ["name:CONTAIN:members"], "list_members": ["name:CONTAIN:members"], "get_role_members": ["name:CONTAIN:members"], "prune_members": ["name:CONTAIN:members"], "list_thread_members": ["name:CONTAIN:members"]}}
+{"order": 1108, "unit": "repo:github.com/midplaneai/midplane", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1109, "unit": "repo:github.com/fruggr/zendesk-mcp-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1110, "unit": "repo:github.com/rog0x/mcp-github-tools", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1112, "unit": "repo:github.com/hlgurgel/mcp-sqlserver", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1113, "unit": "repo:github.com/nopaperspray/veilleur", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1114, "unit": "repo:github.com/cloudcorprecords/channelchat", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1116, "unit": "repo:github.com/kalehdoo/warehouse-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1118, "unit": "repo:github.com/automatelab-tech/content-distribution-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1119, "unit": "repo:github.com/jonnybottles/m365-roadmap-mcp-server", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1120, "unit": "repo:github.com/pipeworx-io/mcp-microsoft-onenote", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1121, "unit": "repo:github.com/cloudcorprecords/actionpin", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1123, "unit": "repo:github.com/madhvendrasinghsolanki/nexus-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1124, "unit": "repo:github.com/sathvic-kollu/retro-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1125, "unit": "repo:github.com/yybd/multi-mail-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1126, "unit": "repo:github.com/dylancourtney584/slinghook-cli", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1129, "unit": "repo:github.com/zishuowang696/gh-release-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1130, "unit": "repo:gitlab.com/moosejudge/alces-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1131, "unit": "repo:github.com/ryanalberts/best-of-agent-harnesses", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1132, "unit": "repo:github.com/flsteven87/llm-wiki-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1133, "unit": "repo:github.com/jpka/sw-postgres-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1137, "unit": "repo:github.com/cloudcorprecords/docbase", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1140, "unit": "repo:github.com/pipeworx-io/mcp-dropbox", "proj_auto": true, "no_tools": false, "hits": {"dropbox_list_folder": ["desc:CONTAIN:folder contents"]}}
+{"order": 1141, "unit": "repo:github.com/jlgavel011/sellbase", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1142, "unit": "repo:github.com/coregentdevspace/sql-server-analyst-mcp", "proj_auto": true, "no_tools": false, "hits": {"get_dependency_map": ["name:REL:dependency"]}}
+{"order": 1143, "unit": "repo:github.com/deepwired/mcp-jira", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1144, "unit": "repo:github.com/pipeworx-io/mcp-salesforce", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1147, "unit": "pkg:npm:postgres-connector", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1149, "unit": "repo:github.com/muhandis-online/rls-check", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1150, "unit": "repo:github.com/mrfentmen/github-intel-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1151, "unit": "repo:github.com/rikocr8orh8/regulatorysignals.com", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1154, "unit": "repo:github.com/mahdibrr/dev-error-explainers", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1155, "unit": "repo:github.com/melgencer/alpaca-cloud", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1157, "unit": "repo:github.com/r69shabh/pg-bloat-detective", "proj_auto": true, "no_tools": false, "hits": {"bloat_blockers": ["name:REL:blockers"]}}
+{"order": 1158, "unit": "repo:github.com/furowu/brokre", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1159, "unit": "repo:github.com/pipeworx-io/mcp-gmail", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1160, "unit": "repo:github.com/cloudcorprecords/repowiki", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1161, "unit": "repo:github.com/udah1/cursor-chat-bridge", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1162, "unit": "repo:github.com/echo-mem/echo-mem", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1163, "unit": "repo:github.com/its-qusai-nasr/jira-admin-mcp", "proj_auto": true, "no_tools": false, "hits": {"jira_groups_get_members": ["name:CONTAIN:members", "desc:CONTAIN:members of"], "jira_issues_delete": ["desc:REL:subtask"], "jira_issues_link": ["name:REL:link"], "jira_issuetypes_list": ["desc:REL:subtask"], "jira_issue_link_types_list": ["name:REL:link", "desc:REL:issue link"], "jira_projects_get": ["param:EXPAND:expand"], "jira_users_get": ["param:EXPAND:expand"]}}
+{"order": 1164, "unit": "repo:github.com/oaslananka/mcp-health-monitor", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1166, "unit": "repo:github.com/vish288/mcp-gitlab", "proj_auto": true, "no_tools": false, "hits": {"gitlab_list_tree": ["name:CONTAIN:tree"]}}
+{"order": 1168, "unit": "repo:github.com/ege-usta/lomberk", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1169, "unit": "repo:github.com/ricrio-inc/plainhub", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1170, "unit": "repo:github.com/michaelrice/zendesk-mcp", "proj_auto": true, "no_tools": false, "hits": {"zendesk_get_git_zen_links": ["name:REL:links"], "zendesk_get_group_users": ["desc:CONTAIN:members of"]}}
+{"order": 1171, "unit": "repo:github.com/qungtai/discord-mcp", "proj_auto": true, "no_tools": false, "hits": {"discord_list_guild_members": ["name:CONTAIN:members", "desc:CONTAIN:members of"], "discord_search_guild_members": ["name:CONTAIN:members"], "discord_get_thread_member": ["desc:CONTAIN:members of"], "discord_list_thread_members": ["name:CONTAIN:members", "desc:CONTAIN:members of"]}}
+{"order": 1172, "unit": "repo:github.com/bytebase/dbhub", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1173, "unit": "repo:github.com/andyliu0427/msglens", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1174, "unit": "repo:github.com/isagelswann/codeofpaper-cli", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1176, "unit": "repo:github.com/forgemeshlabs/anomaly-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1181, "unit": "repo:github.com/gigabrainobserver/google-docs-mcp-server", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1182, "unit": "repo:github.com/pipeworx-io/mcp-w3c", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1183, "unit": "repo:github.com/musaddiq-dev/mysql-mcp-server", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1185, "unit": "repo:github.com/ns-3e/generate-data-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1186, "unit": "repo:github.com/contextflo/postgres-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1188, "unit": "repo:github.com/jozrahq/lokka", "proj_auto": true, "no_tools": false, "hits": {"open-lokka-guardrails": ["desc:REL:blocked by"], "lokka-get-guardrails": ["desc:REL:blocked by"]}}
+{"order": 1190, "unit": "repo:github.com/synergyflowlabs/notion-arena", "proj_auto": true, "no_tools": false, "hits": {"build_embed_url": ["name:EXPAND:embed"]}}
+{"order": 1191, "unit": "repo:github.com/invarcore/knowledge-fabric", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1192, "unit": "repo:github.com/tibia-sh/tibiawiki-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1195, "unit": "repo:github.com/mrfentmen/gitea-mcp", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1196, "unit": "repo:github.com/gitkraken/gk-cli", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1197, "unit": "repo:github.com/shyamolkonwar/rivtor-cli", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1198, "unit": "repo:github.com/smankoo/owlpost", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1199, "unit": "repo:github.com/pipeworx-io/mcp-wiktionary", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1200, "unit": "repo:github.com/devx-agent/repo-run-check", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1201, "unit": "pkg:npm:serverdex-mcp", "proj_auto": false, "no_tools": true, "hits": {}}
+{"order": 1202, "unit": "repo:github.com/njligamesltd/trello-csv-import", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1204, "unit": "repo:github.com/aethelgard-systems/agent-postbox", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1206, "unit": "repo:github.com/hatmanstack/ragstack-lambda", "proj_auto": false, "no_tools": false, "hits": {}}
+{"order": 1207, "unit": "repo:github.com/spranab/saga-mcp", "proj_auto": true, "no_tools": false, "hits": {"epic_create": ["name:REL:epic", "desc:REL:epic"], "epic_list": ["name:REL:epic", "desc:REL:epic"], "epic_update": ["name:REL:epic", "desc:REL:epic"], "epic_archive": ["name:REL:epic", "desc:REL:epic"], "task_get": ["desc:REL:subtask"], "task_reorder": ["desc:REL:epic"], "subtask_create": ["name:REL:subtask", "desc:REL:subtask"], "subtask_update": ["name:REL:subtask", "desc:REL:subtask"], "subtask_reorder": ["name:REL:subtask", "desc:REL:subtask"], "subtask_delete": ["name:REL:subtask", "desc:REL:subtask"], "tracker_search": ["desc:REL:epic"]}}

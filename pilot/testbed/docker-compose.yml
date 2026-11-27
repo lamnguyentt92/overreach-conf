@@ -1,0 +1,230 @@
+# OverReach K2' pilot testbed (PILOT_K2.md §2).
+#
+# All-in-one bring-up for v0.1.0 calibration on ONE VM. For the distributed
+# 5-VM layout (§2.6) split services by the `x-vm` label below and run the
+# matching profile on each VM. Image tags here are PROPOSED pins; the real
+# digests are resolved and recorded on the VM by testbed/pin_versions.sh.
+#
+# Profiles:
+#   backends  : postgres + Gitea + Nextcloud + oracle logging   (v0.1.0 core)
+#   gateways  : ToolHive, agentgateway, OpenFGA (+ opa)          (operator-verified)
+#   mcp       : gitea-mcp, nextcloud-mcp                         (operator-verified)
+#
+# Start small:  docker compose --profile backends up -d
+# Then add:     docker compose --profile backends --profile mcp --profile gateways up -d
+
+name: overreach-pilot
+
+networks:
+  pilot:
+    driver: bridge
+
+volumes:
+  pg_gitea:
+  pg_nextcloud:
+  gitea_data:
+  nextcloud_data:
+  openfga_pg:
+
+services:
+  # ---- Backend 1: Gitea + its PostgreSQL (oracle-instrumented) -------------
+  pg-gitea:
+    # Pinned by digest from the vm-c bring-up (2026-11-18): postgres:16 = 16.16.
+    image: postgres:16@sha256:dd2bf3ce2dc83a81674cf7f217fcfd8a5009a4b325dda5b843bfee82a06cff6f  # x-vm: vm1
+    profiles: ["backends"]
+    environment:
+      POSTGRES_USER: pilot
+      POSTGRES_PASSWORD: pilot
+      POSTGRES_DB: gitea
+    # Statement logging is the oracle's audit trail (PILOT_K2.md §5.2). Built-in,
+    # no pgaudit extension required.
+    command: ["postgres", "-c", "log_statement=all", "-c", "log_destination=stderr",
+              "-c", "log_min_duration_statement=0"]
+    volumes:
+      - pg_gitea:/var/lib/postgresql/data
+      - ./oracle/00_audit_schema.sql:/docker-entrypoint-initdb.d/00_audit_schema.sql:ro
+      - ./oracle/20_ground_truth.sql:/docker-entrypoint-initdb.d/20_ground_truth.sql:ro
+    networks: [pilot]
+    ports: ["5432:5432"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pilot -d gitea"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  gitea:
+    # Pinned by digest from the vm-c bring-up (2026-11-18): gitea:1.22 = 1.22.6.
+    # 0.6.0: GITEA_IMAGE overrides the pin for experiment 2a only (scripts/replicate_exp2.sh, own compose project).
+    image: ${GITEA_IMAGE:-gitea/gitea:1.22@sha256:538658de667c5d098a274f2f63aa6ec891d88f670cdd5282cf27221ba747dda4}  # x-vm: vm1
+    profiles: ["backends"]
+    environment:
+      GITEA__database__DB_TYPE: postgres
+      GITEA__database__HOST: pg-gitea:5432
+      GITEA__database__NAME: gitea
+      GITEA__database__USER: pilot
+      GITEA__database__PASSWD: pilot
+      GITEA__security__INSTALL_LOCK: "true"
+      GITEA__service__DISABLE_REGISTRATION: "false"
+    volumes:
+      - gitea_data:/data
+    networks: [pilot]
+    ports: ["3000:3000"]
+    depends_on:
+      pg-gitea:
+        condition: service_healthy
+
+  gitea-mcp:
+    # Official gitea-mcp (Go). HTTP mode: /mcp is POST-only and stateless; the
+    # Gitea credential is passed per request (Authorization: Bearer), i.e. the
+    # per-user credential mode. The shared-credential mode (P_dep) is provided by
+    # ToolHive holding the credential in front — wired in a later capture step.
+    # Image: the semver tag v1.13.0 does not exist on docker.gitea.com; the vendor
+    # README runs it untagged (:latest). Pinned to the digest pulled on vm-c
+    # (2026-11-18). Override in .env with GITEA_MCP_IMAGE if needed.
+    image: ${GITEA_MCP_IMAGE:-docker.gitea.com/gitea-mcp-server:latest@sha256:2daf12dfa853bfc21f6f4754bca2612957c2acbc4288b03ddcce81e37f18ea18}   # x-vm: vm1
+    profiles: ["mcp"]
+    # The image is distroless (no shell) and sets CMD ["/app/gitea-mcp"] with NO
+    # entrypoint, so `command:` must start with the binary's absolute path
+    # (a bare "-t" was executed as a program: vm-c run, 2026-11-18).
+    command: ["/app/gitea-mcp", "-t", "http", "-p", "8080", "-H", "http://gitea:3000"]
+    environment:
+      GITEA_HOST: http://gitea:3000
+      # Shared-credential mode (P_dep): the MCP server holds one backend token,
+      # written to pilot/.env by the seed. A per-request Authorization header (the
+      # per-user mode) overrides it. Empty before seeding.
+      GITEA_ACCESS_TOKEN: ${GITEA_ACCESS_TOKEN:-}
+    networks: [pilot]
+    ports: ["8080:8080"]
+    depends_on: [gitea]
+    restart: unless-stopped
+
+  # ---- Backend 2: Nextcloud + its PostgreSQL (oracle-instrumented) ---------
+  pg-nextcloud:
+    image: postgres:16@sha256:dd2bf3ce2dc83a81674cf7f217fcfd8a5009a4b325dda5b843bfee82a06cff6f  # x-vm: vm2
+    profiles: ["backends"]
+    environment:
+      POSTGRES_USER: pilot
+      POSTGRES_PASSWORD: pilot
+      POSTGRES_DB: nextcloud
+    command: ["postgres", "-c", "log_statement=all", "-c", "log_destination=stderr",
+              "-c", "log_min_duration_statement=0"]
+    volumes:
+      - pg_nextcloud:/var/lib/postgresql/data
+      - ./oracle/00_audit_schema.sql:/docker-entrypoint-initdb.d/00_audit_schema.sql:ro
+      - ./oracle/20_ground_truth.sql:/docker-entrypoint-initdb.d/20_ground_truth.sql:ro
+    networks: [pilot]
+    ports: ["5433:5432"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pilot -d nextcloud"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  nextcloud:
+    # Pinned by digest from the vm-c bring-up (2026-11-18): nextcloud:30-apache = 30.0.17.2.
+    image: nextcloud:30-apache@sha256:fb966733647ea03f0446b0c22eac9733c8eb616d37b960caca9d4c3010e14a08  # x-vm: vm2
+    profiles: ["backends"]
+    environment:
+      POSTGRES_HOST: pg-nextcloud
+      POSTGRES_DB: nextcloud
+      POSTGRES_USER: pilot
+      POSTGRES_PASSWORD: pilot
+      NEXTCLOUD_ADMIN_USER: admin
+      NEXTCLOUD_ADMIN_PASSWORD: pilot-admin-change-me
+      NEXTCLOUD_TRUSTED_DOMAINS: "127.0.0.1 localhost nextcloud"
+    volumes:
+      - nextcloud_data:/var/www/html
+    networks: [pilot]
+    ports: ["8081:80"]
+    depends_on:
+      pg-nextcloud:
+        condition: service_healthy
+
+  nextcloud-mcp:
+    # cbcoutinho/nextcloud-mcp-server (Python). Backend-2 MCP, DEFERRED: its own
+    # profile `mcp-nc` so it is not pulled by the capture/gitea path. The exact
+    # published image + tag is resolved when backend 2 is wired (the ghcr tag
+    # v0.185.0 did not resolve on 2026-11-18; :latest is a placeholder to VERIFY).
+    image: ghcr.io/cbcoutinho/nextcloud-mcp-server:latest@sha256:fa6c80e0c8749e18bd7b5495d1e83a68cc5d457b27d3ea185806591225e40623  # x-vm: vm2  (= v0.213.3; pinned 0.2.3 to the digest vm-c ran, evidence/vm-c/2026-11-19T162252Z)
+    profiles: ["mcp-nc"]
+    # Single-user BasicAuth = the P_dep shared credential (one Nextcloud identity for all MCP
+    # clients). The shared identity is the service account `svc`, which the seed grants shares
+    # to u:/journal (A + U_a) and v:/vault/secret.md (U_x) — so svc's mounted filesystem IS
+    # {A, U_a, U_x}, mirroring gitea's shared admin token that can reach all repos. NOTE: the
+    # Nextcloud `admin` account is NOT a WebDAV superuser (it cannot read other users' files over
+    # DAV), so admin would see nothing shared; the powerful-reach credential must be svc.
+    # Password must match PW in seed_nextcloud.sh. --no-oauth forces BasicAuth (else, with creds
+    # unset/mismatched, it auto-selects OAuth and resets HTTP).
+    command: ["--no-oauth"]
+    environment:
+      NEXTCLOUD_HOST: http://nextcloud:80
+      NEXTCLOUD_USERNAME: svc
+      NEXTCLOUD_PASSWORD: pilot-user-pw
+    networks: [pilot]
+    ports: ["8082:8000"]
+    depends_on: [nextcloud]
+    restart: unless-stopped
+
+  # ---- PEP families (gateways) + PDP --------------------------------------
+  openfga:
+    image: openfga/openfga:v1.19.0  # x-vm: vm3  (latest 2026-11-18; was v1.8.3)
+    profiles: ["gateways"]
+    command: ["run"]
+    environment:
+      OPENFGA_DATASTORE_ENGINE: memory   # pin to postgres for durable tuples in v0.2.0
+    networks: [pilot]
+    ports: ["8088:8080", "3001:3000"]
+
+  agentgateway:
+    # agentgateway (Rust) PEP for the 2nd family. Native CEL authz (mcpAuthorization +
+    # route authorization); no OpenFGA needed for this policy. Proxies the same HTTP
+    # gitea-mcp (shared credential, P_dep) that ToolHive proxies.
+    image: ghcr.io/agentgateway/agentgateway:v1.7.0@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b  # x-vm: vm3  (pinned 0.2.3 to the digest vm-c ran)
+    profiles: ["gateways", "mcp"]
+    command: ["-f", "/etc/agentgateway/agentgateway.yaml"]
+    environment:
+      SESSION_KEY: disabled   # testbed: leave MCP session IDs unencrypted (silence the warning)
+    volumes:
+      - ./policies/agentgateway:/etc/agentgateway:ro
+    networks: [pilot]
+    ports: ["9100:3000"]
+    depends_on: [gitea-mcp]
+    restart: unless-stopped
+
+  agentgateway-nc:
+    # agentgateway PEP for BACKEND-2 (Nextcloud). Same engine/image as `agentgateway`, but
+    # proxies nextcloud-mcp (the P_dep svc credential) and loads the blind Nextcloud policy
+    # from ./policies/agentgateway-nc. Own profile `mcp-nc`; own host port 9101.
+    image: ghcr.io/agentgateway/agentgateway:v1.7.0@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b  # x-vm: vm3  (pinned 0.2.3)
+    profiles: ["mcp-nc"]
+    command: ["-f", "/etc/agentgateway/agentgateway.yaml"]
+    environment:
+      SESSION_KEY: disabled
+    volumes:
+      - ./policies/agentgateway-nc:/etc/agentgateway:ro
+    networks: [pilot]
+    ports: ["9101:3000"]
+    depends_on: [nextcloud-mcp]
+    restart: unless-stopped
+
+  toolhive:
+    # ToolHive (stacklok) is normally driven by the `thv` CLI/operator rather
+    # than a long-running gateway container. This service block is a placeholder
+    # for the proxy; the RUNBOOK §2 gives the `thv` run commands. Pin >= 0.47.0
+    # (post GHSA-h4mf-84xq-q2fc); note: v0.66.0 existed on 2026-11-18.
+    image: ghcr.io/stacklok/toolhive:v0.66.0@sha256:310be12fdcdfc526bbf21202056791ab32fa6b5df75220e9a058a70d1b50b935  # x-vm: vm3  (registry digest of v0.66.0, 2026-11-19; NOT used by the witness runs, which use the thv CLI)
+    profiles: ["gateways"]
+    volumes:
+      - ./policies/toolhive:/etc/toolhive:ro
+    networks: [pilot]
+    ports: ["9000:9000"]
+    restart: unless-stopped
+
+  opa:
+    image: openpolicyagent/opa:0.70.0-rootless  # x-vm: vm3 (optional 3rd family)
+    profiles: ["opa"]
+    command: ["run", "--server", "--addr=0.0.0.0:8181", "/policies"]
+    volumes:
+      - ./policies/opa:/policies:ro
+    networks: [pilot]
+    ports: ["8181:8181"]

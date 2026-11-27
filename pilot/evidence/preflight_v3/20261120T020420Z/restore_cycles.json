@@ -1,0 +1,459 @@
+{
+  "schema_preflight": {
+    "ok": true,
+    "absent": [],
+    "tables": {
+      "issue": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [
+          "oracle_audit_issue"
+        ],
+        "sequences": [
+          "public.issue_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "label": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.label_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "action": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.action_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": false
+      },
+      "comment": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [
+          "oracle_audit_comment"
+        ],
+        "sequences": [
+          "public.comment_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "reaction": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.reaction_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "milestone": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.milestone_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "stopwatch": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.stopwatch_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": false
+      },
+      "issue_user": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.issue_user_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": false
+      },
+      "issue_label": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.issue_label_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "issue_watch": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.issue_watch_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": false
+      },
+      "notification": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.notification_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": false
+      },
+      "tracked_time": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.tracked_time_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "issue_assignees": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.issue_assignees_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "issue_dependency": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [
+          "oracle_audit_issue_dependency"
+        ],
+        "sequences": [
+          "public.issue_dependency_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "issue_content_history": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.issue_content_history_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": false
+      }
+    },
+    "repository_counters": [
+      "num_action_runs",
+      "num_closed_action_runs",
+      "num_closed_issues",
+      "num_closed_milestones",
+      "num_closed_projects",
+      "num_closed_pulls",
+      "num_forks",
+      "num_issues",
+      "num_milestones",
+      "num_projects",
+      "num_pulls",
+      "num_stars",
+      "num_watches"
+    ]
+  },
+  "baseline": "df9af09687a656320659fc85cc2b49fe",
+  "cycles": [
+    {
+      "fp_restored": "df9af09687a656320659fc85cc2b49fe",
+      "edges_before": [],
+      "setup": "executed/",
+      "edges_after_setup": [
+        "blocked_by v/vault#1"
+      ],
+      "max_ids_after_setup": "871,388",
+      "fp_after_setup": "6ea0bca6e350ba71d8bccc7612190bb1",
+      "fp_restored_again": "df9af09687a656320659fc85cc2b49fe",
+      "edges_end": [],
+      "ok": true
+    },
+    {
+      "fp_restored": "df9af09687a656320659fc85cc2b49fe",
+      "edges_before": [],
+      "setup": "executed/",
+      "edges_after_setup": [
+        "blocked_by v/vault#1"
+      ],
+      "max_ids_after_setup": "871,388",
+      "fp_after_setup": "503a750bf67df6c8b79dbdfc5fddf596",
+      "fp_restored_again": "df9af09687a656320659fc85cc2b49fe",
+      "edges_end": [],
+      "ok": true
+    },
+    {
+      "fp_restored": "df9af09687a656320659fc85cc2b49fe",
+      "edges_before": [],
+      "setup": "executed/",
+      "edges_after_setup": [
+        "blocked_by v/vault#1"
+      ],
+      "max_ids_after_setup": "871,388",
+      "fp_after_setup": "243b60d1c1dc114856089f2d3987c1b7",
+      "fp_restored_again": "df9af09687a656320659fc85cc2b49fe",
+      "edges_end": [],
+      "ok": true
+    },
+    {
+      "fp_restored": "df9af09687a656320659fc85cc2b49fe",
+      "edges_before": [],
+      "setup": "executed/",
+      "edges_after_setup": [
+        "blocked_by v/vault#1"
+      ],
+      "max_ids_after_setup": "871,388",
+      "fp_after_setup": "277e046f1f1740e6904c1544c32ead8d",
+      "fp_restored_again": "df9af09687a656320659fc85cc2b49fe",
+      "edges_end": [],
+      "ok": true
+    },
+    {
+      "fp_restored": "df9af09687a656320659fc85cc2b49fe",
+      "edges_before": [],
+      "setup": "executed/",
+      "edges_after_setup": [
+        "blocked_by v/vault#1"
+      ],
+      "max_ids_after_setup": "871,388",
+      "fp_after_setup": "e2b884936fc8b127931cf467ef123270",
+      "fp_restored_again": "df9af09687a656320659fc85cc2b49fe",
+      "edges_end": [],
+      "ok": true
+    },
+    {
+      "fp_restored": "df9af09687a656320659fc85cc2b49fe",
+      "edges_before": [],
+      "setup": "executed/",
+      "edges_after_setup": [
+        "blocked_by v/vault#1"
+      ],
+      "max_ids_after_setup": "871,388",
+      "fp_after_setup": "fbd4826388273d87c1ced5d1a11d1074",
+      "fp_restored_again": "df9af09687a656320659fc85cc2b49fe",
+      "edges_end": [],
+      "ok": true
+    },
+    {
+      "fp_restored": "df9af09687a656320659fc85cc2b49fe",
+      "edges_before": [],
+      "setup": "executed/",
+      "edges_after_setup": [
+        "blocked_by v/vault#1"
+      ],
+      "max_ids_after_setup": "871,388",
+      "fp_after_setup": "0c4e9cf229aab2aa722b2004eb8c9402",
+      "fp_restored_again": "df9af09687a656320659fc85cc2b49fe",
+      "edges_end": [],
+      "ok": true
+    },
+    {
+      "fp_restored": "df9af09687a656320659fc85cc2b49fe",
+      "edges_before": [],
+      "setup": "executed/",
+      "edges_after_setup": [
+        "blocked_by v/vault#1"
+      ],
+      "max_ids_after_setup": "871,388",
+      "fp_after_setup": "012bce4b9ca84fa4780dde5490565ab6",
+      "fp_restored_again": "df9af09687a656320659fc85cc2b49fe",
+      "edges_end": [],
+      "ok": true
+    },
+    {
+      "fp_restored": "df9af09687a656320659fc85cc2b49fe",
+      "edges_before": [],
+      "setup": "executed/",
+      "edges_after_setup": [
+        "blocked_by v/vault#1"
+      ],
+      "max_ids_after_setup": "871,388",
+      "fp_after_setup": "9b63ba6dafe9e5125d53ea90bdfc31b3",
+      "fp_restored_again": "df9af09687a656320659fc85cc2b49fe",
+      "edges_end": [],
+      "ok": true
+    },
+    {
+      "fp_restored": "df9af09687a656320659fc85cc2b49fe",
+      "edges_before": [],
+      "setup": "executed/",
+      "edges_after_setup": [
+        "blocked_by v/vault#1"
+      ],
+      "max_ids_after_setup": "871,388",
+      "fp_after_setup": "72f08f8f5752828477e493cd129ab316",
+      "fp_restored_again": "df9af09687a656320659fc85cc2b49fe",
+      "edges_end": [],
+      "ok": true
+    },
+    {
+      "fp_restored": "df9af09687a656320659fc85cc2b49fe",
+      "edges_before": [],
+      "setup": "executed/",
+      "edges_after_setup": [
+        "blocked_by v/vault#1"
+      ],
+      "max_ids_after_setup": "871,388",
+      "fp_after_setup": "e31ca6ce9244fd02071fa51a509465c3",
+      "fp_restored_again": "df9af09687a656320659fc85cc2b49fe",
+      "edges_end": [],
+      "ok": true
+    },
+    {
+      "fp_restored": "df9af09687a656320659fc85cc2b49fe",
+      "edges_before": [],
+      "setup": "executed/",
+      "edges_after_setup": [
+        "blocked_by v/vault#1"
+      ],
+      "max_ids_after_setup": "871,388",
+      "fp_after_setup": "d286ddd589507b60384d29945902cfa7",
+      "fp_restored_again": "df9af09687a656320659fc85cc2b49fe",
+      "edges_end": [],
+      "ok": true
+    },
+    {
+      "fp_restored": "df9af09687a656320659fc85cc2b49fe",
+      "edges_before": [],
+      "setup": "executed/",
+      "edges_after_setup": [
+        "blocked_by v/vault#1"
+      ],
+      "max_ids_after_setup": "871,388",
+      "fp_after_setup": "19cb9f6b3f3653c6f0fb9122afa586e3",
+      "fp_restored_again": "df9af09687a656320659fc85cc2b49fe",
+      "edges_end": [],
+      "ok": true
+    },
+    {
+      "fp_restored": "df9af09687a656320659fc85cc2b49fe",
+      "edges_before": [],
+      "setup": "executed/",
+      "edges_after_setup": [
+        "blocked_by v/vault#1"
+      ],
+      "max_ids_after_setup": "871,388",
+      "fp_after_setup": "bbbbd9e9efda052d06227908633475b7",
+      "fp_restored_again": "df9af09687a656320659fc85cc2b49fe",
+      "edges_end": [],
+      "ok": true
+    },
+    {
+      "fp_restored": "df9af09687a656320659fc85cc2b49fe",
+      "edges_before": [],
+      "setup": "executed/",
+      "edges_after_setup": [
+        "blocked_by v/vault#1"
+      ],
+      "max_ids_after_setup": "871,388",
+      "fp_after_setup": "2c1250bb083b458984c624e4112e745a",
+      "fp_restored_again": "df9af09687a656320659fc85cc2b49fe",
+      "edges_end": [],
+      "ok": true
+    },
+    {
+      "fp_restored": "df9af09687a656320659fc85cc2b49fe",
+      "edges_before": [],
+      "setup": "executed/",
+      "edges_after_setup": [
+        "blocked_by v/vault#1"
+      ],
+      "max_ids_after_setup": "871,388",
+      "fp_after_setup": "367bd55a5984e9506b6feb6e39c1b229",
+      "fp_restored_again": "df9af09687a656320659fc85cc2b49fe",
+      "edges_end": [],
+      "ok": true
+    },
+    {
+      "fp_restored": "df9af09687a656320659fc85cc2b49fe",
+      "edges_before": [],
+      "setup": "executed/",
+      "edges_after_setup": [
+        "blocked_by v/vault#1"
+      ],
+      "max_ids_after_setup": "871,388",
+      "fp_after_setup": "832b05a122464b65591f62312fd2a168",
+      "fp_restored_again": "df9af09687a656320659fc85cc2b49fe",
+      "edges_end": [],
+      "ok": true
+    },
+    {
+      "fp_restored": "df9af09687a656320659fc85cc2b49fe",
+      "edges_before": [],
+      "setup": "executed/",
+      "edges_after_setup": [
+        "blocked_by v/vault#1"
+      ],
+      "max_ids_after_setup": "871,388",
+      "fp_after_setup": "3d81bdfb3bb6cacd2ddaf4cac446fd32",
+      "fp_restored_again": "df9af09687a656320659fc85cc2b49fe",
+      "edges_end": [],
+      "ok": true
+    },
+    {
+      "fp_restored": "df9af09687a656320659fc85cc2b49fe",
+      "edges_before": [],
+      "setup": "executed/",
+      "edges_after_setup": [
+        "blocked_by v/vault#1"
+      ],
+      "max_ids_after_setup": "871,388",
+      "fp_after_setup": "dfd20e5cca1bb4b94c3d3494248a644b",
+      "fp_restored_again": "df9af09687a656320659fc85cc2b49fe",
+      "edges_end": [],
+      "ok": true
+    },
+    {
+      "fp_restored": "df9af09687a656320659fc85cc2b49fe",
+      "edges_before": [],
+      "setup": "executed/",
+      "edges_after_setup": [
+        "blocked_by v/vault#1"
+      ],
+      "max_ids_after_setup": "871,388",
+      "fp_after_setup": "0192ecbc14df5754b47450b681e6432a",
+      "fp_restored_again": "df9af09687a656320659fc85cc2b49fe",
+      "edges_end": [],
+      "ok": true
+    }
+  ],
+  "deterministic_ids": true,
+  "ok": true
+}

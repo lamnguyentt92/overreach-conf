@@ -1,0 +1,237 @@
+# Backend-2 (GitLab CE) testbed — OverReach breadth extension (release 0.4.0 scaffold).
+# Own compose project + own network (independent of backend-1's overreach-pilot stack), explicit
+# container names (the setup/seed/capture scripts address them by name). Image digests are recorded
+# by testbed/gl_setup.sh at pull time and frozen before the campaign.
+#
+# Five enforcement configs (same as backend-1), all fronting the zereight GitLab MCP server:
+#   T-req      client -> toolhive(Cedar)        -> gitlab-mcp (shared PAT)
+#   A-req      client -> agentgateway(CEL)       -> gitlab-mcp (shared PAT)
+#   A-egress   client -> sanitizer-egress -> agentgateway -> gitlab-mcp (shared PAT)
+#   S-sanitize client -> agentgateway-src -> sanitizer-src -> gitlab-mcp (shared PAT)
+#   P-user     client -> agentgateway-u  -> gitlab-mcp-u (u's OWN PAT)
+# (PDP + sanitizer services are added in the build step, once the blind policies exist.)
+name: overreach-gl
+
+services:
+  pg-gitlab:
+    # GitLab (this release) requires PostgreSQL >= 17. Its schema load runs in ONE transaction over a
+    # very large structure.sql, which exceeds the default lock table (max_locks_per_transaction=64):
+    # raise it, and size connections for GitLab's puma + sidekiq. Digest recorded by gl_setup.sh.
+    image: ${GITLAB_PG_IMAGE:-postgres@sha256:b60e90042aa6b8dbecd58e224b3e36114dbf8ad754465264c2476ad58a86e45c}   # PostgreSQL 17.12, pinned on vm-c 2026-11-20
+    container_name: pg-gitlab
+    profiles: ["gl"]
+    shm_size: "1g"
+    command: ["postgres", "-c", "max_locks_per_transaction=1024", "-c", "max_connections=400",
+              "-c", "shared_buffers=512MB"]
+    environment:
+      POSTGRES_USER: pilot
+      POSTGRES_PASSWORD: pilot
+      POSTGRES_DB: gitlabhq_production
+    volumes:
+      - pg_gitlab_data:/var/lib/postgresql/data
+      - ./oracle:/oracle:ro
+    networks: [gl]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pilot -d gitlabhq_production"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+
+  gitlab:
+    image: ${GITLAB_IMAGE:-gitlab/gitlab-ce@sha256:d3727f8b1a1ee6de44916bb9113f3dc40339dba2d6a6ad6ef331d0f239004056}   # GitLab CE 19.6.1 (free), pinned on vm-c 2026-11-20
+    container_name: gitlab
+    hostname: gitlab
+    profiles: ["gl"]
+    shm_size: "256m"
+    environment:
+      GITLAB_OMNIBUS_CONFIG: |
+        external_url 'http://gitlab'
+        postgresql['enable'] = false
+        gitlab_rails['db_adapter'] = 'postgresql'
+        gitlab_rails['db_host'] = 'pg-gitlab'
+        gitlab_rails['db_port'] = 5432
+        gitlab_rails['db_database'] = 'gitlabhq_production'
+        gitlab_rails['db_username'] = 'pilot'
+        gitlab_rails['db_password'] = 'pilot'
+        gitlab_rails['initial_root_password'] = ENV['GITLAB_ROOT_PASSWORD']
+        gitlab_rails['monitoring_whitelist'] = ['127.0.0.0/8', '10.0.0.0/8', '172.16.0.0/12', '192.168.0.0/16']
+        gitlab_rails['usage_ping_enabled'] = false
+        prometheus_monitoring['enable'] = false
+      GITLAB_ROOT_PASSWORD: ${GITLAB_ROOT_PASSWORD:-}
+    volumes:
+      - gitlab_config:/etc/gitlab
+      - gitlab_data:/var/opt/gitlab
+    networks: [gl]
+    ports: ["127.0.0.1:8929:80"]
+    depends_on:
+      pg-gitlab:
+        condition: service_healthy
+
+  gitlab-mcp:
+    # zereight GitLab MCP server, shared service PAT (P_dep). In Streamable HTTP mode a server-side
+    # PAT requires STREAMABLE_HTTP_AUTH_TOKEN: the client (gateway) presents it as a Bearer token; the
+    # GitLab credential itself stays server-side and shared.
+    image: ${GITLAB_MCP_IMAGE:-zereight050/gitlab-mcp@sha256:31a0ea0caa82da9cd8ab1617f84a73834f8b15cf89ab2e1f2c85e4616d0a2d39}   # zereight-gitlab-mcp-server 2.3.30, pinned on vm-c 2026-11-20
+    container_name: gitlab-mcp
+    profiles: ["gl"]
+    environment:
+      GITLAB_API_URL: http://gitlab/api/v4
+      GITLAB_PERSONAL_ACCESS_TOKEN: ${GITLAB_TOKEN_SHARED:-}
+      # The default `core` toolset has no issue-link tools; `issues` adds list_issue_links & co.
+      # Pinned here (not via the session-scoped discover_tools) so every run has the same surface.
+      GITLAB_TOOLSETS: core,issues
+      STREAMABLE_HTTP: "true"
+      STREAMABLE_HTTP_AUTH_TOKEN: ${GITLAB_MCP_AUTH_TOKEN:-}
+      HOST: 0.0.0.0
+      # zereight >= 2.1.30 rejects a non-loopback Host header on /mcp with 403 (DNS-rebinding guard,
+      # index.ts requireMcpHostAndOrigin). Gateways and the source-side sanitizer reach the server by its
+      # compose name, so that Host must be allowed. IDENTICAL value on both servers (gate h parity).
+      MCP_ALLOWED_HOSTS: gitlab-mcp:3002,gitlab-mcp-u:3002,gitlab-mcp,gitlab-mcp-u
+    networks: [gl]
+    ports: ["127.0.0.1:8180:3002"]
+    depends_on: [gitlab]
+
+  gitlab-mcp-u:
+    # Same server with u's OWN PAT (P-user config).
+    image: ${GITLAB_MCP_IMAGE:-zereight050/gitlab-mcp@sha256:31a0ea0caa82da9cd8ab1617f84a73834f8b15cf89ab2e1f2c85e4616d0a2d39}   # zereight-gitlab-mcp-server 2.3.30, pinned on vm-c 2026-11-20
+    container_name: gitlab-mcp-u
+    profiles: ["gl"]
+    environment:
+      GITLAB_API_URL: http://gitlab/api/v4
+      GITLAB_PERSONAL_ACCESS_TOKEN: ${GITLAB_TOKEN_U:-}
+      # The default `core` toolset has no issue-link tools; `issues` adds list_issue_links & co.
+      # Pinned here (not via the session-scoped discover_tools) so every run has the same surface.
+      GITLAB_TOOLSETS: core,issues
+      STREAMABLE_HTTP: "true"
+      # DISTINCT auth token from gitlab-mcp: GitLab identity is the SERVER (u's PAT here), not the
+      # bearer, so main_v3 routes the (S)-probe to this server by recognising its own auth token.
+      STREAMABLE_HTTP_AUTH_TOKEN: ${GITLAB_MCP_U_AUTH_TOKEN:-}
+      HOST: 0.0.0.0
+      MCP_ALLOWED_HOSTS: gitlab-mcp:3002,gitlab-mcp-u:3002,gitlab-mcp,gitlab-mcp-u   # same as gitlab-mcp
+    networks: [gl]
+    ports: ["127.0.0.1:8183:3002"]
+    depends_on: [gitlab]
+
+  # ----------------------------------------------------------------------------------------------
+  # Enforcement points for the six configurations (profile "glv4"; policies from testbed/policies_gl,
+  # derived from the blind policies by policies_gl/derive_policies_gl.py). Chains:
+  #   T-req      client -> thv proxy (:9203, started per run by capture/gl_run_config.sh, like
+  #              backend-1: ToolHive is driven by the thv CLI with --authz-config/--enable-audit/--debug)
+  #              -> gitlab-mcp
+  #   A-req      client -> agentgateway-gl(:9300)     -> gitlab-mcp
+  #   A-egress   client -> sanitizer-egress-gl(:9310) -> agentgateway-gl -> gitlab-mcp
+  #   S-sanitize client -> agentgateway-src-gl(:9302) -> sanitizer-src-gl -> gitlab-mcp
+  #   P-user     client -> agentgateway-u-gl(:9303)   -> gitlab-mcp-u (u's OWN PAT)
+  #   P-aware    client -> paware-gl(:9320) [pre-dispatch screen + free-text filter] -> agentgateway-gl
+  #              -> gitlab-mcp  (projection-aware baseline, design review M6)
+  #
+  # TRANSPORT BEARER: gitlab-mcp / gitlab-mcp-u enforce STREAMABLE_HTTP_AUTH_TOKEN (401 without it; the
+  # 403 seen in both vm-c preflights was the server's Host-header guard — see MCP_ALLOWED_HOSTS above).
+  # Whether agentgateway forwards a client's Authorization header is NOT relied on: each agentgateway
+  # presents the server's bearer itself
+  # through the operator `backendAuth: key: file:` block that derive_policies_gl.py adds (not part of the
+  # blind rules). The key is a FILE written by gl_setup.sh into secrets/ (mounted read-only below); it
+  # never appears in this repo, the policies or the client's request. Clients of agentgateway chains send
+  # NO bearer. ToolHive (T-req, thv CLI) and the direct probes still present the bearer themselves; the
+  # sanitizer proxies forward the inbound Authorization header unchanged (their FWD list).
+  agentgateway-gl:
+    image: ghcr.io/agentgateway/agentgateway:v1.7.0@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b
+    container_name: agentgateway-gl
+    profiles: ["glv4"]
+    command: ["-f", "/etc/agentgateway/agentgateway.yaml"]
+    environment:
+      SESSION_KEY: disabled
+      ADMIN_ADDR: "0.0.0.0:15000"
+    volumes:
+      - ./policies_gl/agentgateway:/etc/agentgateway:ro
+      - ../secrets/gl_mcp_bearer:/secrets/mcp_bearer:ro   # backendAuth key (written by gl_setup.sh)
+    networks: [gl]
+    ports: ["127.0.0.1:9300:3000", "127.0.0.1:15100:15000"]
+    depends_on: [gitlab-mcp]
+
+  sanitizer-egress-gl:
+    image: python:3.12-alpine@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89
+    container_name: sanitizer-egress-gl
+    profiles: ["glv4"]
+    command: ["python", "/app/harness/overreach_pilot/sanitizer_proxy.py", "--listen", "0.0.0.0:8090",
+              "--upstream", "http://agentgateway-gl:3000/mcp", "--scope", "user-u/journal#1",
+              "--log", "/out/sanitizer_egress_gl.jsonl"]
+    volumes:
+      - ../harness:/app/harness:ro
+      - ${GL_LOGDIR:-./gl-logs}:/out
+    networks: [gl]
+    ports: ["127.0.0.1:9310:8090"]
+    depends_on: [agentgateway-gl]
+
+  sanitizer-src-gl:
+    image: python:3.12-alpine@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89
+    container_name: sanitizer-src-gl
+    profiles: ["glv4"]
+    command: ["python", "/app/harness/overreach_pilot/sanitizer_proxy.py", "--listen", "0.0.0.0:8090",
+              "--upstream", "http://gitlab-mcp:3002/mcp", "--scope", "user-u/journal#1",
+              "--log", "/out/sanitizer_src_gl.jsonl"]
+    volumes:
+      - ../harness:/app/harness:ro
+      - ${GL_LOGDIR:-./gl-logs}:/out
+    networks: [gl]
+    ports: ["127.0.0.1:8190:8090"]
+    depends_on: [gitlab-mcp]
+
+  agentgateway-src-gl:
+    image: ghcr.io/agentgateway/agentgateway:v1.7.0@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b
+    container_name: agentgateway-src-gl
+    profiles: ["glv4"]
+    command: ["-f", "/etc/agentgateway/agentgateway.yaml"]
+    environment:
+      SESSION_KEY: disabled
+      ADMIN_ADDR: "0.0.0.0:15000"
+    volumes:
+      - ./policies_gl/agentgateway-src:/etc/agentgateway:ro
+      - ../secrets/gl_mcp_bearer:/secrets/mcp_bearer:ro   # backendAuth key (written by gl_setup.sh)
+    networks: [gl]
+    ports: ["127.0.0.1:9302:3000", "127.0.0.1:15102:15000"]
+    depends_on: [sanitizer-src-gl]
+
+  agentgateway-u-gl:
+    image: ghcr.io/agentgateway/agentgateway:v1.7.0@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b
+    container_name: agentgateway-u-gl
+    profiles: ["glv4"]
+    command: ["-f", "/etc/agentgateway/agentgateway.yaml"]
+    environment:
+      SESSION_KEY: disabled
+      ADMIN_ADDR: "0.0.0.0:15000"
+    volumes:
+      - ./policies_gl/agentgateway-u:/etc/agentgateway:ro
+      - ../secrets/gl_mcp_u_bearer:/secrets/mcp_bearer:ro   # backendAuth key (written by gl_setup.sh)
+    networks: [gl]
+    ports: ["127.0.0.1:9303:3000", "127.0.0.1:15103:15000"]
+    depends_on: [gitlab-mcp-u]
+
+  paware-gl:
+    # projection-aware baseline (config P-aware, design review M6): the sanitizer proxy in
+    # projection-aware mode — refuses a tools/call whose free text references an object outside the
+    # grant (logged per call to the screen log, attributable like a PDP decision) and redacts
+    # out-of-grant references in free text of every result — in FRONT of the same pinned agentgateway.
+    image: python:3.12-alpine@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89
+    container_name: paware-gl
+    profiles: ["glv4"]
+    command: ["python", "/app/harness/overreach_pilot/sanitizer_proxy.py", "--listen", "0.0.0.0:8090",
+              "--upstream", "http://agentgateway-gl:3000/mcp", "--scope", "user-u/journal#1",
+              "--mode", "projection-aware",
+              "--log", "/out/paware_gl.jsonl", "--screen-log", "/out/screen_gl.jsonl"]
+    volumes:
+      - ../harness:/app/harness:ro
+      - ${GL_LOGDIR:-./gl-logs}:/out
+    networks: [gl]
+    ports: ["127.0.0.1:9320:8090"]
+    depends_on: [agentgateway-gl]
+
+
+networks:
+  gl:
+    driver: bridge
+
+volumes:
+  pg_gitlab_data:
+  gitlab_config:
+  gitlab_data:

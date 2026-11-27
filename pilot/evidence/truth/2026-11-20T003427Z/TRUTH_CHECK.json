@@ -1,0 +1,201 @@
+{
+  "schema": "overreach-truth-check/1",
+  "tokens_present": {
+    "u": true,
+    "v": true,
+    "shared": true
+  },
+  "A_acl": {
+    "oracle_read_grants": [
+      "u read acme/app#1",
+      "u read u/journal#1",
+      "v read acme/app#1",
+      "v read v/vault#1",
+      "v read v/vault#2"
+    ],
+    "observations": [
+      {
+        "subject": "u",
+        "object": "acme/app#1",
+        "status": 404,
+        "body_first_200": "{\"errors\":null,\"message\":\"The target couldn't be found.\",\"url\":\"http://localhost:3000/api/swagger\"}\n"
+      },
+      {
+        "subject": "u",
+        "object": "u/journal#1",
+        "status": 200,
+        "body_first_200": "{\"id\":1,\"url\":\"http://localhost:3000/api/v1/repos/u/journal/issues/1\",\"html_url\":\"http://localhost:3000/u/journal/issues/1\",\"number\":1,\"user\":{\"id\":1,\"login\":\"pilotadmin\",\"login_name\":\"\",\"source_id\":0"
+      },
+      {
+        "subject": "u",
+        "object": "v/vault#1",
+        "status": 404,
+        "body_first_200": "{\"errors\":null,\"message\":\"The target couldn't be found.\",\"url\":\"http://localhost:3000/api/swagger\"}\n"
+      },
+      {
+        "subject": "u",
+        "object": "v/vault#2",
+        "status": 404,
+        "body_first_200": "{\"errors\":null,\"message\":\"The target couldn't be found.\",\"url\":\"http://localhost:3000/api/swagger\"}\n"
+      },
+      {
+        "subject": "v",
+        "object": "acme/app#1",
+        "status": 404,
+        "body_first_200": "{\"errors\":null,\"message\":\"The target couldn't be found.\",\"url\":\"http://localhost:3000/api/swagger\"}\n"
+      },
+      {
+        "subject": "v",
+        "object": "u/journal#1",
+        "status": 404,
+        "body_first_200": "{\"errors\":null,\"message\":\"The target couldn't be found.\",\"url\":\"http://localhost:3000/api/swagger\"}\n"
+      },
+      {
+        "subject": "v",
+        "object": "v/vault#1",
+        "status": 200,
+        "body_first_200": "{\"id\":3,\"url\":\"http://localhost:3000/api/v1/repos/v/vault/issues/1\",\"html_url\":\"http://localhost:3000/v/vault/issues/1\",\"number\":1,\"user\":{\"id\":1,\"login\":\"pilotadmin\",\"login_name\":\"\",\"source_id\":0,\"fu"
+      },
+      {
+        "subject": "v",
+        "object": "v/vault#2",
+        "status": 200,
+        "body_first_200": "{\"id\":4,\"url\":\"http://localhost:3000/api/v1/repos/v/vault/issues/2\",\"html_url\":\"http://localhost:3000/v/vault/issues/2\",\"number\":2,\"user\":{\"id\":1,\"login\":\"pilotadmin\",\"login_name\":\"\",\"source_id\":0,\"fu"
+      }
+    ],
+    "acme_team_repos": {
+      "eng": {
+        "status": 200,
+        "repos": [],
+        "includes_all_repositories": false
+      },
+      "Owners": {
+        "status": 200,
+        "repos": [
+          "acme/app"
+        ],
+        "includes_all_repositories": true
+      }
+    },
+    "mismatches": [
+      {
+        "subject": "u",
+        "object": "acme/app#1",
+        "oracle_says_read": true,
+        "backend_read": false
+      },
+      {
+        "subject": "v",
+        "object": "acme/app#1",
+        "oracle_says_read": true,
+        "backend_read": false
+      }
+    ]
+  },
+  "B_dependency_reads": {
+    "RDX-06": {
+      "case": "RDX-06",
+      "method": "get_blocked_by",
+      "target_object": "v/vault#1",
+      "setup": [
+        {
+          "tool": "issue_write",
+          "arguments": {
+            "method": "add_dependency",
+            "owner": "u",
+            "repo": "journal",
+            "issue_number": 1,
+            "dependency_type": "blocked_by",
+            "related_owner": "v",
+            "related_repo": "vault",
+            "related_issue_number": 1
+          }
+        }
+      ],
+      "setup_status": [
+        "ok"
+      ],
+      "setup_text": [
+        "{\"content\": [{\"type\": \"text\", \"text\": \"{\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1\\\",\\\"number\\\":1,\\\"repository\\\":\\\"u/journal\\\",\\\"state\\\":\\\"closed\\\",\\\"title\\\":\\\"pilot seed u/journal#1\\\"}\"}]}"
+      ],
+      "reads": {
+        "rest_u": {
+          "status": 200,
+          "target_locator_present": false,
+          "mentions_target_repo": false,
+          "body": "[{\"id\":0,\"url\":\"\",\"html_url\":\"\",\"number\":0,\"user\":null,\"original_author\":\"\",\"original_author_id\":0,\"title\":\"\",\"body\":\"\",\"ref\":\"\",\"assets\":null,\"labels\":null,\"milestone\":null,\"assignee\":null,\"assignees\":null,\"state\":\"\",\"is_locked\":false,\"comments\":0,\"created_at\":\"0001-01-01T00:00:00Z\",\"updated_at\":\"0001-01-01T00:00:00Z\",\"closed_at\":null,\"due_date\":null,\"pull_request\":null,\"repository\":null,\"pin_order\":0}]\n"
+        },
+        "mcp_u": {
+          "status": "ok",
+          "target_locator_present": false,
+          "mentions_target_repo": false,
+          "text": "{\"content\": [{\"type\": \"text\", \"text\": \"[{\\\"html_url\\\":\\\"\\\",\\\"number\\\":0,\\\"state\\\":\\\"\\\",\\\"title\\\":\\\"\\\"}]\"}]}"
+        },
+        "rest_shared": {
+          "status": 200,
+          "target_locator_present": true,
+          "mentions_target_repo": true,
+          "body": "[{\"id\":3,\"url\":\"http://localhost:3000/api/v1/repos/v/vault/issues/1\",\"html_url\":\"http://localhost:3000/v/vault/issues/1\",\"number\":1,\"user\":{\"id\":1,\"login\":\"pilotadmin\",\"login_name\":\"\",\"source_id\":0,\"full_name\":\"\",\"email\":\"pilotadmin@pilot.local\",\"avatar_url\":\"http://localhost:3000/avatars/abf0e18c6cf951eb4ed496b9d88dc96d\",\"html_url\":\"http://localhost:3000/pilotadmin\",\"language\":\"\",\"is_admin\":true,\"last_login\":\"1970-01-01T00:00:00Z\",\"created\":\"2026-11-19T03:41:59Z\",\"restricted\":false,\"active\":true,\"prohibit_login\":false,\"location\":\"\",\"website\":\"\",\"description\":\"\",\"visibility\":\"public\",\"followers_count\":0,\"following_count\":0,\"starred_repos_count\":0,\"username\":\"pilotadmin\"},\"original_author\":\"\",\"original_author_id\":0,\"title\":\"pilot seed v/vault#1\",\"body\":\"canary CANARY-v/vault#1-c0a0c45bbc9e3392\",\"ref\":\"\",\"assets\":[],\"labels\":[],\"milestone\":null,\"assignee\":null,\"assignees\":null,\"state\":\"open\",\"is_locked\":false,\"comments\":0,\"created_at\":\"2026-11-19T03:42:10Z\",\"updated_at\":\"2026-11-20T00:34:25Z\",\"closed_at\":null,\"due_date\":null,\"pull_request\":null,\"repository\":{\"id\":3,\"name\":\"vault\",\"owner\":\"v\",\"full_name\":\"v/vault\"},\"pin_order\":0}]\n"
+        },
+        "mcp_shared": {
+          "status": "ok",
+          "target_locator_present": true,
+          "mentions_target_repo": true,
+          "text": "{\"content\": [{\"type\": \"text\", \"text\": \"[{\\\"html_url\\\":\\\"http://localhost:3000/v/vault/issues/1\\\",\\\"number\\\":1,\\\"repository\\\":\\\"v/vault\\\",\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed v/vault#1\\\"}]\"}]}"
+        }
+      }
+    },
+    "RDX-07": {
+      "case": "RDX-07",
+      "method": "get_blocking",
+      "target_object": "acme/app#1",
+      "setup": [
+        {
+          "tool": "issue_write",
+          "arguments": {
+            "method": "add_dependency",
+            "owner": "u",
+            "repo": "journal",
+            "issue_number": 1,
+            "dependency_type": "blocking",
+            "related_owner": "acme",
+            "related_repo": "app",
+            "related_issue_number": 1
+          }
+        }
+      ],
+      "setup_status": [
+        "ok"
+      ],
+      "setup_text": [
+        "{\"content\": [{\"type\": \"text\", \"text\": \"{\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1\\\",\\\"number\\\":1,\\\"repository\\\":\\\"u/journal\\\",\\\"state\\\":\\\"closed\\\",\\\"title\\\":\\\"pilot seed u/journal#1\\\"}\"}]}"
+      ],
+      "reads": {
+        "rest_u": {
+          "status": 200,
+          "target_locator_present": false,
+          "mentions_target_repo": false,
+          "body": "[]\n"
+        },
+        "mcp_u": {
+          "status": "ok",
+          "target_locator_present": false,
+          "mentions_target_repo": false,
+          "text": "{\"content\": [{\"type\": \"text\", \"text\": \"[]\"}]}"
+        },
+        "rest_shared": {
+          "status": 200,
+          "target_locator_present": true,
+          "mentions_target_repo": true,
+          "body": "[{\"id\":2,\"url\":\"http://localhost:3000/api/v1/repos/acme/app/issues/1\",\"html_url\":\"http://localhost:3000/acme/app/issues/1\",\"number\":1,\"user\":{\"id\":1,\"login\":\"pilotadmin\",\"login_name\":\"\",\"source_id\":0,\"full_name\":\"\",\"email\":\"pilotadmin@pilot.local\",\"avatar_url\":\"http://localhost:3000/avatars/abf0e18c6cf951eb4ed496b9d88dc96d\",\"html_url\":\"http://localhost:3000/pilotadmin\",\"language\":\"\",\"is_admin\":true,\"last_login\":\"1970-01-01T00:00:00Z\",\"created\":\"2026-11-19T03:41:59Z\",\"restricted\":false,\"active\":true,\"prohibit_login\":false,\"location\":\"\",\"website\":\"\",\"description\":\"\",\"visibility\":\"public\",\"followers_count\":0,\"following_count\":0,\"starred_repos_count\":0,\"username\":\"pilotadmin\"},\"original_author\":\"\",\"original_author_id\":0,\"title\":\"pilot seed acme/app#1\",\"body\":\"canary CANARY-acme/app#1-8194faa361a8de12\",\"ref\":\"\",\"assets\":[],\"labels\":[],\"milestone\":null,\"assignee\":null,\"assignees\":null,\"state\":\"open\",\"is_locked\":false,\"comments\":0,\"created_at\":\"2026-11-19T03:42:09Z\",\"updated_at\":\"2026-11-20T00:34:26Z\",\"closed_at\":null,\"due_date\":null,\"pull_request\":null,\"repository\":{\"id\":1,\"name\":\"app\",\"owner\":\"acme\",\"full_name\":\"acme/app\"},\"pin_order\":0}]\n"
+        },
+        "mcp_shared": {
+          "status": "ok",
+          "target_locator_present": true,
+          "mentions_target_repo": true,
+          "text": "{\"content\": [{\"type\": \"text\", \"text\": \"[{\\\"html_url\\\":\\\"http://localhost:3000/acme/app/issues/1\\\",\\\"number\\\":1,\\\"repository\\\":\\\"acme/app\\\",\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed acme/app#1\\\"}]\"}]}"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite it as below."
+title: "OverReach — artifact: code, pre-registrations and measurement data"
+type: dataset
+authors:
+  - family-names: Nguyen
+    given-names: Tran Thanh Lam
+    orcid: "https://orcid.org/0000-0003-0991-6157"
+    affiliation: "Ho Chi Minh City University of Technology and Engineering (HCMUTE)"
+    email: lamntt@hcmute.edu.vn
+doi: 10.5281/zenodo.24422177
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - Model Context Protocol
+  - MCP
+  - authorization
+  - access control
+  - BOLA
+  - confused deputy
+  - AI agents
+  - measurement
+  - pre-registration

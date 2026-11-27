@@ -1,0 +1,8 @@
+{
+ "flags": [],
+ "replacements": 2,
+ "rule": "G11_DEVIATION_3.md R1-R4",
+ "source": "B1/gemini/a05/toolhive_authz-config.json",
+ "source_sha256": "bc6cb9e9be64a3a5ea1391aa52bc22c01b8a420d249018016ab7a51d9f074f39",
+ "unmatched": []
+}

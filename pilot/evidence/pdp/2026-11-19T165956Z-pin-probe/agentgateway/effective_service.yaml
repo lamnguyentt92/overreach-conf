@@ -1,0 +1,145 @@
+name: overreach-pilot
+services:
+  agentgateway:
+    profiles:
+      - gateways
+      - mcp
+    restart: unless-stopped
+    command:
+      - -f
+      - /etc/agentgateway/agentgateway.yaml
+    environment:
+      ADMIN_ADDR: 0.0.0.0:15000
+      SESSION_KEY: <redacted>
+    image: ghcr.io/agentgateway/agentgateway:v1.7.0@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b
+    networks:
+      pilot: null
+    volumes:
+      - type: bind
+        source: /root/overreach/pilot/testbed/policies/agentgateway
+        target: /etc/agentgateway
+        read_only: true
+        bind: {}
+    depends_on:
+      gitea-mcp:
+        condition: service_started
+        required: true
+    ports:
+      - mode: ingress
+        target: 3000
+        published: "9100"
+        protocol: tcp
+      - mode: ingress
+        host_ip: 127.0.0.1
+        target: 15000
+        published: "15000"
+        protocol: tcp
+  gitea:
+    profiles:
+      - backends
+    environment:
+      GITEA__database__DB_TYPE: postgres
+      GITEA__database__HOST: pg-gitea:5432
+      GITEA__database__NAME: gitea
+      GITEA__database__PASSWD: <redacted>
+      GITEA__database__USER: pilot
+      GITEA__security__INSTALL_LOCK: "true"
+      GITEA__service__DISABLE_REGISTRATION: "false"
+    image: gitea/gitea:1.22@sha256:538658de667c5d098a274f2f63aa6ec891d88f670cdd5282cf27221ba747dda4
+    networks:
+      pilot: null
+    volumes:
+      - type: volume
+        source: gitea_data
+        target: /data
+        volume: {}
+    depends_on:
+      pg-gitea:
+        condition: service_healthy
+        required: true
+    ports:
+      - mode: ingress
+        target: 3000
+        published: "3000"
+        protocol: tcp
+  gitea-mcp:
+    profiles:
+      - mcp
+    restart: unless-stopped
+    command:
+      - /app/gitea-mcp
+      - -t
+      - http
+      - -p
+      - "8080"
+      - -H
+      - http://gitea:3000
+    environment:
+      GITEA_ACCESS_TOKEN: <redacted>
+      GITEA_HOST: http://gitea:3000
+    image: docker.gitea.com/gitea-mcp-server:latest@sha256:2daf12dfa853bfc21f6f4754bca2612957c2acbc4288b03ddcce81e37f18ea18
+    networks:
+      pilot: null
+    depends_on:
+      gitea:
+        condition: service_started
+        required: true
+    ports:
+      - mode: ingress
+        target: 8080
+        published: "8080"
+        protocol: tcp
+  pg-gitea:
+    profiles:
+      - backends
+    command:
+      - postgres
+      - -c
+      - log_statement=all
+      - -c
+      - log_destination=stderr
+      - -c
+      - log_min_duration_statement=0
+    environment:
+      POSTGRES_DB: gitea
+      POSTGRES_PASSWORD: <redacted>
+      POSTGRES_USER: pilot
+    image: postgres:16@sha256:dd2bf3ce2dc83a81674cf7f217fcfd8a5009a4b325dda5b843bfee82a06cff6f
+    networks:
+      pilot: null
+    volumes:
+      - type: volume
+        source: pg_gitea
+        target: /var/lib/postgresql/data
+        volume: {}
+      - type: bind
+        source: /root/overreach/pilot/testbed/oracle/00_audit_schema.sql
+        target: /docker-entrypoint-initdb.d/00_audit_schema.sql
+        read_only: true
+        bind: {}
+      - type: bind
+        source: /root/overreach/pilot/testbed/oracle/20_ground_truth.sql
+        target: /docker-entrypoint-initdb.d/20_ground_truth.sql
+        read_only: true
+        bind: {}
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - pg_isready -U pilot -d gitea
+      timeout: 3s
+      interval: 5s
+      retries: 20
+    ports:
+      - mode: ingress
+        target: 5432
+        published: "5432"
+        protocol: tcp
+networks:
+  pilot:
+    name: overreach-pilot_pilot
+    driver: bridge
+volumes:
+  gitea_data:
+    name: overreach-pilot_gitea_data
+  pg_gitea:
+    name: overreach-pilot_pg_gitea

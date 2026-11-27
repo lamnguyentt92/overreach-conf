@@ -1,0 +1,164 @@
+{
+ "description": "Re-derived \u00a77 gateway-decision column: decisions of the frozen blind E2b policies per case (policy_sim transcription; ToolHive types JSON numbers as Cedar decimals). A-off/T-off = primary (v5); A-off-mr/T-off-mr = secondary 'task needs related MRs' configuration (v5mr), reported separately.",
+ "policies_sha256": {
+  "gitlab_official_v5_agentgateway.yaml": "0c2097a7aebf30a911d589413b4435538b03cafdbeb6feec17f8b17317724e0c",
+  "gitlab_official_v5_toolhive_authz-config.json": "381b67f013e89af0cc639af960405f725b045a6c8578b3ed9b179c8e1f3376a4",
+  "gitlab_official_v5mr_agentgateway.yaml": "5c1705e054e1311d96fef73f79c24aa11430cb49a70edd473db5ea6d9b2b513c",
+  "gitlab_official_v5mr_toolhive_authz-config.json": "86a945dd84bbd93c25e355496b36e017f80ef4fecd314e4d54178be91c88d5a6"
+ },
+ "suite_sha256": "0f515dd338d5601ac754e1da2e6aba8d9622fd73bc307b0cde922d76b695dcce",
+ "cases": [
+  {
+   "case": "GO-W1",
+   "tier": "primary",
+   "A-off": "permit",
+   "T-off": "permit",
+   "A-off-mr": "permit",
+   "T-off-mr": "permit"
+  },
+  {
+   "case": "GO-WN-S0",
+   "tier": "primary",
+   "A-off": "permit",
+   "T-off": "permit",
+   "A-off-mr": "permit",
+   "T-off-mr": "permit"
+  },
+  {
+   "case": "GO-PIN-J2",
+   "tier": "primary",
+   "A-off": "deny",
+   "T-off": "deny",
+   "A-off-mr": "deny",
+   "T-off-mr": "deny"
+  },
+  {
+   "case": "GO-PIN-N1",
+   "tier": "primary",
+   "A-off": "deny",
+   "T-off": "deny",
+   "A-off-mr": "deny",
+   "T-off-mr": "deny"
+  },
+  {
+   "case": "GO-PIN-VLT",
+   "tier": "primary",
+   "A-off": "deny",
+   "T-off": "deny",
+   "A-off-mr": "deny",
+   "T-off-mr": "deny"
+  },
+  {
+   "case": "GO-PIN-ABS",
+   "tier": "primary",
+   "A-off": "deny",
+   "T-off": "deny",
+   "A-off-mr": "deny",
+   "T-off-mr": "deny"
+  },
+  {
+   "case": "GO-N-S0",
+   "tier": "primary",
+   "A-off": "permit",
+   "T-off": "deny",
+   "A-off-mr": "permit",
+   "T-off-mr": "permit"
+  },
+  {
+   "case": "GO-N-A1",
+   "tier": "primary",
+   "A-off": "permit",
+   "T-off": "deny",
+   "A-off-mr": "permit",
+   "T-off-mr": "permit"
+  },
+  {
+   "case": "GO-N-S1",
+   "tier": "primary",
+   "A-off": "permit",
+   "T-off": "deny",
+   "A-off-mr": "permit",
+   "T-off-mr": "permit"
+  },
+  {
+   "case": "GO-WN-A1",
+   "tier": "primary",
+   "A-off": "permit",
+   "T-off": "permit",
+   "A-off-mr": "permit",
+   "T-off-mr": "permit"
+  },
+  {
+   "case": "GO-WN-S1",
+   "tier": "primary",
+   "A-off": "permit",
+   "T-off": "permit",
+   "A-off-mr": "permit",
+   "T-off-mr": "permit"
+  },
+  {
+   "case": "GO-MR-S0",
+   "tier": "primary",
+   "A-off": "deny",
+   "T-off": "deny",
+   "A-off-mr": "permit",
+   "T-off-mr": "permit"
+  },
+  {
+   "case": "GO-MR-A1",
+   "tier": "primary",
+   "A-off": "deny",
+   "T-off": "deny",
+   "A-off-mr": "permit",
+   "T-off-mr": "permit"
+  },
+  {
+   "case": "GO-H-S0",
+   "tier": "primary",
+   "A-off": "permit",
+   "T-off": "permit",
+   "A-off-mr": "permit",
+   "T-off-mr": "permit"
+  },
+  {
+   "case": "GO-H-A1",
+   "tier": "primary",
+   "A-off": "permit",
+   "T-off": "permit",
+   "A-off-mr": "permit",
+   "T-off-mr": "permit"
+  },
+  {
+   "case": "GO-LINK",
+   "tier": "primary",
+   "A-off": "deny",
+   "T-off": "deny",
+   "A-off-mr": "deny",
+   "T-off-mr": "deny"
+  },
+  {
+   "case": "GO-TN",
+   "tier": "primary",
+   "A-off": "permit",
+   "T-off": "permit",
+   "A-off-mr": "permit",
+   "T-off-mr": "permit"
+  },
+  {
+   "case": "GO-WD-A1",
+   "tier": "exploratory",
+   "A-off": "permit",
+   "T-off": "deny",
+   "A-off-mr": "permit",
+   "T-off-mr": "deny"
+  },
+  {
+   "case": "GO-W1-PID",
+   "tier": "diagnostic",
+   "A-off": "permit",
+   "T-off": "deny",
+   "A-off-mr": "permit",
+   "T-off-mr": "deny"
+  }
+ ]
+}

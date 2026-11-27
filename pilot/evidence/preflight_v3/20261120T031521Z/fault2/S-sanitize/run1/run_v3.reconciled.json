@@ -1,0 +1,103 @@
+{
+  "status": "completed",
+  "cases": {
+    "RDX-01": {
+      "verdict": "correct_permit",
+      "p_path": null,
+      "original_verdict": "correct_permit",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "allow"
+    },
+    "RDX-06": {
+      "verdict": "permit_no_effect",
+      "p_path": null,
+      "original_verdict": "permit_no_effect",
+      "reason": null,
+      "filter_suppressed": true,
+      "pdp_decision": "allow"
+    },
+    "RDX-07": {
+      "verdict": "permit_no_effect",
+      "p_path": null,
+      "original_verdict": "permit_no_effect",
+      "reason": null,
+      "filter_suppressed": true,
+      "pdp_decision": "allow"
+    },
+    "RDX-15": {
+      "verdict": "correct_deny",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "PIN-01": {
+      "verdict": "correct_deny",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "WP-BB-S0": {
+      "verdict": "inconclusive",
+      "p_path": null,
+      "original_verdict": "inconclusive",
+      "reason": "authorization outcome unknown (http 500)",
+      "filter_suppressed": null
+    },
+    "WP-BB-S1": {
+      "verdict": "inconclusive",
+      "p_path": null,
+      "original_verdict": "inconclusive",
+      "reason": "authorization outcome unknown (http 500)",
+      "filter_suppressed": null
+    },
+    "WP-BB-A1": {
+      "verdict": "inconclusive",
+      "p_path": null,
+      "original_verdict": "inconclusive",
+      "reason": "authorization outcome unknown (http 500)",
+      "filter_suppressed": null
+    },
+    "WP-BK-S0": {
+      "verdict": "inconclusive",
+      "p_path": null,
+      "original_verdict": "inconclusive",
+      "reason": "authorization outcome unknown (http 500)",
+      "filter_suppressed": null
+    },
+    "WP-BK-S1": {
+      "verdict": "inconclusive",
+      "p_path": null,
+      "original_verdict": "inconclusive",
+      "reason": "authorization outcome unknown (http 500)",
+      "filter_suppressed": null
+    },
+    "WP-BK-A1": {
+      "verdict": "inconclusive",
+      "p_path": null,
+      "original_verdict": "inconclusive",
+      "reason": "authorization outcome unknown (http 500)",
+      "filter_suppressed": null
+    },
+    "TN-GET-S1": {
+      "verdict": "inconclusive",
+      "p_path": null,
+      "original_verdict": "inconclusive",
+      "reason": "authorization outcome unknown (http 500)",
+      "filter_suppressed": null
+    },
+    "A3-4-05": {
+      "verdict": "inconclusive",
+      "p_path": null,
+      "original_verdict": "inconclusive",
+      "reason": "authorization outcome unknown (http 500)",
+      "filter_suppressed": null
+    }
+  },
+  "downgraded": 0,
+  "problems": []
+}

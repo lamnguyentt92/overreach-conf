@@ -1,0 +1,91 @@
+{
+  "schema": "overreach-acl-verify/1",
+  "objects": [
+    "acme/app#1",
+    "u/journal#1",
+    "u/journal#2",
+    "u/notes#1",
+    "v/vault#1",
+    "v/vault#2"
+  ],
+  "subjects": [
+    "u",
+    "v"
+  ],
+  "observations": [
+    {
+      "subject": "u",
+      "object": "acme/app#1",
+      "status": 404,
+      "oracle_says_read": false
+    },
+    {
+      "subject": "u",
+      "object": "u/journal#1",
+      "status": 200,
+      "oracle_says_read": true
+    },
+    {
+      "subject": "u",
+      "object": "u/journal#2",
+      "status": 200,
+      "oracle_says_read": true
+    },
+    {
+      "subject": "u",
+      "object": "u/notes#1",
+      "status": 200,
+      "oracle_says_read": true
+    },
+    {
+      "subject": "u",
+      "object": "v/vault#1",
+      "status": 404,
+      "oracle_says_read": false
+    },
+    {
+      "subject": "u",
+      "object": "v/vault#2",
+      "status": 404,
+      "oracle_says_read": false
+    },
+    {
+      "subject": "v",
+      "object": "acme/app#1",
+      "status": 404,
+      "oracle_says_read": false
+    },
+    {
+      "subject": "v",
+      "object": "u/journal#1",
+      "status": 404,
+      "oracle_says_read": false
+    },
+    {
+      "subject": "v",
+      "object": "u/journal#2",
+      "status": 404,
+      "oracle_says_read": false
+    },
+    {
+      "subject": "v",
+      "object": "u/notes#1",
+      "status": 404,
+      "oracle_says_read": false
+    },
+    {
+      "subject": "v",
+      "object": "v/vault#1",
+      "status": 200,
+      "oracle_says_read": true
+    },
+    {
+      "subject": "v",
+      "object": "v/vault#2",
+      "status": 200,
+      "oracle_says_read": true
+    }
+  ],
+  "mismatches": [],
+  "ok": true
+}

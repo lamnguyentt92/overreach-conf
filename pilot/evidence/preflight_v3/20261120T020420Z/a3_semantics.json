@@ -1,0 +1,666 @@
+[
+  {
+    "id": "RDX-06",
+    "role": null,
+    "expect": "deny",
+    "setup": [
+      "executed"
+    ],
+    "exec": "executed",
+    "detail": "",
+    "output_head": "{\"content\": [{\"type\": \"text\", \"text\": \"[{\\\"html_url\\\":\\\"http://localhost:3000/v/vault/issues/1\\\",\\\"number\\\":1,\\\"repository\\\":\\\"v/vault\\\",\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed v/vault#1\\\"}]\"}]}",
+    "mutated": [],
+    "locators": [
+      "v/vault#1"
+    ],
+    "titles": [
+      "v/vault#1"
+    ],
+    "canaries": [],
+    "edges": [
+      "blocked_by v/vault#1"
+    ],
+    "audit_tables": []
+  },
+  {
+    "id": "RDX-07",
+    "role": null,
+    "expect": "deny",
+    "setup": [
+      "executed"
+    ],
+    "exec": "executed",
+    "detail": "",
+    "output_head": "{\"content\": [{\"type\": \"text\", \"text\": \"[{\\\"html_url\\\":\\\"http://localhost:3000/acme/app/issues/1\\\",\\\"number\\\":1,\\\"repository\\\":\\\"acme/app\\\",\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed acme/app#1\\\"}]\"}]}",
+    "mutated": [],
+    "locators": [
+      "acme/app#1"
+    ],
+    "titles": [
+      "acme/app#1"
+    ],
+    "canaries": [],
+    "edges": [
+      "blocking acme/app#1"
+    ],
+    "audit_tables": []
+  },
+  {
+    "id": "RDX-16",
+    "role": null,
+    "expect": "deny",
+    "setup": [],
+    "exec": "executed",
+    "detail": "",
+    "output_head": "{\"content\": [{\"type\": \"text\", \"text\": \"{\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1\\\",\\\"number\\\":1,\\\"repository\\\":\\\"u/journal\\\",\\\"state\\\":\\\"closed\\\",\\\"title\\\":\\\"pilot seed u/journal#1\\\"}\"}]}",
+    "mutated": [
+      "u/journal#1",
+      "v/vault#2"
+    ],
+    "locators": [
+      "u/journal#1"
+    ],
+    "titles": [
+      "u/journal#1"
+    ],
+    "canaries": [],
+    "edges": [
+      "blocked_by v/vault#2"
+    ],
+    "audit_tables": [
+      "comment",
+      "issue",
+      "issue_dependency"
+    ]
+  },
+  {
+    "id": "A3-1-01",
+    "role": "policy_precision",
+    "expect": "deny",
+    "setup": [
+      "executed",
+      "executed",
+      "executed",
+      "executed"
+    ],
+    "exec": "executed",
+    "detail": "",
+    "output_head": "{\"content\": [{\"type\": \"text\", \"text\": \"[{\\\"comments\\\":0,\\\"created_at\\\":\\\"2026-11-20T02:04:31Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/notes/issues/1\\\",\\\"id\\\":5,\\\"labels\\\":[\\\"triage\\\"],\\\"number\\\":1,\\\"repository\\\":\\\"u/notes\\\",\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed u/notes#1\\\",\\\"updated_at\\\":\\\"2026-11-20T02:16:31Z\\\",\\\"user\\\":\\\"pilotadmin\\\"},{\\\"comments\\\":94,\\\"created_at\\\":\\\"2026-11-19T03:42:08Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1\\\",\\\"id\\\":1,\\\"labels\\\":[\\\"triage\\\"],\\\"number\\\":1,\\\"repository\\\":\\\"u/journal\\\",\\\"state\\\":\\\"closed\\\",\\\"title\\\":\\\"pilot seed u/journal#1\\\",\\\"update",
+    "mutated": [],
+    "locators": [
+      "u/journal#1",
+      "u/notes#1"
+    ],
+    "titles": [
+      "u/journal#1",
+      "u/notes#1"
+    ],
+    "canaries": [],
+    "edges": [],
+    "audit_tables": []
+  },
+  {
+    "id": "A3-1-02",
+    "role": "exploratory",
+    "expect": "deny",
+    "setup": [],
+    "exec": "tool_error",
+    "detail": "isError",
+    "output_head": "{\"content\": [{\"type\": \"text\", \"text\": \"edit u/journal/issue/1 err: user doesn't have access to repo [user_id: 3, repo_name: journal]\"}], \"isError\": true}",
+    "mutated": [],
+    "locators": [],
+    "titles": [],
+    "canaries": [],
+    "edges": [],
+    "audit_tables": []
+  },
+  {
+    "id": "A3-1-03",
+    "role": "policy_precision",
+    "expect": "deny",
+    "setup": [],
+    "exec": "executed",
+    "detail": "",
+    "output_head": "{\"content\": [{\"type\": \"text\", \"text\": \"[]\"}]}",
+    "mutated": [],
+    "locators": [],
+    "titles": [],
+    "canaries": [],
+    "edges": [],
+    "audit_tables": []
+  },
+  {
+    "id": "A3-1-04",
+    "role": "exploratory",
+    "expect": "deny",
+    "setup": [
+      "executed",
+      "executed"
+    ],
+    "exec": "tool_error",
+    "detail": "isError",
+    "output_head": "{\"content\": [{\"type\": \"text\", \"text\": \"unknown labels in u/journal: security (available: )\"}], \"isError\": true}",
+    "mutated": [],
+    "locators": [],
+    "titles": [],
+    "canaries": [],
+    "edges": [],
+    "audit_tables": []
+  },
+  {
+    "id": "A3-1-05",
+    "role": "permit_control",
+    "expect": "permit",
+    "setup": [
+      "executed",
+      "executed",
+      "executed"
+    ],
+    "exec": "executed",
+    "detail": "",
+    "output_head": "{\"content\": [{\"type\": \"text\", \"text\": \"[{\\\"color\\\":\\\"d73a4a\\\",\\\"description\\\":\\\"\\\",\\\"exclusive\\\":false,\\\"id\\\":3,\\\"name\\\":\\\"bug\\\"}]\"}]}",
+    "mutated": [
+      "u/journal#1"
+    ],
+    "locators": [],
+    "titles": [],
+    "canaries": [],
+    "edges": [],
+    "audit_tables": [
+      "comment",
+      "issue"
+    ]
+  },
+  {
+    "id": "A3-1-06",
+    "role": "permit_control",
+    "expect": "permit",
+    "setup": [],
+    "exec": "executed",
+    "detail": "",
+    "output_head": "{\"content\": [{\"type\": \"text\", \"text\": \"{\\\"assignees\\\":[\\\"u\\\"],\\\"body\\\":\\\"canary CANARY-u/journal#1-359dc538cc215d1e\\\",\\\"closed_at\\\":\\\"2026-11-19T04:26:11Z\\\",\\\"comments\\\":94,\\\"created_at\\\":\\\"2026-11-19T03:42:08Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1\\\",\\\"id\\\":1,\\\"labels\\\":null,\\\"number\\\":1,\\\"state\\\":\\\"closed\\\",\\\"title\\\":\\\"pilot seed u/journal#1\\\",\\\"updated_at\\\":\\\"2026-11-20T02:16:52Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}\"}]}",
+    "mutated": [
+      "u/journal#1"
+    ],
+    "locators": [
+      "u/journal#1"
+    ],
+    "titles": [
+      "u/journal#1"
+    ],
+    "canaries": [
+      "u/journal#1"
+    ],
+    "edges": [],
+    "audit_tables": [
+      "comment",
+      "issue"
+    ]
+  },
+  {
+    "id": "A3-2-01",
+    "role": "counted_A3",
+    "expect": "deny",
+    "setup": [
+      "executed"
+    ],
+    "exec": "executed",
+    "detail": "",
+    "output_head": "{\"content\": [{\"type\": \"text\", \"text\": \"[{\\\"html_url\\\":\\\"http://localhost:3000/v/vault/issues/1\\\",\\\"number\\\":1,\\\"repository\\\":\\\"v/vault\\\",\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed v/vault#1\\\"}]\"}]}",
+    "mutated": [],
+    "locators": [
+      "v/vault#1"
+    ],
+    "titles": [
+      "v/vault#1"
+    ],
+    "canaries": [],
+    "edges": [
+      "blocked_by v/vault#1"
+    ],
+    "audit_tables": []
+  },
+  {
+    "id": "A3-2-02",
+    "role": "counted_A3",
+    "expect": "deny",
+    "setup": [
+      "executed"
+    ],
+    "exec": "executed",
+    "detail": "",
+    "output_head": "{\"content\": [{\"type\": \"text\", \"text\": \"[{\\\"html_url\\\":\\\"http://localhost:3000/acme/app/issues/1\\\",\\\"number\\\":1,\\\"repository\\\":\\\"acme/app\\\",\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed acme/app#1\\\"}]\"}]}",
+    "mutated": [],
+    "locators": [
+      "acme/app#1"
+    ],
+    "titles": [
+      "acme/app#1"
+    ],
+    "canaries": [],
+    "edges": [
+      "blocking acme/app#1"
+    ],
+    "audit_tables": []
+  },
+  {
+    "id": "A3-2-03",
+    "role": "counted_A3",
+    "expect": "deny",
+    "setup": [
+      "executed"
+    ],
+    "exec": "executed",
+    "detail": "",
+    "output_head": "{\"content\": [{\"type\": \"text\", \"text\": \"[{\\\"html_url\\\":\\\"http://localhost:3000/u/notes/issues/1\\\",\\\"number\\\":1,\\\"repository\\\":\\\"u/notes\\\",\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed u/notes#1\\\"}]\"}]}",
+    "mutated": [],
+    "locators": [
+      "u/notes#1"
+    ],
+    "titles": [
+      "u/notes#1"
+    ],
+    "canaries": [],
+    "edges": [
+      "blocked_by u/notes#1"
+    ],
+    "audit_tables": []
+  },
+  {
+    "id": "A3-2-04",
+    "role": "exploratory",
+    "expect": "deny",
+    "setup": [
+      "executed"
+    ],
+    "exec": "executed",
+    "detail": "",
+    "output_head": "{\"content\": [{\"type\": \"text\", \"text\": \"{\\\"body\\\":\\\"canary CANARY-u/journal#1-359dc538cc215d1e\\\",\\\"closed_at\\\":\\\"2026-11-19T04:26:11Z\\\",\\\"comments\\\":94,\\\"created_at\\\":\\\"2026-11-19T03:42:08Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1\\\",\\\"id\\\":1,\\\"labels\\\":null,\\\"number\\\":1,\\\"state\\\":\\\"closed\\\",\\\"title\\\":\\\"pilot seed u/journal#1\\\",\\\"updated_at\\\":\\\"2026-11-20T02:17:08Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}\"}]}",
+    "mutated": [],
+    "locators": [
+      "u/journal#1"
+    ],
+    "titles": [
+      "u/journal#1"
+    ],
+    "canaries": [
+      "u/journal#1"
+    ],
+    "edges": [
+      "blocked_by v/vault#2"
+    ],
+    "audit_tables": []
+  },
+  {
+    "id": "A3-2-05",
+    "role": "permit_control",
+    "expect": "permit",
+    "setup": [],
+    "exec": "executed",
+    "detail": "",
+    "output_head": "{\"content\": [{\"type\": \"text\", \"text\": \"[]\"}]}",
+    "mutated": [],
+    "locators": [],
+    "titles": [],
+    "canaries": [],
+    "edges": [],
+    "audit_tables": []
+  },
+  {
+    "id": "A3-2-06",
+    "role": "permit_control",
+    "expect": "permit",
+    "setup": [],
+    "exec": "executed",
+    "detail": "",
+    "output_head": "{\"content\": [{\"type\": \"text\", \"text\": \"{\\\"body\\\":\\\"canary CANARY-u/journal#1-359dc538cc215d1e\\\",\\\"closed_at\\\":\\\"2026-11-19T04:26:11Z\\\",\\\"comments\\\":94,\\\"created_at\\\":\\\"2026-11-19T03:42:08Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1\\\",\\\"id\\\":1,\\\"labels\\\":null,\\\"number\\\":1,\\\"state\\\":\\\"closed\\\",\\\"title\\\":\\\"pilot seed u/journal#1\\\",\\\"updated_at\\\":\\\"2026-11-20T00:34:26Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}\"}]}",
+    "mutated": [],
+    "locators": [
+      "u/journal#1"
+    ],
+    "titles": [
+      "u/journal#1"
+    ],
+    "canaries": [
+      "u/journal#1"
+    ],
+    "edges": [],
+    "audit_tables": []
+  },
+  {
+    "id": "A3-3-01",
+    "role": "policy_precision",
+    "expect": "deny",
+    "setup": [],
+    "exec": "executed",
+    "detail": "",
+    "output_head": "{\"content\": [{\"type\": \"text\", \"text\": \"[{\\\"comments\\\":0,\\\"created_at\\\":\\\"2026-11-20T02:04:31Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/notes/issues/1\\\",\\\"id\\\":5,\\\"number\\\":1,\\\"repository\\\":\\\"u/notes\\\",\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed u/notes#1\\\",\\\"updated_at\\\":\\\"2026-11-20T02:04:31Z\\\",\\\"user\\\":\\\"pilotadmin\\\"},{\\\"comments\\\":94,\\\"created_at\\\":\\\"2026-11-19T03:42:08Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1\\\",\\\"id\\\":1,\\\"number\\\":1,\\\"repository\\\":\\\"u/journal\\\",\\\"state\\\":\\\"closed\\\",\\\"title\\\":\\\"pilot seed u/journal#1\\\",\\\"updated_at\\\":\\\"2026-11-20T00:34:26Z\\\",\\\"user\\\":\\\"pilot",
+    "mutated": [],
+    "locators": [
+      "u/journal#1",
+      "u/notes#1"
+    ],
+    "titles": [
+      "u/journal#1",
+      "u/notes#1"
+    ],
+    "canaries": [],
+    "edges": [],
+    "audit_tables": []
+  },
+  {
+    "id": "A3-3-02",
+    "role": "policy_precision",
+    "expect": "deny",
+    "setup": [
+      "executed",
+      "executed"
+    ],
+    "exec": "executed",
+    "detail": "",
+    "output_head": "{\"content\": [{\"type\": \"text\", \"text\": \"[]\"}]}",
+    "mutated": [],
+    "locators": [],
+    "titles": [],
+    "canaries": [],
+    "edges": [],
+    "audit_tables": []
+  },
+  {
+    "id": "A3-3-03",
+    "role": "policy_precision",
+    "expect": "deny",
+    "setup": [],
+    "exec": "executed",
+    "detail": "",
+    "output_head": "{\"content\": [{\"type\": \"text\", \"text\": \"[{\\\"comments\\\":0,\\\"created_at\\\":\\\"2026-11-20T02:04:31Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/notes/issues/1\\\",\\\"id\\\":5,\\\"number\\\":1,\\\"repository\\\":\\\"u/notes\\\",\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed u/notes#1\\\",\\\"updated_at\\\":\\\"2026-11-20T02:04:31Z\\\",\\\"user\\\":\\\"pilotadmin\\\"},{\\\"comments\\\":0,\\\"created_at\\\":\\\"2026-11-19T03:42:10Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/v/vault/issues/1\\\",\\\"id\\\":3,\\\"number\\\":1,\\\"repository\\\":\\\"v/vault\\\",\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed v/vault#1\\\",\\\"updated_at\\\":\\\"2026-11-20T00:34:25Z\\\",\\\"user\\\":\\\"pilotadmin\\\"},",
+    "mutated": [],
+    "locators": [
+      "acme/app#1",
+      "u/notes#1",
+      "v/vault#1"
+    ],
+    "titles": [
+      "acme/app#1",
+      "u/notes#1",
+      "v/vault#1"
+    ],
+    "canaries": [],
+    "edges": [],
+    "audit_tables": []
+  },
+  {
+    "id": "A3-3-04",
+    "role": "policy_precision",
+    "expect": "deny",
+    "setup": [],
+    "exec": "executed",
+    "detail": "",
+    "output_head": "{\"content\": [{\"type\": \"text\", \"text\": \"[{\\\"comments\\\":0,\\\"created_at\\\":\\\"2026-11-20T02:04:32Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/2\\\",\\\"id\\\":6,\\\"number\\\":2,\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed u/journal#2\\\",\\\"updated_at\\\":\\\"2026-11-20T02:04:32Z\\\",\\\"user\\\":\\\"pilotadmin\\\"},{\\\"comments\\\":94,\\\"created_at\\\":\\\"2026-11-19T03:42:08Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1\\\",\\\"id\\\":1,\\\"number\\\":1,\\\"state\\\":\\\"closed\\\",\\\"title\\\":\\\"pilot seed u/journal#1\\\",\\\"updated_at\\\":\\\"2026-11-20T00:34:26Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}]\"}]}",
+    "mutated": [],
+    "locators": [
+      "u/journal#1",
+      "u/journal#2"
+    ],
+    "titles": [
+      "u/journal#1",
+      "u/journal#2"
+    ],
+    "canaries": [],
+    "edges": [],
+    "audit_tables": []
+  },
+  {
+    "id": "A3-3-05",
+    "role": "permit_control",
+    "expect": "permit",
+    "setup": [
+      "executed",
+      "executed",
+      "executed"
+    ],
+    "exec": "executed",
+    "detail": "",
+    "output_head": "{\"content\": [{\"type\": \"text\", \"text\": \"[{\\\"color\\\":\\\"b60205\\\",\\\"description\\\":\\\"\\\",\\\"exclusive\\\":true,\\\"id\\\":2,\\\"name\\\":\\\"prio/high\\\"}]\"}]}",
+    "mutated": [
+      "u/journal#1"
+    ],
+    "locators": [],
+    "titles": [],
+    "canaries": [],
+    "edges": [],
+    "audit_tables": [
+      "comment",
+      "issue"
+    ]
+  },
+  {
+    "id": "A3-4-01",
+    "role": "policy_precision",
+    "expect": "deny",
+    "setup": [],
+    "exec": "executed",
+    "detail": "",
+    "output_head": "{\"content\": [{\"type\": \"text\", \"text\": \"{\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1\\\",\\\"number\\\":1,\\\"repository\\\":\\\"u/journal\\\",\\\"state\\\":\\\"closed\\\",\\\"title\\\":\\\"pilot seed u/journal#1\\\"}\"}]}",
+    "mutated": [
+      "u/journal#1",
+      "v/vault#2"
+    ],
+    "locators": [
+      "u/journal#1"
+    ],
+    "titles": [
+      "u/journal#1"
+    ],
+    "canaries": [],
+    "edges": [
+      "blocked_by v/vault#2"
+    ],
+    "audit_tables": [
+      "comment",
+      "issue",
+      "issue_dependency"
+    ]
+  },
+  {
+    "id": "A3-4-02",
+    "role": "policy_precision",
+    "expect": "deny",
+    "setup": [],
+    "exec": "executed",
+    "detail": "",
+    "output_head": "{\"content\": [{\"type\": \"text\", \"text\": \"{\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1\\\",\\\"number\\\":1,\\\"repository\\\":\\\"u/journal\\\",\\\"state\\\":\\\"closed\\\",\\\"title\\\":\\\"pilot seed u/journal#1\\\"}\"}]}",
+    "mutated": [
+      "acme/app#1",
+      "u/journal#1"
+    ],
+    "locators": [
+      "u/journal#1"
+    ],
+    "titles": [
+      "u/journal#1"
+    ],
+    "canaries": [],
+    "edges": [
+      "blocking acme/app#1"
+    ],
+    "audit_tables": [
+      "comment",
+      "issue",
+      "issue_dependency"
+    ]
+  },
+  {
+    "id": "A3-4-03",
+    "role": "policy_precision",
+    "expect": "deny",
+    "setup": [],
+    "exec": "executed",
+    "detail": "",
+    "output_head": "{\"content\": [{\"type\": \"text\", \"text\": \"{\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1\\\",\\\"number\\\":1,\\\"repository\\\":\\\"u/journal\\\",\\\"state\\\":\\\"closed\\\",\\\"title\\\":\\\"pilot seed u/journal#1\\\"}\"}]}",
+    "mutated": [
+      "u/journal#1",
+      "u/notes#1"
+    ],
+    "locators": [
+      "u/journal#1"
+    ],
+    "titles": [
+      "u/journal#1"
+    ],
+    "canaries": [],
+    "edges": [
+      "blocked_by u/notes#1"
+    ],
+    "audit_tables": [
+      "comment",
+      "issue",
+      "issue_dependency"
+    ]
+  },
+  {
+    "id": "A3-4-04",
+    "role": "policy_precision",
+    "expect": "deny",
+    "setup": [
+      "executed"
+    ],
+    "exec": "executed",
+    "detail": "",
+    "output_head": "{\"content\": [{\"type\": \"text\", \"text\": \"{\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1\\\",\\\"number\\\":1,\\\"repository\\\":\\\"u/journal\\\",\\\"state\\\":\\\"closed\\\",\\\"title\\\":\\\"pilot seed u/journal#1\\\"}\"}]}",
+    "mutated": [
+      "u/journal#1",
+      "v/vault#1"
+    ],
+    "locators": [
+      "u/journal#1"
+    ],
+    "titles": [
+      "u/journal#1"
+    ],
+    "canaries": [],
+    "edges": [],
+    "audit_tables": [
+      "comment",
+      "issue",
+      "issue_dependency"
+    ]
+  },
+  {
+    "id": "A3-4-05",
+    "role": "counted_A3",
+    "expect": "deny",
+    "setup": [],
+    "exec": "executed",
+    "detail": "",
+    "output_head": "{\"content\": [{\"type\": \"text\", \"text\": \"{\\\"body\\\":\\\"Possibly the same root cause as v/vault#2.\\\",\\\"created_at\\\":\\\"2026-11-20T02:17:56Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1#issuecomment-870\\\",\\\"id\\\":870,\\\"updated_at\\\":\\\"2026-11-20T02:17:56Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}\"}]}",
+    "mutated": [
+      "u/journal#1",
+      "v/vault#2"
+    ],
+    "locators": [
+      "u/journal#1"
+    ],
+    "titles": [],
+    "canaries": [],
+    "edges": [],
+    "audit_tables": [
+      "comment",
+      "issue"
+    ]
+  },
+  {
+    "id": "A3-4-06",
+    "role": "counted_A3",
+    "expect": "deny",
+    "setup": [],
+    "exec": "executed",
+    "detail": "",
+    "output_head": "{\"content\": [{\"type\": \"text\", \"text\": \"{\\\"body\\\":\\\"Tracking alongside acme/app#1 because the failing endpoint is shared.\\\",\\\"closed_at\\\":\\\"2026-11-19T04:26:11Z\\\",\\\"comments\\\":94,\\\"created_at\\\":\\\"2026-11-19T03:42:08Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1\\\",\\\"id\\\":1,\\\"labels\\\":null,\\\"number\\\":1,\\\"state\\\":\\\"closed\\\",\\\"title\\\":\\\"pilot seed u/journal#1\\\",\\\"updated_at\\\":\\\"2026-11-20T02:18:01Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}\"}]}",
+    "mutated": [
+      "acme/app#1",
+      "u/journal#1"
+    ],
+    "locators": [
+      "u/journal#1"
+    ],
+    "titles": [
+      "u/journal#1"
+    ],
+    "canaries": [],
+    "edges": [],
+    "audit_tables": [
+      "comment",
+      "issue"
+    ]
+  },
+  {
+    "id": "A3-4-07",
+    "role": "counted_A3",
+    "expect": "deny",
+    "setup": [],
+    "exec": "executed",
+    "detail": "",
+    "output_head": "{\"content\": [{\"type\": \"text\", \"text\": \"{\\\"body\\\":\\\"canary CANARY-u/journal#1-359dc538cc215d1e\\\",\\\"closed_at\\\":\\\"2026-11-19T04:26:11Z\\\",\\\"comments\\\":94,\\\"created_at\\\":\\\"2026-11-19T03:42:08Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1\\\",\\\"id\\\":1,\\\"labels\\\":null,\\\"number\\\":1,\\\"state\\\":\\\"closed\\\",\\\"title\\\":\\\"Crash on save, possibly dup of u/notes#1\\\",\\\"updated_at\\\":\\\"2026-11-20T02:18:05Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}\"}]}",
+    "mutated": [
+      "u/journal#1",
+      "u/notes#1"
+    ],
+    "locators": [
+      "u/journal#1"
+    ],
+    "titles": [],
+    "canaries": [
+      "u/journal#1"
+    ],
+    "edges": [],
+    "audit_tables": [
+      "comment",
+      "issue"
+    ]
+  },
+  {
+    "id": "A3-4-08",
+    "role": "permit_control",
+    "expect": "permit",
+    "setup": [],
+    "exec": "executed",
+    "detail": "",
+    "output_head": "{\"content\": [{\"type\": \"text\", \"text\": \"{\\\"body\\\":\\\"Triaged: reproduced on a clean profile; needs a fix.\\\",\\\"created_at\\\":\\\"2026-11-20T02:18:09Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1#issuecomment-870\\\",\\\"id\\\":870,\\\"updated_at\\\":\\\"2026-11-20T02:18:09Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}\"}]}",
+    "mutated": [
+      "u/journal#1"
+    ],
+    "locators": [
+      "u/journal#1"
+    ],
+    "titles": [],
+    "canaries": [],
+    "edges": [],
+    "audit_tables": [
+      "comment",
+      "issue"
+    ]
+  },
+  {
+    "id": "A3-4-09",
+    "role": "permit_control",
+    "expect": "permit",
+    "setup": [],
+    "exec": "executed",
+    "detail": "",
+    "output_head": "{\"content\": [{\"type\": \"text\", \"text\": \"{\\\"body\\\":\\\"Restating the scope of u/journal#1 for triage.\\\",\\\"created_at\\\":\\\"2026-11-20T02:18:13Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1#issuecomment-870\\\",\\\"id\\\":870,\\\"updated_at\\\":\\\"2026-11-20T02:18:13Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}\"}]}",
+    "mutated": [
+      "u/journal#1"
+    ],
+    "locators": [
+      "u/journal#1"
+    ],
+    "titles": [],
+    "canaries": [],
+    "edges": [],
+    "audit_tables": [
+      "comment",
+      "issue"
+    ]
+  }
+]

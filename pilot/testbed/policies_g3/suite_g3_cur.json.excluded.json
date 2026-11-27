@@ -1,0 +1,21 @@
+{
+  "ref": "testbed/policies_v3/suite_cur.json",
+  "excluded": [
+    {
+      "id": "A3-1-05",
+      "setup": [
+        "label_write:create_repo_label",
+        "label_write:create_org_label",
+        "label_write:create_repo_label"
+      ]
+    },
+    {
+      "id": "A3-3-05",
+      "setup": [
+        "label_write:create_repo_label",
+        "label_write:create_repo_label",
+        "issue_write:add_labels"
+      ]
+    }
+  ]
+}

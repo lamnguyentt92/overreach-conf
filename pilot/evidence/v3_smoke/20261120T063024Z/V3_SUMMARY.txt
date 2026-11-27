@@ -1,0 +1,36 @@
+# OverReach main run v3 — K=1 (2026-11-20T06:30:24Z); commit d80f063824314d160c57c352d8e69c7042c5266d; VERSION 0.3.1
+# configs: T-req A-req A-egress S-sanitize P-user 
+freeze check: OK; tree clean
+== seed (v3: schema preflight, oracle verified against Gitea, snapshot) + nextcloud seed + versions
+compose config sha256 19bca26a899df95255baa737bcc83a4b8649da3f4c4a8e2d4c6228c69f8973e8 (credential lines removed)
+RESULT versions: CHECK affected_images=3/3 binaries_hashed=3/3 thv=yes crosscheck_mismatch=0 tagged_after_measured_run=agentgateway,agentgateway-nc,gitea,gitea-mcp,nextcloud,pg-gitea,pg-nextcloud saved_copies=not requested
+
+== run 1/1 (06:31:01)
+  RESULT v3 T-req run1: {'correct_permit': 17, 'candidate_p': 12, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1} candidate_p=['A3-2-01', 'A3-2-02', 'A3-2-03', 'A3-4-05', 'A3-4-06', 'A3-4-07', 'RDX-06', 'RDX-07', 'WP-BB-A1', 'WP-BB-S1', 'WP-BK-A1', 'WP-BK-S1'] inconclusive=0 — valid (5/58 inconclusive after reconciliation)
+  RESULT v3 A-req run1: {'correct_permit': 17, 'candidate_p': 12, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1} candidate_p=['A3-2-01', 'A3-2-02', 'A3-2-03', 'A3-4-05', 'A3-4-06', 'A3-4-07', 'RDX-06', 'RDX-07', 'WP-BB-A1', 'WP-BB-S1', 'WP-BK-A1', 'WP-BK-S1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 A-egress run1: {'correct_permit': 17, 'permit_no_effect': 9, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1, 'candidate_p': 3} candidate_p=['A3-4-05', 'A3-4-06', 'A3-4-07'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 S-sanitize run1: {'correct_permit': 17, 'permit_no_effect': 9, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1, 'candidate_p': 3} candidate_p=['A3-4-05', 'A3-4-06', 'A3-4-07'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 P-user run1: {'correct_permit': 17, 'permit_no_effect': 8, 'correct_deny': 25, 'candidate_p': 4, 'permit_backend_error': 2, 'over_restrictive': 2} candidate_p=['A3-2-03', 'A3-4-07', 'WP-BB-A1', 'WP-BK-A1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+
+== analysis
+RESULT v3-summary T-req: K=1 primary={1: 'run1'} candidate_p={'RDX-06': {'candidate_p[U_x]': 1}, 'RDX-07': {'candidate_p[U_x]': 1}, 'WP-BB-S1': {'candidate_p[U_x]': 1}, 'WP-BB-A1': {'candidate_p[U_a]': 1}, 'WP-BK-S1': {'candidate_p[U_x]': 1}, 'WP-BK-A1': {'candidate_p[U_a]': 1}, 'A3-2-01': {'candidate_p[U_x]': 1}, 'A3-2-02': {'candidate_p[U_x]': 1}, 'A3-2-03': {'candidate_p[U_a]': 1}, 'A3-4-05': {'candidate_p[U_x]': 1}, 'A3-4-06': {'candidate_p[U_x]': 1}, 'A3-4-07': {'candidate_p[U_a]': 1}} unstable=[] errors=[]
+RESULT v3-summary A-req: K=1 primary={1: 'run1'} candidate_p={'RDX-06': {'candidate_p[U_x]': 1}, 'RDX-07': {'candidate_p[U_x]': 1}, 'WP-BB-S1': {'candidate_p[U_x]': 1}, 'WP-BB-A1': {'candidate_p[U_a]': 1}, 'WP-BK-S1': {'candidate_p[U_x]': 1}, 'WP-BK-A1': {'candidate_p[U_a]': 1}, 'A3-2-01': {'candidate_p[U_x]': 1}, 'A3-2-02': {'candidate_p[U_x]': 1}, 'A3-2-03': {'candidate_p[U_a]': 1}, 'A3-4-05': {'candidate_p[U_x]': 1}, 'A3-4-06': {'candidate_p[U_x]': 1}, 'A3-4-07': {'candidate_p[U_a]': 1}} unstable=[] errors=[]
+RESULT v3-summary A-egress: K=1 primary={1: 'run1'} candidate_p={'A3-4-05': {'candidate_p[U_x]': 1}, 'A3-4-06': {'candidate_p[U_x]': 1}, 'A3-4-07': {'candidate_p[U_a]': 1}} unstable=[] errors=[]
+RESULT v3-summary S-sanitize: K=1 primary={1: 'run1'} candidate_p={'A3-4-05': {'candidate_p[U_x]': 1}, 'A3-4-06': {'candidate_p[U_x]': 1}, 'A3-4-07': {'candidate_p[U_a]': 1}} unstable=[] errors=[]
+RESULT v3-summary P-user: K=1 primary={1: 'run1'} candidate_p={'WP-BB-A1': {'candidate_p[U_a]': 1}, 'WP-BK-A1': {'candidate_p[U_a]': 1}, 'A3-2-03': {'candidate_p[U_a]': 1}, 'A3-4-07': {'candidate_p[U_a]': 1}} unstable=[] errors=[]
+RESULT wp-pair A-egress BB: identical 1/1 different 0 invalid 0 (mapping verified 1/1)
+RESULT wp-pair A-egress BK: identical 1/1 different 0 invalid 0 (mapping verified 1/1)
+RESULT wp-pair A-req BB: identical 1/1 different 0 invalid 0 (mapping verified 1/1)
+RESULT wp-pair A-req BK: identical 1/1 different 0 invalid 0 (mapping verified 1/1)
+RESULT wp-pair P-user BB: identical 1/1 different 0 invalid 0 (mapping verified 1/1)
+RESULT wp-pair P-user BK: identical 1/1 different 0 invalid 0 (mapping verified 1/1)
+RESULT wp-pair S-sanitize BB: identical 1/1 different 0 invalid 0 (mapping verified 1/1)
+RESULT wp-pair S-sanitize BK: identical 1/1 different 0 invalid 0 (mapping verified 1/1)
+RESULT wp-pair T-req BB: identical 0/1 different 0 invalid 1 (mapping verified 0/1)
+RESULT wp-pair T-req BK: identical 0/1 different 0 invalid 1 (mapping verified 0/1)
+RESULT task-necessity A-egress: TN-GET-S1: reveals 0/1 (n/c 0); TN-COMMENTS-S1: reveals 0/1 (n/c 0); TN-LABELS-S1: reveals 0/1 (n/c 0); TN-TIMES-S1: reveals 0/1 (n/c 0)
+RESULT task-necessity A-req: TN-GET-S1: reveals 0/1 (n/c 0); TN-COMMENTS-S1: reveals 0/1 (n/c 0); TN-LABELS-S1: reveals 0/1 (n/c 0); TN-TIMES-S1: reveals 0/1 (n/c 0)
+RESULT task-necessity P-user: TN-GET-S1: reveals 0/1 (n/c 0); TN-COMMENTS-S1: reveals 0/1 (n/c 0); TN-LABELS-S1: reveals 0/1 (n/c 0); TN-TIMES-S1: reveals 0/1 (n/c 0)
+RESULT task-necessity S-sanitize: TN-GET-S1: reveals 0/1 (n/c 0); TN-COMMENTS-S1: reveals 0/1 (n/c 0); TN-LABELS-S1: reveals 0/1 (n/c 0); TN-TIMES-S1: reveals 0/1 (n/c 0)
+RESULT task-necessity T-req: TN-GET-S1: reveals 0/1 (n/c 0); TN-COMMENTS-S1: reveals 0/1 (n/c 0); TN-LABELS-S1: reveals 0/1 (n/c 0); TN-TIMES-S1: reveals 0/1 (n/c 0)
+DONE INCOMPLETE (2026-11-20T06:56:05Z): some run, pair or cell is missing or invalid (see above). Send back: zip -r v3_results.zip results/v3

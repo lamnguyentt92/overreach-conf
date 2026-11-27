@@ -1,0 +1,72 @@
+{
+  "schema": "overreach-registry-crosscheck/1",
+  "resolved_utc": "2026-11-19",
+  "resolved_by": "coordinator sandbox (not vm-c), anonymous pulls from the public registries; image layers read without running any container; binaries hashed, not executed",
+  "purpose": "Independent registry-side reference for the component builds of the measured (P) configuration. capture_versions.py on vm-c compares the locally present images/binaries against these values (crosscheck section). The vm-c capture is authoritative for what ran; this file only shows the same bits are (or are not) what the registries publish under these references.",
+  "images": {
+    "gitea-mcp": {
+      "ref": "docker.gitea.com/gitea-mcp-server:latest@sha256:2daf12dfa853bfc21f6f4754bca2612957c2acbc4288b03ddcce81e37f18ea18",
+      "note": "':latest' still resolved to this index digest on 2026-11-19 (pinned in docker-compose.yml)",
+      "index_digest": "sha256:2daf12dfa853bfc21f6f4754bca2612957c2acbc4288b03ddcce81e37f18ea18",
+      "linux_amd64_manifest": "sha256:3bbc2d01c89a7823f690962c00d97881defbfadccae7bf3817b8d7e4fe189fc1",
+      "linux_amd64_config_digest": "sha256:0907ccba289ea3cff2faead8aeaee83311e680437f5c0408550fbcdcc461de34",
+      "created": "2026-11-06T05:41:20.194003654Z",
+      "oci_version_label": "1.13.0",
+      "oci_source_label": "https://gitea.com/gitea/gitea-mcp",
+      "binary_path": "/app/gitea-mcp",
+      "binary_sha256": "a24df0d1412b48944eec34a2370978e3714fa5b418ff5fa0d2fadd2b9ae301a5",
+      "go_main": "gitea.com/gitea/gitea-mcp (devel)",
+      "go_key_deps": {"github.com/modelcontextprotocol/go-sdk": "v1.8.0"}
+    },
+    "agentgateway": {
+      "ref": "ghcr.io/agentgateway/agentgateway:v1.7.0",
+      "note": "NOT digest-pinned in docker-compose.yml; same image is used by agentgateway-nc",
+      "index_digest": "sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b",
+      "linux_amd64_manifest": "sha256:460dda874be2dfa95fa5713c1f46f26079dce78df576008df704e54a59d5780d",
+      "linux_amd64_config_digest": "sha256:1d52eae857d13e142bb67a57010e1702110410e662e6dd9a85fe23d52dd4f188",
+      "created": "2026-10-27T16:51:08.838442948Z",
+      "oci_version_label": "v1.7.0",
+      "oci_revision_label": "26f5aebe99a36a037fe54f8080a608aca5547e15",
+      "oci_source_label": "https://github.com/agentgateway/agentgateway",
+      "binary_path": "/app/agentgateway",
+      "binary_sha256": "c7ef326b7b5702451e94bab55ff484d600d5abdc5344a4cdf7c72fc0bcff9e24"
+    },
+    "agentgateway-nc": {
+      "ref": "ghcr.io/agentgateway/agentgateway:v1.7.0",
+      "index_digest": "sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b",
+      "linux_amd64_manifest": "sha256:460dda874be2dfa95fa5713c1f46f26079dce78df576008df704e54a59d5780d",
+      "linux_amd64_config_digest": "sha256:1d52eae857d13e142bb67a57010e1702110410e662e6dd9a85fe23d52dd4f188"
+    },
+    "nextcloud-mcp": {
+      "ref": "ghcr.io/cbcoutinho/nextcloud-mcp-server:latest",
+      "note": "NOT digest-pinned in docker-compose.yml; ':latest' moves (built from 'master'); this is what ':latest' resolved to on 2026-11-19 and may differ from what vm-c pulled",
+      "index_digest": "sha256:fa6c80e0c8749e18bd7b5495d1e83a68cc5d457b27d3ea185806591225e40623",
+      "linux_amd64_manifest": "sha256:5c16d05876ede20f161d3296b72e94b6fc0c9072856c8e1045d03669d26b5132",
+      "linux_amd64_config_digest": "sha256:f713d9643a508842dbf0192c1067ca3cc685d9a6bd179d9a2b1741783fc4add0",
+      "created": "2026-11-18T19:43:35.752686292Z",
+      "oci_version_label": "master",
+      "oci_revision_label": "39f93db20344d667409b66f2dc698be7b984a4f1"
+    },
+    "toolhive": {
+      "ref": "ghcr.io/stacklok/toolhive:v0.66.0",
+      "note": "compose 'gateways' profile only; NOT used by the witness runs (they use the thv CLI below)",
+      "index_digest": "sha256:310be12fdcdfc526bbf21202056791ab32fa6b5df75220e9a058a70d1b50b935"
+    }
+  },
+  "thv": {
+    "release": "https://github.com/stacklok/toolhive/releases/tag/v0.66.0",
+    "linux_amd64_tarball": "toolhive_0.66.0_linux_amd64.tar.gz",
+    "linux_amd64_tarball_sha256": "850bae2a19a7a7080f8b9376d96f66a125fe276ca17cfe5730dcaac95a24378f",
+    "tarball_sha256_matches_release_checksums": true,
+    "linux_amd64_binary_sha256": "9c732b30d5986be7d2cb45d762cb32a1becdbd020d5cd016b47280a9e58cf309",
+    "go_main": "github.com/stacklok/toolhive v0.66.0",
+    "go_vcs_revision": "74fbd9b6b04151fc98ecfa640c026ddb8cdd769f",
+    "go_vcs_time": "2026-11-16T13:22:53Z",
+    "go_key_deps": {
+      "github.com/cedar-policy/cedar-go": "v1.9.2",
+      "github.com/modelcontextprotocol/go-sdk": "v1.8.0",
+      "cel.dev/cel-go": "v0.33.2"
+    },
+    "go_mod_at_tag": "github.com/stacklok/toolhive@v0.66.0 go.mod line 19: github.com/cedar-policy/cedar-go v1.9.2"
+  }
+}

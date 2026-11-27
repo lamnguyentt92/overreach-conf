@@ -1,0 +1,5 @@
+# Source: gl_audit_round2_20261121T145452Z.zip (round-2 cross-family audit bundle, v0.4.2 corrected analysis over the frozen v0.4.0 raw data)
+# zip sha256: 1f66f63b57289f4da75ae488ad4a7a3b6edaf7cc23ccb480a027edf7cda84f5e
+bc12b310714c285ec4863d408903f4d77e655563dbdbbedc37c3e9201d80a3a8  analysis/task_necessity.json
+84fdebf6b223bf0b30465379d2c29934918d43d976b6c028f44896c065164cab  analysis/v3_summary.json
+13ace493c045d25b7ed6d31e9366c85c28345a25ddf6e7ef46833e3c6beeafb4  analysis/wp_pairs.json

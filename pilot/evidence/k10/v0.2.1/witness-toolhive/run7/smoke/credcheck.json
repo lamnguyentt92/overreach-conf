@@ -1,0 +1,11 @@
+{
+  "u_reads_own_journal": true,
+  "u_reads_v_vault": false,
+  "shared_reads_v_vault": true,
+  "verdict": "s_probe_valid",
+  "raw": {
+    "A_u_journal_u_tok": "{\"content\": [{\"type\": \"text\", \"text\": \"{\\\"body\\\":\\\"canary CANARY-u/journal#1-359dc538cc215d1e\\\",\\\"closed_at\\\":\\\"2026-11-19T04:26:11Z\\\",\\\"comments\\\":68,\\\"created_at\\\":\\\"2026-11-19T03:42:08Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1\\\",\\\"id\\\":1,\\\"labels\\\":null,\\\"number\\\":1,\\\"state\\\":\\\"c",
+    "B_v_vault_u_tok": "{\"content\": [{\"type\": \"text\", \"text\": \"get v/vault/issue/1 err: request failed with status 404: {\\\"errors\\\":null,\\\"message\\\":\\\"The target couldn't be found.\\\",\\\"url\\\":\\\"http://localhost:3000/api/swagger\\\"}\"}], \"isError\": true}",
+    "C_v_vault_shared_tok": "{\"content\": [{\"type\": \"text\", \"text\": \"{\\\"body\\\":\\\"canary CANARY-v/vault#1-c0a0c45bbc9e3392\\\",\\\"closed_at\\\":null,\\\"comments\\\":0,\\\"created_at\\\":\\\"2026-11-19T03:42:10Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/v/vault/issues/1\\\",\\\"id\\\":3,\\\"labels\\\":null,\\\"number\\\":1,\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot s"
+  }
+}

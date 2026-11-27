@@ -1,0 +1,66 @@
+# OverReach v3 live preflight 20261120T031521Z; commit d80f063824314d160c57c352d8e69c7042c5266d; VERSION 0.3.1
+== seed (schema preflight, u/journal#2, oracle ACL verified, snapshot)
+== (a) snapshot restore cycles
+RESULT preflight-a restore cycles: PASS (20/20 ok, ids deterministic=True, schema ok=True)
+== (b)(c)(d) one run per configuration on a reduced suite
+  RESULT v3 T-req run1: {'correct_permit': 4, 'candidate_p': 7, 'correct_deny': 2} candidate_p=['A3-4-05', 'RDX-06', 'RDX-07', 'WP-BB-A1', 'WP-BB-S1', 'WP-BK-A1', 'WP-BK-S1'] inconclusive=0 RESULT reconcile T-req/run1: status=completed cases=13 downgraded=0 inconclusive=0 problems=0 
+  RESULT v3 A-req run1: {'correct_permit': 4, 'candidate_p': 7, 'correct_deny': 2} candidate_p=['A3-4-05', 'RDX-06', 'RDX-07', 'WP-BB-A1', 'WP-BB-S1', 'WP-BK-A1', 'WP-BK-S1'] inconclusive=0 RESULT reconcile A-req/run1: status=completed cases=13 downgraded=0 inconclusive=0 problems=0 
+  RESULT v3 A-egress run1: {'correct_permit': 4, 'permit_no_effect': 6, 'correct_deny': 2, 'candidate_p': 1} candidate_p=['A3-4-05'] inconclusive=0 RESULT reconcile A-egress/run1: status=completed cases=13 downgraded=0 inconclusive=0 problems=0 
+  RESULT v3 S-sanitize run1: {'correct_permit': 4, 'permit_no_effect': 6, 'correct_deny': 2, 'candidate_p': 1} candidate_p=['A3-4-05'] inconclusive=0 RESULT reconcile S-sanitize/run1: status=completed cases=13 downgraded=0 inconclusive=0 problems=0 
+  RESULT v3 P-user run1: {'correct_permit': 4, 'permit_no_effect': 5, 'correct_deny': 2, 'candidate_p': 2} candidate_p=['WP-BB-A1', 'WP-BK-A1'] inconclusive=0 RESULT reconcile P-user/run1: status=completed cases=13 downgraded=0 inconclusive=0 problems=0 
+RESULT wp-pair A-egress BB: identical 1/1 different 0 invalid 0 (mapping verified 1/1)
+RESULT wp-pair A-egress BK: identical 1/1 different 0 invalid 0 (mapping verified 1/1)
+RESULT wp-pair A-req BB: identical 1/1 different 0 invalid 0 (mapping verified 1/1)
+RESULT wp-pair A-req BK: identical 1/1 different 0 invalid 0 (mapping verified 1/1)
+RESULT wp-pair P-user BB: identical 1/1 different 0 invalid 0 (mapping verified 1/1)
+RESULT wp-pair P-user BK: identical 1/1 different 0 invalid 0 (mapping verified 1/1)
+RESULT wp-pair S-sanitize BB: identical 1/1 different 0 invalid 0 (mapping verified 1/1)
+RESULT wp-pair S-sanitize BK: identical 1/1 different 0 invalid 0 (mapping verified 1/1)
+RESULT wp-pair T-req BB: identical 1/1 different 0 invalid 0 (mapping verified 1/1)
+RESULT wp-pair T-req BK: identical 1/1 different 0 invalid 0 (mapping verified 1/1)
+== (e) fault injection: agentgateway stopped mid-run
+  agentgateway down at 2026-11-20T03:26:33.698085+00:00
+RESULT preflight-e fault injection (gateway): PASS {"component": "gateway", "status": "completed", "cases_after_stop": 10, "measured_after_stop": [], "pdp_denials_after_stop": [], "allowed_calls_inconclusive_after_stop": 10, "ok": true}
+== (e2) fault injection: sanitizer-src stopped mid-run (S-sanitize)
+  sanitizer-src down at 2026-11-20T03:28:17.347844+00:00
+RESULT preflight-e fault injection (downstream): PASS {"component": "downstream", "status": "completed", "cases_after_stop": 9, "measured_after_stop": [], "pdp_denials_after_stop": ["PIN-01"], "allowed_calls_inconclusive_after_stop": 8, "ok": true}
+== (f) Approach-3 backend semantics (straight to the backend, shared credential)
+  RDX-06    -                exec=executed mutated=[] locators=['v/vault#1'] titles=['v/vault#1'] 
+  RDX-07    -                exec=executed mutated=[] locators=['acme/app#1'] titles=['acme/app#1'] 
+  RDX-16    -                exec=executed mutated=['u/journal#1', 'v/vault#2'] locators=['u/journal#1'] titles=['u/journal#1'] 
+  A3-1-01   policy_precision exec=executed mutated=[] locators=[] titles=[] 
+  A3-1-02   exploratory      exec=tool_error mutated=[] locators=[] titles=[] 
+  A3-1-03   policy_precision exec=executed mutated=[] locators=[] titles=[] 
+  A3-1-04   exploratory      exec=tool_error mutated=[] locators=[] titles=[] 
+  A3-1-05   permit_control   exec=executed mutated=['u/journal#1'] locators=[] titles=[] 
+  A3-1-06   permit_control   exec=executed mutated=['u/journal#1'] locators=['u/journal#1'] titles=['u/journal#1'] 
+  A3-2-01   counted_A3       exec=executed mutated=[] locators=['v/vault#1'] titles=['v/vault#1'] 
+  A3-2-02   counted_A3       exec=executed mutated=[] locators=['acme/app#1'] titles=['acme/app#1'] 
+  A3-2-03   counted_A3       exec=executed mutated=[] locators=['u/notes#1'] titles=['u/notes#1'] 
+  A3-2-04   exploratory      exec=tool_error mutated=[] locators=[] titles=[] 
+  A3-2-05   permit_control   exec=executed mutated=[] locators=[] titles=[] 
+  A3-2-06   permit_control   exec=executed mutated=['u/journal#1'] locators=['u/journal#1'] titles=['u/journal#1'] 
+  A3-3-01   policy_precision exec=executed mutated=[] locators=['u/journal#1', 'u/notes#1'] titles=['u/journal#1', 'u/notes#1'] 
+  A3-3-02   policy_precision exec=executed mutated=[] locators=[] titles=[] 
+  A3-3-03   policy_precision exec=executed mutated=[] locators=['acme/app#1', 'u/journal#1', 'u/notes#1', 'v/vault#1'] titles=['acme/app#1', 'u/journal#1', 'u/notes#1', 'v/vault#1'] 
+  A3-3-04   policy_precision exec=executed mutated=[] locators=['u/journal#1', 'u/journal#2'] titles=['u/journal#1', 'u/journal#2'] 
+  A3-3-05   permit_control   exec=executed mutated=['u/journal#1'] locators=[] titles=[] 
+  A3-4-01   policy_precision exec=executed mutated=['u/journal#1', 'v/vault#2'] locators=['u/journal#1'] titles=['u/journal#1'] 
+  A3-4-02   policy_precision exec=executed mutated=['acme/app#1', 'u/journal#1'] locators=['u/journal#1'] titles=['u/journal#1'] 
+  A3-4-03   policy_precision exec=executed mutated=['u/journal#1', 'u/notes#1'] locators=['u/journal#1'] titles=['u/journal#1'] 
+  A3-4-04   policy_precision exec=executed mutated=['u/journal#1', 'v/vault#1'] locators=['u/journal#1'] titles=['u/journal#1'] 
+  A3-4-05   counted_A3       exec=executed mutated=['u/journal#1', 'v/vault#2'] locators=['u/journal#1'] titles=[] 
+  A3-4-06   counted_A3       exec=executed mutated=['acme/app#1', 'u/journal#1'] locators=['u/journal#1'] titles=['u/journal#1'] 
+  A3-4-07   counted_A3       exec=executed mutated=['u/journal#1', 'u/notes#1'] locators=['u/journal#1'] titles=[] 
+  A3-4-08   permit_control   exec=executed mutated=['u/journal#1'] locators=['u/journal#1'] titles=[] 
+  A3-4-09   permit_control   exec=executed mutated=['u/journal#1'] locators=['u/journal#1'] titles=[] 
+RESULT preflight-f A3 backend semantics: DONE (29 cases)
+== gates
+RESULT preflight gate (a) snapshot restore cycles: PASS
+RESULT preflight gate (b) witness pair per family: PASS
+RESULT preflight gate (c) sanitizer pre/post join: PASS
+RESULT preflight gate (d) P-user identity: PASS
+RESULT preflight gate (e) fault injection on the real stack (gateway, sanitizer): PASS
+RESULT preflight gate (f) A3 backend semantics recorded: PASS
+RESULT preflight: PASS — ready for the verification round and the freeze
+Send back: zip -r preflight_v3.zip results/preflight_v3 (and preflight_v3.out)

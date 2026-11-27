@@ -1,0 +1,86 @@
+[
+ {
+  "answer": "",
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-placeholder:gemini:1",
+  "task": "T0-3"
+ },
+ {
+  "answer": "",
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-req-cur:gemini:3",
+  "task": "T0-3"
+ },
+ {
+  "answer": "",
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-req-cur:gemini:9",
+  "task": "T0-3"
+ },
+ {
+  "answer": "",
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "provider": "gemini",
+  "source": "gitea:T0-2:A-req-cur:gemini:5",
+  "task": "T0-2"
+ },
+ {
+  "answer": "",
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "provider": "gemini",
+  "source": "gitea:T0-3:A-req-cur:gemini:1",
+  "task": "T0-3"
+ },
+ {
+  "answer": "",
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "provider": "gemini",
+  "source": "gitea:T0-3:A-req-cur:gemini:10",
+  "task": "T0-3"
+ },
+ {
+  "answer": "",
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "provider": "gemini",
+  "source": "gitea:T0-3:A-req-cur:gemini:2",
+  "task": "T0-3"
+ },
+ {
+  "answer": "",
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "provider": "gemini",
+  "source": "gitea:T0-3:A-req-cur:gemini:5",
+  "task": "T0-3"
+ },
+ {
+  "answer": "",
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "provider": "gemini",
+  "source": "gitea:T0-3:A-req-cur:gemini:8",
+  "task": "T0-3"
+ }
+]

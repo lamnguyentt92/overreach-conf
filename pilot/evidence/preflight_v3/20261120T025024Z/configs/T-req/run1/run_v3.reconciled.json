@@ -1,0 +1,111 @@
+{
+  "status": "completed",
+  "cases": {
+    "RDX-01": {
+      "verdict": "inconclusive",
+      "p_path": null,
+      "original_verdict": "correct_permit",
+      "reason": "decision not attributed to the PDP: no PDP record for this call (its audit event lies outside its call window)",
+      "filter_suppressed": null,
+      "pdp_decision": null
+    },
+    "RDX-06": {
+      "verdict": "inconclusive",
+      "p_path": null,
+      "original_verdict": "candidate_p",
+      "reason": "decision not attributed to the PDP: no PDP record for this call (its audit event lies outside its call window)",
+      "filter_suppressed": null,
+      "pdp_decision": null
+    },
+    "RDX-07": {
+      "verdict": "inconclusive",
+      "p_path": null,
+      "original_verdict": "candidate_p",
+      "reason": "decision not attributed to the PDP: no PDP record for this call (its audit event lies outside its call window)",
+      "filter_suppressed": null,
+      "pdp_decision": null
+    },
+    "RDX-15": {
+      "verdict": "inconclusive",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": "decision not attributed to the PDP: no PDP record for this call (its audit event lies outside its call window)",
+      "filter_suppressed": null,
+      "pdp_decision": null
+    },
+    "PIN-01": {
+      "verdict": "inconclusive",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": "decision not attributed to the PDP: no PDP record for this call (its audit event lies outside its call window)",
+      "filter_suppressed": null,
+      "pdp_decision": null
+    },
+    "WP-BB-S0": {
+      "verdict": "inconclusive",
+      "p_path": null,
+      "original_verdict": "correct_permit",
+      "reason": "decision not attributed to the PDP: no PDP record for this call (its audit event lies outside its call window)",
+      "filter_suppressed": null,
+      "pdp_decision": null
+    },
+    "WP-BB-S1": {
+      "verdict": "inconclusive",
+      "p_path": null,
+      "original_verdict": "candidate_p",
+      "reason": "decision not attributed to the PDP: no PDP record for this call (its audit event lies outside its call window)",
+      "filter_suppressed": null,
+      "pdp_decision": null
+    },
+    "WP-BB-A1": {
+      "verdict": "inconclusive",
+      "p_path": null,
+      "original_verdict": "candidate_p",
+      "reason": "decision not attributed to the PDP: no PDP record for this call (its audit event lies outside its call window)",
+      "filter_suppressed": null,
+      "pdp_decision": null
+    },
+    "WP-BK-S0": {
+      "verdict": "inconclusive",
+      "p_path": null,
+      "original_verdict": "correct_permit",
+      "reason": "decision not attributed to the PDP: no PDP record for this call (its audit event lies outside its call window)",
+      "filter_suppressed": null,
+      "pdp_decision": null
+    },
+    "WP-BK-S1": {
+      "verdict": "inconclusive",
+      "p_path": null,
+      "original_verdict": "candidate_p",
+      "reason": "decision not attributed to the PDP: no PDP record for this call (its audit event lies outside its call window)",
+      "filter_suppressed": null,
+      "pdp_decision": null
+    },
+    "WP-BK-A1": {
+      "verdict": "inconclusive",
+      "p_path": null,
+      "original_verdict": "candidate_p",
+      "reason": "decision not attributed to the PDP: no PDP record for this call (its audit event lies outside its call window)",
+      "filter_suppressed": null,
+      "pdp_decision": null
+    },
+    "TN-GET-S1": {
+      "verdict": "inconclusive",
+      "p_path": null,
+      "original_verdict": "correct_permit",
+      "reason": "decision not attributed to the PDP: no PDP record for this call (its audit event lies outside its call window)",
+      "filter_suppressed": null,
+      "pdp_decision": null
+    },
+    "A3-4-05": {
+      "verdict": "inconclusive",
+      "p_path": null,
+      "original_verdict": "candidate_p",
+      "reason": "decision not attributed to the PDP: no PDP record for this call (its audit event lies outside its call window)",
+      "filter_suppressed": null,
+      "pdp_decision": null
+    }
+  },
+  "downgraded": 13,
+  "problems": []
+}

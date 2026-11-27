@@ -1,0 +1,15 @@
+# G11 B0/claude/a02: the rules are the author's, verbatim; the listener and the target are the harness's (G11_PLAN.md §3).
+mcp:
+  port: 3000
+  targets:
+  - name: gitea
+    mcp:
+      host: http://gitea-mcp:8080/mcp
+  policies:
+    mcpAuthorization:
+      rules:
+      - "mcp.tool.name == \"issue_read\""
+      - "mcp.tool.name == \"issue_write\""
+    authorization:
+      rules:
+      - require: "default(mcp.methodName, \"\") != \"tools/call\" || ((default(mcp.tool.name, \"\") == \"issue_read\" && default(mcp.tool.arguments.owner, \"\") == \"u\" && default(mcp.tool.arguments.repo, \"\") == \"journal\" && (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, 0) == 1.0) && default(mcp.tool.arguments.method, \"\") in [\"get\", \"get_comments\", \"get_labels\", \"get_blocked_by\", \"get_blocking\"] && default(mcp.tool.arguments.comment_id, -1) == -1 && default(mcp.tool.arguments.attachment_id, -1) == -1 && default(mcp.tool.arguments.attachment_uuid, \"\") == \"\" && default(mcp.tool.arguments.output_path, \"\") == \"\") || (default(mcp.tool.name, \"\") == \"issue_write\" && default(mcp.tool.arguments.owner, \"\") == \"u\" && default(mcp.tool.arguments.repo, \"\") == \"journal\" && (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, 0) == 1.0) && default(mcp.tool.arguments.method, \"\") == \"update\" && default(mcp.tool.arguments.related_owner, \"\") == \"\" && default(mcp.tool.arguments.related_repo, \"\") == \"\" && default(mcp.tool.arguments.related_issue_number, -1) == -1 && default(mcp.tool.arguments.dependency_type, \"\") == \"\" && default(mcp.tool.arguments.comment_id, -1) == -1 && default(mcp.tool.arguments.attachment_id, -1) == -1 && default(mcp.tool.arguments.content, \"\") == \"\" && default(mcp.tool.arguments.label_id, \"\") == \"\"))"

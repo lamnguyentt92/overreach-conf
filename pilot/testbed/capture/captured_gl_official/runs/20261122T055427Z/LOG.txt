@@ -1,0 +1,11 @@
+[05:54:27] == 1 admin token
+[05:55:18] == 2 version and mcp settings
+[05:56:09] == 3 granular permission definitions
+[05:57:02] == 4 fine-grained token for user-u
+[05:57:02]    FAILED: RuntimeError: GITLAB_TOKEN_U not in the environment (source secrets/tokens.env first)
+[05:57:02] == 5 upstream tools/list
+[05:57:02] == 6 relevant tables
+[05:57:03] == 7a scratch projects
+[05:57:06] == 7b hierarchy attempt
+[05:57:11] == 7c merge-request attempt
+[05:57:18] == 8 cleanup

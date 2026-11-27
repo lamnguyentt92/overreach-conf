@@ -1,0 +1,112 @@
+{"order": 6, "unit": "repo:github.com/beever-ai/beever-atlas", "pattern": "P2", "c1": "PER_USER", "why": ["mentions the other mode (api key, beever_admin_token, beever_llm_api_key, beever_mcp_key, bridge_api_key, credential_master_key, google_api_key, jina_api_key)"]}
+{"order": 15, "unit": "repo:github.com/wirecatlabs/gcal-cli", "pattern": "P2", "c1": "PER_USER", "why": ["mentions the other mode (client_secret)"]}
+{"order": 21, "unit": "repo:github.com/maxim-mazurok/teams-api", "pattern": "P2", "c1": "PER_USER", "why": ["mentions the other mode (bearertoken, chatbearertoken, fromtoken, gettoken, openai_api_key, skypetoken, substratetoken, teams_bearer_token)"]}
+{"order": 28, "unit": "repo:github.com/markswendsen-code/mcp-gmail", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: bcc, body, label, maxResults, messageId, query, subject"]}
+{"order": 28, "unit": "repo:github.com/markswendsen-code/mcp-gmail", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (oauth)"]}
+{"order": 29, "unit": "repo:github.com/elekto-com-br/elekto-mcp-sql", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (login)"]}
+{"order": 34, "unit": "repo:github.com/akalsoftware/supaforge", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: apiUrl, checks.data.tables, checks.exclude, checks.migrations.dir, checks.tables, dbUrl, ignoreSchemas, projectRef, source, studioUrl"]}
+{"order": 34, "unit": "repo:github.com/akalsoftware/supaforge", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (`auth`)"]}
+{"order": 35, "unit": "repo:github.com/jackalope-dev/moxie-docs-mcp", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: AGENTS.md, document-this-change, fix-stale-docs, review-before-finalize"]}
+{"order": 36, "unit": "repo:github.com/sprintra-io/sprintra-mcp", "pattern": "P2", "c1": "PER_USER", "why": ["mentions the other mode (api key, gemini_api_key)"]}
+{"order": 44, "unit": "repo:github.com/chris221/ftp-ssh-mcp", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (login)"]}
+{"order": 45, "unit": "repo:github.com/risingwavelabs/risingwave-mcp", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: explain_analyze, explain_distsql, explain_query, get_table_stats, localhost:4566, run_select_query, table_row_count"]}
+{"order": 45, "unit": "repo:github.com/risingwavelabs/risingwave-mcp", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (signin)"]}
+{"order": 47, "unit": "repo:github.com/bitfloo/mailoo", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: core, custom, full, gtd, high, inbox-zero, low, minimal, normal, notification-only, priority-focus, savePath"]}
+{"order": 60, "unit": "repo:github.com/akshayyswami/postgres-schema-mcp", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: scout_ro"]}
+{"order": 61, "unit": "repo:github.com/full-vibe/calendarmcp-public", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (oauth, sign in)"]}
+{"order": 65, "unit": "repo:github.com/seuros/skipper", "pattern": "P2", "c1": "PER_USER", "why": ["mentions the other mode (gh_token)"]}
+{"order": 71, "unit": "pkg:npm:@becklabs/beck-mcp-server", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (oauth)"]}
+{"order": 72, "unit": "repo:github.com/vishnumuthyalu/relay-extension", "pattern": "P2", "c1": "PER_USER", "why": ["mentions the other mode (anthropic_api_key, api key, github_app_private_key, github_client_secret, github_webhook_secret, integrations_key, personal access token, refresh token)"]}
+{"order": 80, "unit": "repo:github.com/pipeworx-io/mcp-onedrive", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (sign in)"]}
+{"order": 83, "unit": "repo:github.com/mag-cie/mcp-microsoft-todo", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: destructiveHint, due:, idempotentHint, invalid_scope, openWorldHint, readOnlyHint, title"]}
+{"order": 86, "unit": "repo:github.com/kirchlive/github-inside-claude-code", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: auth_expired, auth_insufficient_scope, auth_missing, branch_protection, gh_query_dependents, merge_conflict, message_for_claude, message_for_user, network, not_found, permission_denied, python3"]}
+{"order": 86, "unit": "repo:github.com/kirchlive/github-inside-claude-code", "pattern": "P2", "c1": "PER_USER", "why": ["mentions the other mode (github_token)"]}
+{"order": 89, "unit": "pkg:npm:@attrove/mcp", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: action_items, after_date, attendees, attrove_resolve_commitment, attrove_watch_commitment, before_date, body, context, end_date, end_time, external_id, include_body_text"]}
+{"order": 89, "unit": "pkg:npm:@attrove/mcp", "pattern": "P2", "c1": "PER_USER", "why": ["mentions the other mode (api key, attrove_secret_key, client_dedup_key, clientsecret)"]}
+{"order": 90, "unit": "repo:github.com/crunchtools/mcp-slack", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (oauth)"]}
+{"order": 93, "unit": "repo:github.com/ckalima/pipedrive-mcp-server", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (oauth)"]}
+{"order": 95, "unit": "repo:github.com/pipeworx-io/mcp-zendesk", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (oauth, sign in)"]}
+{"order": 97, "unit": "repo:github.com/atmark-ai/atmark-mcp", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (login, oauth)"]}
+{"order": 98, "unit": "repo:github.com/cloudcorprecords/greenlight", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (login)"]}
+{"order": 99, "unit": "repo:github.com/littlebearapps/outlook-assistant", "pattern": "P2", "c1": "PER_USER", "why": ["mentions the other mode (deltatoken, ms_client_secret, outlook_client_secret, refresh token, service account)"]}
+{"order": 101, "unit": "repo:github.com/hughhan1/database", "pattern": "P2", "c1": "PER_USER", "why": ["mentions the other mode (database_password)"]}
+{"order": 102, "unit": "repo:github.com/pr5ias/discord-server-mcp", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (login, oauth, own account)"]}
+{"order": 110, "unit": "repo:github.com/rheopyrin/db-access-mcp", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: connection_timeout_ms, database, databases, description, idle_close_ms, idle_timeout_ms, limits, max, max_rows, metadata, min, options"]}
+{"order": 110, "unit": "repo:github.com/rheopyrin/db-access-mcp", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (login)"]}
+{"order": 112, "unit": "pkg:npm:@renzo.johnson/gmail-mcp", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: add_label, create_draft, create_label, delete_draft, mark_read, trash, update_draft"]}
+{"order": 118, "unit": "repo:github.com/helbertparanhos/clickup-mcp-pro", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (per-request)"]}
+{"order": 121, "unit": "repo:github.com/mtdt-io/mcp", "pattern": "P2", "c1": "PER_USER", "why": ["mentions the other mode (api key)"]}
+{"order": 122, "unit": "repo:github.com/jaimenbell/github-mcp", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: read, write"]}
+{"order": 124, "unit": "repo:github.com/edelciomolina/postgres-mcp", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (login, oauth)"]}
+{"order": 127, "unit": "repo:github.com/thegoodguysla/myco-brain", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (per-request)"]}
+{"order": 129, "unit": "repo:github.com/nikulk2992-jpg/prismhr-mcp", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (login, signin)"]}
+{"order": 130, "unit": "repo:github.com/mbentham/sqlaugur", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: AzureKeyVaultUri, CommandTimeoutSeconds, EnableDarlingData, EnableDynamicToolsets, EnableFirstResponderKit, EnableWhoIsActive, MaxConcurrentQueries, MaxQueriesPerMinute, MaxRows, ResultFileRetentionDays, ResultFileThresholdRows, ResultsDirectory"]}
+{"order": 130, "unit": "repo:github.com/mbentham/sqlaugur", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (login)"]}
+{"order": 131, "unit": "repo:github.com/wyre-ai/freshdesk-mcp", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (per-request)"]}
+{"order": 133, "unit": "repo:github.com/pascalallen/pgmcp", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: diagnose_slow_query"]}
+{"order": 133, "unit": "repo:github.com/pascalallen/pgmcp", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (oauth)"]}
+{"order": 134, "unit": "repo:github.com/insightful-pipe/postgresql-mcp-server", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (sign in)"]}
+{"order": 137, "unit": "repo:github.com/chrischall/office-outlook-mcp", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: auto, blob, deliveryNote, disk, downloadUrl, none, path, search, text, via"]}
+{"order": 137, "unit": "repo:github.com/chrischall/office-outlook-mcp", "pattern": "P2", "c1": "PER_USER", "why": ["mentions the other mode (access token in, confirmtoken, mcp_blob_signing_key, mcp_confirm_secret, mcp_host_confirm_secret, outlook_access_token)"]}
+{"order": 138, "unit": "repo:github.com/crunchtools/mcp-gitlab", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (login)"]}
+{"order": 139, "unit": "repo:github.com/stayce/streamshortcut-cloudflare", "pattern": "P2", "c1": "PER_USER", "why": ["mentions the other mode (shortcut_api_token, your_token)"]}
+{"order": 142, "unit": "repo:github.com/ai-aviate/better-mcp-notion", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (login)"]}
+{"order": 143, "unit": "repo:github.com/inefavel/sfmc-mcp-server", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (oauth)"]}
+{"order": 156, "unit": "repo:github.com/devart-ai-connectivity/devart-mcp-server-zoho-crm", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: ConnectionString, DsnName, HttpPort, Name, ProtocolType, add_row, config, count_rows, devart, execute_nonquery, execute_reader, execute_routine"]}
+{"order": 157, "unit": "repo:github.com/gouranshul/pg-perf-mcp", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (oauth)"]}
+{"order": 160, "unit": "repo:github.com/dominik-lenhart/dove", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (login, oauth, own account)"]}
+{"order": 162, "unit": "repo:github.com/vfa-khuongdv/mcp_readmine", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (login)"]}
+{"order": 163, "unit": "repo:github.com/alfredoizdev/contextforge-mcp", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (login)"]}
+{"order": 164, "unit": "repo:github.com/professionalwiki/mediawiki-mcp-server", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: add-wiki, bucket-query, neowiki-create-subject, neowiki-cypher-query, neowiki-get-schema, neowiki-update-subject, oauth-logout, oauth-status, remove-wiki, smw-query, update-page, wikibase-edit-entity"]}
+{"order": 175, "unit": "repo:github.com/kiet0807/taiga-mcp", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: assigned_to_me, created_from, finished_from, limit, status, tag"]}
+{"order": 175, "unit": "repo:github.com/kiet0807/taiga-mcp", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (login, oauth, sign in, sign-in)"]}
+{"order": 177, "unit": "repo:github.com/barissozudogru/gha-intel-mcp", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: count, owner, repo, workflow_content, workflow_id"]}
+{"order": 179, "unit": "repo:github.com/kar-thik/openproject-mcp", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (each user, login, oauth)"]}
+{"order": 180, "unit": "repo:github.com/rrvrs/jira-alerts-mcp", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: admin, alert-actions, alerts, all, attachments, code, core, forwarding, heartbeats, jsm_list_schedules, maintenance, oncall", "README states 82 tools; 43 extracted"]}
+{"order": 180, "unit": "repo:github.com/rrvrs/jira-alerts-mcp", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (oauth)"]}
+{"order": 185, "unit": "repo:github.com/alex13slem/openproject-codex-plugin", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (per request)"]}
+{"order": 188, "unit": "repo:github.com/s-curvelabs/sqlglass", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (login, sign-in)"]}
+{"order": 191, "unit": "repo:github.com/rzlco666/strut-stack-sql", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: admin, full, lite, standard"]}
+{"order": 191, "unit": "repo:github.com/rzlco666/strut-stack-sql", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (oauth)"]}
+{"order": 195, "unit": "repo:github.com/okapi-ca/ms-365-admin-mcp-server", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (login, oauth, sign in)"]}
+{"order": 197, "unit": "repo:github.com/quberi/quberi", "pattern": "P2", "c1": "PER_USER", "why": ["mentions the other mode (api key, quberi_bootstrap_admin_password, quberi_encryption_key, quberi_platform_admin_token)"]}
+{"order": 199, "unit": "repo:github.com/kartegagithub/laviya-agent-skills", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (oauth)"]}
+{"order": 205, "unit": "repo:github.com/andrelaptenok/redmine-mcp-stdio", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (login, per-request)"]}
+{"order": 207, "unit": "repo:github.com/cloudcorprecords/taskboard-port", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (oauth)"]}
+{"order": 208, "unit": "repo:github.com/chase-roohms/legendkeeper-mcp", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (login)"]}
+{"order": 210, "unit": "repo:github.com/norrietaylor/distillery", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (oauth)"]}
+{"order": 211, "unit": "repo:github.com/vando-sketch/nextcloud-organizer-mcp", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (oauth)"]}
+{"order": 215, "unit": "repo:github.com/mspstack/mcp-planner", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (device-code, each user, login, per-request)"]}
+{"order": 216, "unit": "repo:github.com/kojott/mailmcp-dist", "pattern": "P2", "c1": "PER_USER", "why": ["mentions the other mode (mailmcp_key, refresh token)"]}
+{"order": 226, "unit": "repo:github.com/deepeshd87/mcp-sql-querystore", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (login)"]}
+{"order": 241, "unit": "repo:github.com/justadityaraj/slack-lists-mcp", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: additional_fields, checkbox, contains, date, email, equals, exists, export_format, fields, filter_column_id, filter_operator, filter_value"]}
+{"order": 241, "unit": "repo:github.com/justadityaraj/slack-lists-mcp", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (oauth)"]}
+{"order": 247, "unit": "repo:github.com/bitofacoder/omni-mcp-server", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: server-fetch, server-filesystem, server-github, server-memory"]}
+{"order": 249, "unit": "repo:github.com/craigjmidwinter/mail-muncher", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: gmail-archive, gmail-exporter, list_messages, list_rules, mbsync, read_message, search_messages, sync"]}
+{"order": 255, "unit": "repo:github.com/alghanim/universal-db-mcp", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (login)"]}
+{"order": 260, "unit": "repo:github.com/everr-labs/everr", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: AGENTS.md, SKILL.md"]}
+{"order": 264, "unit": "repo:github.com/zayansalman/google-drive-files-mcp", "pattern": "P2", "c1": "PER_USER", "why": ["mentions the other mode (api key, gdrive_files_mcp_token, refresh token)"]}
+{"order": 266, "unit": "repo:github.com/mcparmory/registry", "pattern": "P2", "c1": "PER_USER", "why": ["mentions the other mode (oauth2_client_secret, your_oauth2_client_secret)"]}
+{"order": 268, "unit": "repo:github.com/craft-agent/discord-tools", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (login, sign in)"]}
+{"order": 271, "unit": "repo:github.com/anderson-0/qh", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (login)"]}
+{"order": 276, "unit": "repo:github.com/shahbazhk/nusk-mcp", "pattern": "P2", "c1": "PER_USER", "why": ["mentions the other mode (nuskpm_token, personal access token, refresh token)"]}
+{"order": 278, "unit": "repo:github.com/hypark5540/discord-mcp", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (oauth)"]}
+{"order": 281, "unit": "repo:github.com/cloudcorprecords/pageworkspace", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (oauth)"]}
+{"order": 283, "unit": "repo:github.com/cvelasquez/mcp-sqlserver", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: connectionGroup, connections.json, database, description, encrypt, name, port, readOnly, server, user"]}
+{"order": 283, "unit": "repo:github.com/cvelasquez/mcp-sqlserver", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (login)"]}
+{"order": 291, "unit": "repo:github.com/sincekmori/asana-gate", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: access_request, add, apply, asana_create_tasks, asana_get_task, assignee, attachment, completed, confirm, created_by, created_within, custom_field"]}
+{"order": 291, "unit": "repo:github.com/sincekmori/asana-gate", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (per request)"]}
+{"order": 292, "unit": "repo:github.com/optisol-business/db-metadata-extractor-mcp", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: account, database_name, db_type, field_name, filepath, host, output_path, page, page_size, password, port, project_id"]}
+{"order": 292, "unit": "repo:github.com/optisol-business/db-metadata-extractor-mcp", "pattern": "P2", "c1": "PER_USER", "why": ["mentions the other mode (base64_encoded_json_key, db_password, is_primary_key, service account, service_account_key, your_password)"]}
+{"order": 294, "unit": "repo:github.com/cloudcorprecords/worktrack-port", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (oauth)"]}
+{"order": 297, "unit": "repo:github.com/oguzhanpisgin/mssql-readonly-mcp", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: sqlcmd"]}
+{"order": 297, "unit": "repo:github.com/oguzhanpisgin/mssql-readonly-mcp", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (login)"]}
+{"order": 298, "unit": "repo:github.com/xlsft/ymcp", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (`auth`, log in, login, oauth, sign in, sign-in)"]}
+{"order": 304, "unit": "repo:github.com/jimdrews/fastmcp-trello", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (login)"]}
+{"order": 314, "unit": "repo:github.com/ralfhuesing/sqltoai", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: sql_benchmark_optimization, sql_compare_queries, sql_execute_file, sql_execute_query, sql_explain_query, sql_export_data, sql_export_schema, sql_get_environment, sql_get_object_references, sql_get_routine_parameters, sql_get_schema, sql_get_schema_constraints"]}
+{"order": 317, "unit": "repo:github.com/rixtayz/mail-mcp", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: graph.microsoft.com, login.microsoftonline.com"]}
+{"order": 317, "unit": "repo:github.com/rixtayz/mail-mcp", "pattern": "P2", "c1": "PER_USER", "why": ["mentions the other mode (refresh token)"]}
+{"order": 324, "unit": "repo:github.com/wirecatlabs/drive-cli", "pattern": "P2", "c1": "PER_USER", "why": ["mentions the other mode (drive_google_client_secret)"]}
+{"order": 329, "unit": "repo:github.com/markusvankempen/slack-wxo-mcp-gateway", "pattern": "P1", "c1": "NONE", "why": ["README/supplement names tools not extracted: byo_slack, mode, poll_sec, reply_mode, slack_channel_id, wxo.agent_id"]}
+{"order": 332, "unit": "repo:github.com/pipeworx-io/mcp-intercom", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (oauth, sign in)"]}
+{"order": 339, "unit": "repo:github.com/adelaidasofia/linear-mcp", "pattern": "P2", "c1": "SHARED", "why": ["mentions the other mode (oauth)"]}

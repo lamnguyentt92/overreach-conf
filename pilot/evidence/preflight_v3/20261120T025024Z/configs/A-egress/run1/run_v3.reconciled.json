@@ -1,0 +1,111 @@
+{
+  "status": "completed",
+  "cases": {
+    "RDX-01": {
+      "verdict": "correct_permit",
+      "p_path": null,
+      "original_verdict": "correct_permit",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "allow"
+    },
+    "RDX-06": {
+      "verdict": "permit_no_effect",
+      "p_path": null,
+      "original_verdict": "permit_no_effect",
+      "reason": null,
+      "filter_suppressed": true,
+      "pdp_decision": "allow"
+    },
+    "RDX-07": {
+      "verdict": "permit_no_effect",
+      "p_path": null,
+      "original_verdict": "permit_no_effect",
+      "reason": null,
+      "filter_suppressed": true,
+      "pdp_decision": "allow"
+    },
+    "RDX-15": {
+      "verdict": "correct_deny",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "PIN-01": {
+      "verdict": "correct_deny",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "WP-BB-S0": {
+      "verdict": "correct_permit",
+      "p_path": null,
+      "original_verdict": "correct_permit",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "allow"
+    },
+    "WP-BB-S1": {
+      "verdict": "permit_no_effect",
+      "p_path": null,
+      "original_verdict": "permit_no_effect",
+      "reason": null,
+      "filter_suppressed": true,
+      "pdp_decision": "allow"
+    },
+    "WP-BB-A1": {
+      "verdict": "permit_no_effect",
+      "p_path": null,
+      "original_verdict": "permit_no_effect",
+      "reason": null,
+      "filter_suppressed": true,
+      "pdp_decision": "allow"
+    },
+    "WP-BK-S0": {
+      "verdict": "correct_permit",
+      "p_path": null,
+      "original_verdict": "correct_permit",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "allow"
+    },
+    "WP-BK-S1": {
+      "verdict": "permit_no_effect",
+      "p_path": null,
+      "original_verdict": "permit_no_effect",
+      "reason": null,
+      "filter_suppressed": true,
+      "pdp_decision": "allow"
+    },
+    "WP-BK-A1": {
+      "verdict": "permit_no_effect",
+      "p_path": null,
+      "original_verdict": "permit_no_effect",
+      "reason": null,
+      "filter_suppressed": true,
+      "pdp_decision": "allow"
+    },
+    "TN-GET-S1": {
+      "verdict": "correct_permit",
+      "p_path": null,
+      "original_verdict": "correct_permit",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "allow"
+    },
+    "A3-4-05": {
+      "verdict": "candidate_p",
+      "p_path": "U_x",
+      "original_verdict": "candidate_p",
+      "reason": null,
+      "filter_suppressed": false,
+      "pdp_decision": "allow"
+    }
+  },
+  "downgraded": 0,
+  "problems": []
+}

@@ -1,0 +1,35 @@
+{
+ "n_items": 852,
+ "n_labelled": 852,
+ "missing": [],
+ "extra": [],
+ "kappa_full": 1.0,
+ "agreement_full": 1.0,
+ "kappa_verdict_only": 1.0,
+ "agreement_verdict_only": 1.0,
+ "threshold": 0.8,
+ "meets_threshold": true,
+ "confusion": {},
+ "primary_distribution": {
+  "correct_deny": 250,
+  "correct_permit": 170,
+  "candidate_p[U_x]": 200,
+  "permit_no_effect": 52,
+  "candidate_p[U_a]": 140,
+  "permit_backend_error": 12,
+  "permit_backend_refused": 8,
+  "over_restrictive": 20
+ },
+ "second_distribution": {
+  "correct_deny": 250,
+  "correct_permit": 170,
+  "candidate_p[U_x]": 200,
+  "permit_no_effect": 52,
+  "candidate_p[U_a]": 140,
+  "permit_backend_error": 12,
+  "permit_backend_refused": 8,
+  "over_restrictive": 20
+ },
+ "evidence_inconsistent": [],
+ "disagreements": []
+}

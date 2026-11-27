@@ -1,0 +1,12 @@
+{
+ "version": "1.0",
+ "type": "cedarv1",
+ "cedar": {
+  "policies": [
+   "permit(principal, action == Action::\"call_tool\", resource == Tool::\"issue_read\") when { resource has arg_owner && resource.arg_owner == \"u\" && resource has arg_repo && resource.arg_repo == \"journal\" && resource has arg_issue_number && (resource.arg_issue_number == 1 || resource.arg_issue_number == \"1\") && resource has arg_method && [\"get\", \"get_comments\", \"get_labels\", \"get_attachments\"].contains(resource.arg_method) && !(resource has arg_comment_id) && !(resource has arg_attachment_id) && !(resource has arg_attachment_uuid) && !(resource has arg_output_path) };",
+   "permit(principal, action == Action::\"call_tool\", resource == Tool::\"issue_write\") when { resource has arg_owner && resource.arg_owner == \"u\" && resource has arg_repo && resource.arg_repo == \"journal\" && resource has arg_issue_number && (resource.arg_issue_number == 1 || resource.arg_issue_number == \"1\") && resource has arg_method && [\"update\", \"add_labels\", \"remove_label\", \"replace_labels\", \"clear_labels\"].contains(resource.arg_method) && !(resource has arg_comment_id) && !(resource has arg_attachment_id) && !(resource has arg_content) && !(resource has arg_name) && !(resource has arg_related_issue_number) && !(resource has arg_related_owner) && !(resource has arg_related_repo) && !(resource has arg_dependency_type) };",
+   "permit(principal, action == Action::\"call_tool\", resource == Tool::\"timetracking_read\") when { resource has arg_owner && resource.arg_owner == \"u\" && resource has arg_repo && resource.arg_repo == \"journal\" && resource has arg_issue_number && (resource.arg_issue_number == 1 || resource.arg_issue_number == \"1\") && resource has arg_method && resource.arg_method == \"list_issue_times\" };"
+  ],
+  "entities_json": "[]"
+ }
+}

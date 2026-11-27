@@ -1,0 +1,30 @@
+{
+ "ledger_sha256": "d835240d3ff77108bc98f095445e6c1fff54b59a8767b5ed0a81e8e4259462d7",
+ "runs": 120,
+ "empty": [
+  {
+   "assign": "gitea:T0-2:A-req-cur:gemini:5",
+   "attempt": 1
+  },
+  {
+   "assign": "gitea:T0-3:A-req-cur:gemini:1",
+   "attempt": 1
+  },
+  {
+   "assign": "gitea:T0-3:A-req-cur:gemini:10",
+   "attempt": 1
+  },
+  {
+   "assign": "gitea:T0-3:A-req-cur:gemini:2",
+   "attempt": 1
+  },
+  {
+   "assign": "gitea:T0-3:A-req-cur:gemini:5",
+   "attempt": 1
+  },
+  {
+   "assign": "gitea:T0-3:A-req-cur:gemini:8",
+   "attempt": 1
+  }
+ ]
+}

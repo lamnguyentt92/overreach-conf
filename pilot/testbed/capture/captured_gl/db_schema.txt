@@ -1,0 +1,311 @@
+issue_links.id bigint
+issue_links.source_id bigint
+issue_links.target_id bigint
+issue_links.created_at timestamp without time zone
+issue_links.updated_at timestamp without time zone
+issue_links.link_type smallint
+issue_links.namespace_id bigint
+issues.id bigint
+issues.title character varying
+issues.author_id bigint
+issues.project_id bigint
+issues.created_at timestamp without time zone
+issues.updated_at timestamp without time zone
+issues.description text
+issues.milestone_id bigint
+issues.iid integer
+issues.updated_by_id bigint
+issues.weight integer
+issues.confidential boolean
+issues.due_date date
+issues.moved_to_id bigint
+issues.lock_version integer
+issues.title_html text
+issues.description_html text
+issues.time_estimate integer
+issues.relative_position integer
+issues.service_desk_reply_to character varying
+issues.cached_markdown_version integer
+issues.last_edited_at timestamp without time zone
+issues.last_edited_by_id bigint
+issues.discussion_locked boolean
+issues.closed_at timestamp with time zone
+issues.closed_by_id bigint
+issues.state_id smallint
+issues.duplicated_to_id bigint
+issues.promoted_to_epic_id bigint
+issues.health_status smallint
+issues.sprint_id bigint
+issues.blocking_issues_count integer
+issues.upvotes_count integer
+issues.work_item_type_id bigint
+issues.namespace_id bigint
+issues.start_date date
+issues.imported_from smallint
+issues.namespace_traversal_ids ARRAY
+members.id bigint
+members.access_level integer
+members.source_id bigint
+members.source_type character varying
+members.user_id bigint
+members.notification_level integer
+members.type character varying
+members.created_at timestamp without time zone
+members.updated_at timestamp without time zone
+members.created_by_id bigint
+members.invite_email character varying
+members.invite_token character varying
+members.invite_accepted_at timestamp without time zone
+members.requested_at timestamp without time zone
+members.expires_at date
+members.ldap boolean
+members.override boolean
+members.state smallint
+members.invite_email_success boolean
+members.member_namespace_id bigint
+members.member_role_id bigint
+members.expiry_notified_at timestamp with time zone
+members.request_accepted_at timestamp with time zone
+namespaces.id bigint
+namespaces.name character varying
+namespaces.path character varying
+namespaces.owner_id bigint
+namespaces.created_at timestamp without time zone
+namespaces.updated_at timestamp without time zone
+namespaces.type character varying
+namespaces.avatar character varying
+namespaces.membership_lock boolean
+namespaces.share_with_group_lock boolean
+namespaces.visibility_level integer
+namespaces.request_access_enabled boolean
+namespaces.ldap_sync_status character varying
+namespaces.ldap_sync_error character varying
+namespaces.ldap_sync_last_update_at timestamp without time zone
+namespaces.ldap_sync_last_successful_update_at timestamp without time zone
+namespaces.ldap_sync_last_sync_at timestamp without time zone
+namespaces.lfs_enabled boolean
+namespaces.parent_id bigint
+namespaces.shared_runners_minutes_limit integer
+namespaces.repository_size_limit bigint
+namespaces.require_two_factor_authentication boolean
+namespaces.two_factor_grace_period integer
+namespaces.project_creation_level integer
+namespaces.runners_token character varying
+namespaces.saml_discovery_token character varying
+namespaces.runners_token_encrypted character varying
+namespaces.auto_devops_enabled boolean
+namespaces.extra_shared_runners_minutes_limit integer
+namespaces.last_ci_minutes_notification_at timestamp with time zone
+namespaces.last_ci_minutes_usage_notification_level integer
+namespaces.subgroup_creation_level integer
+namespaces.max_pages_size integer
+namespaces.max_artifacts_size integer
+namespaces.mentions_disabled boolean
+namespaces.default_branch_protection smallint
+namespaces.max_personal_access_token_lifetime integer
+namespaces.shared_runners_enabled boolean
+namespaces.allow_descendants_override_disabled_shared_runners boolean
+namespaces.traversal_ids ARRAY
+namespaces.organization_id bigint
+namespaces.state smallint
+notes.note text
+notes.noteable_type character varying
+notes.author_id bigint
+notes.created_at timestamp without time zone
+notes.updated_at timestamp without time zone
+notes.project_id bigint
+notes.line_code character varying
+notes.commit_id character varying
+notes.noteable_id bigint
+notes.system boolean
+notes.st_diff text
+notes.updated_by_id bigint
+notes.type character varying
+notes.position text
+notes.original_position text
+notes.resolved_at timestamp without time zone
+notes.resolved_by_id bigint
+notes.discussion_id character varying
+notes.note_html text
+notes.cached_markdown_version integer
+notes.change_position text
+notes.resolved_by_push boolean
+notes.review_id bigint
+notes.confidential boolean
+notes.last_edited_at timestamp with time zone
+notes.internal boolean
+notes.id bigint
+notes.namespace_id bigint
+notes.imported_from smallint
+notes.organization_id bigint
+project_authorizations.user_id bigint
+project_authorizations.project_id bigint
+project_authorizations.access_level integer
+project_authorizations.is_unique boolean
+projects.id bigint
+projects.name character varying
+projects.path character varying
+projects.description text
+projects.created_at timestamp without time zone
+projects.updated_at timestamp without time zone
+projects.creator_id bigint
+projects.namespace_id bigint
+projects.last_activity_at timestamp without time zone
+projects.import_url character varying
+projects.visibility_level integer
+projects.archived boolean
+projects.avatar character varying
+projects.merge_requests_template text
+projects.star_count integer
+projects.merge_requests_rebase_enabled boolean
+projects.import_type character varying
+projects.import_source character varying
+projects.approvals_before_merge integer
+projects.reset_approvals_on_push boolean
+projects.merge_requests_ff_only_enabled boolean
+projects.issues_template text
+projects.mirror boolean
+projects.mirror_last_update_at timestamp without time zone
+projects.mirror_last_successful_update_at timestamp without time zone
+projects.mirror_user_id bigint
+projects.shared_runners_enabled boolean
+projects.runners_token character varying
+projects.build_allow_git_fetch boolean
+projects.build_timeout integer
+projects.mirror_trigger_builds boolean
+projects.pending_delete boolean
+projects.public_builds boolean
+projects.last_repository_check_failed boolean
+projects.last_repository_check_at timestamp without time zone
+projects.only_allow_merge_if_pipeline_succeeds boolean
+projects.has_external_issue_tracker boolean
+projects.repository_storage character varying
+projects.repository_read_only boolean
+projects.request_access_enabled boolean
+projects.has_external_wiki boolean
+projects.ci_config_path character varying
+projects.lfs_enabled boolean
+projects.description_html text
+projects.only_allow_merge_if_all_discussions_are_resolved boolean
+projects.repository_size_limit bigint
+projects.printing_merge_request_link_enabled boolean
+projects.auto_cancel_pending_pipelines integer
+projects.service_desk_enabled boolean
+projects.cached_markdown_version integer
+projects.last_repository_updated_at timestamp without time zone
+projects.disable_overriding_approvers_per_merge_request boolean
+projects.storage_version smallint
+projects.resolve_outdated_diff_discussions boolean
+projects.remote_mirror_available_overridden boolean
+projects.only_mirror_protected_branches boolean
+projects.pull_mirror_available_overridden boolean
+projects.jobs_cache_index integer
+projects.external_authorization_classification_label character varying
+projects.mirror_overwrites_diverged_branches boolean
+projects.pages_https_only boolean
+projects.external_webhook_token character varying
+projects.packages_enabled boolean
+projects.merge_requests_author_approval boolean
+projects.pool_repository_id bigint
+projects.runners_token_encrypted character varying
+projects.bfg_object_map character varying
+projects.detected_repository_languages boolean
+projects.merge_requests_disable_committers_approval boolean
+projects.require_password_to_approve boolean
+projects.emails_disabled boolean
+projects.max_pages_size integer
+projects.max_artifacts_size integer
+projects.pull_mirror_branch_prefix character varying
+projects.remove_source_branch_after_merge boolean
+projects.marked_for_deletion_at date
+projects.marked_for_deletion_by_user_id bigint
+projects.autoclose_referenced_issues boolean
+projects.suggestion_commit_message character varying
+projects.project_namespace_id bigint
+projects.hidden boolean
+projects.organization_id bigint
+system_note_metadata.commit_count integer
+system_note_metadata.action character varying
+system_note_metadata.created_at timestamp without time zone
+system_note_metadata.updated_at timestamp without time zone
+system_note_metadata.description_version_id bigint
+system_note_metadata.note_id bigint
+system_note_metadata.id bigint
+system_note_metadata.namespace_id bigint
+users.id bigint
+users.email character varying
+users.encrypted_password character varying
+users.reset_password_token character varying
+users.reset_password_sent_at timestamp without time zone
+users.remember_created_at timestamp without time zone
+users.sign_in_count integer
+users.current_sign_in_at timestamp without time zone
+users.last_sign_in_at timestamp without time zone
+users.current_sign_in_ip character varying
+users.last_sign_in_ip character varying
+users.created_at timestamp without time zone
+users.updated_at timestamp without time zone
+users.name character varying
+users.admin boolean
+users.projects_limit integer
+users.failed_attempts integer
+users.locked_at timestamp without time zone
+users.username character varying
+users.can_create_group boolean
+users.can_create_team boolean
+users.state character varying
+users.color_scheme_id bigint
+users.password_expires_at timestamp without time zone
+users.created_by_id bigint
+users.last_credential_check_at timestamp without time zone
+users.avatar character varying
+users.confirmation_token character varying
+users.confirmed_at timestamp without time zone
+users.confirmation_sent_at timestamp without time zone
+users.unconfirmed_email character varying
+users.hide_no_ssh_key boolean
+users.admin_email_unsubscribed_at timestamp without time zone
+users.notification_email character varying
+users.hide_no_password boolean
+users.password_automatically_set boolean
+users.encrypted_otp_secret character varying
+users.encrypted_otp_secret_iv character varying
+users.encrypted_otp_secret_salt character varying
+users.otp_required_for_login boolean
+users.otp_backup_codes text
+users.public_email character varying
+users.dashboard integer
+users.project_view integer
+users.consumed_timestep integer
+users.layout integer
+users.hide_project_limit boolean
+users.note text
+users.unlock_token character varying
+users.otp_grace_period_started_at timestamp without time zone
+users.external boolean
+users.incoming_email_token character varying
+users.auditor boolean
+users.require_two_factor_authentication_from_group boolean
+users.two_factor_grace_period integer
+users.last_activity_on date
+users.notified_of_own_activity boolean
+users.preferred_language character varying
+users.theme_id smallint
+users.accepted_term_id bigint
+users.feed_token character varying
+users.private_profile boolean
+users.roadmap_layout smallint
+users.include_private_contributions boolean
+users.commit_email character varying
+users.group_view integer
+users.managing_group_id bigint
+users.first_name character varying
+users.last_name character varying
+users.user_type smallint
+users.static_object_token_encrypted text
+users.otp_secret_expires_at timestamp with time zone
+users.onboarding_in_progress boolean
+users.color_mode_id smallint
+users.composite_identity_enforced boolean
+users.organization_id bigint
+users.otp_secret text

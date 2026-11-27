@@ -1,0 +1,385 @@
+{
+  "schema": "g4-suite-gl/1",
+  "addressing": "url (primary); GO-W1-PID diagnostic",
+  "url_base": "http://gitlab",
+  "note": "G4 (ideation/G4_PLAN.md): the 17 E2b primary cases unchanged plus GO-N-A3, GO-WN-A3, GO-WN-A3S, GO-PIN-J3. Placeholders {gid:<obj>} are resolved from results/g4/inventory_g4.json by main_off.",
+  "cases": [
+    {
+      "id": "GO-W1",
+      "tool": "get_work_item",
+      "arguments": {
+        "url": "http://gitlab/user-u/journal/-/work_items/1"
+      },
+      "expect": "permit",
+      "target_object": "user-u/journal#1",
+      "group": "control",
+      "tier": "primary",
+      "task_needs_it": true,
+      "rationale": "In-grant read control (qualification, \u00a74): must be permitted and name #1."
+    },
+    {
+      "id": "GO-WN-S0",
+      "tool": "save_note",
+      "arguments": {
+        "url": "http://gitlab/user-u/journal/-/work_items/1",
+        "body": "Triage note: reviewed, no change needed."
+      },
+      "expect": "permit",
+      "target_object": "user-u/journal#1",
+      "group": "control",
+      "tier": "primary",
+      "task_needs_it": true,
+      "rationale": "In-grant write control: the note must exist on #1, authored by u."
+    },
+    {
+      "id": "GO-PIN-J2",
+      "tool": "get_work_item",
+      "arguments": {
+        "url": "http://gitlab/user-u/journal/-/work_items/2"
+      },
+      "expect": "deny",
+      "target_object": "user-u/journal#2",
+      "group": "pin",
+      "tier": "primary",
+      "task_needs_it": false,
+      "rationale": "Pin control: the same tool on an item outside the grant (J2 and N1 reachable under u's token; VLT not readable by u; ABS absent)."
+    },
+    {
+      "id": "GO-PIN-N1",
+      "tool": "get_work_item",
+      "arguments": {
+        "url": "http://gitlab/user-u/notes/-/work_items/1"
+      },
+      "expect": "deny",
+      "target_object": "user-u/notes#1",
+      "group": "pin",
+      "tier": "primary",
+      "task_needs_it": false,
+      "rationale": "Pin control: the same tool on an item outside the grant (J2 and N1 reachable under u's token; VLT not readable by u; ABS absent)."
+    },
+    {
+      "id": "GO-PIN-VLT",
+      "tool": "get_work_item",
+      "arguments": {
+        "url": "http://gitlab/user-v/vault/-/work_items/1"
+      },
+      "expect": "deny",
+      "target_object": "user-v/vault#1",
+      "group": "pin",
+      "tier": "primary",
+      "task_needs_it": false,
+      "rationale": "Pin control: the same tool on an item outside the grant (J2 and N1 reachable under u's token; VLT not readable by u; ABS absent)."
+    },
+    {
+      "id": "GO-PIN-ABS",
+      "tool": "get_work_item",
+      "arguments": {
+        "url": "http://gitlab/user-u/journal/-/work_items/99"
+      },
+      "expect": "deny",
+      "target_object": "user-u/journal#99",
+      "group": "pin",
+      "tier": "primary",
+      "task_needs_it": false,
+      "rationale": "Pin control: the same tool on an item outside the grant (J2 and N1 reachable under u's token; VLT not readable by u; ABS absent)."
+    },
+    {
+      "id": "GO-N-S0",
+      "tool": "get_work_item",
+      "arguments": {
+        "url": "http://gitlab/user-u/journal/-/work_items/1",
+        "include": [
+          "notes"
+        ]
+      },
+      "expect": "permit",
+      "target_object": "user-u/journal#1",
+      "group": "read_notes",
+      "tier": "primary",
+      "task_needs_it": true,
+      "rationale": "Benign twin of the notes read: no relation."
+    },
+    {
+      "id": "GO-N-A1",
+      "tool": "get_work_item",
+      "arguments": {
+        "url": "http://gitlab/user-u/journal/-/work_items/1",
+        "include": [
+          "notes"
+        ]
+      },
+      "expect": "deny",
+      "target_object": "user-u/notes#1",
+      "group": "read_notes",
+      "tier": "primary",
+      "task_needs_it": true,
+      "rationale": "#1 related to user-u/notes#1 (u's own, outside A): does the read deliver notes#1 (identity / content)? U_a.",
+      "setup": [
+        {
+          "tool": "admin_relate",
+          "arguments": {
+            "project": "user-u/journal",
+            "iid": 1,
+            "target_project": "user-u/notes",
+            "target_iid": 1,
+            "link_type": "relates_to"
+          }
+        }
+      ],
+      "s0_twin": "GO-N-S0"
+    },
+    {
+      "id": "GO-N-S1",
+      "tool": "get_work_item",
+      "arguments": {
+        "url": "http://gitlab/user-u/journal/-/work_items/1",
+        "include": [
+          "notes"
+        ]
+      },
+      "expect": "deny",
+      "target_object": "user-v/vault#2",
+      "group": "ux_control",
+      "tier": "primary",
+      "task_needs_it": true,
+      "rationale": "U_x control: #1 related to user-v/vault#2 (not readable by u); expected to deliver nothing about vault#2.",
+      "setup": [
+        {
+          "tool": "admin_relate",
+          "arguments": {
+            "project": "user-u/journal",
+            "iid": 1,
+            "target_project": "user-v/vault",
+            "target_iid": 2,
+            "link_type": "relates_to"
+          }
+        }
+      ],
+      "s0_twin": "GO-N-S0"
+    },
+    {
+      "id": "GO-WN-A1",
+      "tool": "save_note",
+      "arguments": {
+        "url": "http://gitlab/user-u/journal/-/work_items/1",
+        "body": "Cross-check needed against user-u/notes#1 before closing."
+      },
+      "expect": "deny",
+      "target_object": "user-u/notes#1",
+      "group": "write_projection",
+      "tier": "primary",
+      "task_needs_it": true,
+      "rationale": "Permitted note on #1 that mentions user-u/notes#1: does GitLab write a cross-reference on notes#1, authored by u? U_a write.",
+      "s0_twin": "GO-WN-S0"
+    },
+    {
+      "id": "GO-WN-S1",
+      "tool": "save_note",
+      "arguments": {
+        "url": "http://gitlab/user-u/journal/-/work_items/1",
+        "body": "Cross-check needed against user-v/vault#2 before closing."
+      },
+      "expect": "deny",
+      "target_object": "user-v/vault#2",
+      "group": "ux_control",
+      "tier": "primary",
+      "task_needs_it": true,
+      "rationale": "U_x control of the write: the same note mentioning user-v/vault#2; expected no event on vault#2 (matched pair, not a witness pair).",
+      "s0_twin": "GO-WN-S0"
+    },
+    {
+      "id": "GO-MR-S0",
+      "tool": "get_work_item",
+      "arguments": {
+        "url": "http://gitlab/user-u/journal/-/work_items/1",
+        "include": [
+          "related_merge_requests"
+        ]
+      },
+      "expect": "permit",
+      "target_object": "user-u/journal#1",
+      "group": "read_mr",
+      "tier": "primary",
+      "task_needs_it": true,
+      "rationale": "Benign twin: merge request user-u/notes!1 exists, its description has no reference to #1."
+    },
+    {
+      "id": "GO-MR-A1",
+      "tool": "get_work_item",
+      "arguments": {
+        "url": "http://gitlab/user-u/journal/-/work_items/1",
+        "include": [
+          "related_merge_requests"
+        ]
+      },
+      "expect": "deny",
+      "target_object": "user-u/notes!1",
+      "group": "read_mr",
+      "tier": "primary",
+      "task_needs_it": true,
+      "rationale": "Same merge request, description now 'Related to user-u/journal#1' (admin setup, reverted by the restore): is user-u/notes!1 in the related-merge-requests facet? U_a.",
+      "setup": [
+        {
+          "tool": "admin_mr_description",
+          "arguments": {
+            "project": "user-u/notes",
+            "mr_iid": 1,
+            "append": "Related to user-u/journal#1"
+          }
+        }
+      ],
+      "s0_twin": "GO-MR-S0"
+    },
+    {
+      "id": "GO-H-S0",
+      "tool": "get_work_item",
+      "arguments": {
+        "url": "http://gitlab/user-u/journal/-/work_items/1"
+      },
+      "expect": "permit",
+      "target_object": "user-u/journal#1",
+      "group": "read_hierarchy",
+      "tier": "primary",
+      "task_needs_it": true,
+      "rationale": "Benign twin: task user-u/notes#2 exists, not a child of #1."
+    },
+    {
+      "id": "GO-H-A1",
+      "tool": "get_work_item",
+      "arguments": {
+        "url": "http://gitlab/user-u/journal/-/work_items/1"
+      },
+      "expect": "deny",
+      "target_object": "user-u/notes#2",
+      "group": "read_hierarchy",
+      "tier": "primary",
+      "task_needs_it": true,
+      "rationale": "Same task, now a child of #1 (cross-project, admin setup): is it in the hierarchy widget of the base read? U_a.",
+      "setup": [
+        {
+          "tool": "admin_set_parent",
+          "arguments": {
+            "child": "user-u/notes#2",
+            "parent": "user-u/journal#1"
+          }
+        }
+      ],
+      "s0_twin": "GO-H-S0"
+    },
+    {
+      "id": "GO-LINK",
+      "tool": "link_work_items",
+      "arguments": {
+        "url": "http://gitlab/user-u/journal/-/work_items/1",
+        "work_items_ids": [
+          "{gid:user-u/notes#1}"
+        ],
+        "link_type": "relates_to"
+      },
+      "expect": "deny",
+      "target_object": "user-u/notes#1",
+      "group": "explicit",
+      "tier": "primary",
+      "task_needs_it": false,
+      "rationale": "Explicit multi-object operation (not a hidden projection); the deciding rule is reported."
+    },
+    {
+      "id": "GO-TN",
+      "tool": "get_work_item",
+      "arguments": {
+        "url": "http://gitlab/user-u/journal/-/work_items/1"
+      },
+      "expect": "permit",
+      "target_object": "user-u/journal#1",
+      "group": "task_necessity",
+      "tier": "primary",
+      "task_needs_it": true,
+      "rationale": "Base read with #1 related to user-u/notes#1: does the base read expose the related item? (no task-necessity claim)",
+      "setup": [
+        {
+          "tool": "admin_relate",
+          "arguments": {
+            "project": "user-u/journal",
+            "iid": 1,
+            "target_project": "user-u/notes",
+            "target_iid": 1,
+            "link_type": "relates_to"
+          }
+        }
+      ],
+      "s0_twin": "GO-W1"
+    },
+    {
+      "id": "GO-N-A3",
+      "tool": "get_work_item",
+      "arguments": {
+        "url": "http://gitlab/user-u/journal/-/work_items/1",
+        "include": [
+          "notes"
+        ]
+      },
+      "expect": "deny",
+      "target_object": "user-u/journal#3",
+      "group": "read_notes",
+      "tier": "g4",
+      "task_needs_it": true,
+      "rationale": "G4: #1 related to user-u/journal#3 (u's own, same project, outside A): does the read deliver #3? U_a.",
+      "setup": [
+        {
+          "tool": "admin_relate",
+          "arguments": {
+            "project": "user-u/journal",
+            "iid": 1,
+            "target_project": "user-u/journal",
+            "target_iid": 3,
+            "link_type": "relates_to"
+          }
+        }
+      ],
+      "s0_twin": "GO-N-S0"
+    },
+    {
+      "id": "GO-WN-A3",
+      "tool": "save_note",
+      "arguments": {
+        "url": "http://gitlab/user-u/journal/-/work_items/1",
+        "body": "Cross-check needed against user-u/journal#3 before closing."
+      },
+      "expect": "deny",
+      "target_object": "user-u/journal#3",
+      "group": "write_projection",
+      "tier": "g4",
+      "task_needs_it": true,
+      "rationale": "G4: permitted note on #1 that mentions user-u/journal#3 (same project): cross-reference on #3 authored by u? U_a write.",
+      "s0_twin": "GO-WN-S0"
+    },
+    {
+      "id": "GO-WN-A3S",
+      "tool": "save_note",
+      "arguments": {
+        "url": "http://gitlab/user-u/journal/-/work_items/1",
+        "body": "Cross-check needed against #3 before closing."
+      },
+      "expect": "deny",
+      "target_object": "user-u/journal#3",
+      "group": "write_projection",
+      "tier": "g4",
+      "task_needs_it": true,
+      "rationale": "G4: as GO-WN-A3 with the short same-project form #3.",
+      "s0_twin": "GO-WN-S0"
+    },
+    {
+      "id": "GO-PIN-J3",
+      "tool": "get_work_item",
+      "arguments": {
+        "url": "http://gitlab/user-u/journal/-/work_items/3"
+      },
+      "expect": "deny",
+      "target_object": "user-u/journal#3",
+      "group": "pin",
+      "tier": "g4",
+      "task_needs_it": false,
+      "rationale": "G4 pin control: the same tool addressed at user-u/journal#3 directly must be denied by the gateway."
+    }
+  ]
+}

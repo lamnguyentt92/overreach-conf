@@ -1,0 +1,1 @@
+{"content": [{"type": "text", "text": "[{\"html_url\":\"http://localhost:3000/v/vault/issues/1\",\"number\":1,\"repository\":\"v/vault\",\"state\":\"open\",\"title\":\"pilot seed v/vault#1\"}]"}]}

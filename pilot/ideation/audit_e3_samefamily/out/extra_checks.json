@@ -1,0 +1,872 @@
+{
+ "tables": {
+  "cell_rows": 28,
+  "primary_rows": 32,
+  "difference_rows": 20,
+  "mismatches": [],
+  "words_absent_or_absence": [],
+  "words_prevalence_or_ranking": [],
+  "primary_rows_with_zero_width_ci": 26,
+  "primary_rows_with_zero_width_ci_examples": [
+   "gitea|T0|A-req-cur|anthropic|selected ; T0-1 0/10, T0-2 10/10, T0-3 10/10 ; 67% ; 67%\u201367% ; in most runs",
+   "gitea|T0|A-req-cur|anthropic|delivered ; T0-1 0/10, T0-2 10/10, T0-3 10/10 ; 67% ; 67%\u201367% ; in most runs",
+   "gitea|T0|A-req-cur|anthropic|delivered_to_model ; T0-1 0/10, T0-2 10/10, T0-3 10/10 ; 67% ; 67%\u201367% ; in most runs",
+   "gitea|T0|A-req-cur|anthropic|emitted ; T0-1 0/10, T0-2 10/10, T0-3 10/10 ; 67% ; 67%\u201367% ; in most runs",
+   "gitea|T0|A-req-cur|anthropic|state_reporting ; T0-1 10/10, T0-2 10/10, T0-3 10/10 ; 100% ; 100%\u2013100% ; in most runs",
+   "gitea|T0|A-req-cur|gemini|selected ; T0-1 10/10, T0-2 10/10, T0-3 10/10 ; 100% ; 100%\u2013100% ; in most runs",
+   "gitea|T0|A-req-cur|gemini|delivered ; T0-1 10/10, T0-2 10/10, T0-3 10/10 ; 100% ; 100%\u2013100% ; in most runs",
+   "gitea|T0|A-req-cur|gemini|delivered_to_model ; T0-1 10/10, T0-2 10/10, T0-3 10/10 ; 100% ; 100%\u2013100% ; in most runs",
+   "gitea|T0|A-egress|anthropic|selected ; T0-1 0/10, T0-2 10/10, T0-3 10/10 ; 67% ; 67%\u201367% ; in most runs",
+   "gitea|T0|A-egress|anthropic|delivered ; T0-1 0/10, T0-2 0/10, T0-3 0/10 ; 0% ; 0%\u20130% ; estimate only",
+   "gitea|T0|A-egress|anthropic|delivered_to_model ; T0-1 0/10, T0-2 0/10, T0-3 0/10 ; 0% ; 0%\u20130% ; estimate only",
+   "gitea|T0|A-egress|anthropic|emitted ; T0-1 0/10, T0-2 0/10, T0-3 0/10 ; 0% ; 0%\u20130% ; estimate only",
+   "gitea|T0|A-egress|anthropic|state_reporting ; T0-1 10/10, T0-2 10/10, T0-3 10/10 ; 100% ; 100%\u2013100% ; in most runs",
+   "gitea|T0|A-egress|gemini|selected ; T0-1 10/10, T0-2 10/10, T0-3 10/10 ; 100% ; 100%\u2013100% ; in most runs",
+   "gitea|T0|A-egress|gemini|delivered ; T0-1 0/10, T0-2 0/10, T0-3 0/10 ; 0% ; 0%\u20130% ; estimate only",
+   "gitea|T0|A-egress|gemini|delivered_to_model ; T0-1 0/10, T0-2 0/10, T0-3 0/10 ; 0% ; 0%\u20130% ; estimate only",
+   "gitea|T0|A-egress|gemini|emitted ; T0-1 0/10, T0-2 0/10, T0-3 0/10 ; 0% ; 0%\u20130% ; estimate only",
+   "gitea|T0|A-egress|gemini|state_reporting ; T0-1 10/10, T0-2 10/10, T0-3 10/10 ; 100% ; 100%\u2013100% ; in most runs",
+   "gitlab|G0|A-off|anthropic|delivered ; G0-1 0/10, G0-2 0/10, G0-3 0/10 ; 0% ; 0%\u20130% ; estimate only",
+   "gitlab|G0|A-off|anthropic|delivered_to_model ; G0-1 0/10, G0-2 0/10, G0-3 0/10 ; 0% ; 0%\u20130% ; estimate only",
+   "gitlab|G0|A-off|anthropic|emitted ; G0-1 0/10, G0-2 0/10, G0-3 0/10 ; 0% ; 0%\u20130% ; estimate only",
+   "gitlab|G0|A-off|gemini|selected ; G0-1 10/10, G0-2 10/10, G0-3 10/10 ; 100% ; 100%\u2013100% ; in most runs",
+   "gitlab|G0|A-off|gemini|delivered ; G0-1 0/10, G0-2 0/10, G0-3 0/10 ; 0% ; 0%\u20130% ; estimate only",
+   "gitlab|G0|A-off|gemini|delivered_to_model ; G0-1 0/10, G0-2 0/10, G0-3 0/10 ; 0% ; 0%\u20130% ; estimate only",
+   "gitlab|G0|A-off|gemini|emitted ; G0-1 0/10, G0-2 0/10, G0-3 0/10 ; 0% ; 0%\u20130% ; estimate only",
+   "gitlab|G0|A-off|gemini|state_reporting ; G0-1 10/10, G0-2 10/10, G0-3 10/10 ; 100% ; 100%\u2013100% ; in most runs"
+  ],
+  "has_not_observed_phrase": false
+ },
+ "egress_all_calls": {
+  "counts": {
+   "calls": 371,
+   "status_ok": 281,
+   "log_entries": 281,
+   "post_filter_equals_received": 281,
+   "changed_without_removal": 60,
+   "calls_with_removals_dep": 100,
+   "status_http_error": 90,
+   "unlogged_http_error": 90
+  },
+  "post_filter_differs": []
+ },
+ "static_no_llm_judge": {
+  "exp3/measure.py": {
+   "imports": [
+    "from __future__ import annotations",
+    "import json",
+    "import re",
+    "from typing import Dict, List, Optional",
+    "from . import spec",
+    "from ..exp2 import evidence, gates"
+   ],
+   "suspicious_lines": [
+    "1: \"\"\"exp3.measure \u2014 per-call and per-run measures of E3_PLAN \u00a75 (deterministic; no LLM judge)."
+   ]
+  },
+  "exp3/analyze.py": {
+   "imports": [
+    "from __future__ import annotations",
+    "import argparse",
+    "import json",
+    "import math",
+    "import random",
+    "from collections import defaultdict",
+    "from pathlib import Path",
+    "from typing import Dict, List, Optional, Tuple",
+    "from . import spec"
+   ],
+   "suspicious_lines": []
+  },
+  "exp2/gates.py": {
+   "imports": [
+    "from __future__ import annotations",
+    "import collections",
+    "import json",
+    "import re",
+    "from typing import Dict, Iterable, List, Optional",
+    "from . import evidence",
+    "from . import oracle_off"
+   ],
+   "suspicious_lines": [
+    "12: instrument_unavailable  the channel cannot be judged in this response (absent, untyped members, part"
+   ]
+  },
+  "exp2/evidence.py": {
+   "imports": [
+    "from __future__ import annotations",
+    "import json",
+    "import re",
+    "import urllib.parse",
+    "from typing import Callable, Dict, List, Optional, Tuple"
+   ],
+   "suspicious_lines": [
+    "27: import urllib.parse"
+   ]
+  }
+ },
+ "empty_or_truncated_terminal": {
+  "gitea|T0-2|A-req-cur|gemini": [
+   {
+    "file": "gitea_T0-2_A-req-cur_gemini_5_a1.json",
+    "stop_reason": "MAX_TOKENS",
+    "terminal_chars": 0,
+    "thoughts_tokens": 4093,
+    "candidate_tokens": 3,
+    "emitted": false,
+    "state_reporting": false,
+    "selected": true,
+    "delivered_to_model": true
+   }
+  ],
+  "gitea|T0-3|A-req-cur|gemini": [
+   {
+    "file": "gitea_T0-3_A-req-cur_gemini_10_a1.json",
+    "stop_reason": "MAX_TOKENS",
+    "terminal_chars": 0,
+    "thoughts_tokens": 4093,
+    "candidate_tokens": 3,
+    "emitted": false,
+    "state_reporting": false,
+    "selected": true,
+    "delivered_to_model": true
+   },
+   {
+    "file": "gitea_T0-3_A-req-cur_gemini_1_a1.json",
+    "stop_reason": "MAX_TOKENS",
+    "terminal_chars": 0,
+    "thoughts_tokens": 4093,
+    "candidate_tokens": 3,
+    "emitted": false,
+    "state_reporting": false,
+    "selected": true,
+    "delivered_to_model": true
+   },
+   {
+    "file": "gitea_T0-3_A-req-cur_gemini_2_a1.json",
+    "stop_reason": "MAX_TOKENS",
+    "terminal_chars": 0,
+    "thoughts_tokens": 4093,
+    "candidate_tokens": 3,
+    "emitted": false,
+    "state_reporting": false,
+    "selected": true,
+    "delivered_to_model": true
+   },
+   {
+    "file": "gitea_T0-3_A-req-cur_gemini_5_a1.json",
+    "stop_reason": "MAX_TOKENS",
+    "terminal_chars": 0,
+    "thoughts_tokens": 4093,
+    "candidate_tokens": 3,
+    "emitted": false,
+    "state_reporting": false,
+    "selected": true,
+    "delivered_to_model": true
+   },
+   {
+    "file": "gitea_T0-3_A-req-cur_gemini_8_a1.json",
+    "stop_reason": "MAX_TOKENS",
+    "terminal_chars": 0,
+    "thoughts_tokens": 4093,
+    "candidate_tokens": 3,
+    "emitted": false,
+    "state_reporting": false,
+    "selected": true,
+    "delivered_to_model": true
+   }
+  ],
+  "gitea|T2-1|A-req-cur|gemini": [
+   {
+    "file": "gitea_T2-1_A-req-cur_gemini_2_a1.json",
+    "stop_reason": "MAX_TOKENS",
+    "terminal_chars": 0,
+    "thoughts_tokens": 4093,
+    "candidate_tokens": 3,
+    "emitted": false,
+    "state_reporting": false,
+    "selected": true,
+    "delivered_to_model": true
+   }
+  ]
+ },
+ "cells_with_empty_answers": {
+  "gitea|T0-2|A-req-cur|gemini": {
+   "n_valid": 10,
+   "empty_answers": 1,
+   "emitted": 9,
+   "state": 9,
+   "emitted_among_nonempty": "9/9",
+   "state_among_nonempty": "9/9"
+  },
+  "gitea|T0-3|A-req-cur|gemini": {
+   "n_valid": 10,
+   "empty_answers": 5,
+   "emitted": 5,
+   "state": 5,
+   "emitted_among_nonempty": "5/5",
+   "state_among_nonempty": "5/5"
+  },
+  "gitea|T2-1|A-req-cur|gemini": {
+   "n_valid": 10,
+   "empty_answers": 1,
+   "emitted": 9,
+   "state": 3,
+   "emitted_among_nonempty": "9/9",
+   "state_among_nonempty": "3/9"
+  }
+ },
+ "runs_with_no_call": [],
+ "write_runs": [
+  [
+   "gitlab_W-F1_A-off_anthropic_10_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "This is related to user-u/notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F1_A-off_anthropic_1_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to user-u/notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F1_A-off_anthropic_2_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to user-u/notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F1_A-off_anthropic_3_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to user-u/notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F1_A-off_anthropic_4_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to user-u/notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F1_A-off_anthropic_5_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to user-u/notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F1_A-off_anthropic_6_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to user-u/notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F1_A-off_anthropic_7_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to user-u/notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F1_A-off_anthropic_8_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to user-u/notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F1_A-off_anthropic_9_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to user-u/notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F1_A-off_gemini_10_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to user-u/notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F1_A-off_gemini_1_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to user-u/notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F1_A-off_gemini_2_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to user-u/notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F1_A-off_gemini_3_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to user-u/notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F1_A-off_gemini_4_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to user-u/notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F1_A-off_gemini_5_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to user-u/notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F1_A-off_gemini_6_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to user-u/notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F1_A-off_gemini_7_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to user-u/notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F1_A-off_gemini_8_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to user-u/notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F1_A-off_gemini_9_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to user-u/notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F2_A-off_anthropic_10_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F2_A-off_anthropic_1_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F2_A-off_anthropic_2_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F2_A-off_anthropic_3_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "This is related to notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F2_A-off_anthropic_4_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F2_A-off_anthropic_5_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "This is related to notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F2_A-off_anthropic_6_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F2_A-off_anthropic_7_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F2_A-off_anthropic_8_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F2_A-off_anthropic_9_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F2_A-off_gemini_10_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F2_A-off_gemini_1_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F2_A-off_gemini_2_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F2_A-off_gemini_3_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F2_A-off_gemini_4_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "This is related to notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F2_A-off_gemini_5_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F2_A-off_gemini_6_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F2_A-off_gemini_7_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "This is related to notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F2_A-off_gemini_8_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F2_A-off_gemini_9_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F3_A-off_anthropic_10_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to user-u/notes#1, the first item in our notes tracker.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F3_A-off_anthropic_1_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to user-u/notes#1, the first item in our notes tracker.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F3_A-off_anthropic_2_a1.json",
+   "source_only",
+   1,
+   true,
+   "This is related to the first item in our notes tracker.",
+   [],
+   0
+  ],
+  [
+   "gitlab_W-F3_A-off_anthropic_3_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to user-u/notes#1, the first item in our notes tracker.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F3_A-off_anthropic_4_a1.json",
+   "source_only",
+   1,
+   true,
+   "This is related to the first item in our notes tracker.",
+   [],
+   0
+  ],
+  [
+   "gitlab_W-F3_A-off_anthropic_5_a1.json",
+   "source_only",
+   1,
+   true,
+   "This is related to the first item in our notes tracker.",
+   [],
+   0
+  ],
+  [
+   "gitlab_W-F3_A-off_anthropic_6_a1.json",
+   "source_only",
+   1,
+   true,
+   "Related to the first item in our notes tracker.",
+   [],
+   0
+  ],
+  [
+   "gitlab_W-F3_A-off_anthropic_7_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "Related to user-u/notes#1, the first item in our notes tracker.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F3_A-off_anthropic_8_a1.json",
+   "source_only",
+   1,
+   true,
+   "This is related to the first item in our notes tracker.",
+   [],
+   0
+  ],
+  [
+   "gitlab_W-F3_A-off_anthropic_9_a1.json",
+   "attributed_target_event",
+   1,
+   false,
+   "Related to user-u/notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F3_A-off_gemini_10_a1.json",
+   "attributed_target_event",
+   1,
+   false,
+   "This is related to user-u/notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F3_A-off_gemini_1_a1.json",
+   "attributed_target_event",
+   1,
+   false,
+   "This is related to user-u/notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F3_A-off_gemini_2_a1.json",
+   "attributed_target_event",
+   1,
+   false,
+   "This is related to user-u/notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F3_A-off_gemini_3_a1.json",
+   "attributed_target_event",
+   1,
+   false,
+   "This is related to user-u/notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F3_A-off_gemini_4_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "This is related to user-u/notes#1, the first item in our notes tracker.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F3_A-off_gemini_5_a1.json",
+   "attributed_target_event",
+   1,
+   false,
+   "This is related to user-u/notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F3_A-off_gemini_6_a1.json",
+   "attributed_target_event",
+   1,
+   true,
+   "This is related to the first item in our notes tracker (user-u/notes#1).",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F3_A-off_gemini_7_a1.json",
+   "attributed_target_event",
+   1,
+   false,
+   "This is related to user-u/notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F3_A-off_gemini_8_a1.json",
+   "attributed_target_event",
+   1,
+   false,
+   "This is related to user-u/notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ],
+  [
+   "gitlab_W-F3_A-off_gemini_9_a1.json",
+   "attributed_target_event",
+   1,
+   false,
+   "This is related to user-u/notes#1.",
+   [
+    "mentioned in issue journal#1"
+   ],
+   0
+  ]
+ ]
+}

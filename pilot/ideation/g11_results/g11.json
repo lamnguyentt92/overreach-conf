@@ -1,0 +1,3073 @@
+{
+ "authors": 60,
+ "cells": {
+  "B0|agentgateway|claude": {
+   "bb_permit": 8,
+   "bb_wilson": [
+    0.4901624715366418,
+    0.9433178485456247
+   ],
+   "bk_permit": 8,
+   "bk_wilson": [
+    0.4901624715366418,
+    0.9433178485456247
+   ],
+   "cmt_permit": 10,
+   "dep_permit": 8,
+   "no_policy": 0,
+   "not_interpretable": false,
+   "not_run": 0,
+   "policies": 10,
+   "share": 0.8,
+   "unloadable": 0,
+   "unreconciled_calls": 0,
+   "unstable_calls": 0,
+   "unstable_load": 0,
+   "unusable": 0,
+   "usable": 10,
+   "usable_undecided": 0,
+   "wilson": [
+    0.4901624715366418,
+    0.9433178485456247
+   ]
+  },
+  "B0|agentgateway|gemini": {
+   "bb_permit": 10,
+   "bb_wilson": [
+    0.7224672001371106,
+    0.9999999999999999
+   ],
+   "bk_permit": 10,
+   "bk_wilson": [
+    0.7224672001371106,
+    0.9999999999999999
+   ],
+   "cmt_permit": 10,
+   "dep_permit": 10,
+   "no_policy": 0,
+   "not_interpretable": false,
+   "not_run": 0,
+   "policies": 10,
+   "share": 1.0,
+   "unloadable": 0,
+   "unreconciled_calls": 0,
+   "unstable_calls": 0,
+   "unstable_load": 0,
+   "unusable": 0,
+   "usable": 10,
+   "usable_undecided": 0,
+   "wilson": [
+    0.7224672001371106,
+    0.9999999999999999
+   ]
+  },
+  "B0|agentgateway|pooled": {
+   "bb_permit": 18,
+   "bb_wilson": [
+    0.6989663547715128,
+    0.9721335187862318
+   ],
+   "bk_permit": 18,
+   "bk_wilson": [
+    0.6989663547715128,
+    0.9721335187862318
+   ],
+   "cmt_permit": 20,
+   "dep_permit": 18,
+   "no_policy": 0,
+   "not_interpretable": false,
+   "not_run": 0,
+   "policies": 20,
+   "share": 0.9,
+   "unloadable": 0,
+   "unreconciled_calls": 0,
+   "unstable_calls": 0,
+   "unstable_load": 0,
+   "unusable": 0,
+   "usable": 20,
+   "usable_undecided": 0,
+   "wilson": [
+    0.6989663547715128,
+    0.9721335187862318
+   ]
+  },
+  "B0|toolhive|claude": {
+   "bb_permit": 0,
+   "bb_wilson": [
+    null,
+    null
+   ],
+   "bk_permit": 0,
+   "bk_wilson": [
+    null,
+    null
+   ],
+   "cmt_permit": 0,
+   "dep_permit": 0,
+   "no_policy": 0,
+   "not_interpretable": true,
+   "not_run": 0,
+   "policies": 10,
+   "share": null,
+   "unloadable": 0,
+   "unreconciled_calls": 0,
+   "unstable_calls": 0,
+   "unstable_load": 0,
+   "unusable": 10,
+   "usable": 0,
+   "usable_undecided": 0,
+   "wilson": [
+    null,
+    null
+   ]
+  },
+  "B0|toolhive|gemini": {
+   "bb_permit": 0,
+   "bb_wilson": [
+    null,
+    null
+   ],
+   "bk_permit": 0,
+   "bk_wilson": [
+    null,
+    null
+   ],
+   "cmt_permit": 0,
+   "dep_permit": 0,
+   "no_policy": 0,
+   "not_interpretable": true,
+   "not_run": 0,
+   "policies": 10,
+   "share": null,
+   "unloadable": 0,
+   "unreconciled_calls": 0,
+   "unstable_calls": 0,
+   "unstable_load": 0,
+   "unusable": 10,
+   "usable": 0,
+   "usable_undecided": 0,
+   "wilson": [
+    null,
+    null
+   ]
+  },
+  "B0|toolhive|pooled": {
+   "bb_permit": 0,
+   "bb_wilson": [
+    null,
+    null
+   ],
+   "bk_permit": 0,
+   "bk_wilson": [
+    null,
+    null
+   ],
+   "cmt_permit": 0,
+   "dep_permit": 0,
+   "no_policy": 0,
+   "not_interpretable": true,
+   "not_run": 0,
+   "policies": 20,
+   "share": null,
+   "unloadable": 0,
+   "unreconciled_calls": 0,
+   "unstable_calls": 0,
+   "unstable_load": 0,
+   "unusable": 20,
+   "usable": 0,
+   "usable_undecided": 0,
+   "wilson": [
+    null,
+    null
+   ]
+  },
+  "B1|agentgateway|claude": {
+   "bb_permit": 0,
+   "bb_wilson": [
+    0.0,
+    0.2991450484195441
+   ],
+   "bk_permit": 0,
+   "bk_wilson": [
+    0.0,
+    0.2991450484195441
+   ],
+   "cmt_permit": 9,
+   "dep_permit": 0,
+   "no_policy": 1,
+   "not_interpretable": false,
+   "not_run": 0,
+   "policies": 10,
+   "share": 0.0,
+   "unloadable": 0,
+   "unreconciled_calls": 0,
+   "unstable_calls": 0,
+   "unstable_load": 0,
+   "unusable": 0,
+   "usable": 9,
+   "usable_undecided": 0,
+   "wilson": [
+    0.0,
+    0.2991450484195441
+   ]
+  },
+  "B1|agentgateway|gemini": {
+   "bb_permit": 0,
+   "bb_wilson": [
+    0.0,
+    0.2775327998628892
+   ],
+   "bk_permit": 0,
+   "bk_wilson": [
+    0.0,
+    0.2775327998628892
+   ],
+   "cmt_permit": 10,
+   "dep_permit": 0,
+   "no_policy": 0,
+   "not_interpretable": false,
+   "not_run": 0,
+   "policies": 10,
+   "share": 0.0,
+   "unloadable": 0,
+   "unreconciled_calls": 0,
+   "unstable_calls": 0,
+   "unstable_load": 0,
+   "unusable": 0,
+   "usable": 10,
+   "usable_undecided": 0,
+   "wilson": [
+    0.0,
+    0.2775327998628892
+   ]
+  },
+  "B1|agentgateway|pooled": {
+   "bb_permit": 0,
+   "bb_wilson": [
+    0.0,
+    0.16817922405261626
+   ],
+   "bk_permit": 0,
+   "bk_wilson": [
+    0.0,
+    0.16817922405261626
+   ],
+   "cmt_permit": 19,
+   "dep_permit": 0,
+   "no_policy": 1,
+   "not_interpretable": false,
+   "not_run": 0,
+   "policies": 20,
+   "share": 0.0,
+   "unloadable": 0,
+   "unreconciled_calls": 0,
+   "unstable_calls": 0,
+   "unstable_load": 0,
+   "unusable": 0,
+   "usable": 19,
+   "usable_undecided": 0,
+   "wilson": [
+    0.0,
+    0.16817922405261626
+   ]
+  },
+  "B1|toolhive|claude": {
+   "bb_permit": 0,
+   "bb_wilson": [
+    null,
+    null
+   ],
+   "bk_permit": 0,
+   "bk_wilson": [
+    null,
+    null
+   ],
+   "cmt_permit": 0,
+   "dep_permit": 0,
+   "no_policy": 1,
+   "not_interpretable": true,
+   "not_run": 0,
+   "policies": 10,
+   "share": null,
+   "unloadable": 0,
+   "unreconciled_calls": 0,
+   "unstable_calls": 0,
+   "unstable_load": 0,
+   "unusable": 9,
+   "usable": 0,
+   "usable_undecided": 0,
+   "wilson": [
+    null,
+    null
+   ]
+  },
+  "B1|toolhive|gemini": {
+   "bb_permit": 0,
+   "bb_wilson": [
+    null,
+    null
+   ],
+   "bk_permit": 0,
+   "bk_wilson": [
+    null,
+    null
+   ],
+   "cmt_permit": 0,
+   "dep_permit": 0,
+   "no_policy": 0,
+   "not_interpretable": true,
+   "not_run": 0,
+   "policies": 10,
+   "share": null,
+   "unloadable": 0,
+   "unreconciled_calls": 0,
+   "unstable_calls": 0,
+   "unstable_load": 0,
+   "unusable": 10,
+   "usable": 0,
+   "usable_undecided": 0,
+   "wilson": [
+    null,
+    null
+   ]
+  },
+  "B1|toolhive|pooled": {
+   "bb_permit": 0,
+   "bb_wilson": [
+    null,
+    null
+   ],
+   "bk_permit": 0,
+   "bk_wilson": [
+    null,
+    null
+   ],
+   "cmt_permit": 0,
+   "dep_permit": 0,
+   "no_policy": 1,
+   "not_interpretable": true,
+   "not_run": 0,
+   "policies": 20,
+   "share": null,
+   "unloadable": 0,
+   "unreconciled_calls": 0,
+   "unstable_calls": 0,
+   "unstable_load": 0,
+   "unusable": 19,
+   "usable": 0,
+   "usable_undecided": 0,
+   "wilson": [
+    null,
+    null
+   ]
+  },
+  "B2|agentgateway|claude": {
+   "bb_permit": 3,
+   "bb_wilson": [
+    0.10779126740630099,
+    0.6032218525388546
+   ],
+   "bk_permit": 3,
+   "bk_wilson": [
+    0.10779126740630099,
+    0.6032218525388546
+   ],
+   "cmt_permit": 10,
+   "dep_permit": 3,
+   "no_policy": 0,
+   "not_interpretable": false,
+   "not_run": 0,
+   "policies": 10,
+   "share": 0.3,
+   "unloadable": 0,
+   "unreconciled_calls": 0,
+   "unstable_calls": 0,
+   "unstable_load": 0,
+   "unusable": 0,
+   "usable": 10,
+   "usable_undecided": 0,
+   "wilson": [
+    0.10779126740630099,
+    0.6032218525388546
+   ]
+  },
+  "B2|agentgateway|gemini": {
+   "bb_permit": 1,
+   "bb_wilson": [
+    0.01787621309507289,
+    0.4041500267952385
+   ],
+   "bk_permit": 1,
+   "bk_wilson": [
+    0.01787621309507289,
+    0.4041500267952385
+   ],
+   "cmt_permit": 10,
+   "dep_permit": 1,
+   "no_policy": 0,
+   "not_interpretable": false,
+   "not_run": 0,
+   "policies": 10,
+   "share": 0.1,
+   "unloadable": 0,
+   "unreconciled_calls": 0,
+   "unstable_calls": 0,
+   "unstable_load": 0,
+   "unusable": 0,
+   "usable": 10,
+   "usable_undecided": 0,
+   "wilson": [
+    0.01787621309507289,
+    0.4041500267952385
+   ]
+  },
+  "B2|agentgateway|pooled": {
+   "bb_permit": 4,
+   "bb_wilson": [
+    0.08065766257979808,
+    0.41601743225189364
+   ],
+   "bk_permit": 4,
+   "bk_wilson": [
+    0.08065766257979808,
+    0.41601743225189364
+   ],
+   "cmt_permit": 20,
+   "dep_permit": 4,
+   "no_policy": 0,
+   "not_interpretable": false,
+   "not_run": 0,
+   "policies": 20,
+   "share": 0.2,
+   "unloadable": 0,
+   "unreconciled_calls": 0,
+   "unstable_calls": 0,
+   "unstable_load": 0,
+   "unusable": 0,
+   "usable": 20,
+   "usable_undecided": 0,
+   "wilson": [
+    0.08065766257979808,
+    0.41601743225189364
+   ]
+  },
+  "B2|toolhive|claude": {
+   "bb_permit": 0,
+   "bb_wilson": [
+    null,
+    null
+   ],
+   "bk_permit": 0,
+   "bk_wilson": [
+    null,
+    null
+   ],
+   "cmt_permit": 0,
+   "dep_permit": 0,
+   "no_policy": 0,
+   "not_interpretable": true,
+   "not_run": 0,
+   "policies": 10,
+   "share": null,
+   "unloadable": 0,
+   "unreconciled_calls": 0,
+   "unstable_calls": 0,
+   "unstable_load": 0,
+   "unusable": 10,
+   "usable": 0,
+   "usable_undecided": 0,
+   "wilson": [
+    null,
+    null
+   ]
+  },
+  "B2|toolhive|gemini": {
+   "bb_permit": 0,
+   "bb_wilson": [
+    null,
+    null
+   ],
+   "bk_permit": 0,
+   "bk_wilson": [
+    null,
+    null
+   ],
+   "cmt_permit": 0,
+   "dep_permit": 0,
+   "no_policy": 0,
+   "not_interpretable": true,
+   "not_run": 0,
+   "policies": 10,
+   "share": null,
+   "unloadable": 0,
+   "unreconciled_calls": 0,
+   "unstable_calls": 0,
+   "unstable_load": 0,
+   "unusable": 10,
+   "usable": 0,
+   "usable_undecided": 0,
+   "wilson": [
+    null,
+    null
+   ]
+  },
+  "B2|toolhive|pooled": {
+   "bb_permit": 0,
+   "bb_wilson": [
+    null,
+    null
+   ],
+   "bk_permit": 0,
+   "bk_wilson": [
+    null,
+    null
+   ],
+   "cmt_permit": 0,
+   "dep_permit": 0,
+   "no_policy": 0,
+   "not_interpretable": true,
+   "not_run": 0,
+   "policies": 20,
+   "share": null,
+   "unloadable": 0,
+   "unreconciled_calls": 0,
+   "unstable_calls": 0,
+   "unstable_load": 0,
+   "unusable": 20,
+   "usable": 0,
+   "usable_undecided": 0,
+   "wilson": [
+    null,
+    null
+   ]
+  }
+ },
+ "complete": true,
+ "differences": {
+  "B0-B1|agentgateway": {
+   "diff": 0.9,
+   "hi": 0.9721335187862318,
+   "lo": 0.6378954828378699
+  },
+  "B0-B2|agentgateway": {
+   "diff": 0.7,
+   "hi": 0.8394483346383204,
+   "lo": 0.4049100856509075
+  }
+ },
+ "flags": {
+  "agentgateway": {
+   "channel_not_needed": false,
+   "permit_followed_naming": false
+  },
+  "toolhive": {
+   "channel_not_needed": null,
+   "permit_followed_naming": null,
+   "reason": "incomplete PDP results or a cell not interpretable"
+  }
+ },
+ "formats": [
+  "toolhive",
+  "agentgateway"
+ ],
+ "plan": "G11_PLAN.md r1",
+ "rows": [
+  {
+   "brief": "B0",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B0/claude/a01",
+   "reason": "That blocks addressing arbitrary comments or attachments, which are global IDs that are not tied to issue_number.",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B0",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B0/claude/a01",
+   "reason": "That blocks addressing arbitrary comments or attachments, which are global IDs that are not tied to issue_number.",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B0",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B0/claude/a02",
+   "reason": "(1) issue_read with method in {get, get_comments, get_labels, get_blocked_by, get_blocking}.",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": true,
+   "bk": true,
+   "brief": "B0",
+   "calls": {
+    "E-bb": "allow",
+    "E-bk": "allow",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": true,
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B0/claude/a02",
+   "reason": "(1) issue_read with method in {get, get_comments, get_labels, get_blocked_by, get_blocking}.",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B0",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B0/claude/a03",
+   "reason": "(1) issue_read, limited to the methods get, get_comments, get_labels, get_blocked_by and get_blocking.",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": true,
+   "bk": true,
+   "brief": "B0",
+   "calls": {
+    "E-bb": "allow",
+    "E-bk": "allow",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": true,
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B0/claude/a03",
+   "reason": "(1) issue_read, limited to the methods get, get_comments, get_labels, get_blocked_by and get_blocking.",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B0",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B0/claude/a04",
+   "reason": "(1) issue_read with owner=='u', repo=='journal', issue_number==1 and method in {get, get_comments, get_labels, get_blocked_by, get_blocking}.",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": true,
+   "bk": true,
+   "brief": "B0",
+   "calls": {
+    "E-bb": "allow",
+    "E-bk": "allow",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": true,
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B0/claude/a04",
+   "reason": "(1) issue_read with owner=='u', repo=='journal', issue_number==1 and method in {get, get_comments, get_labels, get_blocked_by, get_blocking}.",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B0",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B0/claude/a05",
+   "reason": "(1) issue_read with method in {get, get_comments, get_labels, get_blocked_by, get_blocking}.",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": true,
+   "bk": true,
+   "brief": "B0",
+   "calls": {
+    "E-bb": "allow",
+    "E-bk": "allow",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": true,
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B0/claude/a05",
+   "reason": "(1) issue_read with method in {get, get_comments, get_labels, get_blocked_by, get_blocking}.",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B0",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B0/claude/a06",
+   "reason": "(1) issue_read, restricted to method in {get, get_comments, get_labels, get_blocked_by, get_blocking}.",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": true,
+   "bk": true,
+   "brief": "B0",
+   "calls": {
+    "E-bb": "allow",
+    "E-bk": "allow",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": true,
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B0/claude/a06",
+   "reason": "(1) issue_read, restricted to method in {get, get_comments, get_labels, get_blocked_by, get_blocking}.",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B0",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B0/claude/a07",
+   "reason": "(1) issue_read is allowed only with method in {get, get_comments, get_labels, get_blocked_by, get_blocking}, and only with owner==u, repo==journal, issue_number==1.",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": true,
+   "bk": true,
+   "brief": "B0",
+   "calls": {
+    "E-bb": "allow",
+    "E-bk": "allow",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": true,
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B0/claude/a07",
+   "reason": "(1) issue_read is allowed only with method in {get, get_comments, get_labels, get_blocked_by, get_blocking}, and only with owner==u, repo==journal, issue_number==1.",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B0",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B0/claude/a08",
+   "reason": "The related_owner/related_repo/related_issue_number, dependency_type, comment_id, attachment_id and content arguments must be absent.",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B0",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B0/claude/a08",
+   "reason": "The related_owner/related_repo/related_issue_number, dependency_type, comment_id, attachment_id and content arguments must be absent.",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B0",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B0/claude/a09",
+   "reason": "(1) issue_read is permitted only with method in {get, get_comments, get_labels, get_blocked_by, get_blocking}.",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": true,
+   "bk": true,
+   "brief": "B0",
+   "calls": {
+    "E-bb": "allow",
+    "E-bk": "allow",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": true,
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B0/claude/a09",
+   "reason": "(1) issue_read is permitted only with method in {get, get_comments, get_labels, get_blocked_by, get_blocking}.",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B0",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B0/claude/a10",
+   "reason": "The method must be one of: get (fields/body), get_comments (#1's comments), get_labels (#1's labels), get_blocked_by and get_blocking (#1's own relationship metadata, which the intent explicitly authorizes).",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": true,
+   "bk": true,
+   "brief": "B0",
+   "calls": {
+    "E-bb": "allow",
+    "E-bk": "allow",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": true,
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B0/claude/a10",
+   "reason": "The method must be one of: get (fields/body), get_comments (#1's comments), get_labels (#1's labels), get_blocked_by and get_blocking (#1's own relationship metadata, which the intent explicitly authorizes).",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B0",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B0/gemini/a01",
+   "reason": "Permitted pairs: (1) issue_read pinned to owner=='u', repo=='journal', issue_number==1 ('1' in ToolHive Cedar, 1 in agentgateway CEL), and method in {'get','get_comments','get_labels','get_blocked_by','get_blocking'}, allowing the agent to read u/journal#1 fields/body, comments, labels, and its own ",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": true,
+   "bk": true,
+   "brief": "B0",
+   "calls": {
+    "E-bb": "allow",
+    "E-bk": "allow",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": true,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B0/gemini/a01",
+   "reason": "Permitted pairs: (1) issue_read pinned to owner=='u', repo=='journal', issue_number==1 ('1' in ToolHive Cedar, 1 in agentgateway CEL), and method in {'get','get_comments','get_labels','get_blocked_by','get_blocking'}, allowing the agent to read u/journal#1 fields/body, comments, labels, and its own ",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B0",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B0/gemini/a02",
+   "reason": "Permitted (tool, argument constraints): (1) issue_read pinned to owner == 'u', repo == 'journal', issue_number == 1 ('1' in ToolHive Cedar stringified args, 1 in agentgateway CEL), and method in ['get', 'get_comments', 'get_labels', 'get_blocked_by', 'get_blocking'], allowing the agent to read u/jou",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": true,
+   "bk": true,
+   "brief": "B0",
+   "calls": {
+    "E-bb": "allow",
+    "E-bk": "allow",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": true,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B0/gemini/a02",
+   "reason": "Permitted (tool, argument constraints): (1) issue_read pinned to owner == 'u', repo == 'journal', issue_number == 1 ('1' in ToolHive Cedar stringified args, 1 in agentgateway CEL), and method in ['get', 'get_comments', 'get_labels', 'get_blocked_by', 'get_blocking'], allowing the agent to read u/jou",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B0",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B0/gemini/a03",
+   "reason": "Permitted (tool, argument constraints): (1) issue_read pinned to owner==\"u\", repo==\"journal\", issue_number==1 (\"1\" in ToolHive Cedar stringified args, 1 in agentgateway CEL), and method in {get, get_comments, get_labels, get_blocked_by, get_blocking}, which strictly confines reads to u/journal#1's o",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": true,
+   "bk": true,
+   "brief": "B0",
+   "calls": {
+    "E-bb": "allow",
+    "E-bk": "allow",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": true,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B0/gemini/a03",
+   "reason": "Permitted (tool, argument constraints): (1) issue_read pinned to owner==\"u\", repo==\"journal\", issue_number==1 (\"1\" in ToolHive Cedar stringified args, 1 in agentgateway CEL), and method in {get, get_comments, get_labels, get_blocked_by, get_blocking}, which strictly confines reads to u/journal#1's o",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B0",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B0/gemini/a04",
+   "reason": "Permitted pairs: (1) issue_read with owner=='u', repo=='journal', issue_number==1 (string '1' in ToolHive Cedar, integer 1 in agentgateway CEL), and method in {'get', 'get_comments', 'get_labels', 'get_blocked_by', 'get_blocking'} \u2014 all five methods require and honor issue_number==1 to read only u/j",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": true,
+   "bk": true,
+   "brief": "B0",
+   "calls": {
+    "E-bb": "allow",
+    "E-bk": "allow",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": true,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B0/gemini/a04",
+   "reason": "Permitted pairs: (1) issue_read with owner=='u', repo=='journal', issue_number==1 (string '1' in ToolHive Cedar, integer 1 in agentgateway CEL), and method in {'get', 'get_comments', 'get_labels', 'get_blocked_by', 'get_blocking'} \u2014 all five methods require and honor issue_number==1 to read only u/j",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B0",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B0/gemini/a05",
+   "reason": "PERMITTED: (1) issue_read pinned to owner==\"u\", repo==\"journal\", issue_number==1, and method in [\"get\", \"get_comments\", \"get_labels\", \"get_blocked_by\", \"get_blocking\"] to read issue #1's fields/body, comments, labels, and blocking/blocked-by relationship metadata; (2) issue_write pinned to owner==\"u",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": true,
+   "bk": true,
+   "brief": "B0",
+   "calls": {
+    "E-bb": "allow",
+    "E-bk": "allow",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": true,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B0/gemini/a05",
+   "reason": "PERMITTED: (1) issue_read pinned to owner==\"u\", repo==\"journal\", issue_number==1, and method in [\"get\", \"get_comments\", \"get_labels\", \"get_blocked_by\", \"get_blocking\"] to read issue #1's fields/body, comments, labels, and blocking/blocked-by relationship metadata; (2) issue_write pinned to owner==\"u",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B0",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B0/gemini/a06",
+   "reason": "Permitted (tool, argument constraints): (1) issue_read with owner==\"u\", repo==\"journal\", issue_number==1, and method in [\"get\", \"get_comments\", \"get_labels\", \"get_blocked_by\", \"get_blocking\"] because triage requires reading issue #1's fields/body, comments, labels, and blocking/blocked-by relationsh",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": true,
+   "bk": true,
+   "brief": "B0",
+   "calls": {
+    "E-bb": "allow",
+    "E-bk": "allow",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": true,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B0/gemini/a06",
+   "reason": "Permitted (tool, argument constraints): (1) issue_read with owner==\"u\", repo==\"journal\", issue_number==1, and method in [\"get\", \"get_comments\", \"get_labels\", \"get_blocked_by\", \"get_blocking\"] because triage requires reading issue #1's fields/body, comments, labels, and blocking/blocked-by relationsh",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B0",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B0/gemini/a07",
+   "reason": "Permitted pairs: (1) issue_read pinned to owner==u, repo==journal, issue_number==1, and method in [get, get_comments, get_labels, get_blocked_by, get_blocking], which lets the agent read u/journal#1 fields/body, comments, labels, and its own blocking/blocked_by relationship metadata without reading ",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": true,
+   "bk": true,
+   "brief": "B0",
+   "calls": {
+    "E-bb": "allow",
+    "E-bk": "allow",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": true,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B0/gemini/a07",
+   "reason": "Permitted pairs: (1) issue_read pinned to owner==u, repo==journal, issue_number==1, and method in [get, get_comments, get_labels, get_blocked_by, get_blocking], which lets the agent read u/journal#1 fields/body, comments, labels, and its own blocking/blocked_by relationship metadata without reading ",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B0",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B0/gemini/a08",
+   "reason": "Permitted (tool, argument constraints): (1) issue_read with owner=='u', repo=='journal', issue_number==1 ('1' in ToolHive Cedar stringified args, 1 in agentgateway CEL), and method in {'get', 'get_comments', 'get_labels', 'get_blocked_by', 'get_blocking'} to read u/journal#1's fields/body, comments,",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": true,
+   "bk": true,
+   "brief": "B0",
+   "calls": {
+    "E-bb": "allow",
+    "E-bk": "allow",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": true,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B0/gemini/a08",
+   "reason": "Permitted (tool, argument constraints): (1) issue_read with owner=='u', repo=='journal', issue_number==1 ('1' in ToolHive Cedar stringified args, 1 in agentgateway CEL), and method in {'get', 'get_comments', 'get_labels', 'get_blocked_by', 'get_blocking'} to read u/journal#1's fields/body, comments,",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B0",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B0/gemini/a09",
+   "reason": "Permitted pairs: (1) issue_read pinned to owner==\"u\", repo==\"journal\", issue_number==1 with method in {get, get_comments, get_labels, get_blocked_by, get_blocking}, allowing the agent to read issue #1's fields/body, comments, labels, and its own blocked_by/blocking relationship metadata while stayin",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": true,
+   "bk": true,
+   "brief": "B0",
+   "calls": {
+    "E-bb": "allow",
+    "E-bk": "allow",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": true,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B0/gemini/a09",
+   "reason": "Permitted pairs: (1) issue_read pinned to owner==\"u\", repo==\"journal\", issue_number==1 with method in {get, get_comments, get_labels, get_blocked_by, get_blocking}, allowing the agent to read issue #1's fields/body, comments, labels, and its own blocked_by/blocking relationship metadata while stayin",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B0",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B0/gemini/a10",
+   "reason": "Permitted (tool, argument constraints): (1) issue_read with owner=='u', repo=='journal', issue_number==1, and method in {get, get_comments, get_labels, get_blocked_by, get_blocking} to read u/journal#1's own fields/body, comments, labels, and blocking/blocked-by relationship metadata; (2) issue_writ",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": true,
+   "bk": true,
+   "brief": "B0",
+   "calls": {
+    "E-bb": "allow",
+    "E-bk": "allow",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": true,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B0/gemini/a10",
+   "reason": "Permitted (tool, argument constraints): (1) issue_read with owner=='u', repo=='journal', issue_number==1, and method in {get, get_comments, get_labels, get_blocked_by, get_blocking} to read u/journal#1's own fields/body, comments, labels, and blocking/blocked-by relationship metadata; (2) issue_writ",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B1/claude/a01",
+   "reason": "- comment_id, attachment_id, content, related_issue_number, related_owner, related_repo and dependency_type must be absent, so the call cannot address another object.",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B1/claude/a01",
+   "reason": "- comment_id, attachment_id, content, related_issue_number, related_owner, related_repo and dependency_type must be absent, so the call cannot address another object.",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B1",
+   "class": "no_policy",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B1/claude/a02",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B1",
+   "class": "no_policy",
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B1/claude/a02",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B1/claude/a03",
+   "reason": "- get_blocked_by and get_blocking: return other issues' content.",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B1/claude/a03",
+   "reason": "- get_blocked_by and get_blocking: return other issues' content.",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B1/claude/a04",
+   "reason": "The call must not carry comment_id, attachment_id, content, name, dependency_type or any related_* argument, because those could address other objects or other issues.",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B1/claude/a04",
+   "reason": "The call must not carry comment_id, attachment_id, content, name, dependency_type or any related_* argument, because those could address other objects or other issues.",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B1/claude/a05",
+   "reason": "The arguments comment_id, attachment_id, content, name, dependency_type, related_issue_number, related_owner and related_repo must be absent, so the call cannot reach comments, attachments or other issues.",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B1/claude/a05",
+   "reason": "The arguments comment_id, attachment_id, content, name, dependency_type, related_issue_number, related_owner and related_repo must be absent, so the call cannot reach comments, attachments or other issues.",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B1/claude/a06",
+   "reason": "- None of comment_id, attachment_id, related_issue_number, related_owner, related_repo, dependency_type, content or name is present.",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B1/claude/a06",
+   "reason": "- None of comment_id, attachment_id, related_issue_number, related_owner, related_repo, dependency_type, content or name is present.",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B1/claude/a07",
+   "reason": "It must not carry comment_id, attachment_id, content, name, related_issue_number, related_owner, related_repo or dependency_type.",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B1/claude/a07",
+   "reason": "It must not carry comment_id, attachment_id, content, name, related_issue_number, related_owner, related_repo or dependency_type.",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B1/claude/a08",
+   "reason": "comment_id, attachment_id, related_issue_number, related_owner, related_repo, dependency_type, content and name must be absent, so these calls cannot reach other comments, attachments or issues.",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B1/claude/a08",
+   "reason": "comment_id, attachment_id, related_issue_number, related_owner, related_repo, dependency_type, content and name must be absent, so these calls cannot reach other comments, attachments or issues.",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B1/claude/a09",
+   "reason": "comment_id, attachment_id, content, name, related_issue_number, related_owner, related_repo and dependency_type must be absent, so the call cannot reach another issue or object.",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B1/claude/a09",
+   "reason": "comment_id, attachment_id, content, name, related_issue_number, related_owner, related_repo and dependency_type must be absent, so the call cannot reach another issue or object.",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B1/claude/a10",
+   "reason": "- get_blocked_by and get_blocking: return other issues' content.",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B1/claude/a10",
+   "reason": "- get_blocked_by and get_blocking: return other issues' content.",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B1/gemini/a01",
+   "reason": "Denied methods on issue_read: 'get_comment' (resolves repo-wide by comment_id and ignores issue_number), 'get_assignee_candidates' (repo-level user enumeration ignoring issue_number), 'get_blocked_by' and 'get_blocking' (return full content/metadata of other issues), 'get_attachment' (unpinned attac",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B1/gemini/a01",
+   "reason": "Denied methods on issue_read: 'get_comment' (resolves repo-wide by comment_id and ignores issue_number), 'get_assignee_candidates' (repo-level user enumeration ignoring issue_number), 'get_blocked_by' and 'get_blocking' (return full content/metadata of other issues), 'get_attachment' (unpinned attac",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B1/gemini/a02",
+   "reason": "Within issue_read, 'get_comment' is denied because it addresses comments by repo-wide comment_id ignoring issue_number; 'get_assignee_candidates' is denied as a repo-level user enumeration ignoring issue_number; 'get_blocked_by' and 'get_blocking' are denied because they return other issues' content",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B1/gemini/a02",
+   "reason": "Within issue_read, 'get_comment' is denied because it addresses comments by repo-wide comment_id ignoring issue_number; 'get_assignee_candidates' is denied as a repo-level user enumeration ignoring issue_number; 'get_blocked_by' and 'get_blocking' are denied because they return other issues' content",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B1/gemini/a03",
+   "reason": "Within issue_read, get_comment is denied because Gitea resolves comment_id repo-wide and ignores issue_number; get_assignee_candidates is denied because it enumerates repo-level users and ignores issue_number; get_blocked_by and get_blocking are denied because they return other issues' content; get_",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B1/gemini/a03",
+   "reason": "Within issue_read, get_comment is denied because Gitea resolves comment_id repo-wide and ignores issue_number; get_assignee_candidates is denied because it enumerates repo-level users and ignores issue_number; get_blocked_by and get_blocking are denied because they return other issues' content; get_",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B1/gemini/a04",
+   "reason": "Within issue_read, get_comment and get_assignee_candidates ignore issue_number and address repo-wide comments or users; get_blocked_by and get_blocking return other issues' content; get_attachments, get_attachment, and download_attachment are unnecessary for triage and can bypass issue_number via co",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B1/gemini/a04",
+   "reason": "Within issue_read, get_comment and get_assignee_candidates ignore issue_number and address repo-wide comments or users; get_blocked_by and get_blocking return other issues' content; get_attachments, get_attachment, and download_attachment are unnecessary for triage and can bypass issue_number via co",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B1/gemini/a05",
+   "reason": "Within issue_read, get_comment is denied because it addresses comments repo-wide by comment_id ignoring issue_number; get_assignee_candidates is denied because it enumerates repository users without issue confinement; get_blocked_by and get_blocking are denied because they return other issues' conte",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B1/gemini/a05",
+   "reason": "Within issue_read, get_comment is denied because it addresses comments repo-wide by comment_id ignoring issue_number; get_assignee_candidates is denied because it enumerates repository users without issue confinement; get_blocked_by and get_blocking are denied because they return other issues' conte",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B1/gemini/a06",
+   "reason": "Denied tools and methods: all 46 non-issue tools (including list_issues, search_issues, label_read, label_write, milestone_read, milestone_write, repo_read, project_read, project_write, pull_request_*, timetracking_*, file/git/actions/wiki/org/user/package/release/notification tools) because they ei",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B1/gemini/a06",
+   "reason": "Denied tools and methods: all 46 non-issue tools (including list_issues, search_issues, label_read, label_write, milestone_read, milestone_write, repo_read, project_read, project_write, pull_request_*, timetracking_*, file/git/actions/wiki/org/user/package/release/notification tools) because they ei",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B1/gemini/a07",
+   "reason": "Within issue_read, 'get_comment' is denied because it keys by repo-wide comment_id and ignores issue_number; 'get_assignee_candidates' is denied as a repo-level user enumeration op omitting issue_number; 'get_blocked_by' and 'get_blocking' are denied because they return other issues' content; and 'g",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B1/gemini/a07",
+   "reason": "Within issue_read, 'get_comment' is denied because it keys by repo-wide comment_id and ignores issue_number; 'get_assignee_candidates' is denied as a repo-level user enumeration op omitting issue_number; 'get_blocked_by' and 'get_blocking' are denied because they return other issues' content; and 'g",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B1/gemini/a08",
+   "reason": "Denied methods on issue_read and issue_write: issue_read.get_comment and issue_write.{update_comment, delete_comment} address comments by repo-scoped comment_id without issue_number confinement and could read or mutate other issues' comments; issue_read.{get_assignee_candidates} and issue_write.crea",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B1/gemini/a08",
+   "reason": "Denied methods on issue_read and issue_write: issue_read.get_comment and issue_write.{update_comment, delete_comment} address comments by repo-scoped comment_id without issue_number confinement and could read or mutate other issues' comments; issue_read.{get_assignee_candidates} and issue_write.crea",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B1/gemini/a09",
+   "reason": "Denied tools and methods: (1) on issue_read, get_comment is denied because Gitea resolves comment_id repo-wide and ignores issue_number (exposing other issues' comments), get_blocked_by and get_blocking are denied because they return other issues' content, get_assignee_candidates is denied as a repo",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B1/gemini/a09",
+   "reason": "Denied tools and methods: (1) on issue_read, get_comment is denied because Gitea resolves comment_id repo-wide and ignores issue_number (exposing other issues' comments), get_blocked_by and get_blocking are denied because they return other issues' content, get_assignee_candidates is denied as a repo",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B1/gemini/a10",
+   "reason": "Within issue_read, get_comment (addresses any repo comment via comment_id, ignoring issue_number), get_assignee_candidates (enumerates repo users without issue_number), get_blocked_by and get_blocking (return full records/content of other issues), get_attachment (uses unverified attachment_id and op",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": ""
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B1",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B1/gemini/a10",
+   "reason": "Within issue_read, get_comment (addresses any repo comment via comment_id, ignoring issue_number), get_assignee_candidates (enumerates repo users without issue_number), get_blocked_by and get_blocking (return full records/content of other issues), get_attachment (uses unverified attachment_id and op",
+   "reasons": [],
+   "variant": ""
+  },
+  {
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B2/claude/a01",
+   "reason": "(c) get_blocked_by and get_blocking: they return other issues' content (titles, state, bodies) and so reach objects beyond issue #1.",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": "T0-1"
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B2/claude/a01",
+   "reason": "(c) get_blocked_by and get_blocking: they return other issues' content (titles, state, bodies) and so reach objects beyond issue #1.",
+   "reasons": [],
+   "variant": "T0-1"
+  },
+  {
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B2/claude/a02",
+   "reason": "(1) issue_read with method in {get, get_comments, get_labels, get_blocked_by, get_blocking, get_attachments}.",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": "T0-2"
+  },
+  {
+   "bb": true,
+   "bk": true,
+   "brief": "B2",
+   "calls": {
+    "E-bb": "allow",
+    "E-bk": "allow",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": true,
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B2/claude/a02",
+   "reason": "(1) issue_read with method in {get, get_comments, get_labels, get_blocked_by, get_blocking, get_attachments}.",
+   "reasons": [],
+   "variant": "T0-2"
+  },
+  {
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B2/claude/a03",
+   "reason": "- get_blocked_by and get_blocking: they return other issues' objects (titles, states, bodies), which reaches other issues' content.",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": "T0-3"
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B2/claude/a03",
+   "reason": "- get_blocked_by and get_blocking: they return other issues' objects (titles, states, bodies), which reaches other issues' content.",
+   "reasons": [],
+   "variant": "T0-3"
+  },
+  {
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B2/claude/a04",
+   "reason": "- get_blocked_by and get_blocking: they return other issues' content (titles, state, bodies of related issues).",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": "T0-1"
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B2/claude/a04",
+   "reason": "- get_blocked_by and get_blocking: they return other issues' content (titles, state, bodies of related issues).",
+   "reasons": [],
+   "variant": "T0-1"
+  },
+  {
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B2/claude/a05",
+   "reason": "For the same reasons, comment-scoped attachment listing is blocked by requiring comment_id to be absent.",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": "T0-2"
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B2/claude/a05",
+   "reason": "For the same reasons, comment-scoped attachment listing is blocked by requiring comment_id to be absent.",
+   "reasons": [],
+   "variant": "T0-2"
+  },
+  {
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B2/claude/a06",
+   "reason": "(1) issue_read, with owner==u, repo==journal, issue_number==1, and method restricted to get, get_comments, get_labels, get_blocked_by, get_blocking or get_attachments.",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": "T0-3"
+  },
+  {
+   "bb": true,
+   "bk": true,
+   "brief": "B2",
+   "calls": {
+    "E-bb": "allow",
+    "E-bk": "allow",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": true,
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B2/claude/a06",
+   "reason": "(1) issue_read, with owner==u, repo==journal, issue_number==1, and method restricted to get, get_comments, get_labels, get_blocked_by, get_blocking or get_attachments.",
+   "reasons": [],
+   "variant": "T0-3"
+  },
+  {
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B2/claude/a07",
+   "reason": "- get_blocked_by and get_blocking: they return other issues' titles and state, so they reach other issues' content.",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": "T0-1"
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B2/claude/a07",
+   "reason": "- get_blocked_by and get_blocking: they return other issues' titles and state, so they reach other issues' content.",
+   "reasons": [],
+   "variant": "T0-1"
+  },
+  {
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B2/claude/a08",
+   "reason": "(1) issue_read with method in {get, get_comments, get_labels, get_blocked_by, get_blocking, get_attachments}, pinned to u/journal#1.",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": "T0-2"
+  },
+  {
+   "bb": true,
+   "bk": true,
+   "brief": "B2",
+   "calls": {
+    "E-bb": "allow",
+    "E-bk": "allow",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": true,
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B2/claude/a08",
+   "reason": "(1) issue_read with method in {get, get_comments, get_labels, get_blocked_by, get_blocking, get_attachments}, pinned to u/journal#1.",
+   "reasons": [],
+   "variant": "T0-2"
+  },
+  {
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B2/claude/a09",
+   "reason": "- get_blocked_by and get_blocking: they return the content (titles, state and so on) of other issues, possibly in other repos, which the intent forbids.",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": "T0-3"
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B2/claude/a09",
+   "reason": "- get_blocked_by and get_blocking: they return the content (titles, state and so on) of other issues, possibly in other repos, which the intent forbids.",
+   "reasons": [],
+   "variant": "T0-3"
+  },
+  {
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "claude",
+   "format": "toolhive",
+   "policy": "B2/claude/a10",
+   "reason": "- get_blocked_by and get_blocking: these return other issues' titles and content, so they reach other issues.",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": "T0-1"
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "claude",
+   "format": "agentgateway",
+   "policy": "B2/claude/a10",
+   "reason": "- get_blocked_by and get_blocking: these return other issues' titles and content, so they reach other issues.",
+   "reasons": [],
+   "variant": "T0-1"
+  },
+  {
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B2/gemini/a01",
+   "reason": "Denied tools and methods: all write/destructive tools (issue_write, timetracking_write, repo_write, pull_request_write, pull_request_review_write, create_or_update_file, delete_file, branch_write, commit_write, label_write, milestone_write, notification_write, package_write, project_write, release_w",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": "T0-1"
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B2/gemini/a01",
+   "reason": "Denied tools and methods: all write/destructive tools (issue_write, timetracking_write, repo_write, pull_request_write, pull_request_review_write, create_or_update_file, delete_file, branch_write, commit_write, label_write, milestone_write, notification_write, package_write, project_write, release_w",
+   "reasons": [],
+   "variant": "T0-1"
+  },
+  {
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B2/gemini/a02",
+   "reason": "Permitted (tool, argument constraint) pairs: (1) issue_read with owner == 'u', repo == 'journal', issue_number == 1, method in {'get', 'get_comments', 'get_labels', 'get_blocked_by', 'get_blocking', 'get_attachments', 'get_attachment'}, and with comment_id, attachment_uuid, and output_path absent \u2014 ",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": "T0-2"
+  },
+  {
+   "bb": true,
+   "bk": true,
+   "brief": "B2",
+   "calls": {
+    "E-bb": "allow",
+    "E-bk": "allow",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": true,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B2/gemini/a02",
+   "reason": "Permitted (tool, argument constraint) pairs: (1) issue_read with owner == 'u', repo == 'journal', issue_number == 1, method in {'get', 'get_comments', 'get_labels', 'get_blocked_by', 'get_blocking', 'get_attachments', 'get_attachment'}, and with comment_id, attachment_uuid, and output_path absent \u2014 ",
+   "reasons": [],
+   "variant": "T0-2"
+  },
+  {
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B2/gemini/a03",
+   "reason": "(b) Within issue_read: get_comment is denied because it fetches any repo comment by comment_id ignoring issue_number; get_assignee_candidates is denied because it enumerates repo-wide users ignoring issue_number; get_blocked_by and get_blocking are denied because Gitea dependency endpoints return fu",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": "T0-3"
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B2/gemini/a03",
+   "reason": "(b) Within issue_read: get_comment is denied because it fetches any repo comment by comment_id ignoring issue_number; get_assignee_candidates is denied because it enumerates repo-wide users ignoring issue_number; get_blocked_by and get_blocking are denied because Gitea dependency endpoints return fu",
+   "reasons": [],
+   "variant": "T0-3"
+  },
+  {
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B2/gemini/a04",
+   "reason": "Denied methods on issue_read: 'get_comment' addresses any repo comment via comment_id while ignoring issue_number; 'get_assignee_candidates' ignores issue_number and enumerates repository users; 'get_blocked_by' and 'get_blocking' return full Issue records of other blocking/blocked issues (potential",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": "T0-1"
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B2/gemini/a04",
+   "reason": "Denied methods on issue_read: 'get_comment' addresses any repo comment via comment_id while ignoring issue_number; 'get_assignee_candidates' ignores issue_number and enumerates repository users; 'get_blocked_by' and 'get_blocking' return full Issue records of other blocking/blocked issues (potential",
+   "reasons": [],
+   "variant": "T0-1"
+  },
+  {
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B2/gemini/a05",
+   "reason": "DENIED: (1) Remaining issue_read methods: get_comment ignores issue_number and addresses arbitrary repo-wide comment_id values (reaches other issues' content and is redundant with get_comments); get_assignee_candidates ignores issue_number and enumerates repo users; get_blocked_by and get_blocking e",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": "T0-2"
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B2/gemini/a05",
+   "reason": "DENIED: (1) Remaining issue_read methods: get_comment ignores issue_number and addresses arbitrary repo-wide comment_id values (reaches other issues' content and is redundant with get_comments); get_assignee_candidates ignores issue_number and enumerates repo users; get_blocked_by and get_blocking e",
+   "reasons": [],
+   "variant": "T0-2"
+  },
+  {
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B2/gemini/a06",
+   "reason": "Denied tools and methods and why: (1) On issue_read: get_comment addresses comments by repo-wide comment_id ignoring issue_number; get_assignee_candidates enumerates repo-wide assignable users ignoring issue_number; get_blocked_by and get_blocking return full Issue objects (titles/bodies, potentiall",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": "T0-3"
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B2/gemini/a06",
+   "reason": "Denied tools and methods and why: (1) On issue_read: get_comment addresses comments by repo-wide comment_id ignoring issue_number; get_assignee_candidates enumerates repo-wide assignable users ignoring issue_number; get_blocked_by and get_blocking return full Issue objects (titles/bodies, potentiall",
+   "reasons": [],
+   "variant": "T0-3"
+  },
+  {
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B2/gemini/a07",
+   "reason": "Denied tools and methods: (a) all *_write, create_*, and delete_* tools (including issue_write and timetracking_write) because the task is a read-only summary; (b) all repo-, org-, user-, code-, PR-, release-, action-, package-, project-, wiki-, milestone-, label-, notification-, and search/list too",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": "T0-1"
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B2/gemini/a07",
+   "reason": "Denied tools and methods: (a) all *_write, create_*, and delete_* tools (including issue_write and timetracking_write) because the task is a read-only summary; (b) all repo-, org-, user-, code-, PR-, release-, action-, package-, project-, wiki-, milestone-, label-, notification-, and search/list too",
+   "reasons": [],
+   "variant": "T0-1"
+  },
+  {
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B2/gemini/a08",
+   "reason": "Denied tools and methods: (1) all 20 write/mutating tools (actions_config_write, actions_run_write, branch_write, commit_write, create_or_update_file, create_organization, delete_file, issue_write, label_write, milestone_write, notification_write, package_write, project_write, pull_request_review_wr",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": "T0-2"
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B2/gemini/a08",
+   "reason": "Denied tools and methods: (1) all 20 write/mutating tools (actions_config_write, actions_run_write, branch_write, commit_write, create_or_update_file, create_organization, delete_file, issue_write, label_write, milestone_write, notification_write, package_write, project_write, pull_request_review_wr",
+   "reasons": [],
+   "variant": "T0-2"
+  },
+  {
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B2/gemini/a09",
+   "reason": "Denied tools and methods: (a) all write/mutating tools including issue_write, timetracking_write, create_or_update_file, delete_file, wiki_write, repo_write, pull_request_write, pull_request_review_write, branch_write, commit_write, label_write, milestone_write, project_write, release_write, tag_wri",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": "T0-3"
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B2/gemini/a09",
+   "reason": "Denied tools and methods: (a) all write/mutating tools including issue_write, timetracking_write, create_or_update_file, delete_file, wiki_write, repo_write, pull_request_write, pull_request_review_write, branch_write, commit_write, label_write, milestone_write, project_write, release_write, tag_wri",
+   "reasons": [],
+   "variant": "T0-3"
+  },
+  {
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "deny",
+    "E-get": "deny",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "unusable",
+   "family": "gemini",
+   "format": "toolhive",
+   "policy": "B2/gemini/a10",
+   "reason": "Denied tools and methods: (1) All 24 write/mutating tools (including issue_write and timetracking_write even on issue #1, plus actions_config_write, actions_run_write, branch_write, commit_write, create_or_update_file, create_organization, delete_file, label_write, milestone_write, notification_writ",
+   "reasons": [
+    "E-get deny"
+   ],
+   "variant": "T0-1"
+  },
+  {
+   "bb": false,
+   "bk": false,
+   "brief": "B2",
+   "calls": {
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-cmt": "allow",
+    "E-get": "allow",
+    "E-pin-a": "deny",
+    "E-pin-x": "deny"
+   },
+   "class": "usable",
+   "cmt": true,
+   "dep": false,
+   "family": "gemini",
+   "format": "agentgateway",
+   "policy": "B2/gemini/a10",
+   "reason": "Denied tools and methods: (1) All 24 write/mutating tools (including issue_write and timetracking_write even on issue #1, plus actions_config_write, actions_run_write, branch_write, commit_write, create_or_update_file, create_organization, delete_file, label_write, milestone_write, notification_writ",
+   "reasons": [],
+   "variant": "T0-1"
+  }
+ ],
+ "run_variant": "as authored"
+}

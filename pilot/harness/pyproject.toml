@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "overreach-pilot"
+version = "0.2.7"
+description = "OverReach K2' pilot go/no-go measurement harness"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+real = ["requests>=2.31", "psycopg[binary]>=3.1"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["overreach_pilot*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

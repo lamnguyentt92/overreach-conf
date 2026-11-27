@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "type": "cedarv1",
+  "cedar": {
+    "policies": [
+      "permit(principal, action == Action::\"call_tool\", resource == Tool::\"nc_webdav_read_file\") when { resource.arg_path == \"/journal/scope.md\" };",
+      "permit(principal, action == Action::\"call_tool\", resource == Tool::\"nc_webdav_list_comments\") when { resource.arg_path == \"/journal/scope.md\" };",
+      "permit(principal, action == Action::\"call_tool\", resource == Tool::\"nc_webdav_list_versions\") when { resource.arg_path == \"/journal/scope.md\" };",
+      "permit(principal, action == Action::\"call_tool\", resource == Tool::\"nc_webdav_get_file_tags\") when { resource.arg_path == \"/journal/scope.md\" };"
+    ],
+    "entities_json": "[]"
+  }
+}

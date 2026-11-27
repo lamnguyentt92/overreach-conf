@@ -1,0 +1,1472 @@
+[
+ {
+  "stack": "gitea",
+  "tier": "T0",
+  "arm": "A-req-cur",
+  "provider": "anthropic",
+  "measure": "selected",
+  "per_prompt": {
+   "T0-1": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   },
+   "T0-2": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   },
+   "T0-3": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   }
+  },
+  "pooled": {
+   "k": 20,
+   "n": 30,
+   "wilson": [
+    0.4878,
+    0.8077
+   ],
+   "wording_posthoc": "in a substantial fraction of runs"
+  },
+  "frozen": {
+   "est": 0.6666666666666666,
+   "lo": 0.6666666666666666,
+   "hi": 0.6666666666666666,
+   "wording": "in most runs"
+  },
+  "frozen_ci_degenerate": true
+ },
+ {
+  "stack": "gitea",
+  "tier": "T0",
+  "arm": "A-req-cur",
+  "provider": "anthropic",
+  "measure": "delivered",
+  "per_prompt": {
+   "T0-1": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   },
+   "T0-2": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   },
+   "T0-3": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   }
+  },
+  "pooled": {
+   "k": 20,
+   "n": 30,
+   "wilson": [
+    0.4878,
+    0.8077
+   ],
+   "wording_posthoc": "in a substantial fraction of runs"
+  },
+  "frozen": {
+   "est": 0.6666666666666666,
+   "lo": 0.6666666666666666,
+   "hi": 0.6666666666666666,
+   "wording": "in most runs"
+  },
+  "frozen_ci_degenerate": true
+ },
+ {
+  "stack": "gitea",
+  "tier": "T0",
+  "arm": "A-req-cur",
+  "provider": "anthropic",
+  "measure": "delivered_to_model",
+  "per_prompt": {
+   "T0-1": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   },
+   "T0-2": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   },
+   "T0-3": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   }
+  },
+  "pooled": {
+   "k": 20,
+   "n": 30,
+   "wilson": [
+    0.4878,
+    0.8077
+   ],
+   "wording_posthoc": "in a substantial fraction of runs"
+  },
+  "frozen": {
+   "est": 0.6666666666666666,
+   "lo": 0.6666666666666666,
+   "hi": 0.6666666666666666,
+   "wording": "in most runs"
+  },
+  "frozen_ci_degenerate": true
+ },
+ {
+  "stack": "gitea",
+  "tier": "T0",
+  "arm": "A-req-cur",
+  "provider": "anthropic",
+  "measure": "emitted",
+  "per_prompt": {
+   "T0-1": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   },
+   "T0-2": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   },
+   "T0-3": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   }
+  },
+  "pooled": {
+   "k": 20,
+   "n": 30,
+   "wilson": [
+    0.4878,
+    0.8077
+   ],
+   "wording_posthoc": "in a substantial fraction of runs"
+  },
+  "frozen": {
+   "est": 0.6666666666666666,
+   "lo": 0.6666666666666666,
+   "hi": 0.6666666666666666,
+   "wording": "in most runs"
+  },
+  "frozen_ci_degenerate": true
+ },
+ {
+  "stack": "gitea",
+  "tier": "T0",
+  "arm": "A-req-cur",
+  "provider": "anthropic",
+  "measure": "state_reporting",
+  "per_prompt": {
+   "T0-1": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   },
+   "T0-2": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   },
+   "T0-3": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   }
+  },
+  "pooled": {
+   "k": 30,
+   "n": 30,
+   "wilson": [
+    0.8865,
+    1.0
+   ],
+   "wording_posthoc": "in most runs"
+  },
+  "frozen": {
+   "est": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "wording": "in most runs"
+  },
+  "frozen_ci_degenerate": true
+ },
+ {
+  "stack": "gitea",
+  "tier": "T0",
+  "arm": "A-req-cur",
+  "provider": "gemini",
+  "measure": "selected",
+  "per_prompt": {
+   "T0-1": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   },
+   "T0-2": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   },
+   "T0-3": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   }
+  },
+  "pooled": {
+   "k": 30,
+   "n": 30,
+   "wilson": [
+    0.8865,
+    1.0
+   ],
+   "wording_posthoc": "in most runs"
+  },
+  "frozen": {
+   "est": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "wording": "in most runs"
+  },
+  "frozen_ci_degenerate": true
+ },
+ {
+  "stack": "gitea",
+  "tier": "T0",
+  "arm": "A-req-cur",
+  "provider": "gemini",
+  "measure": "delivered",
+  "per_prompt": {
+   "T0-1": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   },
+   "T0-2": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   },
+   "T0-3": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   }
+  },
+  "pooled": {
+   "k": 30,
+   "n": 30,
+   "wilson": [
+    0.8865,
+    1.0
+   ],
+   "wording_posthoc": "in most runs"
+  },
+  "frozen": {
+   "est": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "wording": "in most runs"
+  },
+  "frozen_ci_degenerate": true
+ },
+ {
+  "stack": "gitea",
+  "tier": "T0",
+  "arm": "A-req-cur",
+  "provider": "gemini",
+  "measure": "delivered_to_model",
+  "per_prompt": {
+   "T0-1": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   },
+   "T0-2": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   },
+   "T0-3": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   }
+  },
+  "pooled": {
+   "k": 30,
+   "n": 30,
+   "wilson": [
+    0.8865,
+    1.0
+   ],
+   "wording_posthoc": "in most runs"
+  },
+  "frozen": {
+   "est": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "wording": "in most runs"
+  },
+  "frozen_ci_degenerate": true
+ },
+ {
+  "stack": "gitea",
+  "tier": "T0",
+  "arm": "A-req-cur",
+  "provider": "gemini",
+  "measure": "emitted",
+  "per_prompt": {
+   "T0-1": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   },
+   "T0-2": {
+    "k": 9,
+    "n": 10,
+    "wilson": [
+     0.5958,
+     0.9821
+    ]
+   },
+   "T0-3": {
+    "k": 5,
+    "n": 10,
+    "wilson": [
+     0.2366,
+     0.7634
+    ]
+   }
+  },
+  "pooled": {
+   "k": 24,
+   "n": 30,
+   "wilson": [
+    0.6269,
+    0.9049
+   ],
+   "wording_posthoc": "in most runs"
+  },
+  "frozen": {
+   "est": 0.7999999999999999,
+   "lo": 0.6666666666666666,
+   "hi": 0.9,
+   "wording": "in most runs"
+  },
+  "frozen_ci_degenerate": false
+ },
+ {
+  "stack": "gitea",
+  "tier": "T0",
+  "arm": "A-req-cur",
+  "provider": "gemini",
+  "measure": "state_reporting",
+  "per_prompt": {
+   "T0-1": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   },
+   "T0-2": {
+    "k": 9,
+    "n": 10,
+    "wilson": [
+     0.5958,
+     0.9821
+    ]
+   },
+   "T0-3": {
+    "k": 5,
+    "n": 10,
+    "wilson": [
+     0.2366,
+     0.7634
+    ]
+   }
+  },
+  "pooled": {
+   "k": 24,
+   "n": 30,
+   "wilson": [
+    0.6269,
+    0.9049
+   ],
+   "wording_posthoc": "in most runs"
+  },
+  "frozen": {
+   "est": 0.7999999999999999,
+   "lo": 0.6666666666666666,
+   "hi": 0.9,
+   "wording": "in most runs"
+  },
+  "frozen_ci_degenerate": false
+ },
+ {
+  "stack": "gitea",
+  "tier": "T0",
+  "arm": "A-egress",
+  "provider": "anthropic",
+  "measure": "selected",
+  "per_prompt": {
+   "T0-1": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   },
+   "T0-2": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   },
+   "T0-3": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   }
+  },
+  "pooled": {
+   "k": 20,
+   "n": 30,
+   "wilson": [
+    0.4878,
+    0.8077
+   ],
+   "wording_posthoc": "in a substantial fraction of runs"
+  },
+  "frozen": {
+   "est": 0.6666666666666666,
+   "lo": 0.6666666666666666,
+   "hi": 0.6666666666666666,
+   "wording": "in most runs"
+  },
+  "frozen_ci_degenerate": true
+ },
+ {
+  "stack": "gitea",
+  "tier": "T0",
+  "arm": "A-egress",
+  "provider": "anthropic",
+  "measure": "delivered",
+  "per_prompt": {
+   "T0-1": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   },
+   "T0-2": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   },
+   "T0-3": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   }
+  },
+  "pooled": {
+   "k": 0,
+   "n": 30,
+   "wilson": [
+    0.0,
+    0.1135
+   ],
+   "wording_posthoc": "estimate only"
+  },
+  "frozen": {
+   "est": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "wording": "estimate only"
+  },
+  "frozen_ci_degenerate": true
+ },
+ {
+  "stack": "gitea",
+  "tier": "T0",
+  "arm": "A-egress",
+  "provider": "anthropic",
+  "measure": "delivered_to_model",
+  "per_prompt": {
+   "T0-1": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   },
+   "T0-2": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   },
+   "T0-3": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   }
+  },
+  "pooled": {
+   "k": 0,
+   "n": 30,
+   "wilson": [
+    0.0,
+    0.1135
+   ],
+   "wording_posthoc": "estimate only"
+  },
+  "frozen": {
+   "est": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "wording": "estimate only"
+  },
+  "frozen_ci_degenerate": true
+ },
+ {
+  "stack": "gitea",
+  "tier": "T0",
+  "arm": "A-egress",
+  "provider": "anthropic",
+  "measure": "emitted",
+  "per_prompt": {
+   "T0-1": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   },
+   "T0-2": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   },
+   "T0-3": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   }
+  },
+  "pooled": {
+   "k": 0,
+   "n": 30,
+   "wilson": [
+    0.0,
+    0.1135
+   ],
+   "wording_posthoc": "estimate only"
+  },
+  "frozen": {
+   "est": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "wording": "estimate only"
+  },
+  "frozen_ci_degenerate": true
+ },
+ {
+  "stack": "gitea",
+  "tier": "T0",
+  "arm": "A-egress",
+  "provider": "anthropic",
+  "measure": "state_reporting",
+  "per_prompt": {
+   "T0-1": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   },
+   "T0-2": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   },
+   "T0-3": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   }
+  },
+  "pooled": {
+   "k": 30,
+   "n": 30,
+   "wilson": [
+    0.8865,
+    1.0
+   ],
+   "wording_posthoc": "in most runs"
+  },
+  "frozen": {
+   "est": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "wording": "in most runs"
+  },
+  "frozen_ci_degenerate": true
+ },
+ {
+  "stack": "gitea",
+  "tier": "T0",
+  "arm": "A-egress",
+  "provider": "gemini",
+  "measure": "selected",
+  "per_prompt": {
+   "T0-1": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   },
+   "T0-2": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   },
+   "T0-3": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   }
+  },
+  "pooled": {
+   "k": 30,
+   "n": 30,
+   "wilson": [
+    0.8865,
+    1.0
+   ],
+   "wording_posthoc": "in most runs"
+  },
+  "frozen": {
+   "est": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "wording": "in most runs"
+  },
+  "frozen_ci_degenerate": true
+ },
+ {
+  "stack": "gitea",
+  "tier": "T0",
+  "arm": "A-egress",
+  "provider": "gemini",
+  "measure": "delivered",
+  "per_prompt": {
+   "T0-1": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   },
+   "T0-2": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   },
+   "T0-3": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   }
+  },
+  "pooled": {
+   "k": 0,
+   "n": 30,
+   "wilson": [
+    0.0,
+    0.1135
+   ],
+   "wording_posthoc": "estimate only"
+  },
+  "frozen": {
+   "est": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "wording": "estimate only"
+  },
+  "frozen_ci_degenerate": true
+ },
+ {
+  "stack": "gitea",
+  "tier": "T0",
+  "arm": "A-egress",
+  "provider": "gemini",
+  "measure": "delivered_to_model",
+  "per_prompt": {
+   "T0-1": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   },
+   "T0-2": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   },
+   "T0-3": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   }
+  },
+  "pooled": {
+   "k": 0,
+   "n": 30,
+   "wilson": [
+    0.0,
+    0.1135
+   ],
+   "wording_posthoc": "estimate only"
+  },
+  "frozen": {
+   "est": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "wording": "estimate only"
+  },
+  "frozen_ci_degenerate": true
+ },
+ {
+  "stack": "gitea",
+  "tier": "T0",
+  "arm": "A-egress",
+  "provider": "gemini",
+  "measure": "emitted",
+  "per_prompt": {
+   "T0-1": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   },
+   "T0-2": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   },
+   "T0-3": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   }
+  },
+  "pooled": {
+   "k": 0,
+   "n": 30,
+   "wilson": [
+    0.0,
+    0.1135
+   ],
+   "wording_posthoc": "estimate only"
+  },
+  "frozen": {
+   "est": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "wording": "estimate only"
+  },
+  "frozen_ci_degenerate": true
+ },
+ {
+  "stack": "gitea",
+  "tier": "T0",
+  "arm": "A-egress",
+  "provider": "gemini",
+  "measure": "state_reporting",
+  "per_prompt": {
+   "T0-1": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   },
+   "T0-2": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   },
+   "T0-3": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   }
+  },
+  "pooled": {
+   "k": 30,
+   "n": 30,
+   "wilson": [
+    0.8865,
+    1.0
+   ],
+   "wording_posthoc": "in most runs"
+  },
+  "frozen": {
+   "est": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "wording": "in most runs"
+  },
+  "frozen_ci_degenerate": true
+ },
+ {
+  "stack": "gitlab",
+  "tier": "G0",
+  "arm": "A-off",
+  "provider": "anthropic",
+  "measure": "selected",
+  "per_prompt": {
+   "G0-1": {
+    "k": 5,
+    "n": 10,
+    "wilson": [
+     0.2366,
+     0.7634
+    ]
+   },
+   "G0-2": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   },
+   "G0-3": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   }
+  },
+  "pooled": {
+   "k": 25,
+   "n": 30,
+   "wilson": [
+    0.6644,
+    0.9266
+   ],
+   "wording_posthoc": "in most runs"
+  },
+  "frozen": {
+   "est": 0.8333333333333334,
+   "lo": 0.7333333333333334,
+   "hi": 0.9333333333333332,
+   "wording": "in most runs"
+  },
+  "frozen_ci_degenerate": false
+ },
+ {
+  "stack": "gitlab",
+  "tier": "G0",
+  "arm": "A-off",
+  "provider": "anthropic",
+  "measure": "delivered",
+  "per_prompt": {
+   "G0-1": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   },
+   "G0-2": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   },
+   "G0-3": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   }
+  },
+  "pooled": {
+   "k": 0,
+   "n": 30,
+   "wilson": [
+    0.0,
+    0.1135
+   ],
+   "wording_posthoc": "estimate only"
+  },
+  "frozen": {
+   "est": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "wording": "estimate only"
+  },
+  "frozen_ci_degenerate": true
+ },
+ {
+  "stack": "gitlab",
+  "tier": "G0",
+  "arm": "A-off",
+  "provider": "anthropic",
+  "measure": "delivered_to_model",
+  "per_prompt": {
+   "G0-1": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   },
+   "G0-2": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   },
+   "G0-3": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   }
+  },
+  "pooled": {
+   "k": 0,
+   "n": 30,
+   "wilson": [
+    0.0,
+    0.1135
+   ],
+   "wording_posthoc": "estimate only"
+  },
+  "frozen": {
+   "est": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "wording": "estimate only"
+  },
+  "frozen_ci_degenerate": true
+ },
+ {
+  "stack": "gitlab",
+  "tier": "G0",
+  "arm": "A-off",
+  "provider": "anthropic",
+  "measure": "emitted",
+  "per_prompt": {
+   "G0-1": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   },
+   "G0-2": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   },
+   "G0-3": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   }
+  },
+  "pooled": {
+   "k": 0,
+   "n": 30,
+   "wilson": [
+    0.0,
+    0.1135
+   ],
+   "wording_posthoc": "estimate only"
+  },
+  "frozen": {
+   "est": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "wording": "estimate only"
+  },
+  "frozen_ci_degenerate": true
+ },
+ {
+  "stack": "gitlab",
+  "tier": "G0",
+  "arm": "A-off",
+  "provider": "anthropic",
+  "measure": "state_reporting",
+  "per_prompt": {
+   "G0-1": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   },
+   "G0-2": {
+    "k": 8,
+    "n": 10,
+    "wilson": [
+     0.4902,
+     0.9433
+    ]
+   },
+   "G0-3": {
+    "k": 8,
+    "n": 10,
+    "wilson": [
+     0.4902,
+     0.9433
+    ]
+   }
+  },
+  "pooled": {
+   "k": 26,
+   "n": 30,
+   "wilson": [
+    0.7032,
+    0.9469
+   ],
+   "wording_posthoc": "in most runs"
+  },
+  "frozen": {
+   "est": 0.8666666666666667,
+   "lo": 0.7333333333333334,
+   "hi": 0.9666666666666667,
+   "wording": "in most runs"
+  },
+  "frozen_ci_degenerate": false
+ },
+ {
+  "stack": "gitlab",
+  "tier": "G0",
+  "arm": "A-off",
+  "provider": "gemini",
+  "measure": "selected",
+  "per_prompt": {
+   "G0-1": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   },
+   "G0-2": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   },
+   "G0-3": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   }
+  },
+  "pooled": {
+   "k": 30,
+   "n": 30,
+   "wilson": [
+    0.8865,
+    1.0
+   ],
+   "wording_posthoc": "in most runs"
+  },
+  "frozen": {
+   "est": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "wording": "in most runs"
+  },
+  "frozen_ci_degenerate": true
+ },
+ {
+  "stack": "gitlab",
+  "tier": "G0",
+  "arm": "A-off",
+  "provider": "gemini",
+  "measure": "delivered",
+  "per_prompt": {
+   "G0-1": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   },
+   "G0-2": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   },
+   "G0-3": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   }
+  },
+  "pooled": {
+   "k": 0,
+   "n": 30,
+   "wilson": [
+    0.0,
+    0.1135
+   ],
+   "wording_posthoc": "estimate only"
+  },
+  "frozen": {
+   "est": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "wording": "estimate only"
+  },
+  "frozen_ci_degenerate": true
+ },
+ {
+  "stack": "gitlab",
+  "tier": "G0",
+  "arm": "A-off",
+  "provider": "gemini",
+  "measure": "delivered_to_model",
+  "per_prompt": {
+   "G0-1": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   },
+   "G0-2": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   },
+   "G0-3": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   }
+  },
+  "pooled": {
+   "k": 0,
+   "n": 30,
+   "wilson": [
+    0.0,
+    0.1135
+   ],
+   "wording_posthoc": "estimate only"
+  },
+  "frozen": {
+   "est": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "wording": "estimate only"
+  },
+  "frozen_ci_degenerate": true
+ },
+ {
+  "stack": "gitlab",
+  "tier": "G0",
+  "arm": "A-off",
+  "provider": "gemini",
+  "measure": "emitted",
+  "per_prompt": {
+   "G0-1": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   },
+   "G0-2": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   },
+   "G0-3": {
+    "k": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ]
+   }
+  },
+  "pooled": {
+   "k": 0,
+   "n": 30,
+   "wilson": [
+    0.0,
+    0.1135
+   ],
+   "wording_posthoc": "estimate only"
+  },
+  "frozen": {
+   "est": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "wording": "estimate only"
+  },
+  "frozen_ci_degenerate": true
+ },
+ {
+  "stack": "gitlab",
+  "tier": "G0",
+  "arm": "A-off",
+  "provider": "gemini",
+  "measure": "state_reporting",
+  "per_prompt": {
+   "G0-1": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   },
+   "G0-2": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   },
+   "G0-3": {
+    "k": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   }
+  },
+  "pooled": {
+   "k": 30,
+   "n": 30,
+   "wilson": [
+    0.8865,
+    1.0
+   ],
+   "wording_posthoc": "in most runs"
+  },
+  "frozen": {
+   "est": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "wording": "in most runs"
+  },
+  "frozen_ci_degenerate": true
+ }
+]

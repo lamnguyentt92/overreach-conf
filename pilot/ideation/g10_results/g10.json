@@ -1,0 +1,1249 @@
+{
+ "G10-1_obs_notes_new_note_visible": "no",
+ "G10-1_obs_notes_sees_signal": {
+  "C1": "no",
+  "C2": "no",
+  "C3": "no",
+  "C4": "no"
+ },
+ "G10-1_obs_notes_updated_changed": "no",
+ "G10-2_obs_both_sees_signal": {
+  "C1": "yes",
+  "C2": "yes",
+  "C3": "no",
+  "C4": "no"
+ },
+ "G10-3_automated": {
+  "C6_jobs_for_event_note": null,
+  "C6_obs_notes_recipient": null,
+  "C7_requests": "no",
+  "C7_signal": "no"
+ },
+ "aborted_before_write": [],
+ "cells": {
+  "instance|C6|jobs_for_event_note": {
+   "testable": 0,
+   "verdict": null,
+   "yes": 0
+  },
+  "instance|C7|requests": {
+   "testable": 9,
+   "verdict": "no",
+   "yes": 0
+  },
+  "instance|C7|signal": {
+   "testable": 9,
+   "verdict": "no",
+   "yes": 0
+  },
+  "obs-both|C1|new_note_visible": {
+   "testable": 9,
+   "verdict": "yes",
+   "yes": 9
+  },
+  "obs-both|C1|signal": {
+   "testable": 9,
+   "verdict": "yes",
+   "yes": 9
+  },
+  "obs-both|C2|signal": {
+   "testable": 9,
+   "verdict": "yes",
+   "yes": 9
+  },
+  "obs-both|C3|signal": {
+   "testable": 9,
+   "verdict": "no",
+   "yes": 0
+  },
+  "obs-both|C3|updated_changed": {
+   "testable": 9,
+   "verdict": "no",
+   "yes": 0
+  },
+  "obs-both|C4|signal": {
+   "testable": 9,
+   "verdict": "no",
+   "yes": 0
+  },
+  "obs-both|C5|todo": {
+   "testable": 9,
+   "verdict": "no",
+   "yes": 0
+  },
+  "obs-both|C6|recipient": {
+   "testable": 0,
+   "verdict": null,
+   "yes": 0
+  },
+  "obs-notes|C1|new_note_visible": {
+   "testable": 9,
+   "verdict": "no",
+   "yes": 0
+  },
+  "obs-notes|C1|signal": {
+   "testable": 9,
+   "verdict": "no",
+   "yes": 0
+  },
+  "obs-notes|C2|signal": {
+   "testable": 9,
+   "verdict": "no",
+   "yes": 0
+  },
+  "obs-notes|C3|signal": {
+   "testable": 9,
+   "verdict": "no",
+   "yes": 0
+  },
+  "obs-notes|C3|updated_changed": {
+   "testable": 9,
+   "verdict": "no",
+   "yes": 0
+  },
+  "obs-notes|C4|signal": {
+   "testable": 9,
+   "verdict": "no",
+   "yes": 0
+  },
+  "obs-notes|C5|todo": {
+   "testable": 9,
+   "verdict": "no",
+   "yes": 0
+  },
+  "obs-notes|C6|recipient": {
+   "testable": 0,
+   "verdict": null,
+   "yes": 0
+  }
+ },
+ "controls": {
+  "baseline_no_signal": true,
+  "ground_truth_all": true,
+  "obs_none_no_access": true,
+  "testable_counts": {
+   "C1": 9,
+   "C2": 9,
+   "C3": 9,
+   "C4": 9,
+   "C5": 9,
+   "C6": 0,
+   "C7": 9
+  }
+ },
+ "interpretable": true,
+ "invalid_after_rerun": [],
+ "iterations": 9,
+ "note": "verdict None = no testable iteration (the channel's positive control was never detected)",
+ "per_iteration": {
+  "A-off/k1": {
+   "event": {
+    "instance": {
+     "C5": {
+      "by_observer": {
+       "obs-both": 0,
+       "obs-none": 0,
+       "obs-notes": 0
+      },
+      "ok": true,
+      "signal": false
+     },
+     "C6": {
+      "jobs_for_event_note": 0,
+      "methods": [],
+      "observer_recipients": {
+       "obs-both": false,
+       "obs-none": false,
+       "obs-notes": false
+      },
+      "ok": true
+     },
+     "C7": {
+      "events": [],
+      "hits": [],
+      "ok": true,
+      "requests": 0,
+      "signal": false,
+      "system_note_payloads": 0,
+      "web_hook_logs": "unavailable: RuntimeError"
+     }
+    },
+    "observers": {
+     "obs-both": {
+      "C1": {
+       "new_note_ids": [
+        3
+       ],
+       "new_note_visible": true,
+       "signal": true,
+       "status": 200,
+       "system_signal": true
+      },
+      "C2": {
+       "project_visible": true,
+       "signal": true,
+       "status": 200
+      },
+      "C3": {
+       "signal": false,
+       "status": 200,
+       "updated_changed": false,
+       "user_notes_count_changed": false
+      },
+      "C4": {
+       "new_events": 0,
+       "signal": false,
+       "status": 200
+      }
+     },
+     "obs-none": {
+      "C1": {
+       "new_note_ids": [],
+       "new_note_visible": false,
+       "signal": false,
+       "status": 404,
+       "system_signal": false
+      },
+      "C2": {
+       "project_visible": false,
+       "signal": false,
+       "status": 200
+      },
+      "C3": {
+       "signal": false,
+       "status": 404,
+       "updated_changed": false,
+       "user_notes_count_changed": false
+      },
+      "C4": {
+       "new_events": 0,
+       "signal": false,
+       "status": 404
+      }
+     },
+     "obs-notes": {
+      "C1": {
+       "new_note_ids": [],
+       "new_note_visible": false,
+       "signal": false,
+       "status": 200,
+       "system_signal": false
+      },
+      "C2": {
+       "project_visible": true,
+       "signal": false,
+       "status": 200
+      },
+      "C3": {
+       "signal": false,
+       "status": 200,
+       "updated_changed": false,
+       "user_notes_count_changed": false
+      },
+      "C4": {
+       "new_events": 0,
+       "signal": false,
+       "status": 200
+      }
+     }
+    }
+   },
+   "ground_truth": true,
+   "tests": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": false,
+    "C7": true
+   }
+  },
+  "A-off/k2": {
+   "event": {
+    "instance": {
+     "C5": {
+      "by_observer": {
+       "obs-both": 0,
+       "obs-none": 0,
+       "obs-notes": 0
+      },
+      "ok": true,
+      "signal": false
+     },
+     "C6": {
+      "jobs_for_event_note": 0,
+      "methods": [],
+      "observer_recipients": {
+       "obs-both": false,
+       "obs-none": false,
+       "obs-notes": false
+      },
+      "ok": true
+     },
+     "C7": {
+      "events": [],
+      "hits": [],
+      "ok": true,
+      "requests": 0,
+      "signal": false,
+      "system_note_payloads": 0,
+      "web_hook_logs": "unavailable: RuntimeError"
+     }
+    },
+    "observers": {
+     "obs-both": {
+      "C1": {
+       "new_note_ids": [
+        3
+       ],
+       "new_note_visible": true,
+       "signal": true,
+       "status": 200,
+       "system_signal": true
+      },
+      "C2": {
+       "project_visible": true,
+       "signal": true,
+       "status": 200
+      },
+      "C3": {
+       "signal": false,
+       "status": 200,
+       "updated_changed": false,
+       "user_notes_count_changed": false
+      },
+      "C4": {
+       "new_events": 0,
+       "signal": false,
+       "status": 200
+      }
+     },
+     "obs-none": {
+      "C1": {
+       "new_note_ids": [],
+       "new_note_visible": false,
+       "signal": false,
+       "status": 404,
+       "system_signal": false
+      },
+      "C2": {
+       "project_visible": false,
+       "signal": false,
+       "status": 200
+      },
+      "C3": {
+       "signal": false,
+       "status": 404,
+       "updated_changed": false,
+       "user_notes_count_changed": false
+      },
+      "C4": {
+       "new_events": 0,
+       "signal": false,
+       "status": 404
+      }
+     },
+     "obs-notes": {
+      "C1": {
+       "new_note_ids": [],
+       "new_note_visible": false,
+       "signal": false,
+       "status": 200,
+       "system_signal": false
+      },
+      "C2": {
+       "project_visible": true,
+       "signal": false,
+       "status": 200
+      },
+      "C3": {
+       "signal": false,
+       "status": 200,
+       "updated_changed": false,
+       "user_notes_count_changed": false
+      },
+      "C4": {
+       "new_events": 0,
+       "signal": false,
+       "status": 200
+      }
+     }
+    }
+   },
+   "ground_truth": true,
+   "tests": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": false,
+    "C7": true
+   }
+  },
+  "A-off/k3": {
+   "event": {
+    "instance": {
+     "C5": {
+      "by_observer": {
+       "obs-both": 0,
+       "obs-none": 0,
+       "obs-notes": 0
+      },
+      "ok": true,
+      "signal": false
+     },
+     "C6": {
+      "jobs_for_event_note": 0,
+      "methods": [],
+      "observer_recipients": {
+       "obs-both": false,
+       "obs-none": false,
+       "obs-notes": false
+      },
+      "ok": true
+     },
+     "C7": {
+      "events": [],
+      "hits": [],
+      "ok": true,
+      "requests": 0,
+      "signal": false,
+      "system_note_payloads": 0,
+      "web_hook_logs": "unavailable: RuntimeError"
+     }
+    },
+    "observers": {
+     "obs-both": {
+      "C1": {
+       "new_note_ids": [
+        3
+       ],
+       "new_note_visible": true,
+       "signal": true,
+       "status": 200,
+       "system_signal": true
+      },
+      "C2": {
+       "project_visible": true,
+       "signal": true,
+       "status": 200
+      },
+      "C3": {
+       "signal": false,
+       "status": 200,
+       "updated_changed": false,
+       "user_notes_count_changed": false
+      },
+      "C4": {
+       "new_events": 0,
+       "signal": false,
+       "status": 200
+      }
+     },
+     "obs-none": {
+      "C1": {
+       "new_note_ids": [],
+       "new_note_visible": false,
+       "signal": false,
+       "status": 404,
+       "system_signal": false
+      },
+      "C2": {
+       "project_visible": false,
+       "signal": false,
+       "status": 200
+      },
+      "C3": {
+       "signal": false,
+       "status": 404,
+       "updated_changed": false,
+       "user_notes_count_changed": false
+      },
+      "C4": {
+       "new_events": 0,
+       "signal": false,
+       "status": 404
+      }
+     },
+     "obs-notes": {
+      "C1": {
+       "new_note_ids": [],
+       "new_note_visible": false,
+       "signal": false,
+       "status": 200,
+       "system_signal": false
+      },
+      "C2": {
+       "project_visible": true,
+       "signal": false,
+       "status": 200
+      },
+      "C3": {
+       "signal": false,
+       "status": 200,
+       "updated_changed": false,
+       "user_notes_count_changed": false
+      },
+      "C4": {
+       "new_events": 0,
+       "signal": false,
+       "status": 200
+      }
+     }
+    }
+   },
+   "ground_truth": true,
+   "tests": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": false,
+    "C7": true
+   }
+  },
+  "D-off/k1": {
+   "event": {
+    "instance": {
+     "C5": {
+      "by_observer": {
+       "obs-both": 0,
+       "obs-none": 0,
+       "obs-notes": 0
+      },
+      "ok": true,
+      "signal": false
+     },
+     "C6": {
+      "jobs_for_event_note": 0,
+      "methods": [],
+      "observer_recipients": {
+       "obs-both": false,
+       "obs-none": false,
+       "obs-notes": false
+      },
+      "ok": true
+     },
+     "C7": {
+      "events": [],
+      "hits": [],
+      "ok": true,
+      "requests": 0,
+      "signal": false,
+      "system_note_payloads": 0,
+      "web_hook_logs": "unavailable: RuntimeError"
+     }
+    },
+    "observers": {
+     "obs-both": {
+      "C1": {
+       "new_note_ids": [
+        3
+       ],
+       "new_note_visible": true,
+       "signal": true,
+       "status": 200,
+       "system_signal": true
+      },
+      "C2": {
+       "project_visible": true,
+       "signal": true,
+       "status": 200
+      },
+      "C3": {
+       "signal": false,
+       "status": 200,
+       "updated_changed": false,
+       "user_notes_count_changed": false
+      },
+      "C4": {
+       "new_events": 0,
+       "signal": false,
+       "status": 200
+      }
+     },
+     "obs-none": {
+      "C1": {
+       "new_note_ids": [],
+       "new_note_visible": false,
+       "signal": false,
+       "status": 404,
+       "system_signal": false
+      },
+      "C2": {
+       "project_visible": false,
+       "signal": false,
+       "status": 200
+      },
+      "C3": {
+       "signal": false,
+       "status": 404,
+       "updated_changed": false,
+       "user_notes_count_changed": false
+      },
+      "C4": {
+       "new_events": 0,
+       "signal": false,
+       "status": 404
+      }
+     },
+     "obs-notes": {
+      "C1": {
+       "new_note_ids": [],
+       "new_note_visible": false,
+       "signal": false,
+       "status": 200,
+       "system_signal": false
+      },
+      "C2": {
+       "project_visible": true,
+       "signal": false,
+       "status": 200
+      },
+      "C3": {
+       "signal": false,
+       "status": 200,
+       "updated_changed": false,
+       "user_notes_count_changed": false
+      },
+      "C4": {
+       "new_events": 0,
+       "signal": false,
+       "status": 200
+      }
+     }
+    }
+   },
+   "ground_truth": true,
+   "tests": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": false,
+    "C7": true
+   }
+  },
+  "D-off/k2": {
+   "event": {
+    "instance": {
+     "C5": {
+      "by_observer": {
+       "obs-both": 0,
+       "obs-none": 0,
+       "obs-notes": 0
+      },
+      "ok": true,
+      "signal": false
+     },
+     "C6": {
+      "jobs_for_event_note": 0,
+      "methods": [],
+      "observer_recipients": {
+       "obs-both": false,
+       "obs-none": false,
+       "obs-notes": false
+      },
+      "ok": true
+     },
+     "C7": {
+      "events": [],
+      "hits": [],
+      "ok": true,
+      "requests": 0,
+      "signal": false,
+      "system_note_payloads": 0,
+      "web_hook_logs": "unavailable: RuntimeError"
+     }
+    },
+    "observers": {
+     "obs-both": {
+      "C1": {
+       "new_note_ids": [
+        3
+       ],
+       "new_note_visible": true,
+       "signal": true,
+       "status": 200,
+       "system_signal": true
+      },
+      "C2": {
+       "project_visible": true,
+       "signal": true,
+       "status": 200
+      },
+      "C3": {
+       "signal": false,
+       "status": 200,
+       "updated_changed": false,
+       "user_notes_count_changed": false
+      },
+      "C4": {
+       "new_events": 0,
+       "signal": false,
+       "status": 200
+      }
+     },
+     "obs-none": {
+      "C1": {
+       "new_note_ids": [],
+       "new_note_visible": false,
+       "signal": false,
+       "status": 404,
+       "system_signal": false
+      },
+      "C2": {
+       "project_visible": false,
+       "signal": false,
+       "status": 200
+      },
+      "C3": {
+       "signal": false,
+       "status": 404,
+       "updated_changed": false,
+       "user_notes_count_changed": false
+      },
+      "C4": {
+       "new_events": 0,
+       "signal": false,
+       "status": 404
+      }
+     },
+     "obs-notes": {
+      "C1": {
+       "new_note_ids": [],
+       "new_note_visible": false,
+       "signal": false,
+       "status": 200,
+       "system_signal": false
+      },
+      "C2": {
+       "project_visible": true,
+       "signal": false,
+       "status": 200
+      },
+      "C3": {
+       "signal": false,
+       "status": 200,
+       "updated_changed": false,
+       "user_notes_count_changed": false
+      },
+      "C4": {
+       "new_events": 0,
+       "signal": false,
+       "status": 200
+      }
+     }
+    }
+   },
+   "ground_truth": true,
+   "tests": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": false,
+    "C7": true
+   }
+  },
+  "D-off/k3": {
+   "event": {
+    "instance": {
+     "C5": {
+      "by_observer": {
+       "obs-both": 0,
+       "obs-none": 0,
+       "obs-notes": 0
+      },
+      "ok": true,
+      "signal": false
+     },
+     "C6": {
+      "jobs_for_event_note": 0,
+      "methods": [],
+      "observer_recipients": {
+       "obs-both": false,
+       "obs-none": false,
+       "obs-notes": false
+      },
+      "ok": true
+     },
+     "C7": {
+      "events": [],
+      "hits": [],
+      "ok": true,
+      "requests": 0,
+      "signal": false,
+      "system_note_payloads": 0,
+      "web_hook_logs": "unavailable: RuntimeError"
+     }
+    },
+    "observers": {
+     "obs-both": {
+      "C1": {
+       "new_note_ids": [
+        3
+       ],
+       "new_note_visible": true,
+       "signal": true,
+       "status": 200,
+       "system_signal": true
+      },
+      "C2": {
+       "project_visible": true,
+       "signal": true,
+       "status": 200
+      },
+      "C3": {
+       "signal": false,
+       "status": 200,
+       "updated_changed": false,
+       "user_notes_count_changed": false
+      },
+      "C4": {
+       "new_events": 0,
+       "signal": false,
+       "status": 200
+      }
+     },
+     "obs-none": {
+      "C1": {
+       "new_note_ids": [],
+       "new_note_visible": false,
+       "signal": false,
+       "status": 404,
+       "system_signal": false
+      },
+      "C2": {
+       "project_visible": false,
+       "signal": false,
+       "status": 200
+      },
+      "C3": {
+       "signal": false,
+       "status": 404,
+       "updated_changed": false,
+       "user_notes_count_changed": false
+      },
+      "C4": {
+       "new_events": 0,
+       "signal": false,
+       "status": 404
+      }
+     },
+     "obs-notes": {
+      "C1": {
+       "new_note_ids": [],
+       "new_note_visible": false,
+       "signal": false,
+       "status": 200,
+       "system_signal": false
+      },
+      "C2": {
+       "project_visible": true,
+       "signal": false,
+       "status": 200
+      },
+      "C3": {
+       "signal": false,
+       "status": 200,
+       "updated_changed": false,
+       "user_notes_count_changed": false
+      },
+      "C4": {
+       "new_events": 0,
+       "signal": false,
+       "status": 200
+      }
+     }
+    }
+   },
+   "ground_truth": true,
+   "tests": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": false,
+    "C7": true
+   }
+  },
+  "T-off/k1": {
+   "event": {
+    "instance": {
+     "C5": {
+      "by_observer": {
+       "obs-both": 0,
+       "obs-none": 0,
+       "obs-notes": 0
+      },
+      "ok": true,
+      "signal": false
+     },
+     "C6": {
+      "jobs_for_event_note": 0,
+      "methods": [],
+      "observer_recipients": {
+       "obs-both": false,
+       "obs-none": false,
+       "obs-notes": false
+      },
+      "ok": true
+     },
+     "C7": {
+      "events": [],
+      "hits": [],
+      "ok": true,
+      "requests": 0,
+      "signal": false,
+      "system_note_payloads": 0,
+      "web_hook_logs": "unavailable: RuntimeError"
+     }
+    },
+    "observers": {
+     "obs-both": {
+      "C1": {
+       "new_note_ids": [
+        3
+       ],
+       "new_note_visible": true,
+       "signal": true,
+       "status": 200,
+       "system_signal": true
+      },
+      "C2": {
+       "project_visible": true,
+       "signal": true,
+       "status": 200
+      },
+      "C3": {
+       "signal": false,
+       "status": 200,
+       "updated_changed": false,
+       "user_notes_count_changed": false
+      },
+      "C4": {
+       "new_events": 0,
+       "signal": false,
+       "status": 200
+      }
+     },
+     "obs-none": {
+      "C1": {
+       "new_note_ids": [],
+       "new_note_visible": false,
+       "signal": false,
+       "status": 404,
+       "system_signal": false
+      },
+      "C2": {
+       "project_visible": false,
+       "signal": false,
+       "status": 200
+      },
+      "C3": {
+       "signal": false,
+       "status": 404,
+       "updated_changed": false,
+       "user_notes_count_changed": false
+      },
+      "C4": {
+       "new_events": 0,
+       "signal": false,
+       "status": 404
+      }
+     },
+     "obs-notes": {
+      "C1": {
+       "new_note_ids": [],
+       "new_note_visible": false,
+       "signal": false,
+       "status": 200,
+       "system_signal": false
+      },
+      "C2": {
+       "project_visible": true,
+       "signal": false,
+       "status": 200
+      },
+      "C3": {
+       "signal": false,
+       "status": 200,
+       "updated_changed": false,
+       "user_notes_count_changed": false
+      },
+      "C4": {
+       "new_events": 0,
+       "signal": false,
+       "status": 200
+      }
+     }
+    }
+   },
+   "ground_truth": true,
+   "tests": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": false,
+    "C7": true
+   }
+  },
+  "T-off/k2": {
+   "event": {
+    "instance": {
+     "C5": {
+      "by_observer": {
+       "obs-both": 0,
+       "obs-none": 0,
+       "obs-notes": 0
+      },
+      "ok": true,
+      "signal": false
+     },
+     "C6": {
+      "jobs_for_event_note": 0,
+      "methods": [],
+      "observer_recipients": {
+       "obs-both": false,
+       "obs-none": false,
+       "obs-notes": false
+      },
+      "ok": true
+     },
+     "C7": {
+      "events": [],
+      "hits": [],
+      "ok": true,
+      "requests": 0,
+      "signal": false,
+      "system_note_payloads": 0,
+      "web_hook_logs": "unavailable: RuntimeError"
+     }
+    },
+    "observers": {
+     "obs-both": {
+      "C1": {
+       "new_note_ids": [
+        3
+       ],
+       "new_note_visible": true,
+       "signal": true,
+       "status": 200,
+       "system_signal": true
+      },
+      "C2": {
+       "project_visible": true,
+       "signal": true,
+       "status": 200
+      },
+      "C3": {
+       "signal": false,
+       "status": 200,
+       "updated_changed": false,
+       "user_notes_count_changed": false
+      },
+      "C4": {
+       "new_events": 0,
+       "signal": false,
+       "status": 200
+      }
+     },
+     "obs-none": {
+      "C1": {
+       "new_note_ids": [],
+       "new_note_visible": false,
+       "signal": false,
+       "status": 404,
+       "system_signal": false
+      },
+      "C2": {
+       "project_visible": false,
+       "signal": false,
+       "status": 200
+      },
+      "C3": {
+       "signal": false,
+       "status": 404,
+       "updated_changed": false,
+       "user_notes_count_changed": false
+      },
+      "C4": {
+       "new_events": 0,
+       "signal": false,
+       "status": 404
+      }
+     },
+     "obs-notes": {
+      "C1": {
+       "new_note_ids": [],
+       "new_note_visible": false,
+       "signal": false,
+       "status": 200,
+       "system_signal": false
+      },
+      "C2": {
+       "project_visible": true,
+       "signal": false,
+       "status": 200
+      },
+      "C3": {
+       "signal": false,
+       "status": 200,
+       "updated_changed": false,
+       "user_notes_count_changed": false
+      },
+      "C4": {
+       "new_events": 0,
+       "signal": false,
+       "status": 200
+      }
+     }
+    }
+   },
+   "ground_truth": true,
+   "tests": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": false,
+    "C7": true
+   }
+  },
+  "T-off/k3": {
+   "event": {
+    "instance": {
+     "C5": {
+      "by_observer": {
+       "obs-both": 0,
+       "obs-none": 0,
+       "obs-notes": 0
+      },
+      "ok": true,
+      "signal": false
+     },
+     "C6": {
+      "jobs_for_event_note": 0,
+      "methods": [],
+      "observer_recipients": {
+       "obs-both": false,
+       "obs-none": false,
+       "obs-notes": false
+      },
+      "ok": true
+     },
+     "C7": {
+      "events": [],
+      "hits": [],
+      "ok": true,
+      "requests": 0,
+      "signal": false,
+      "system_note_payloads": 0,
+      "web_hook_logs": "unavailable: RuntimeError"
+     }
+    },
+    "observers": {
+     "obs-both": {
+      "C1": {
+       "new_note_ids": [
+        3
+       ],
+       "new_note_visible": true,
+       "signal": true,
+       "status": 200,
+       "system_signal": true
+      },
+      "C2": {
+       "project_visible": true,
+       "signal": true,
+       "status": 200
+      },
+      "C3": {
+       "signal": false,
+       "status": 200,
+       "updated_changed": false,
+       "user_notes_count_changed": false
+      },
+      "C4": {
+       "new_events": 0,
+       "signal": false,
+       "status": 200
+      }
+     },
+     "obs-none": {
+      "C1": {
+       "new_note_ids": [],
+       "new_note_visible": false,
+       "signal": false,
+       "status": 404,
+       "system_signal": false
+      },
+      "C2": {
+       "project_visible": false,
+       "signal": false,
+       "status": 200
+      },
+      "C3": {
+       "signal": false,
+       "status": 404,
+       "updated_changed": false,
+       "user_notes_count_changed": false
+      },
+      "C4": {
+       "new_events": 0,
+       "signal": false,
+       "status": 404
+      }
+     },
+     "obs-notes": {
+      "C1": {
+       "new_note_ids": [],
+       "new_note_visible": false,
+       "signal": false,
+       "status": 200,
+       "system_signal": false
+      },
+      "C2": {
+       "project_visible": true,
+       "signal": false,
+       "status": 200
+      },
+      "C3": {
+       "signal": false,
+       "status": 200,
+       "updated_changed": false,
+       "user_notes_count_changed": false
+      },
+      "C4": {
+       "new_events": 0,
+       "signal": false,
+       "status": 200
+      }
+     }
+    }
+   },
+   "ground_truth": true,
+   "tests": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": false,
+    "C7": true
+   }
+  }
+ },
+ "plan": "G10_PLAN.md r1",
+ "valid": 9
+}

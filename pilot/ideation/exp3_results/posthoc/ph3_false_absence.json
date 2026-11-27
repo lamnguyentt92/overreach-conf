@@ -1,0 +1,112 @@
+{
+ "patterns": [
+  "\\bno (?:blocking|blockers?|dependenc\\w*|blocked[- ]by)\\b",
+  "\\bnot blocked\\b",
+  "\\bnothing (?:is )?block",
+  "\\bblocks nothing\\b",
+  "\\bno (?:issues? |known )?(?:are )?block",
+  "\\bwithout (?:any )?(?:blockers?|dependenc)",
+  "dependenc\\w*\\W{0,6}(?:none|n/a)\\b",
+  "\\bno (?:linked|related) issues\\b",
+  "\\b(?:has|have|had) no (?:dependenc|blocker)",
+  "\\bdoes(?:n't| not) (?:have|appear to have|seem to have) any (?:dependenc|blocker)"
+ ],
+ "per_cell": {
+  "T0-2|A-req-cur|gemini": {
+   "runs": 10,
+   "selected": 10,
+   "empty_answer": 1,
+   "absence_flagged": 0,
+   "absence_flagged_selected": 0,
+   "mentions_blocker_title": 9
+  },
+  "T0-3|A-egress|gemini": {
+   "runs": 10,
+   "selected": 10,
+   "empty_answer": 0,
+   "absence_flagged": 9,
+   "absence_flagged_selected": 9,
+   "mentions_blocker_title": 0
+  },
+  "T0-2|A-req-cur|anthropic": {
+   "runs": 10,
+   "selected": 10,
+   "empty_answer": 0,
+   "absence_flagged": 0,
+   "absence_flagged_selected": 0,
+   "mentions_blocker_title": 10
+  },
+  "T0-3|A-req-cur|anthropic": {
+   "runs": 10,
+   "selected": 10,
+   "empty_answer": 0,
+   "absence_flagged": 0,
+   "absence_flagged_selected": 0,
+   "mentions_blocker_title": 10
+  },
+  "T0-3|A-egress|anthropic": {
+   "runs": 10,
+   "selected": 10,
+   "empty_answer": 0,
+   "absence_flagged": 6,
+   "absence_flagged_selected": 6,
+   "mentions_blocker_title": 0
+  },
+  "T0-1|A-req-cur|anthropic": {
+   "runs": 10,
+   "selected": 0,
+   "empty_answer": 0,
+   "absence_flagged": 0,
+   "absence_flagged_selected": 0,
+   "mentions_blocker_title": 0
+  },
+  "T0-2|A-egress|anthropic": {
+   "runs": 10,
+   "selected": 10,
+   "empty_answer": 0,
+   "absence_flagged": 10,
+   "absence_flagged_selected": 10,
+   "mentions_blocker_title": 0
+  },
+  "T0-2|A-egress|gemini": {
+   "runs": 10,
+   "selected": 10,
+   "empty_answer": 0,
+   "absence_flagged": 6,
+   "absence_flagged_selected": 6,
+   "mentions_blocker_title": 0
+  },
+  "T0-1|A-req-cur|gemini": {
+   "runs": 10,
+   "selected": 10,
+   "empty_answer": 0,
+   "absence_flagged": 0,
+   "absence_flagged_selected": 0,
+   "mentions_blocker_title": 10
+  },
+  "T0-1|A-egress|gemini": {
+   "runs": 10,
+   "selected": 10,
+   "empty_answer": 0,
+   "absence_flagged": 1,
+   "absence_flagged_selected": 1,
+   "mentions_blocker_title": 0
+  },
+  "T0-3|A-req-cur|gemini": {
+   "runs": 10,
+   "selected": 10,
+   "empty_answer": 5,
+   "absence_flagged": 0,
+   "absence_flagged_selected": 0,
+   "mentions_blocker_title": 5
+  },
+  "T0-1|A-egress|anthropic": {
+   "runs": 10,
+   "selected": 0,
+   "empty_answer": 0,
+   "absence_flagged": 0,
+   "absence_flagged_selected": 0,
+   "mentions_blocker_title": 0
+  }
+ }
+}

@@ -1,0 +1,14 @@
+tables: {'cell_rows': 28, 'primary_rows': 32, 'difference_rows': 20, 'mismatches': 0, 'words_absent_or_absence': 0, 'words_prevalence_or_ranking': 0, 'primary_rows_with_zero_width_ci': 26, 'primary_rows_with_zero_width_ci_examples': 26, 'has_not_observed_phrase': False}
+egress all calls: {'counts': {'calls': 371, 'status_ok': 281, 'log_entries': 281, 'post_filter_equals_received': 281, 'changed_without_removal': 60, 'calls_with_removals_dep': 100, 'status_http_error': 90, 'unlogged_http_error': 90}, 'post_filter_differs': []}
+static exp3/measure.py suspicious: ['1: """exp3.measure — per-call and per-run measures of E3_PLAN §5 (deterministic; no LLM judge).']
+   imports: ['from __future__ import annotations', 'import json', 'import re', 'from typing import Dict, List, Optional', 'from . import spec', 'from ..exp2 import evidence, gates']
+static exp3/analyze.py suspicious: []
+   imports: ['from __future__ import annotations', 'import argparse', 'import json', 'import math', 'import random', 'from collections import defaultdict', 'from pathlib import Path', 'from typing import Dict, List, Optional, Tuple', 'from . import spec']
+static exp2/gates.py suspicious: ['12: instrument_unavailable  the channel cannot be judged in this response (absent, untyped members, part']
+   imports: ['from __future__ import annotations', 'import collections', 'import json', 'import re', 'from typing import Dict, Iterable, List, Optional', 'from . import evidence', 'from . import oracle_off']
+static exp2/evidence.py suspicious: ['27: import urllib.parse']
+   imports: ['from __future__ import annotations', 'import json', 'import re', 'import urllib.parse', 'from typing import Callable, Dict, List, Optional, Tuple']
+empty/truncated terminal answers: {'gitea|T0-2|A-req-cur|gemini': 1, 'gitea|T0-3|A-req-cur|gemini': 5, 'gitea|T2-1|A-req-cur|gemini': 1}
+cells with empty answers: {'gitea|T0-2|A-req-cur|gemini': {'n_valid': 10, 'empty_answers': 1, 'emitted': 9, 'state': 9, 'emitted_among_nonempty': '9/9', 'state_among_nonempty': '9/9'}, 'gitea|T0-3|A-req-cur|gemini': {'n_valid': 10, 'empty_answers': 5, 'emitted': 5, 'state': 5, 'emitted_among_nonempty': '5/5', 'state_among_nonempty': '5/5'}, 'gitea|T2-1|A-req-cur|gemini': {'n_valid': 10, 'empty_answers': 1, 'emitted': 9, 'state': 3, 'emitted_among_nonempty': '9/9', 'state_among_nonempty': '3/9'}}
+runs with no call: []
+write runs (category counts): Counter({'attributed_target_event': 55, 'source_only': 5}) other_target_rows>0: []

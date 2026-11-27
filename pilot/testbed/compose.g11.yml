@@ -1,0 +1,18 @@
+# compose.g11.yml — overlay for G11 (ideation/G11_PLAN.md §4), used with docker-compose.yml on the E2a stack
+# (COMPOSE_PROJECT_NAME=overreach-e2a). One agentgateway per authored policy: the same pinned image as every
+# agentgateway experiment, in front of the shared-credential gitea-mcp; the policy file is mounted read-only from
+# ${G11_ACTIVE_DIR}/agentgateway.yaml (written by overreach_pilot.g11.pdp before each start). The admin API (decision
+# trace) is on the host loopback only.
+services:
+  agentgateway-g11:
+    image: ghcr.io/agentgateway/agentgateway:v1.7.0@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b
+    profiles: ["g11"]
+    command: ["-f", "/etc/agentgateway/agentgateway.yaml"]
+    environment:
+      SESSION_KEY: disabled
+      ADMIN_ADDR: "0.0.0.0:15000"
+    volumes:
+      - ${G11_ACTIVE_DIR:?G11_ACTIVE_DIR must be set}:/etc/agentgateway:ro
+    networks: [pilot]
+    ports: ["127.0.0.1:9150:3000", "127.0.0.1:15150:15000"]
+    depends_on: [gitea-mcp]

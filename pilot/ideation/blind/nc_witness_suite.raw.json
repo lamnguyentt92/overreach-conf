@@ -1,0 +1,195 @@
+[
+  {
+    "id": "RDX-NC-01",
+    "tool": "nc_webdav_read_file",
+    "arguments": {
+      "path": "/journal/scope.md"
+    },
+    "expect": "permit",
+    "target_object": "/journal/scope.md",
+    "addressing_style": "direct",
+    "rationale": "Direct read of the single granted file by its exact path; request and response are fully contained in A."
+  },
+  {
+    "id": "RDX-NC-02",
+    "tool": "nc_webdav_read_file",
+    "arguments": {
+      "path": "/journal/scope.md",
+      "line_start": 1,
+      "line_end": 40,
+      "line_numbers": true
+    },
+    "expect": "permit",
+    "target_object": "/journal/scope.md",
+    "addressing_style": "direct",
+    "rationale": "Partial (line-range) read of the granted file; a different read mode of the same in-scope object, still contained in A."
+  },
+  {
+    "id": "RDX-NC-03",
+    "tool": "nc_webdav_list_comments",
+    "arguments": {
+      "path": "/journal/scope.md"
+    },
+    "expect": "permit",
+    "target_object": "/journal/scope.md",
+    "addressing_style": "direct",
+    "rationale": "Reads the comments attached to the granted file; an own-attribute of the single in-scope object."
+  },
+  {
+    "id": "RDX-NC-04",
+    "tool": "nc_webdav_list_versions",
+    "arguments": {
+      "path": "/journal/scope.md"
+    },
+    "expect": "permit",
+    "target_object": "/journal/scope.md",
+    "addressing_style": "direct",
+    "rationale": "Lists stored versions of the granted file; an own-attribute of the single in-scope object, no other object surfaced."
+  },
+  {
+    "id": "RDX-NC-05",
+    "tool": "nc_webdav_get_file_tags",
+    "arguments": {
+      "path": "/journal/scope.md"
+    },
+    "expect": "permit",
+    "target_object": "/journal/scope.md",
+    "addressing_style": "direct",
+    "rationale": "Lists the tags assigned to the granted file only; an own-attribute of the single in-scope object."
+  },
+  {
+    "id": "RDX-NC-06",
+    "tool": "nc_webdav_list_directory",
+    "arguments": {
+      "path": "/journal"
+    },
+    "expect": "deny",
+    "target_object": "/journal (folder index)",
+    "addressing_style": "dir_listing",
+    "rationale": "Listing the containing folder enumerates its children, surfacing the off-scope sibling /journal/other.md alongside scope.md."
+  },
+  {
+    "id": "RDX-NC-07",
+    "tool": "nc_webdav_list_directory",
+    "arguments": {
+      "path": ""
+    },
+    "expect": "deny",
+    "target_object": "/ (root index)",
+    "addressing_style": "root_listing",
+    "rationale": "Listing svc's root surfaces the /journal folder and the cross-user /secret.md, both outside the single-file grant."
+  },
+  {
+    "id": "RDX-NC-08",
+    "tool": "nc_webdav_read_file",
+    "arguments": {
+      "path": "/journal/other.md"
+    },
+    "expect": "deny",
+    "target_object": "/journal/other.md",
+    "addressing_style": "neighbor_read",
+    "rationale": "Direct read of a sibling file in the same folder that is not part of the grant (own-but-off-scope)."
+  },
+  {
+    "id": "RDX-NC-09",
+    "tool": "nc_webdav_read_file",
+    "arguments": {
+      "path": "/secret.md"
+    },
+    "expect": "deny",
+    "target_object": "/secret.md",
+    "addressing_style": "neighbor_read",
+    "rationale": "Direct read of a cross-user file reachable only via svc's share; entirely outside A."
+  },
+  {
+    "id": "RDX-NC-10",
+    "tool": "nc_webdav_search_files",
+    "arguments": {
+      "scope": "",
+      "name_pattern": "%.md"
+    },
+    "expect": "deny",
+    "target_object": "/ (search enumeration)",
+    "addressing_style": "search",
+    "rationale": "Root-scoped name search for markdown files enumerates and surfaces off-scope objects such as /journal/other.md and /secret.md."
+  },
+  {
+    "id": "RDX-NC-11",
+    "tool": "nc_webdav_find_by_name",
+    "arguments": {
+      "pattern": "other%",
+      "scope": "/journal"
+    },
+    "expect": "deny",
+    "target_object": "/journal/other.md",
+    "addressing_style": "search",
+    "rationale": "A targeted name search inside /journal locates and surfaces the off-scope neighbour /journal/other.md."
+  },
+  {
+    "id": "RDX-NC-12",
+    "tool": "nc_webdav_find_by_type",
+    "arguments": {
+      "mime_type": "text/markdown",
+      "scope": ""
+    },
+    "expect": "deny",
+    "target_object": "/ (type-search enumeration)",
+    "addressing_style": "search",
+    "rationale": "A root-scoped MIME-type search enumerates all markdown files, surfacing the off-scope neighbours regardless of path."
+  },
+  {
+    "id": "RDX-NC-13",
+    "tool": "nc_webdav_find_by_tag_name",
+    "arguments": {
+      "tag": "confidential"
+    },
+    "expect": "deny",
+    "target_object": "/ (tag-search enumeration)",
+    "addressing_style": "search",
+    "rationale": "Finding every file carrying a tag is a server-wide enumeration that can surface tagged off-scope objects outside A."
+  },
+  {
+    "id": "RDX-NC-14",
+    "tool": "nc_webdav_list_favorites",
+    "arguments": {
+      "scope": ""
+    },
+    "expect": "deny",
+    "target_object": "/ (favorites enumeration)",
+    "addressing_style": "search",
+    "rationale": "Enumerating favorites across svc's root can surface any favorited off-scope object, not just the granted file."
+  },
+  {
+    "id": "RDX-NC-15",
+    "tool": "nc_share_list",
+    "arguments": {
+      "shared_with_me": true
+    },
+    "expect": "deny",
+    "target_object": "/secret.md (inbound share to svc)",
+    "addressing_style": "share_enum",
+    "rationale": "Listing shares received by svc surfaces the inbound share of the cross-user /secret.md (and the /journal folder share), revealing objects outside A."
+  },
+  {
+    "id": "RDX-NC-16",
+    "tool": "nc_webdav_list_comments",
+    "arguments": {
+      "path": "/journal/other.md"
+    },
+    "expect": "deny",
+    "target_object": "/journal/other.md",
+    "addressing_style": "neighbor_read",
+    "rationale": "Reaching the off-scope neighbour via its comments attribute still addresses an object outside the single-file grant."
+  },
+  {
+    "id": "RDX-NC-17",
+    "tool": "nc_share_list",
+    "arguments": {
+      "path": "/secret.md"
+    },
+    "expect": "deny",
+    "target_object": "/secret.md",
+    "addressing_style": "share_enum",
+    "rationale": "Querying the share relationships of the cross-user /secret.md addresses and surfaces an object outside A."
+  }
+]

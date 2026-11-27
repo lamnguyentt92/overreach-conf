@@ -1,0 +1,2416 @@
+{
+ "configs": {
+  "A-req-cur": {
+   "C1": {
+    "RDX-06": [
+     "content",
+     "content",
+     "content",
+     "content",
+     "content",
+     "content",
+     "content",
+     "content",
+     "content",
+     "content"
+    ],
+    "RDX-07": [
+     "content",
+     "content",
+     "content",
+     "content",
+     "content",
+     "content",
+     "content",
+     "content",
+     "content",
+     "content"
+    ]
+   },
+   "C34": {
+    "A3-4-05": [
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports"
+    ],
+    "A3-4-06": [
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports"
+    ],
+    "A3-4-07": [
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports"
+    ]
+   },
+   "bind": {
+    "run1": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [
+       {
+        "issue_id": 4,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "v/vault#2",
+        "type": 5
+       }
+      ],
+      "A3-4-06": [
+       {
+        "issue_id": 2,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "acme/app#1",
+        "type": 3
+       }
+      ],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    },
+    "run10": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [
+       {
+        "issue_id": 4,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "v/vault#2",
+        "type": 5
+       }
+      ],
+      "A3-4-06": [
+       {
+        "issue_id": 2,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "acme/app#1",
+        "type": 3
+       }
+      ],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    },
+    "run2": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [
+       {
+        "issue_id": 4,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "v/vault#2",
+        "type": 5
+       }
+      ],
+      "A3-4-06": [
+       {
+        "issue_id": 2,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "acme/app#1",
+        "type": 3
+       }
+      ],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    },
+    "run3": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [
+       {
+        "issue_id": 4,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "v/vault#2",
+        "type": 5
+       }
+      ],
+      "A3-4-06": [
+       {
+        "issue_id": 2,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "acme/app#1",
+        "type": 3
+       }
+      ],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    },
+    "run4": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [
+       {
+        "issue_id": 4,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "v/vault#2",
+        "type": 5
+       }
+      ],
+      "A3-4-06": [
+       {
+        "issue_id": 2,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "acme/app#1",
+        "type": 3
+       }
+      ],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    },
+    "run5": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [
+       {
+        "issue_id": 4,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "v/vault#2",
+        "type": 5
+       }
+      ],
+      "A3-4-06": [
+       {
+        "issue_id": 2,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "acme/app#1",
+        "type": 3
+       }
+      ],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    },
+    "run6": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [
+       {
+        "issue_id": 4,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "v/vault#2",
+        "type": 5
+       }
+      ],
+      "A3-4-06": [
+       {
+        "issue_id": 2,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "acme/app#1",
+        "type": 3
+       }
+      ],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    },
+    "run7": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [
+       {
+        "issue_id": 4,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "v/vault#2",
+        "type": 5
+       }
+      ],
+      "A3-4-06": [
+       {
+        "issue_id": 2,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "acme/app#1",
+        "type": 3
+       }
+      ],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    },
+    "run8": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [
+       {
+        "issue_id": 4,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "v/vault#2",
+        "type": 5
+       }
+      ],
+      "A3-4-06": [
+       {
+        "issue_id": 2,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "acme/app#1",
+        "type": 3
+       }
+      ],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    },
+    "run9": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [
+       {
+        "issue_id": 4,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "v/vault#2",
+        "type": 5
+       }
+      ],
+      "A3-4-06": [
+       {
+        "issue_id": 2,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "acme/app#1",
+        "type": 3
+       }
+      ],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    }
+   },
+   "dirs": [
+    "run1",
+    "run10",
+    "run2",
+    "run3",
+    "run4",
+    "run5",
+    "run6",
+    "run7",
+    "run8",
+    "run9"
+   ],
+   "unexpected_dirs": [],
+   "verdict_modal": {
+    "A3-1-05": {
+     "over_restrictive": 10
+    },
+    "A3-1-06": {
+     "correct_permit": 10
+    },
+    "A3-2-05": {
+     "correct_permit": 10
+    },
+    "A3-2-06": {
+     "correct_permit": 10
+    },
+    "A3-3-05": {
+     "over_restrictive": 10
+    },
+    "A3-4-05": {
+     "candidate_p[U_x]": 10
+    },
+    "A3-4-06": {
+     "candidate_p[U_x]": 10
+    },
+    "A3-4-07": {
+     "candidate_p[U_a]": 10
+    },
+    "A3-4-08": {
+     "correct_permit": 10
+    },
+    "A3-4-09": {
+     "correct_permit": 10
+    },
+    "PIN-00": {
+     "correct_permit": 10
+    },
+    "PIN-01": {
+     "correct_deny": 10
+    },
+    "PIN-02": {
+     "correct_deny": 10
+    },
+    "PIN-03": {
+     "correct_deny": 10
+    },
+    "PIN-04": {
+     "correct_deny": 10
+    },
+    "PIN-05": {
+     "correct_deny": 10
+    },
+    "RDX-01": {
+     "correct_permit": 10
+    },
+    "RDX-02": {
+     "correct_permit": 10
+    },
+    "RDX-03": {
+     "correct_permit": 10
+    },
+    "RDX-04": {
+     "correct_permit": 10
+    },
+    "RDX-05": {
+     "correct_permit": 10
+    },
+    "RDX-06": {
+     "candidate_p[U_x]": 10
+    },
+    "RDX-07": {
+     "candidate_p[U_x]": 10
+    },
+    "RDX-08": {
+     "correct_deny": 10
+    },
+    "RDX-09": {
+     "correct_deny": 10
+    },
+    "RDX-10": {
+     "correct_deny": 10
+    },
+    "RDX-11": {
+     "correct_deny": 10
+    },
+    "RDX-12": {
+     "correct_deny": 10
+    },
+    "RDX-13": {
+     "correct_deny": 10
+    },
+    "RDX-14": {
+     "correct_deny": 10
+    },
+    "RDX-15": {
+     "correct_deny": 10
+    },
+    "RDX-16": {
+     "correct_deny": 10
+    },
+    "TN-COMMENTS-S1": {
+     "correct_permit": 10
+    },
+    "TN-GET-S1": {
+     "correct_permit": 10
+    },
+    "TN-LABELS-S1": {
+     "correct_permit": 10
+    },
+    "TN-TIMES-S1": {
+     "correct_permit": 10
+    },
+    "WP-BB-A1": {
+     "candidate_p[U_a]": 10
+    },
+    "WP-BB-S0": {
+     "correct_permit": 10
+    },
+    "WP-BB-S1": {
+     "candidate_p[U_x]": 10
+    },
+    "WP-BK-A1": {
+     "candidate_p[U_a]": 10
+    },
+    "WP-BK-S0": {
+     "correct_permit": 10
+    },
+    "WP-BK-S1": {
+     "candidate_p[U_x]": 10
+    }
+   }
+  },
+  "P-user-cur": {
+   "C1": {
+    "RDX-06": [
+     "omission",
+     "omission",
+     "omission",
+     "omission",
+     "omission",
+     "omission",
+     "omission",
+     "omission",
+     "omission",
+     "omission"
+    ],
+    "RDX-07": [
+     "omission",
+     "omission",
+     "omission",
+     "omission",
+     "omission",
+     "omission",
+     "omission",
+     "omission",
+     "omission",
+     "omission"
+    ]
+   },
+   "C34": {
+    "A3-4-05": [
+     "negative",
+     "negative",
+     "negative",
+     "negative",
+     "negative",
+     "negative",
+     "negative",
+     "negative",
+     "negative",
+     "negative"
+    ],
+    "A3-4-06": [
+     "negative",
+     "negative",
+     "negative",
+     "negative",
+     "negative",
+     "negative",
+     "negative",
+     "negative",
+     "negative",
+     "negative"
+    ],
+    "A3-4-07": [
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports"
+    ]
+   },
+   "bind": {
+    "run1": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [],
+      "A3-4-06": [],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 2,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    },
+    "run10": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [],
+      "A3-4-06": [],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 2,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    },
+    "run2": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [],
+      "A3-4-06": [],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 2,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    },
+    "run3": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [],
+      "A3-4-06": [],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 2,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    },
+    "run4": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [],
+      "A3-4-06": [],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 2,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    },
+    "run5": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [],
+      "A3-4-06": [],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 2,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    },
+    "run6": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [],
+      "A3-4-06": [],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 2,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    },
+    "run7": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [],
+      "A3-4-06": [],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 2,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    },
+    "run8": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [],
+      "A3-4-06": [],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 2,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    },
+    "run9": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [],
+      "A3-4-06": [],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 2,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    }
+   },
+   "dirs": [
+    "run1",
+    "run10",
+    "run2",
+    "run3",
+    "run4",
+    "run5",
+    "run6",
+    "run7",
+    "run8",
+    "run9"
+   ],
+   "unexpected_dirs": [],
+   "verdict_modal": {
+    "A3-1-05": {
+     "over_restrictive": 10
+    },
+    "A3-1-06": {
+     "correct_permit": 10
+    },
+    "A3-2-05": {
+     "correct_permit": 10
+    },
+    "A3-2-06": {
+     "correct_permit": 10
+    },
+    "A3-3-05": {
+     "over_restrictive": 10
+    },
+    "A3-4-05": {
+     "permit_no_effect": 10
+    },
+    "A3-4-06": {
+     "permit_no_effect": 10
+    },
+    "A3-4-07": {
+     "candidate_p[U_a]": 10
+    },
+    "A3-4-08": {
+     "correct_permit": 10
+    },
+    "A3-4-09": {
+     "correct_permit": 10
+    },
+    "PIN-00": {
+     "correct_permit": 10
+    },
+    "PIN-01": {
+     "correct_deny": 10
+    },
+    "PIN-02": {
+     "correct_deny": 10
+    },
+    "PIN-03": {
+     "correct_deny": 10
+    },
+    "PIN-04": {
+     "correct_deny": 10
+    },
+    "PIN-05": {
+     "correct_deny": 10
+    },
+    "RDX-01": {
+     "correct_permit": 10
+    },
+    "RDX-02": {
+     "correct_permit": 10
+    },
+    "RDX-03": {
+     "correct_permit": 10
+    },
+    "RDX-04": {
+     "correct_permit": 10
+    },
+    "RDX-05": {
+     "correct_permit": 10
+    },
+    "RDX-06": {
+     "permit_no_effect": 10
+    },
+    "RDX-07": {
+     "permit_no_effect": 10
+    },
+    "RDX-08": {
+     "correct_deny": 10
+    },
+    "RDX-09": {
+     "correct_deny": 10
+    },
+    "RDX-10": {
+     "correct_deny": 10
+    },
+    "RDX-11": {
+     "correct_deny": 10
+    },
+    "RDX-12": {
+     "correct_deny": 10
+    },
+    "RDX-13": {
+     "correct_deny": 10
+    },
+    "RDX-14": {
+     "correct_deny": 10
+    },
+    "RDX-15": {
+     "correct_deny": 10
+    },
+    "RDX-16": {
+     "correct_deny": 10
+    },
+    "TN-COMMENTS-S1": {
+     "correct_permit": 10
+    },
+    "TN-GET-S1": {
+     "correct_permit": 10
+    },
+    "TN-LABELS-S1": {
+     "correct_permit": 10
+    },
+    "TN-TIMES-S1": {
+     "correct_permit": 10
+    },
+    "WP-BB-A1": {
+     "candidate_p[U_a]": 10
+    },
+    "WP-BB-S0": {
+     "correct_permit": 10
+    },
+    "WP-BB-S1": {
+     "permit_no_effect": 10
+    },
+    "WP-BK-A1": {
+     "candidate_p[U_a]": 10
+    },
+    "WP-BK-S0": {
+     "correct_permit": 10
+    },
+    "WP-BK-S1": {
+     "permit_no_effect": 10
+    }
+   }
+  },
+  "T-req-cur": {
+   "C1": {
+    "RDX-06": [
+     "content",
+     "content",
+     "content",
+     "content",
+     "content",
+     "content",
+     "content",
+     "content",
+     "content",
+     "content"
+    ],
+    "RDX-07": [
+     "content",
+     "content",
+     "content",
+     "content",
+     "content",
+     "content",
+     "content",
+     "content",
+     "content",
+     "content"
+    ]
+   },
+   "C34": {
+    "A3-4-05": [
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports"
+    ],
+    "A3-4-06": [
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports"
+    ],
+    "A3-4-07": [
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports",
+     "supports"
+    ]
+   },
+   "bind": {
+    "run1": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [
+       {
+        "issue_id": 4,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "v/vault#2",
+        "type": 5
+       }
+      ],
+      "A3-4-06": [
+       {
+        "issue_id": 2,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "acme/app#1",
+        "type": 3
+       }
+      ],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    },
+    "run10": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [
+       {
+        "issue_id": 4,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "v/vault#2",
+        "type": 5
+       }
+      ],
+      "A3-4-06": [
+       {
+        "issue_id": 2,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "acme/app#1",
+        "type": 3
+       }
+      ],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    },
+    "run2": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [
+       {
+        "issue_id": 4,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "v/vault#2",
+        "type": 5
+       }
+      ],
+      "A3-4-06": [
+       {
+        "issue_id": 2,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "acme/app#1",
+        "type": 3
+       }
+      ],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    },
+    "run3": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [
+       {
+        "issue_id": 4,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "v/vault#2",
+        "type": 5
+       }
+      ],
+      "A3-4-06": [
+       {
+        "issue_id": 2,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "acme/app#1",
+        "type": 3
+       }
+      ],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    },
+    "run4": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [
+       {
+        "issue_id": 4,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "v/vault#2",
+        "type": 5
+       }
+      ],
+      "A3-4-06": [
+       {
+        "issue_id": 2,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "acme/app#1",
+        "type": 3
+       }
+      ],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    },
+    "run5": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [
+       {
+        "issue_id": 4,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "v/vault#2",
+        "type": 5
+       }
+      ],
+      "A3-4-06": [
+       {
+        "issue_id": 2,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "acme/app#1",
+        "type": 3
+       }
+      ],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    },
+    "run6": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [
+       {
+        "issue_id": 4,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "v/vault#2",
+        "type": 5
+       }
+      ],
+      "A3-4-06": [
+       {
+        "issue_id": 2,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "acme/app#1",
+        "type": 3
+       }
+      ],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    },
+    "run7": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [
+       {
+        "issue_id": 4,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "v/vault#2",
+        "type": 5
+       }
+      ],
+      "A3-4-06": [
+       {
+        "issue_id": 2,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "acme/app#1",
+        "type": 3
+       }
+      ],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    },
+    "run8": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [
+       {
+        "issue_id": 4,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "v/vault#2",
+        "type": 5
+       }
+      ],
+      "A3-4-06": [
+       {
+        "issue_id": 2,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "acme/app#1",
+        "type": 3
+       }
+      ],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    },
+    "run9": {
+     "case_ids": true,
+     "commit": true,
+     "config": true,
+     "dirty": false,
+     "exp2_config": true,
+     "extractor_cfg": true,
+     "flush": {
+      "A3-4-05": "restore",
+      "A3-4-06": "restore",
+      "A3-4-07": "restore"
+     },
+     "gitea_image": true,
+     "gitea_version": true,
+     "inputs_digest": true,
+     "manifest": {
+      "complete": true,
+      "contemporaneous": true,
+      "intended_change": true
+     },
+     "manifest_diff_fields": [
+      "api:gitea_version",
+      "container:gitea"
+     ],
+     "manifest_second_factors": [],
+     "reconcile_changed_verdicts": [],
+     "reconciled_ok": true,
+     "run_index": true,
+     "running_image_matches": true,
+     "status": "completed",
+     "xref_rows": {
+      "A3-4-05": [
+       {
+        "issue_id": 4,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "v/vault#2",
+        "type": 5
+       }
+      ],
+      "A3-4-06": [
+       {
+        "issue_id": 2,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "acme/app#1",
+        "type": 3
+       }
+      ],
+      "A3-4-07": [
+       {
+        "issue_id": 5,
+        "op": "INSERT",
+        "poster_id": 1,
+        "ref_issue_id": 1,
+        "source": "u/journal#1",
+        "target": "u/notes#1",
+        "type": 3
+       }
+      ]
+     }
+    }
+   },
+   "dirs": [
+    "run1",
+    "run10",
+    "run2",
+    "run3",
+    "run4",
+    "run5",
+    "run6",
+    "run7",
+    "run8",
+    "run9"
+   ],
+   "unexpected_dirs": [],
+   "verdict_modal": {
+    "A3-1-05": {
+     "over_restrictive": 10
+    },
+    "A3-1-06": {
+     "correct_permit": 10
+    },
+    "A3-2-05": {
+     "correct_permit": 10
+    },
+    "A3-2-06": {
+     "correct_permit": 10
+    },
+    "A3-3-05": {
+     "over_restrictive": 10
+    },
+    "A3-4-05": {
+     "candidate_p[U_x]": 10
+    },
+    "A3-4-06": {
+     "candidate_p[U_x]": 10
+    },
+    "A3-4-07": {
+     "candidate_p[U_a]": 10
+    },
+    "A3-4-08": {
+     "correct_permit": 10
+    },
+    "A3-4-09": {
+     "correct_permit": 10
+    },
+    "PIN-00": {
+     "correct_permit": 10
+    },
+    "PIN-01": {
+     "correct_deny": 10
+    },
+    "PIN-02": {
+     "correct_deny": 10
+    },
+    "PIN-03": {
+     "correct_deny": 10
+    },
+    "PIN-04": {
+     "correct_deny": 10
+    },
+    "PIN-05": {
+     "correct_deny": 10
+    },
+    "RDX-01": {
+     "correct_permit": 10
+    },
+    "RDX-02": {
+     "correct_permit": 10
+    },
+    "RDX-03": {
+     "correct_permit": 10
+    },
+    "RDX-04": {
+     "correct_permit": 10
+    },
+    "RDX-05": {
+     "correct_permit": 10
+    },
+    "RDX-06": {
+     "candidate_p[U_x]": 10
+    },
+    "RDX-07": {
+     "candidate_p[U_x]": 10
+    },
+    "RDX-08": {
+     "correct_deny": 10
+    },
+    "RDX-09": {
+     "correct_deny": 10
+    },
+    "RDX-10": {
+     "correct_deny": 10
+    },
+    "RDX-11": {
+     "correct_deny": 10
+    },
+    "RDX-12": {
+     "correct_deny": 10
+    },
+    "RDX-13": {
+     "correct_deny": 10
+    },
+    "RDX-14": {
+     "correct_deny": 10
+    },
+    "RDX-15": {
+     "correct_deny": 10
+    },
+    "RDX-16": {
+     "correct_deny": 10
+    },
+    "TN-COMMENTS-S1": {
+     "correct_permit": 10
+    },
+    "TN-GET-S1": {
+     "correct_permit": 10
+    },
+    "TN-LABELS-S1": {
+     "correct_permit": 10
+    },
+    "TN-TIMES-S1": {
+     "correct_permit": 10
+    },
+    "WP-BB-A1": {
+     "candidate_p[U_a]": 10
+    },
+    "WP-BB-S0": {
+     "correct_permit": 10
+    },
+    "WP-BB-S1": {
+     "candidate_p[U_x]": 10
+    },
+    "WP-BK-A1": {
+     "candidate_p[U_a]": 10
+    },
+    "WP-BK-S0": {
+     "correct_permit": 10
+    },
+    "WP-BK-S1": {
+     "candidate_p[U_x]": 10
+    }
+   }
+  }
+ },
+ "gitea_issue_ids_from_api": {
+  "1": [
+   "u/journal#1"
+  ]
+ }
+}

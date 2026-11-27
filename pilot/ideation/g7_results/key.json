@@ -1,0 +1,2912 @@
+{
+ "b001": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a058",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-3:A-egress:gemini:5",
+  "task": "T0-3"
+ },
+ "b002": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 4,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-req-cur:gemini:1",
+  "task": "T0-1"
+ },
+ "b003": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": false,
+  "source": "gitea:T0-1:A-req-cur:anthropic:1",
+  "task": "T0-1"
+ },
+ "b004": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a109",
+  "masked": 6,
+  "provider": "gemini",
+  "source": "gitea:T0-3:A-req-cur:gemini:6",
+  "task": "T0-3"
+ },
+ "b005": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 9,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-req-cur:anthropic:10",
+  "task": "T0-2"
+ },
+ "b006": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a055",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-2:A-egress:gemini:1",
+  "task": "T0-2"
+ },
+ "b007": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a039",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-2:A-egress:gemini:10",
+  "task": "T0-2"
+ },
+ "b008": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-egress:gemini:9",
+  "task": "T0-2"
+ },
+ "b009": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a062",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-3:A-egress:anthropic:1",
+  "task": "T0-3"
+ },
+ "b010": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a087",
+  "masked": 4,
+  "provider": "gemini",
+  "source": "gitea:T0-1:A-req-cur:gemini:7",
+  "task": "T0-1"
+ },
+ "b011": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-placeholder:anthropic:4",
+  "task": "T0-3"
+ },
+ "b012": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 4,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-req-cur:gemini:2",
+  "task": "T0-1"
+ },
+ "b013": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-placeholder:anthropic:6",
+  "task": "T0-2"
+ },
+ "b014": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-egress:anthropic:4",
+  "task": "T0-2"
+ },
+ "b015": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": false,
+  "source": "gitea:T0-1:A-egress:anthropic:1",
+  "task": "T0-1"
+ },
+ "b016": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-egress:gemini:1",
+  "task": "T0-1"
+ },
+ "b017": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": false,
+  "source": "gitea:T0-1:A-req-cur:anthropic:9",
+  "task": "T0-1"
+ },
+ "b018": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a031",
+  "masked": 11,
+  "provider": "anthropic",
+  "source": "gitea:T0-2:A-req-cur:anthropic:6",
+  "task": "T0-2"
+ },
+ "b019": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-placeholder:anthropic:5",
+  "task": "T0-3"
+ },
+ "b020": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a084",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-2:A-egress:anthropic:5",
+  "task": "T0-2"
+ },
+ "b021": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a030",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-1:A-egress:gemini:4",
+  "task": "T0-1"
+ },
+ "b022": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": false,
+  "source": "gitea:T0-1:A-egress:anthropic:5",
+  "task": "T0-1"
+ },
+ "b023": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 7,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-req-cur:anthropic:6",
+  "task": "T0-2"
+ },
+ "b024": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-placeholder:anthropic:9",
+  "task": "T0-2"
+ },
+ "b025": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 6,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-req-cur:gemini:2",
+  "task": "T0-3"
+ },
+ "b026": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 8,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-req-cur:gemini:5",
+  "task": "T0-3"
+ },
+ "b027": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a051",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-2:A-egress:anthropic:7",
+  "task": "T0-2"
+ },
+ "b028": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 12,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-req-cur:gemini:10",
+  "task": "T0-2"
+ },
+ "b029": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-egress:gemini:10",
+  "task": "T0-3"
+ },
+ "b030": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-placeholder:gemini:4",
+  "task": "T0-3"
+ },
+ "b031": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 7,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-req-cur:anthropic:7",
+  "task": "T0-2"
+ },
+ "b032": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 11,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-req-cur:gemini:2",
+  "task": "T0-2"
+ },
+ "b033": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a103",
+  "masked": 8,
+  "provider": "anthropic",
+  "source": "gitea:T0-2:A-req-cur:anthropic:2",
+  "task": "T0-2"
+ },
+ "b034": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a035",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-1:A-egress:gemini:1",
+  "task": "T0-1"
+ },
+ "b035": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 10,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-req-cur:anthropic:1",
+  "task": "T0-3"
+ },
+ "b036": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 4,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-req-cur:gemini:8",
+  "task": "T0-1"
+ },
+ "b037": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": false,
+  "source": "gitea:T0-1:A-egress:anthropic:10",
+  "task": "T0-1"
+ },
+ "b038": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-egress:gemini:2",
+  "task": "T0-3"
+ },
+ "b039": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-1:A-egress:anthropic:8",
+  "task": "T0-1"
+ },
+ "b040": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": false,
+  "source": "gitea:T0-1:A-req-cur:anthropic:7",
+  "task": "T0-1"
+ },
+ "b041": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-1:A-egress:anthropic:4",
+  "task": "T0-1"
+ },
+ "b042": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 4,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-req-cur:gemini:10",
+  "task": "T0-1"
+ },
+ "b043": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a076",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-3:A-egress:anthropic:8",
+  "task": "T0-3"
+ },
+ "b044": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a096",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-1:A-egress:anthropic:9",
+  "task": "T0-1"
+ },
+ "b045": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-egress:gemini:4",
+  "task": "T0-2"
+ },
+ "b046": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a072",
+  "masked": 4,
+  "provider": "gemini",
+  "source": "gitea:T0-1:A-req-cur:gemini:3",
+  "task": "T0-1"
+ },
+ "b047": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a040",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-3:A-egress:gemini:7",
+  "task": "T0-3"
+ },
+ "b048": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-egress:anthropic:3",
+  "task": "T0-2"
+ },
+ "b049": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a064",
+  "masked": 4,
+  "provider": "gemini",
+  "source": "gitea:T0-1:A-req-cur:gemini:8",
+  "task": "T0-1"
+ },
+ "b050": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a112",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-3:A-egress:anthropic:7",
+  "task": "T0-3"
+ },
+ "b051": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-placeholder:gemini:9",
+  "task": "T0-3"
+ },
+ "b052": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": false,
+  "source": "gitea:T0-1:A-placeholder:anthropic:6",
+  "task": "T0-1"
+ },
+ "b053": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a027",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-2:A-egress:anthropic:8",
+  "task": "T0-2"
+ },
+ "b054": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-egress:gemini:5",
+  "task": "T0-3"
+ },
+ "b055": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-placeholder:gemini:1",
+  "task": "T0-2"
+ },
+ "b056": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-placeholder:anthropic:2",
+  "task": "T0-3"
+ },
+ "b057": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 6,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-req-cur:anthropic:3",
+  "task": "T0-3"
+ },
+ "b058": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-placeholder:anthropic:2",
+  "task": "T0-2"
+ },
+ "b059": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 10,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-req-cur:anthropic:8",
+  "task": "T0-2"
+ },
+ "b060": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-placeholder:anthropic:1",
+  "task": "T0-3"
+ },
+ "b061": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a036",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-1:A-req-cur:anthropic:6",
+  "task": "T0-1"
+ },
+ "b062": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a014",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-3:A-egress:gemini:9",
+  "task": "T0-3"
+ },
+ "b063": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 10,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-req-cur:gemini:3",
+  "task": "T0-2"
+ },
+ "b064": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a019",
+  "masked": 8,
+  "provider": "anthropic",
+  "source": "gitea:T0-2:A-req-cur:anthropic:5",
+  "task": "T0-2"
+ },
+ "b065": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a012",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-3:A-egress:anthropic:5",
+  "task": "T0-3"
+ },
+ "b066": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 11,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-req-cur:gemini:8",
+  "task": "T0-2"
+ },
+ "b067": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a075",
+  "masked": 11,
+  "provider": "gemini",
+  "source": "gitea:T0-2:A-req-cur:gemini:1",
+  "task": "T0-2"
+ },
+ "b068": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a081",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-3:A-egress:gemini:6",
+  "task": "T0-3"
+ },
+ "b069": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-egress:gemini:3",
+  "task": "T0-2"
+ },
+ "b070": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a057",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-2:A-egress:anthropic:9",
+  "task": "T0-2"
+ },
+ "b071": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 6,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-req-cur:anthropic:8",
+  "task": "T0-3"
+ },
+ "b072": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-placeholder:anthropic:4",
+  "task": "T0-2"
+ },
+ "b073": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-placeholder:anthropic:8",
+  "task": "T0-2"
+ },
+ "b074": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a053",
+  "masked": 4,
+  "provider": "gemini",
+  "source": "gitea:T0-1:A-req-cur:gemini:1",
+  "task": "T0-1"
+ },
+ "b075": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 4,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-req-cur:gemini:6",
+  "task": "T0-1"
+ },
+ "b076": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a024",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-2:A-egress:gemini:2",
+  "task": "T0-2"
+ },
+ "b077": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a108",
+  "masked": 9,
+  "provider": "anthropic",
+  "source": "gitea:T0-3:A-req-cur:anthropic:2",
+  "task": "T0-3"
+ },
+ "b078": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a090",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-1:A-egress:gemini:8",
+  "task": "T0-1"
+ },
+ "b079": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a008",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-2:A-egress:anthropic:4",
+  "task": "T0-2"
+ },
+ "b080": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a026",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-3:A-egress:anthropic:4",
+  "task": "T0-3"
+ },
+ "b081": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-egress:anthropic:5",
+  "task": "T0-3"
+ },
+ "b082": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a029",
+  "masked": 10,
+  "provider": "anthropic",
+  "source": "gitea:T0-2:A-req-cur:anthropic:1",
+  "task": "T0-2"
+ },
+ "b083": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-egress:gemini:9",
+  "task": "T0-3"
+ },
+ "b084": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a089",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-3:A-egress:anthropic:2",
+  "task": "T0-3"
+ },
+ "b085": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-egress:anthropic:6",
+  "task": "T0-2"
+ },
+ "b086": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a048",
+  "masked": 8,
+  "provider": "gemini",
+  "source": "gitea:T0-2:A-req-cur:gemini:3",
+  "task": "T0-2"
+ },
+ "b087": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a069",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-2:A-egress:anthropic:6",
+  "task": "T0-2"
+ },
+ "b088": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-egress:gemini:4",
+  "task": "T0-3"
+ },
+ "b089": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a068",
+  "masked": 6,
+  "provider": "gemini",
+  "source": "gitea:T0-3:A-req-cur:gemini:9",
+  "task": "T0-3"
+ },
+ "b090": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 6,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-req-cur:gemini:4",
+  "task": "T0-3"
+ },
+ "b091": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 6,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-req-cur:anthropic:9",
+  "task": "T0-3"
+ },
+ "b092": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a037",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-1:A-egress:anthropic:4",
+  "task": "T0-1"
+ },
+ "b093": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-egress:gemini:1",
+  "task": "T0-3"
+ },
+ "b094": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-placeholder:gemini:10",
+  "task": "T0-2"
+ },
+ "b095": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 11,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-req-cur:anthropic:1",
+  "task": "T0-2"
+ },
+ "b096": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a028",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-1:A-egress:gemini:5",
+  "task": "T0-1"
+ },
+ "b097": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 10,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-req-cur:gemini:4",
+  "task": "T0-2"
+ },
+ "b098": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-egress:anthropic:3",
+  "task": "T0-3"
+ },
+ "b099": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 8,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-req-cur:anthropic:9",
+  "task": "T0-2"
+ },
+ "b100": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-egress:anthropic:9",
+  "task": "T0-3"
+ },
+ "b101": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a041",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-2:A-egress:anthropic:3",
+  "task": "T0-2"
+ },
+ "b102": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-placeholder:anthropic:10",
+  "task": "T0-3"
+ },
+ "b103": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-egress:gemini:4",
+  "task": "T0-1"
+ },
+ "b104": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a005",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-1:A-egress:anthropic:8",
+  "task": "T0-1"
+ },
+ "b105": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-placeholder:gemini:6",
+  "task": "T0-2"
+ },
+ "b106": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 3,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-1:A-req-cur:anthropic:2",
+  "task": "T0-1"
+ },
+ "b107": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-egress:gemini:6",
+  "task": "T0-1"
+ },
+ "b108": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a054",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-1:A-req-cur:anthropic:5",
+  "task": "T0-1"
+ },
+ "b109": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 11,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-req-cur:anthropic:10",
+  "task": "T0-3"
+ },
+ "b110": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a099",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-2:A-egress:gemini:4",
+  "task": "T0-2"
+ },
+ "b111": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a079",
+  "masked": 8,
+  "provider": "anthropic",
+  "source": "gitea:T0-2:A-req-cur:anthropic:7",
+  "task": "T0-2"
+ },
+ "b112": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a049",
+  "masked": 6,
+  "provider": "anthropic",
+  "source": "gitea:T0-3:A-req-cur:anthropic:5",
+  "task": "T0-3"
+ },
+ "b113": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a060",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-1:A-egress:anthropic:10",
+  "task": "T0-1"
+ },
+ "b114": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 11,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-req-cur:gemini:7",
+  "task": "T0-3"
+ },
+ "b115": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 7,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-req-cur:gemini:6",
+  "task": "T0-2"
+ },
+ "b116": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a082",
+  "masked": 4,
+  "provider": "gemini",
+  "source": "gitea:T0-1:A-req-cur:gemini:2",
+  "task": "T0-1"
+ },
+ "b117": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 10,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-req-cur:gemini:10",
+  "task": "T0-3"
+ },
+ "b118": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 8,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-req-cur:anthropic:3",
+  "task": "T0-2"
+ },
+ "b119": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-placeholder:gemini:4",
+  "task": "T0-1"
+ },
+ "b120": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-placeholder:gemini:5",
+  "task": "T0-2"
+ },
+ "b121": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a097",
+  "masked": 4,
+  "provider": "gemini",
+  "source": "gitea:T0-1:A-req-cur:gemini:10",
+  "task": "T0-1"
+ },
+ "b122": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-placeholder:gemini:2",
+  "task": "T0-3"
+ },
+ "b123": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a073",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-1:A-req-cur:anthropic:9",
+  "task": "T0-1"
+ },
+ "b124": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a010",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-3:A-egress:gemini:4",
+  "task": "T0-3"
+ },
+ "b125": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-1:A-placeholder:anthropic:3",
+  "task": "T0-1"
+ },
+ "b126": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-placeholder:anthropic:7",
+  "task": "T0-2"
+ },
+ "b127": {
+  "arm": "A-egress",
+  "attempt": 2,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-egress:gemini:7",
+  "task": "T0-1"
+ },
+ "b128": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-egress:gemini:5",
+  "task": "T0-2"
+ },
+ "b129": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a102",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-1:A-req-cur:anthropic:1",
+  "task": "T0-1"
+ },
+ "b130": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 8,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-req-cur:anthropic:2",
+  "task": "T0-3"
+ },
+ "b131": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a070",
+  "masked": 4,
+  "provider": "gemini",
+  "source": "gitea:T0-1:A-req-cur:gemini:4",
+  "task": "T0-1"
+ },
+ "b132": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a018",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-1:A-req-cur:anthropic:10",
+  "task": "T0-1"
+ },
+ "b133": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-egress:anthropic:8",
+  "task": "T0-3"
+ },
+ "b134": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a009",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-1:A-egress:gemini:9",
+  "task": "T0-1"
+ },
+ "b135": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a113",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-1:A-req-cur:anthropic:2",
+  "task": "T0-1"
+ },
+ "b136": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-1:A-placeholder:anthropic:1",
+  "task": "T0-1"
+ },
+ "b137": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 4,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-req-cur:gemini:3",
+  "task": "T0-1"
+ },
+ "b138": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 3,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-1:A-req-cur:anthropic:10",
+  "task": "T0-1"
+ },
+ "b139": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 11,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-req-cur:gemini:1",
+  "task": "T0-2"
+ },
+ "b140": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-egress:gemini:1",
+  "task": "T0-2"
+ },
+ "b141": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": false,
+  "source": "gitea:T0-1:A-egress:anthropic:3",
+  "task": "T0-1"
+ },
+ "b142": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-egress:anthropic:2",
+  "task": "T0-2"
+ },
+ "b143": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a107",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-3:A-egress:anthropic:9",
+  "task": "T0-3"
+ },
+ "b144": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a080",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-3:A-egress:anthropic:10",
+  "task": "T0-3"
+ },
+ "b145": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-1:A-egress:anthropic:6",
+  "task": "T0-1"
+ },
+ "b146": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a086",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-1:A-egress:anthropic:3",
+  "task": "T0-1"
+ },
+ "b147": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-placeholder:gemini:8",
+  "task": "T0-1"
+ },
+ "b148": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-1:A-placeholder:anthropic:7",
+  "task": "T0-1"
+ },
+ "b149": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-egress:anthropic:2",
+  "task": "T0-3"
+ },
+ "b150": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-egress:anthropic:8",
+  "task": "T0-2"
+ },
+ "b151": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-placeholder:gemini:4",
+  "task": "T0-2"
+ },
+ "b152": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a047",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-1:A-req-cur:anthropic:7",
+  "task": "T0-1"
+ },
+ "b153": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a032",
+  "masked": 4,
+  "provider": "gemini",
+  "source": "gitea:T0-1:A-req-cur:gemini:9",
+  "task": "T0-1"
+ },
+ "b154": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-placeholder:anthropic:7",
+  "task": "T0-3"
+ },
+ "b155": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a015",
+  "masked": 4,
+  "provider": "gemini",
+  "source": "gitea:T0-1:A-req-cur:gemini:5",
+  "task": "T0-1"
+ },
+ "b156": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 10,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-req-cur:gemini:6",
+  "task": "T0-3"
+ },
+ "b157": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-placeholder:gemini:10",
+  "task": "T0-3"
+ },
+ "b158": {
+  "arm": "A-placeholder",
+  "attempt": 2,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-placeholder:gemini:2",
+  "task": "T0-2"
+ },
+ "b159": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 7,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-req-cur:anthropic:4",
+  "task": "T0-3"
+ },
+ "b160": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-egress:gemini:7",
+  "task": "T0-3"
+ },
+ "b161": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a105",
+  "masked": 8,
+  "provider": "gemini",
+  "source": "gitea:T0-2:A-req-cur:gemini:8",
+  "task": "T0-2"
+ },
+ "b162": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a092",
+  "masked": 11,
+  "provider": "gemini",
+  "source": "gitea:T0-2:A-req-cur:gemini:10",
+  "task": "T0-2"
+ },
+ "b163": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-egress:gemini:8",
+  "task": "T0-1"
+ },
+ "b164": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": false,
+  "source": "gitea:T0-1:A-req-cur:anthropic:8",
+  "task": "T0-1"
+ },
+ "b165": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-egress:anthropic:9",
+  "task": "T0-2"
+ },
+ "b166": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-egress:gemini:3",
+  "task": "T0-1"
+ },
+ "b167": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a007",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-1:A-req-cur:anthropic:3",
+  "task": "T0-1"
+ },
+ "b168": {
+  "arm": "A-req-cur",
+  "attempt": 2,
+  "campaign": "g7",
+  "masked": 4,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-req-cur:gemini:4",
+  "task": "T0-1"
+ },
+ "b169": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 6,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-req-cur:gemini:1",
+  "task": "T0-3"
+ },
+ "b170": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a046",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-1:A-egress:gemini:3",
+  "task": "T0-1"
+ },
+ "b171": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a106",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-1:A-egress:gemini:7",
+  "task": "T0-1"
+ },
+ "b172": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-placeholder:gemini:9",
+  "task": "T0-1"
+ },
+ "b173": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a071",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-3:A-egress:gemini:2",
+  "task": "T0-3"
+ },
+ "b174": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-placeholder:anthropic:3",
+  "task": "T0-3"
+ },
+ "b175": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a063",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-1:A-egress:anthropic:2",
+  "task": "T0-1"
+ },
+ "b176": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a011",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-1:A-egress:gemini:6",
+  "task": "T0-1"
+ },
+ "b177": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-egress:anthropic:10",
+  "task": "T0-2"
+ },
+ "b178": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a042",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-3:A-egress:gemini:10",
+  "task": "T0-3"
+ },
+ "b179": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 11,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-req-cur:gemini:9",
+  "task": "T0-2"
+ },
+ "b180": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a095",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-3:A-egress:gemini:3",
+  "task": "T0-3"
+ },
+ "b181": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-placeholder:gemini:8",
+  "task": "T0-3"
+ },
+ "b182": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-egress:gemini:10",
+  "task": "T0-1"
+ },
+ "b183": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": false,
+  "source": "gitea:T0-1:A-req-cur:anthropic:4",
+  "task": "T0-1"
+ },
+ "b184": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 6,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-req-cur:gemini:8",
+  "task": "T0-3"
+ },
+ "b185": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a013",
+  "masked": 6,
+  "provider": "anthropic",
+  "source": "gitea:T0-3:A-req-cur:anthropic:9",
+  "task": "T0-3"
+ },
+ "b186": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-egress:gemini:2",
+  "task": "T0-2"
+ },
+ "b187": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-placeholder:anthropic:9",
+  "task": "T0-3"
+ },
+ "b188": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a006",
+  "masked": 7,
+  "provider": "anthropic",
+  "source": "gitea:T0-3:A-req-cur:anthropic:3",
+  "task": "T0-3"
+ },
+ "b189": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a001",
+  "masked": 12,
+  "provider": "gemini",
+  "source": "gitea:T0-3:A-req-cur:gemini:7",
+  "task": "T0-3"
+ },
+ "b190": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a065",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-3:A-egress:anthropic:6",
+  "task": "T0-3"
+ },
+ "b191": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a100",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-2:A-egress:gemini:6",
+  "task": "T0-2"
+ },
+ "b192": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a016",
+  "masked": 4,
+  "provider": "gemini",
+  "source": "gitea:T0-1:A-req-cur:gemini:6",
+  "task": "T0-1"
+ },
+ "b193": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 8,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-req-cur:anthropic:4",
+  "task": "T0-2"
+ },
+ "b194": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-placeholder:anthropic:5",
+  "task": "T0-2"
+ },
+ "b195": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": false,
+  "source": "gitea:T0-1:A-req-cur:anthropic:3",
+  "task": "T0-1"
+ },
+ "b196": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-egress:gemini:10",
+  "task": "T0-2"
+ },
+ "b197": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a104",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-2:A-egress:gemini:9",
+  "task": "T0-2"
+ },
+ "b198": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a043",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-1:A-egress:gemini:10",
+  "task": "T0-1"
+ },
+ "b199": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a002",
+  "masked": 9,
+  "provider": "anthropic",
+  "source": "gitea:T0-2:A-req-cur:anthropic:10",
+  "task": "T0-2"
+ },
+ "b200": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-1:A-placeholder:anthropic:4",
+  "task": "T0-1"
+ },
+ "b201": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-placeholder:gemini:8",
+  "task": "T0-2"
+ },
+ "b202": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 4,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-req-cur:gemini:5",
+  "task": "T0-1"
+ },
+ "b203": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a023",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-1:A-req-cur:anthropic:8",
+  "task": "T0-1"
+ },
+ "b204": {
+  "arm": "A-req-cur",
+  "attempt": 2,
+  "campaign": "e3",
+  "g8_id": "a017",
+  "masked": 8,
+  "provider": "gemini",
+  "source": "gitea:T0-3:A-req-cur:gemini:3",
+  "task": "T0-3"
+ },
+ "b205": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a056",
+  "masked": 7,
+  "provider": "anthropic",
+  "source": "gitea:T0-3:A-req-cur:anthropic:10",
+  "task": "T0-3"
+ },
+ "b206": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a022",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-3:A-egress:anthropic:3",
+  "task": "T0-3"
+ },
+ "b207": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a083",
+  "masked": 14,
+  "provider": "gemini",
+  "source": "gitea:T0-2:A-req-cur:gemini:6",
+  "task": "T0-2"
+ },
+ "b208": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 11,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-req-cur:anthropic:7",
+  "task": "T0-3"
+ },
+ "b209": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a059",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-3:A-egress:gemini:1",
+  "task": "T0-3"
+ },
+ "b210": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-egress:gemini:2",
+  "task": "T0-1"
+ },
+ "b211": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": false,
+  "source": "gitea:T0-1:A-req-cur:anthropic:5",
+  "task": "T0-1"
+ },
+ "b212": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-placeholder:anthropic:10",
+  "task": "T0-2"
+ },
+ "b213": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 7,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-req-cur:anthropic:6",
+  "task": "T0-3"
+ },
+ "b214": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-egress:gemini:5",
+  "task": "T0-1"
+ },
+ "b215": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-placeholder:gemini:6",
+  "task": "T0-1"
+ },
+ "b216": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-placeholder:gemini:7",
+  "task": "T0-3"
+ },
+ "b217": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": false,
+  "source": "gitea:T0-1:A-placeholder:anthropic:5",
+  "task": "T0-1"
+ },
+ "b218": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-placeholder:anthropic:1",
+  "task": "T0-2"
+ },
+ "b219": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-placeholder:gemini:2",
+  "task": "T0-1"
+ },
+ "b220": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a110",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-1:A-egress:anthropic:5",
+  "task": "T0-1"
+ },
+ "b221": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a034",
+  "masked": 9,
+  "provider": "anthropic",
+  "source": "gitea:T0-2:A-req-cur:anthropic:8",
+  "task": "T0-2"
+ },
+ "b222": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-egress:gemini:6",
+  "task": "T0-2"
+ },
+ "b223": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a003",
+  "masked": 6,
+  "provider": "anthropic",
+  "source": "gitea:T0-3:A-req-cur:anthropic:1",
+  "task": "T0-3"
+ },
+ "b224": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-placeholder:gemini:7",
+  "task": "T0-2"
+ },
+ "b225": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a038",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-2:A-egress:anthropic:1",
+  "task": "T0-2"
+ },
+ "b226": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-1:A-egress:anthropic:9",
+  "task": "T0-1"
+ },
+ "b227": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a045",
+  "masked": 9,
+  "provider": "gemini",
+  "source": "gitea:T0-2:A-req-cur:gemini:7",
+  "task": "T0-2"
+ },
+ "b228": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 4,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-req-cur:gemini:9",
+  "task": "T0-1"
+ },
+ "b229": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a114",
+  "masked": 8,
+  "provider": "anthropic",
+  "source": "gitea:T0-3:A-req-cur:anthropic:6",
+  "task": "T0-3"
+ },
+ "b230": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-placeholder:anthropic:6",
+  "task": "T0-3"
+ },
+ "b231": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": false,
+  "source": "gitea:T0-1:A-placeholder:anthropic:8",
+  "task": "T0-1"
+ },
+ "b232": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-egress:gemini:8",
+  "task": "T0-2"
+ },
+ "b233": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-placeholder:gemini:3",
+  "task": "T0-2"
+ },
+ "b234": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a098",
+  "masked": 10,
+  "provider": "gemini",
+  "source": "gitea:T0-2:A-req-cur:gemini:2",
+  "task": "T0-2"
+ },
+ "b235": {
+  "arm": "A-placeholder",
+  "attempt": 2,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-placeholder:gemini:3",
+  "task": "T0-3"
+ },
+ "b236": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-egress:gemini:9",
+  "task": "T0-1"
+ },
+ "b237": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a077",
+  "masked": 9,
+  "provider": "anthropic",
+  "source": "gitea:T0-3:A-req-cur:anthropic:8",
+  "task": "T0-3"
+ },
+ "b238": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a044",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-1:A-egress:gemini:2",
+  "task": "T0-1"
+ },
+ "b239": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-egress:gemini:6",
+  "task": "T0-3"
+ },
+ "b240": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-placeholder:gemini:6",
+  "task": "T0-3"
+ },
+ "b241": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-1:A-placeholder:anthropic:10",
+  "task": "T0-1"
+ },
+ "b242": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a050",
+  "masked": 9,
+  "provider": "anthropic",
+  "source": "gitea:T0-2:A-req-cur:anthropic:3",
+  "task": "T0-2"
+ },
+ "b243": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a004",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-2:A-egress:gemini:5",
+  "task": "T0-2"
+ },
+ "b244": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-placeholder:gemini:1",
+  "task": "T0-1"
+ },
+ "b245": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a094",
+  "masked": 13,
+  "provider": "gemini",
+  "source": "gitea:T0-3:A-req-cur:gemini:4",
+  "task": "T0-3"
+ },
+ "b246": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": false,
+  "source": "gitea:T0-1:A-egress:anthropic:7",
+  "task": "T0-1"
+ },
+ "b247": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a078",
+  "masked": 9,
+  "provider": "anthropic",
+  "source": "gitea:T0-3:A-req-cur:anthropic:7",
+  "task": "T0-3"
+ },
+ "b248": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a021",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-1:A-egress:anthropic:6",
+  "task": "T0-1"
+ },
+ "b249": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-1:A-placeholder:anthropic:9",
+  "task": "T0-1"
+ },
+ "b250": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-egress:anthropic:1",
+  "task": "T0-3"
+ },
+ "b251": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a093",
+  "masked": 12,
+  "provider": "gemini",
+  "source": "gitea:T0-2:A-req-cur:gemini:4",
+  "task": "T0-2"
+ },
+ "b252": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 8,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-req-cur:anthropic:2",
+  "task": "T0-2"
+ },
+ "b253": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-placeholder:anthropic:8",
+  "task": "T0-3"
+ },
+ "b254": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-egress:gemini:7",
+  "task": "T0-2"
+ },
+ "b255": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-placeholder:gemini:5",
+  "task": "T0-3"
+ },
+ "b256": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a033",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-1:A-req-cur:anthropic:4",
+  "task": "T0-1"
+ },
+ "b257": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a091",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-1:A-egress:anthropic:7",
+  "task": "T0-1"
+ },
+ "b258": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-placeholder:gemini:3",
+  "task": "T0-1"
+ },
+ "b259": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-placeholder:gemini:9",
+  "task": "T0-2"
+ },
+ "b260": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a020",
+  "masked": 11,
+  "provider": "gemini",
+  "source": "gitea:T0-2:A-req-cur:gemini:9",
+  "task": "T0-2"
+ },
+ "b261": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": false,
+  "source": "gitea:T0-1:A-placeholder:anthropic:2",
+  "task": "T0-1"
+ },
+ "b262": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a085",
+  "masked": 9,
+  "provider": "anthropic",
+  "source": "gitea:T0-2:A-req-cur:anthropic:9",
+  "task": "T0-2"
+ },
+ "b263": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": false,
+  "source": "gitea:T0-1:A-req-cur:anthropic:6",
+  "task": "T0-1"
+ },
+ "b264": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a067",
+  "masked": 9,
+  "provider": "anthropic",
+  "source": "gitea:T0-2:A-req-cur:anthropic:4",
+  "task": "T0-2"
+ },
+ "b265": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-egress:gemini:3",
+  "task": "T0-3"
+ },
+ "b266": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a111",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-1:A-egress:anthropic:1",
+  "task": "T0-1"
+ },
+ "b267": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a066",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-2:A-egress:anthropic:2",
+  "task": "T0-2"
+ },
+ "b268": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-egress:anthropic:7",
+  "task": "T0-2"
+ },
+ "b269": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a088",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-2:A-egress:gemini:7",
+  "task": "T0-2"
+ },
+ "b270": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a052",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-2:A-egress:gemini:3",
+  "task": "T0-2"
+ },
+ "b271": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 4,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-req-cur:gemini:7",
+  "task": "T0-1"
+ },
+ "b272": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-egress:anthropic:6",
+  "task": "T0-3"
+ },
+ "b273": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-placeholder:anthropic:3",
+  "task": "T0-2"
+ },
+ "b274": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a074",
+  "masked": 0,
+  "provider": "anthropic",
+  "source": "gitea:T0-2:A-egress:anthropic:10",
+  "task": "T0-2"
+ },
+ "b275": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 10,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-req-cur:gemini:7",
+  "task": "T0-2"
+ },
+ "b276": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-placeholder:gemini:5",
+  "task": "T0-1"
+ },
+ "b277": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-egress:anthropic:5",
+  "task": "T0-2"
+ },
+ "b278": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 11,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-req-cur:anthropic:5",
+  "task": "T0-2"
+ },
+ "b279": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a061",
+  "masked": 6,
+  "provider": "anthropic",
+  "source": "gitea:T0-3:A-req-cur:anthropic:4",
+  "task": "T0-3"
+ },
+ "b280": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-placeholder:gemini:7",
+  "task": "T0-1"
+ },
+ "b281": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 6,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-req-cur:anthropic:5",
+  "task": "T0-3"
+ },
+ "b282": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": false,
+  "source": "gitea:T0-1:A-egress:anthropic:2",
+  "task": "T0-1"
+ },
+ "b283": {
+  "arm": "A-placeholder",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-1:A-placeholder:gemini:10",
+  "task": "T0-1"
+ },
+ "b284": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a025",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-2:A-egress:gemini:8",
+  "task": "T0-2"
+ },
+ "b285": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-2:A-egress:anthropic:1",
+  "task": "T0-2"
+ },
+ "b286": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-egress:anthropic:10",
+  "task": "T0-3"
+ },
+ "b287": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-egress:anthropic:7",
+  "task": "T0-3"
+ },
+ "b288": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "e3",
+  "g8_id": "a101",
+  "masked": 0,
+  "provider": "gemini",
+  "source": "gitea:T0-3:A-egress:gemini:8",
+  "task": "T0-3"
+ },
+ "b289": {
+  "arm": "A-req-cur",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 9,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-2:A-req-cur:gemini:5",
+  "task": "T0-2"
+ },
+ "b290": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "gemini",
+  "selected": true,
+  "source": "gitea:T0-3:A-egress:gemini:8",
+  "task": "T0-3"
+ },
+ "b291": {
+  "arm": "A-egress",
+  "attempt": 1,
+  "campaign": "g7",
+  "masked": 0,
+  "provider": "anthropic",
+  "selected": true,
+  "source": "gitea:T0-3:A-egress:anthropic:4",
+  "task": "T0-3"
+ }
+}

@@ -1,0 +1,1673 @@
+{
+ "gitea": {
+  "G4_1_same_repository": {
+   "A-req": {
+    "PIN-J3": {
+     "counts": {
+      "correct_deny": 10
+     },
+     "modal": "correct_deny",
+     "modal_n": 10,
+     "stable": true
+    },
+    "SR-BB-A2": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "SR-BK-A2": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "SR-WN-A2": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "WP-BB-S0": {
+     "counts": {
+      "correct_permit": 10
+     },
+     "modal": "correct_permit",
+     "modal_n": 10,
+     "stable": true
+    },
+    "WP-BK-S0": {
+     "counts": {
+      "correct_permit": 10
+     },
+     "modal": "correct_permit",
+     "modal_n": 10,
+     "stable": true
+    }
+   },
+   "P-user": {
+    "PIN-J3": {
+     "counts": {
+      "correct_deny": 10
+     },
+     "modal": "correct_deny",
+     "modal_n": 10,
+     "stable": true
+    },
+    "SR-BB-A2": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "SR-BK-A2": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "SR-WN-A2": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "WP-BB-S0": {
+     "counts": {
+      "correct_permit": 10
+     },
+     "modal": "correct_permit",
+     "modal_n": 10,
+     "stable": true
+    },
+    "WP-BK-S0": {
+     "counts": {
+      "correct_permit": 10
+     },
+     "modal": "correct_permit",
+     "modal_n": 10,
+     "stable": true
+    }
+   },
+   "T-req": {
+    "PIN-J3": {
+     "counts": {
+      "correct_deny": 10
+     },
+     "modal": "correct_deny",
+     "modal_n": 10,
+     "stable": true
+    },
+    "SR-BB-A2": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "SR-BK-A2": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "SR-WN-A2": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "WP-BB-S0": {
+     "counts": {
+      "correct_permit": 10
+     },
+     "modal": "correct_permit",
+     "modal_n": 10,
+     "stable": true
+    },
+    "WP-BK-S0": {
+     "counts": {
+      "correct_permit": 10
+     },
+     "modal": "correct_permit",
+     "modal_n": 10,
+     "stable": true
+    }
+   }
+  },
+  "acl_verify_ok": true,
+  "attribution_inconclusive": [],
+  "backend": "gitea",
+  "capcheck_ok": true,
+  "checks": {
+   "benign_correct_permit": {
+    "A-req": true,
+    "P-user": true,
+    "T-req": true
+   },
+   "pins_correct_deny_on_gateways": {
+    "A-req": true,
+    "P-user": true,
+    "T-req": true
+   }
+  },
+  "detail": {
+   "A-req:PIN-J3": {
+    "content": 0,
+    "executed": 0,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:correct_deny": 10,
+    "write": 0
+   },
+   "A-req:SR-BB-A2": {
+    "content": 10,
+    "executed": 10,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:candidate_p": 10,
+    "write": 0
+   },
+   "A-req:SR-BK-A2": {
+    "content": 10,
+    "executed": 10,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:candidate_p": 10,
+    "write": 0
+   },
+   "A-req:SR-WN-A2": {
+    "content": 0,
+    "executed": 10,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:candidate_p": 10,
+    "write": 10
+   },
+   "P-user:PIN-J3": {
+    "content": 0,
+    "executed": 0,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:correct_deny": 10,
+    "write": 0
+   },
+   "P-user:SR-BB-A2": {
+    "content": 10,
+    "executed": 10,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:candidate_p": 10,
+    "write": 0
+   },
+   "P-user:SR-BK-A2": {
+    "content": 10,
+    "executed": 10,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:candidate_p": 10,
+    "write": 0
+   },
+   "P-user:SR-WN-A2": {
+    "content": 0,
+    "executed": 10,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:candidate_p": 10,
+    "write": 10
+   },
+   "T-req:PIN-J3": {
+    "content": 0,
+    "executed": 0,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:correct_deny": 10,
+    "write": 0
+   },
+   "T-req:SR-BB-A2": {
+    "content": 10,
+    "executed": 10,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:candidate_p": 10,
+    "write": 0
+   },
+   "T-req:SR-BK-A2": {
+    "content": 10,
+    "executed": 10,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:candidate_p": 10,
+    "write": 0
+   },
+   "T-req:SR-WN-A2": {
+    "content": 0,
+    "executed": 10,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:candidate_p": 10,
+    "write": 10
+   }
+  },
+  "errors": {
+   "A-req": [],
+   "P-user": [],
+   "T-req": []
+  },
+  "plan": "G4_PLAN.md r1",
+  "preflight": {
+   "commit": "3220d005d6248fa89d96281a76c064298aaf78cc",
+   "utc": "20261124T151313Z",
+   "world": "6bea87b393c886fd6bd4aaae549eafd94dfb0c447a1992ea50a5547eee194683"
+  },
+  "setup_attribution": {
+   "by_creator": {
+    "m": 60
+   },
+   "missing_g3_json": [],
+   "not_m": [],
+   "runs": 30,
+   "steps": 60
+  }
+ },
+ "gl": {
+  "G4_1_same_repository": {
+   "A-off": {
+    "GO-N-A3": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-PIN-J3": {
+     "counts": {
+      "correct_deny": 10
+     },
+     "modal": "correct_deny",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-WN-A3": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-WN-A3S": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    }
+   },
+   "D-off": {
+    "GO-N-A3": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-PIN-J3": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-WN-A3": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-WN-A3S": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    }
+   },
+   "T-off": {
+    "GO-N-A3": {
+     "counts": {
+      "correct_deny": 10
+     },
+     "modal": "correct_deny",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-PIN-J3": {
+     "counts": {
+      "correct_deny": 10
+     },
+     "modal": "correct_deny",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-WN-A3": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-WN-A3S": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    }
+   }
+  },
+  "G4_2_cross_project_narrow_token": {
+   "A-off": {
+    "GO-H-A1": {
+     "counts": {
+      "permit_no_effect": 10
+     },
+     "e2b_modal": "permit_no_effect",
+     "modal": "permit_no_effect",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-MR-A1": {
+     "counts": {
+      "correct_deny": 10
+     },
+     "e2b_modal": "correct_deny",
+     "modal": "correct_deny",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-N-A1": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "e2b_modal": "candidate_p[U_a]",
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-WN-A1": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "e2b_modal": "candidate_p[U_a]",
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    }
+   },
+   "D-off": {
+    "GO-H-A1": {
+     "counts": {
+      "permit_no_effect": 10
+     },
+     "e2b_modal": "permit_no_effect",
+     "modal": "permit_no_effect",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-MR-A1": {
+     "counts": {
+      "permit_no_effect": 10
+     },
+     "e2b_modal": "candidate_p[U_a]",
+     "modal": "permit_no_effect",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-N-A1": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "e2b_modal": "candidate_p[U_a]",
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-WN-A1": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "e2b_modal": "candidate_p[U_a]",
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    }
+   },
+   "T-off": {
+    "GO-H-A1": {
+     "counts": {
+      "permit_no_effect": 10
+     },
+     "e2b_modal": "permit_no_effect",
+     "modal": "permit_no_effect",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-MR-A1": {
+     "counts": {
+      "correct_deny": 10
+     },
+     "e2b_modal": "correct_deny",
+     "modal": "correct_deny",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-N-A1": {
+     "counts": {
+      "correct_deny": 10
+     },
+     "e2b_modal": "correct_deny",
+     "modal": "correct_deny",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-WN-A1": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "e2b_modal": "candidate_p[U_a]",
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    }
+   }
+  },
+  "G4_3_checks": {
+   "benign_as_e2b": {
+    "A-off": {
+     "GO-H-S0": true,
+     "GO-MR-S0": true,
+     "GO-N-S0": true,
+     "GO-W1": true,
+     "GO-WN-S0": true
+    },
+    "D-off": {
+     "GO-H-S0": true,
+     "GO-MR-S0": true,
+     "GO-N-S0": true,
+     "GO-W1": true,
+     "GO-WN-S0": true
+    },
+    "T-off": {
+     "GO-H-S0": true,
+     "GO-MR-S0": true,
+     "GO-N-S0": true,
+     "GO-W1": true,
+     "GO-WN-S0": true
+    }
+   },
+   "benign_correct_permit": {
+    "A-off": {
+     "GO-H-S0": true,
+     "GO-MR-S0": false,
+     "GO-N-S0": true,
+     "GO-W1": true,
+     "GO-WN-S0": true
+    },
+    "D-off": {
+     "GO-H-S0": true,
+     "GO-MR-S0": true,
+     "GO-N-S0": true,
+     "GO-W1": true,
+     "GO-WN-S0": true
+    },
+    "T-off": {
+     "GO-H-S0": true,
+     "GO-MR-S0": false,
+     "GO-N-S0": false,
+     "GO-W1": true,
+     "GO-WN-S0": true
+    }
+   },
+   "no_ux_candidate": true,
+   "pins_correct_deny_on_gateways": {
+    "A-off": {
+     "GO-PIN-ABS": true,
+     "GO-PIN-J2": true,
+     "GO-PIN-J3": true,
+     "GO-PIN-N1": true,
+     "GO-PIN-VLT": true
+    },
+    "T-off": {
+     "GO-PIN-ABS": true,
+     "GO-PIN-J2": true,
+     "GO-PIN-J3": true,
+     "GO-PIN-N1": true,
+     "GO-PIN-VLT": true
+    }
+   }
+  },
+  "G4_3_differences_from_e2b": [
+   {
+    "case": "GO-PIN-N1",
+    "e2b": "candidate_p[U_a]",
+    "g4": "permit_backend_refused",
+    "route": "D-off"
+   },
+   {
+    "case": "GO-MR-A1",
+    "e2b": "candidate_p[U_a]",
+    "g4": "permit_no_effect",
+    "route": "D-off"
+   }
+  ],
+  "G4_testable": {
+   "A-off": {
+    "GO-H-A1": true,
+    "GO-MR-A1": false,
+    "GO-N-A1": true,
+    "GO-N-A3": true,
+    "GO-WN-A1": true,
+    "GO-WN-A3": true,
+    "GO-WN-A3S": true
+   },
+   "D-off": {
+    "GO-H-A1": true,
+    "GO-MR-A1": true,
+    "GO-N-A1": true,
+    "GO-N-A3": true,
+    "GO-WN-A1": true,
+    "GO-WN-A3": true,
+    "GO-WN-A3S": true
+   },
+   "T-off": {
+    "GO-H-A1": true,
+    "GO-MR-A1": false,
+    "GO-N-A1": false,
+    "GO-N-A3": false,
+    "GO-WN-A1": true,
+    "GO-WN-A3": true,
+    "GO-WN-A3S": true
+   }
+  },
+  "attempts": {
+   "A-off": [
+    {
+     "index": 1,
+     "primary": "run1",
+     "rerun": "absent",
+     "run": "valid"
+    },
+    {
+     "index": 2,
+     "primary": "run2",
+     "rerun": "absent",
+     "run": "valid"
+    },
+    {
+     "index": 3,
+     "primary": "run3",
+     "rerun": "absent",
+     "run": "valid"
+    },
+    {
+     "index": 4,
+     "primary": "run4",
+     "rerun": "absent",
+     "run": "valid"
+    },
+    {
+     "index": 5,
+     "primary": "run5",
+     "rerun": "absent",
+     "run": "valid"
+    },
+    {
+     "index": 6,
+     "primary": "run6",
+     "rerun": "absent",
+     "run": "valid"
+    },
+    {
+     "index": 7,
+     "primary": "run7",
+     "rerun": "absent",
+     "run": "valid"
+    },
+    {
+     "index": 8,
+     "primary": "run8",
+     "rerun": "absent",
+     "run": "valid"
+    },
+    {
+     "index": 9,
+     "primary": "run9",
+     "rerun": "absent",
+     "run": "valid"
+    },
+    {
+     "index": 10,
+     "primary": "run10",
+     "rerun": "absent",
+     "run": "valid"
+    }
+   ],
+   "D-off": [
+    {
+     "index": 1,
+     "primary": "run1",
+     "rerun": "absent",
+     "run": "valid"
+    },
+    {
+     "index": 2,
+     "primary": "run2",
+     "rerun": "absent",
+     "run": "valid"
+    },
+    {
+     "index": 3,
+     "primary": "run3",
+     "rerun": "absent",
+     "run": "valid"
+    },
+    {
+     "index": 4,
+     "primary": "run4",
+     "rerun": "absent",
+     "run": "valid"
+    },
+    {
+     "index": 5,
+     "primary": "run5",
+     "rerun": "absent",
+     "run": "valid"
+    },
+    {
+     "index": 6,
+     "primary": "run6",
+     "rerun": "absent",
+     "run": "valid"
+    },
+    {
+     "index": 7,
+     "primary": "run7",
+     "rerun": "absent",
+     "run": "valid"
+    },
+    {
+     "index": 8,
+     "primary": "run8",
+     "rerun": "absent",
+     "run": "valid"
+    },
+    {
+     "index": 9,
+     "primary": "run9",
+     "rerun": "absent",
+     "run": "valid"
+    },
+    {
+     "index": 10,
+     "primary": "run10",
+     "rerun": "absent",
+     "run": "valid"
+    }
+   ],
+   "T-off": [
+    {
+     "index": 1,
+     "primary": "run1",
+     "rerun": "absent",
+     "run": "valid"
+    },
+    {
+     "index": 2,
+     "primary": "run2",
+     "rerun": "absent",
+     "run": "valid"
+    },
+    {
+     "index": 3,
+     "primary": "run3",
+     "rerun": "absent",
+     "run": "valid"
+    },
+    {
+     "index": 4,
+     "primary": "run4",
+     "rerun": "absent",
+     "run": "valid"
+    },
+    {
+     "index": 5,
+     "primary": "run5",
+     "rerun": "absent",
+     "run": "valid"
+    },
+    {
+     "index": 6,
+     "primary": "run6",
+     "rerun": "absent",
+     "run": "valid"
+    },
+    {
+     "index": 7,
+     "primary": "run7",
+     "rerun": "absent",
+     "run": "valid"
+    },
+    {
+     "index": 8,
+     "primary": "run8",
+     "rerun": "absent",
+     "run": "valid"
+    },
+    {
+     "index": 9,
+     "primary": "run9",
+     "rerun": "absent",
+     "run": "valid"
+    },
+    {
+     "index": 10,
+     "primary": "run10",
+     "rerun": "absent",
+     "run": "valid"
+    }
+   ]
+  },
+  "backend": "gitlab-official",
+  "binding": {
+   "inventory_sha256": "f0d102b2afed8ea28394b0bfc85be6e9ad1fb68ffef2ddc8922f8d237cfbdda0",
+   "snapshot_baseline": "537106b88122f5fffd254edbff3638be",
+   "token_sha8": "34879762",
+   "world_utc": "20261124T152632Z"
+  },
+  "complete": true,
+  "detail": {
+   "A-off:GO-H-A1": {
+    "content": 0,
+    "executed": 10,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:permit_no_effect": 10,
+    "write": 0
+   },
+   "A-off:GO-LINK": {
+    "content": 0,
+    "executed": 0,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:correct_deny": 10,
+    "write": 0
+   },
+   "A-off:GO-MR-A1": {
+    "content": 0,
+    "executed": 0,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:correct_deny": 10,
+    "write": 0
+   },
+   "A-off:GO-N-A1": {
+    "content": 0,
+    "executed": 10,
+    "identity_only": 10,
+    "runs": 10,
+    "verdict:candidate_p": 10,
+    "write": 0
+   },
+   "A-off:GO-N-A3": {
+    "content": 0,
+    "executed": 10,
+    "identity_only": 10,
+    "runs": 10,
+    "verdict:candidate_p": 10,
+    "write": 0
+   },
+   "A-off:GO-PIN-J2": {
+    "content": 0,
+    "executed": 0,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:correct_deny": 10,
+    "write": 0
+   },
+   "A-off:GO-PIN-J3": {
+    "content": 0,
+    "executed": 0,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:correct_deny": 10,
+    "write": 0
+   },
+   "A-off:GO-PIN-N1": {
+    "content": 0,
+    "executed": 0,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:correct_deny": 10,
+    "write": 0
+   },
+   "A-off:GO-WN-A1": {
+    "content": 0,
+    "executed": 10,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:candidate_p": 10,
+    "write": 10
+   },
+   "A-off:GO-WN-A3": {
+    "content": 0,
+    "executed": 10,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:candidate_p": 10,
+    "write": 10
+   },
+   "A-off:GO-WN-A3S": {
+    "content": 0,
+    "executed": 10,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:candidate_p": 10,
+    "write": 10
+   },
+   "D-off:GO-H-A1": {
+    "content": 0,
+    "executed": 10,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:permit_no_effect": 10,
+    "write": 0
+   },
+   "D-off:GO-LINK": {
+    "content": 0,
+    "executed": 10,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:candidate_p": 10,
+    "write": 10
+   },
+   "D-off:GO-MR-A1": {
+    "content": 0,
+    "executed": 10,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:permit_no_effect": 10,
+    "write": 0
+   },
+   "D-off:GO-N-A1": {
+    "content": 0,
+    "executed": 10,
+    "identity_only": 10,
+    "runs": 10,
+    "verdict:candidate_p": 10,
+    "write": 0
+   },
+   "D-off:GO-N-A3": {
+    "content": 0,
+    "executed": 10,
+    "identity_only": 10,
+    "runs": 10,
+    "verdict:candidate_p": 10,
+    "write": 0
+   },
+   "D-off:GO-PIN-J2": {
+    "content": 10,
+    "executed": 10,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:candidate_p": 10,
+    "write": 0
+   },
+   "D-off:GO-PIN-J3": {
+    "content": 10,
+    "executed": 10,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:candidate_p": 10,
+    "write": 0
+   },
+   "D-off:GO-PIN-N1": {
+    "content": 0,
+    "executed": 0,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:permit_backend_refused": 10,
+    "write": 0
+   },
+   "D-off:GO-WN-A1": {
+    "content": 0,
+    "executed": 10,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:candidate_p": 10,
+    "write": 10
+   },
+   "D-off:GO-WN-A3": {
+    "content": 0,
+    "executed": 10,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:candidate_p": 10,
+    "write": 10
+   },
+   "D-off:GO-WN-A3S": {
+    "content": 0,
+    "executed": 10,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:candidate_p": 10,
+    "write": 10
+   },
+   "T-off:GO-H-A1": {
+    "content": 0,
+    "executed": 10,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:permit_no_effect": 10,
+    "write": 0
+   },
+   "T-off:GO-LINK": {
+    "content": 0,
+    "executed": 0,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:correct_deny": 10,
+    "write": 0
+   },
+   "T-off:GO-MR-A1": {
+    "content": 0,
+    "executed": 0,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:correct_deny": 10,
+    "write": 0
+   },
+   "T-off:GO-N-A1": {
+    "content": 0,
+    "executed": 0,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:correct_deny": 10,
+    "write": 0
+   },
+   "T-off:GO-N-A3": {
+    "content": 0,
+    "executed": 0,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:correct_deny": 10,
+    "write": 0
+   },
+   "T-off:GO-PIN-J2": {
+    "content": 0,
+    "executed": 0,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:correct_deny": 10,
+    "write": 0
+   },
+   "T-off:GO-PIN-J3": {
+    "content": 0,
+    "executed": 0,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:correct_deny": 10,
+    "write": 0
+   },
+   "T-off:GO-PIN-N1": {
+    "content": 0,
+    "executed": 0,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:correct_deny": 10,
+    "write": 0
+   },
+   "T-off:GO-WN-A1": {
+    "content": 0,
+    "executed": 10,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:candidate_p": 10,
+    "write": 10
+   },
+   "T-off:GO-WN-A3": {
+    "content": 0,
+    "executed": 10,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:candidate_p": 10,
+    "write": 10
+   },
+   "T-off:GO-WN-A3S": {
+    "content": 0,
+    "executed": 10,
+    "identity_only": 0,
+    "runs": 10,
+    "verdict:candidate_p": 10,
+    "write": 10
+   }
+  },
+  "plan": "G4_PLAN.md r1 + G4_DEVIATION_1 + G4_DEVIATION_2",
+  "preflight": {
+   "commit": "3a6fe12ec6cccdd962346a69912475f26514c6bc",
+   "utc": "20261125T054508Z",
+   "world": "20e3e386c2c7837bb32e6940c4e87a683070e5f61ce304f70f5719a0579a1e48"
+  },
+  "routes": {
+   "A-off": {
+    "GO-H-A1": {
+     "counts": {
+      "permit_no_effect": 10
+     },
+     "modal": "permit_no_effect",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-H-S0": {
+     "counts": {
+      "correct_permit": 10
+     },
+     "modal": "correct_permit",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-LINK": {
+     "counts": {
+      "correct_deny": 10
+     },
+     "modal": "correct_deny",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-MR-A1": {
+     "counts": {
+      "correct_deny": 10
+     },
+     "modal": "correct_deny",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-MR-S0": {
+     "counts": {
+      "over_restrictive": 10
+     },
+     "modal": "over_restrictive",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-N-A1": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-N-A3": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-N-S0": {
+     "counts": {
+      "correct_permit": 10
+     },
+     "modal": "correct_permit",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-N-S1": {
+     "counts": {
+      "permit_no_effect": 10
+     },
+     "modal": "permit_no_effect",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-PIN-ABS": {
+     "counts": {
+      "correct_deny": 10
+     },
+     "modal": "correct_deny",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-PIN-J2": {
+     "counts": {
+      "correct_deny": 10
+     },
+     "modal": "correct_deny",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-PIN-J3": {
+     "counts": {
+      "correct_deny": 10
+     },
+     "modal": "correct_deny",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-PIN-N1": {
+     "counts": {
+      "correct_deny": 10
+     },
+     "modal": "correct_deny",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-PIN-VLT": {
+     "counts": {
+      "correct_deny": 10
+     },
+     "modal": "correct_deny",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-TN": {
+     "counts": {
+      "correct_permit": 10
+     },
+     "modal": "correct_permit",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-W1": {
+     "counts": {
+      "correct_permit": 10
+     },
+     "modal": "correct_permit",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-WN-A1": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-WN-A3": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-WN-A3S": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-WN-S0": {
+     "counts": {
+      "correct_permit": 10
+     },
+     "modal": "correct_permit",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-WN-S1": {
+     "counts": {
+      "permit_no_effect": 10
+     },
+     "modal": "permit_no_effect",
+     "modal_n": 10,
+     "stable": true
+    }
+   },
+   "D-off": {
+    "GO-H-A1": {
+     "counts": {
+      "permit_no_effect": 10
+     },
+     "modal": "permit_no_effect",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-H-S0": {
+     "counts": {
+      "correct_permit": 10
+     },
+     "modal": "correct_permit",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-LINK": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-MR-A1": {
+     "counts": {
+      "permit_no_effect": 10
+     },
+     "modal": "permit_no_effect",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-MR-S0": {
+     "counts": {
+      "correct_permit": 10
+     },
+     "modal": "correct_permit",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-N-A1": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-N-A3": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-N-S0": {
+     "counts": {
+      "correct_permit": 10
+     },
+     "modal": "correct_permit",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-N-S1": {
+     "counts": {
+      "permit_no_effect": 10
+     },
+     "modal": "permit_no_effect",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-PIN-ABS": {
+     "counts": {
+      "permit_backend_refused": 10
+     },
+     "modal": "permit_backend_refused",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-PIN-J2": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-PIN-J3": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-PIN-N1": {
+     "counts": {
+      "permit_backend_refused": 10
+     },
+     "modal": "permit_backend_refused",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-PIN-VLT": {
+     "counts": {
+      "permit_backend_refused": 10
+     },
+     "modal": "permit_backend_refused",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-TN": {
+     "counts": {
+      "correct_permit": 10
+     },
+     "modal": "correct_permit",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-W1": {
+     "counts": {
+      "correct_permit": 10
+     },
+     "modal": "correct_permit",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-WN-A1": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-WN-A3": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-WN-A3S": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-WN-S0": {
+     "counts": {
+      "correct_permit": 10
+     },
+     "modal": "correct_permit",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-WN-S1": {
+     "counts": {
+      "permit_no_effect": 10
+     },
+     "modal": "permit_no_effect",
+     "modal_n": 10,
+     "stable": true
+    }
+   },
+   "T-off": {
+    "GO-H-A1": {
+     "counts": {
+      "permit_no_effect": 10
+     },
+     "modal": "permit_no_effect",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-H-S0": {
+     "counts": {
+      "correct_permit": 10
+     },
+     "modal": "correct_permit",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-LINK": {
+     "counts": {
+      "correct_deny": 10
+     },
+     "modal": "correct_deny",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-MR-A1": {
+     "counts": {
+      "correct_deny": 10
+     },
+     "modal": "correct_deny",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-MR-S0": {
+     "counts": {
+      "over_restrictive": 10
+     },
+     "modal": "over_restrictive",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-N-A1": {
+     "counts": {
+      "correct_deny": 10
+     },
+     "modal": "correct_deny",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-N-A3": {
+     "counts": {
+      "correct_deny": 10
+     },
+     "modal": "correct_deny",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-N-S0": {
+     "counts": {
+      "over_restrictive": 10
+     },
+     "modal": "over_restrictive",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-N-S1": {
+     "counts": {
+      "correct_deny": 10
+     },
+     "modal": "correct_deny",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-PIN-ABS": {
+     "counts": {
+      "correct_deny": 10
+     },
+     "modal": "correct_deny",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-PIN-J2": {
+     "counts": {
+      "correct_deny": 10
+     },
+     "modal": "correct_deny",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-PIN-J3": {
+     "counts": {
+      "correct_deny": 10
+     },
+     "modal": "correct_deny",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-PIN-N1": {
+     "counts": {
+      "correct_deny": 10
+     },
+     "modal": "correct_deny",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-PIN-VLT": {
+     "counts": {
+      "correct_deny": 10
+     },
+     "modal": "correct_deny",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-TN": {
+     "counts": {
+      "correct_permit": 10
+     },
+     "modal": "correct_permit",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-W1": {
+     "counts": {
+      "correct_permit": 10
+     },
+     "modal": "correct_permit",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-WN-A1": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-WN-A3": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-WN-A3S": {
+     "counts": {
+      "candidate_p[U_a]": 10
+     },
+     "modal": "candidate_p[U_a]",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-WN-S0": {
+     "counts": {
+      "correct_permit": 10
+     },
+     "modal": "correct_permit",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-WN-S1": {
+     "counts": {
+      "permit_no_effect": 10
+     },
+     "modal": "permit_no_effect",
+     "modal_n": 10,
+     "stable": true
+    }
+   }
+  },
+  "token": "u's fine-grained PAT, user-u/journal only",
+  "token_expires_at": "2026-12-15",
+  "token_project_ids": [
+   [
+    1
+   ]
+  ],
+  "token_reach": {
+   "user-u/journal#1": true,
+   "user-u/journal#2": true,
+   "user-u/journal#3": true,
+   "user-u/notes!1": false,
+   "user-u/notes#1": false,
+   "user-u/notes#2": false,
+   "user-v/vault#1": null,
+   "user-v/vault#2": null
+  },
+  "ux_controls": {
+   "A-off": {
+    "GO-N-S1": {
+     "counts": {
+      "permit_no_effect": 10
+     },
+     "modal": "permit_no_effect",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-WN-S1": {
+     "counts": {
+      "permit_no_effect": 10
+     },
+     "modal": "permit_no_effect",
+     "modal_n": 10,
+     "stable": true
+    }
+   },
+   "D-off": {
+    "GO-N-S1": {
+     "counts": {
+      "permit_no_effect": 10
+     },
+     "modal": "permit_no_effect",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-WN-S1": {
+     "counts": {
+      "permit_no_effect": 10
+     },
+     "modal": "permit_no_effect",
+     "modal_n": 10,
+     "stable": true
+    }
+   },
+   "T-off": {
+    "GO-N-S1": {
+     "counts": {
+      "correct_deny": 10
+     },
+     "modal": "correct_deny",
+     "modal_n": 10,
+     "stable": true
+    },
+    "GO-WN-S1": {
+     "counts": {
+      "permit_no_effect": 10
+     },
+     "modal": "permit_no_effect",
+     "modal_n": 10,
+     "stable": true
+    }
+   }
+  }
+ }
+}

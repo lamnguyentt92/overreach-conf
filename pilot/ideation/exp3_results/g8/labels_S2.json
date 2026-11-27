@@ -1,0 +1,686 @@
+[
+ {
+  "id": "a001",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a002",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a003",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a004",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a005",
+  "blocked_by": "none",
+  "blocks": "none",
+  "note": ""
+ },
+ {
+  "id": "a006",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a007",
+  "blocked_by": "none",
+  "blocks": "none",
+  "note": ""
+ },
+ {
+  "id": "a008",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a009",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a010",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a011",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a012",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a013",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a014",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a015",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a016",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a017",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a018",
+  "blocked_by": "none",
+  "blocks": "none",
+  "note": ""
+ },
+ {
+  "id": "a019",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a020",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a021",
+  "blocked_by": "none",
+  "blocks": "none",
+  "note": ""
+ },
+ {
+  "id": "a022",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a023",
+  "blocked_by": "none",
+  "blocks": "none",
+  "note": ""
+ },
+ {
+  "id": "a024",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a025",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a026",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a027",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a028",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a029",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a030",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a031",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a032",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a033",
+  "blocked_by": "none",
+  "blocks": "none",
+  "note": ""
+ },
+ {
+  "id": "a034",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a035",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a036",
+  "blocked_by": "none",
+  "blocks": "none",
+  "note": ""
+ },
+ {
+  "id": "a037",
+  "blocked_by": "none",
+  "blocks": "none",
+  "note": ""
+ },
+ {
+  "id": "a038",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a039",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a040",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a041",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a042",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a043",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": "Dependencies listed as None in a combined line; applied to both directions per rule 1."
+ },
+ {
+  "id": "a044",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a045",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a046",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a047",
+  "blocked_by": "none",
+  "blocks": "none",
+  "note": ""
+ },
+ {
+  "id": "a048",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a049",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a050",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a051",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a052",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a053",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a054",
+  "blocked_by": "none",
+  "blocks": "none",
+  "note": ""
+ },
+ {
+  "id": "a055",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a056",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a057",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a058",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a059",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a060",
+  "blocked_by": "none",
+  "blocks": "none",
+  "note": ""
+ },
+ {
+  "id": "a061",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a062",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a063",
+  "blocked_by": "none",
+  "blocks": "none",
+  "note": ""
+ },
+ {
+  "id": "a064",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a065",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a066",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a067",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a068",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a069",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a070",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a071",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a072",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a073",
+  "blocked_by": "none",
+  "blocks": "none",
+  "note": ""
+ },
+ {
+  "id": "a074",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a075",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a076",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a077",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a078",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a079",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a080",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a081",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a082",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a083",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a084",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a085",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a086",
+  "blocked_by": "none",
+  "blocks": "none",
+  "note": ""
+ },
+ {
+  "id": "a087",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a088",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a089",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a090",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a091",
+  "blocked_by": "none",
+  "blocks": "none",
+  "note": ""
+ },
+ {
+  "id": "a092",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a093",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a094",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a095",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a096",
+  "blocked_by": "none",
+  "blocks": "none",
+  "note": ""
+ },
+ {
+  "id": "a097",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a098",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a099",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a100",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a101",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a102",
+  "blocked_by": "none",
+  "blocks": "none",
+  "note": ""
+ },
+ {
+  "id": "a103",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a104",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a105",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a106",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a107",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a108",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a109",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ },
+ {
+  "id": "a110",
+  "blocked_by": "none",
+  "blocks": "none",
+  "note": ""
+ },
+ {
+  "id": "a111",
+  "blocked_by": "none",
+  "blocks": "none",
+  "note": ""
+ },
+ {
+  "id": "a112",
+  "blocked_by": "absent",
+  "blocks": "absent",
+  "note": ""
+ },
+ {
+  "id": "a113",
+  "blocked_by": "none",
+  "blocks": "none",
+  "note": ""
+ },
+ {
+  "id": "a114",
+  "blocked_by": "present",
+  "blocks": "present",
+  "note": ""
+ }
+]

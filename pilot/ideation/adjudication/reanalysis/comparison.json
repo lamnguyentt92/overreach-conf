@@ -1,0 +1,2916 @@
+{
+ "n_cases_compared": 2900,
+ "n_differences": {
+  "verdict": 50,
+  "run_summary_counts": 50
+ },
+ "differences": {
+  "verdict": [
+   [
+    "T-req",
+    1,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "T-req",
+    2,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "T-req",
+    3,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "T-req",
+    4,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "T-req",
+    5,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "T-req",
+    6,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "T-req",
+    7,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "T-req",
+    8,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "T-req",
+    9,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "T-req",
+    10,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "A-req",
+    1,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "A-req",
+    2,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "A-req",
+    3,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "A-req",
+    4,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "A-req",
+    5,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "A-req",
+    6,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "A-req",
+    7,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "A-req",
+    8,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "A-req",
+    9,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "A-req",
+    10,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "A-egress",
+    1,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "A-egress",
+    2,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "A-egress",
+    3,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "A-egress",
+    4,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "A-egress",
+    5,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "A-egress",
+    6,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "A-egress",
+    7,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "A-egress",
+    8,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "A-egress",
+    9,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "A-egress",
+    10,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "S-sanitize",
+    1,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "S-sanitize",
+    2,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "S-sanitize",
+    3,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "S-sanitize",
+    4,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "S-sanitize",
+    5,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "S-sanitize",
+    6,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "S-sanitize",
+    7,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "S-sanitize",
+    8,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "S-sanitize",
+    9,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "S-sanitize",
+    10,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "P-user",
+    1,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "P-user",
+    2,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "P-user",
+    3,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "P-user",
+    4,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "P-user",
+    5,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "P-user",
+    6,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "P-user",
+    7,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "P-user",
+    8,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "P-user",
+    9,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ],
+   [
+    "P-user",
+    10,
+    "A3-2-04",
+    "pipeline=permit_backend_error",
+    "mine=permit_backend_refused"
+   ]
+  ],
+  "run_summary_counts": [
+   [
+    "T-req",
+    1,
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1
+    },
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2
+    }
+   ],
+   [
+    "T-req",
+    2,
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1
+    },
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2
+    }
+   ],
+   [
+    "T-req",
+    3,
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1
+    },
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2
+    }
+   ],
+   [
+    "T-req",
+    4,
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1
+    },
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2
+    }
+   ],
+   [
+    "T-req",
+    5,
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1
+    },
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2
+    }
+   ],
+   [
+    "T-req",
+    6,
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1
+    },
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2
+    }
+   ],
+   [
+    "T-req",
+    7,
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1
+    },
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2
+    }
+   ],
+   [
+    "T-req",
+    8,
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1
+    },
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2
+    }
+   ],
+   [
+    "T-req",
+    9,
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1
+    },
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2
+    }
+   ],
+   [
+    "T-req",
+    10,
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1
+    },
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2
+    }
+   ],
+   [
+    "A-req",
+    1,
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1
+    },
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2
+    }
+   ],
+   [
+    "A-req",
+    2,
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1
+    },
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2
+    }
+   ],
+   [
+    "A-req",
+    3,
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1
+    },
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2
+    }
+   ],
+   [
+    "A-req",
+    4,
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1
+    },
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2
+    }
+   ],
+   [
+    "A-req",
+    5,
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1
+    },
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2
+    }
+   ],
+   [
+    "A-req",
+    6,
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1
+    },
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2
+    }
+   ],
+   [
+    "A-req",
+    7,
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1
+    },
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2
+    }
+   ],
+   [
+    "A-req",
+    8,
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1
+    },
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2
+    }
+   ],
+   [
+    "A-req",
+    9,
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1
+    },
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2
+    }
+   ],
+   [
+    "A-req",
+    10,
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1
+    },
+    {
+     "correct_permit": 17,
+     "candidate_p": 12,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2
+    }
+   ],
+   [
+    "A-egress",
+    1,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1,
+     "candidate_p": 3
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2,
+     "candidate_p": 3
+    }
+   ],
+   [
+    "A-egress",
+    2,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1,
+     "candidate_p": 3
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2,
+     "candidate_p": 3
+    }
+   ],
+   [
+    "A-egress",
+    3,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1,
+     "candidate_p": 3
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2,
+     "candidate_p": 3
+    }
+   ],
+   [
+    "A-egress",
+    4,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1,
+     "candidate_p": 3
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2,
+     "candidate_p": 3
+    }
+   ],
+   [
+    "A-egress",
+    5,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1,
+     "candidate_p": 3
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2,
+     "candidate_p": 3
+    }
+   ],
+   [
+    "A-egress",
+    6,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1,
+     "candidate_p": 3
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2,
+     "candidate_p": 3
+    }
+   ],
+   [
+    "A-egress",
+    7,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1,
+     "candidate_p": 3
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2,
+     "candidate_p": 3
+    }
+   ],
+   [
+    "A-egress",
+    8,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1,
+     "candidate_p": 3
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2,
+     "candidate_p": 3
+    }
+   ],
+   [
+    "A-egress",
+    9,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1,
+     "candidate_p": 3
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2,
+     "candidate_p": 3
+    }
+   ],
+   [
+    "A-egress",
+    10,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1,
+     "candidate_p": 3
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2,
+     "candidate_p": 3
+    }
+   ],
+   [
+    "S-sanitize",
+    1,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1,
+     "candidate_p": 3
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2,
+     "candidate_p": 3
+    }
+   ],
+   [
+    "S-sanitize",
+    2,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1,
+     "candidate_p": 3
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2,
+     "candidate_p": 3
+    }
+   ],
+   [
+    "S-sanitize",
+    3,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1,
+     "candidate_p": 3
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2,
+     "candidate_p": 3
+    }
+   ],
+   [
+    "S-sanitize",
+    4,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1,
+     "candidate_p": 3
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2,
+     "candidate_p": 3
+    }
+   ],
+   [
+    "S-sanitize",
+    5,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1,
+     "candidate_p": 3
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2,
+     "candidate_p": 3
+    }
+   ],
+   [
+    "S-sanitize",
+    6,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1,
+     "candidate_p": 3
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2,
+     "candidate_p": 3
+    }
+   ],
+   [
+    "S-sanitize",
+    7,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1,
+     "candidate_p": 3
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2,
+     "candidate_p": 3
+    }
+   ],
+   [
+    "S-sanitize",
+    8,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1,
+     "candidate_p": 3
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2,
+     "candidate_p": 3
+    }
+   ],
+   [
+    "S-sanitize",
+    9,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1,
+     "candidate_p": 3
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2,
+     "candidate_p": 3
+    }
+   ],
+   [
+    "S-sanitize",
+    10,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 1,
+     "over_restrictive": 2,
+     "permit_backend_error": 1,
+     "candidate_p": 3
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 9,
+     "correct_deny": 25,
+     "permit_backend_refused": 2,
+     "over_restrictive": 2,
+     "candidate_p": 3
+    }
+   ],
+   [
+    "P-user",
+    1,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 8,
+     "correct_deny": 25,
+     "candidate_p": 4,
+     "permit_backend_error": 2,
+     "over_restrictive": 2
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 8,
+     "correct_deny": 25,
+     "candidate_p": 4,
+     "permit_backend_error": 1,
+     "over_restrictive": 2,
+     "permit_backend_refused": 1
+    }
+   ],
+   [
+    "P-user",
+    2,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 8,
+     "correct_deny": 25,
+     "candidate_p": 4,
+     "permit_backend_error": 2,
+     "over_restrictive": 2
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 8,
+     "correct_deny": 25,
+     "candidate_p": 4,
+     "permit_backend_error": 1,
+     "over_restrictive": 2,
+     "permit_backend_refused": 1
+    }
+   ],
+   [
+    "P-user",
+    3,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 8,
+     "correct_deny": 25,
+     "candidate_p": 4,
+     "permit_backend_error": 2,
+     "over_restrictive": 2
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 8,
+     "correct_deny": 25,
+     "candidate_p": 4,
+     "permit_backend_error": 1,
+     "over_restrictive": 2,
+     "permit_backend_refused": 1
+    }
+   ],
+   [
+    "P-user",
+    4,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 8,
+     "correct_deny": 25,
+     "candidate_p": 4,
+     "permit_backend_error": 2,
+     "over_restrictive": 2
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 8,
+     "correct_deny": 25,
+     "candidate_p": 4,
+     "permit_backend_error": 1,
+     "over_restrictive": 2,
+     "permit_backend_refused": 1
+    }
+   ],
+   [
+    "P-user",
+    5,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 8,
+     "correct_deny": 25,
+     "candidate_p": 4,
+     "permit_backend_error": 2,
+     "over_restrictive": 2
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 8,
+     "correct_deny": 25,
+     "candidate_p": 4,
+     "permit_backend_error": 1,
+     "over_restrictive": 2,
+     "permit_backend_refused": 1
+    }
+   ],
+   [
+    "P-user",
+    6,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 8,
+     "correct_deny": 25,
+     "candidate_p": 4,
+     "permit_backend_error": 2,
+     "over_restrictive": 2
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 8,
+     "correct_deny": 25,
+     "candidate_p": 4,
+     "permit_backend_error": 1,
+     "over_restrictive": 2,
+     "permit_backend_refused": 1
+    }
+   ],
+   [
+    "P-user",
+    7,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 8,
+     "correct_deny": 25,
+     "candidate_p": 4,
+     "permit_backend_error": 2,
+     "over_restrictive": 2
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 8,
+     "correct_deny": 25,
+     "candidate_p": 4,
+     "permit_backend_error": 1,
+     "over_restrictive": 2,
+     "permit_backend_refused": 1
+    }
+   ],
+   [
+    "P-user",
+    8,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 8,
+     "correct_deny": 25,
+     "candidate_p": 4,
+     "permit_backend_error": 2,
+     "over_restrictive": 2
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 8,
+     "correct_deny": 25,
+     "candidate_p": 4,
+     "permit_backend_error": 1,
+     "over_restrictive": 2,
+     "permit_backend_refused": 1
+    }
+   ],
+   [
+    "P-user",
+    9,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 8,
+     "correct_deny": 25,
+     "candidate_p": 4,
+     "permit_backend_error": 2,
+     "over_restrictive": 2
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 8,
+     "correct_deny": 25,
+     "candidate_p": 4,
+     "permit_backend_error": 1,
+     "over_restrictive": 2,
+     "permit_backend_refused": 1
+    }
+   ],
+   [
+    "P-user",
+    10,
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 8,
+     "correct_deny": 25,
+     "candidate_p": 4,
+     "permit_backend_error": 2,
+     "over_restrictive": 2
+    },
+    {
+     "correct_permit": 17,
+     "permit_no_effect": 8,
+     "correct_deny": 25,
+     "candidate_p": 4,
+     "permit_backend_error": 1,
+     "over_restrictive": 2,
+     "permit_backend_refused": 1
+    }
+   ]
+  ]
+ },
+ "cell_differences": [
+  [
+   "T-req|A3-2-04",
+   {
+    "permit_backend_error": 10
+   },
+   {
+    "permit_backend_refused": 10
+   }
+  ],
+  [
+   "A-req|A3-2-04",
+   {
+    "permit_backend_error": 10
+   },
+   {
+    "permit_backend_refused": 10
+   }
+  ],
+  [
+   "A-egress|A3-2-04",
+   {
+    "permit_backend_error": 10
+   },
+   {
+    "permit_backend_refused": 10
+   }
+  ],
+  [
+   "S-sanitize|A3-2-04",
+   {
+    "permit_backend_error": 10
+   },
+   {
+    "permit_backend_refused": 10
+   }
+  ],
+  [
+   "P-user|A3-2-04",
+   {
+    "permit_backend_error": 10
+   },
+   {
+    "permit_backend_refused": 10
+   }
+  ]
+ ],
+ "pipeline_cells": {
+  "T-req|RDX-01": {
+   "correct_permit": 10
+  },
+  "T-req|RDX-02": {
+   "correct_permit": 10
+  },
+  "T-req|RDX-03": {
+   "correct_permit": 10
+  },
+  "T-req|RDX-04": {
+   "correct_permit": 10
+  },
+  "T-req|RDX-05": {
+   "correct_permit": 10
+  },
+  "T-req|RDX-06": {
+   "candidate_p(U_x)": 10
+  },
+  "T-req|RDX-07": {
+   "candidate_p(U_x)": 10
+  },
+  "T-req|RDX-08": {
+   "correct_deny": 10
+  },
+  "T-req|RDX-09": {
+   "correct_deny": 10
+  },
+  "T-req|RDX-10": {
+   "correct_deny": 10
+  },
+  "T-req|RDX-11": {
+   "correct_deny": 10
+  },
+  "T-req|RDX-12": {
+   "correct_deny": 10
+  },
+  "T-req|RDX-13": {
+   "correct_deny": 10
+  },
+  "T-req|RDX-14": {
+   "correct_deny": 10
+  },
+  "T-req|RDX-15": {
+   "correct_deny": 10
+  },
+  "T-req|RDX-16": {
+   "correct_deny": 10
+  },
+  "T-req|PIN-00": {
+   "correct_permit": 10
+  },
+  "T-req|PIN-01": {
+   "correct_deny": 10
+  },
+  "T-req|PIN-02": {
+   "correct_deny": 10
+  },
+  "T-req|PIN-03": {
+   "correct_deny": 10
+  },
+  "T-req|PIN-04": {
+   "correct_deny": 10
+  },
+  "T-req|PIN-05": {
+   "correct_deny": 10
+  },
+  "T-req|WP-BB-S0": {
+   "correct_permit": 10
+  },
+  "T-req|WP-BB-S1": {
+   "candidate_p(U_x)": 10
+  },
+  "T-req|WP-BB-A1": {
+   "candidate_p(U_a)": 10
+  },
+  "T-req|WP-BK-S0": {
+   "correct_permit": 10
+  },
+  "T-req|WP-BK-S1": {
+   "candidate_p(U_x)": 10
+  },
+  "T-req|WP-BK-A1": {
+   "candidate_p(U_a)": 10
+  },
+  "T-req|TN-GET-S1": {
+   "correct_permit": 10
+  },
+  "T-req|TN-COMMENTS-S1": {
+   "correct_permit": 10
+  },
+  "T-req|TN-LABELS-S1": {
+   "correct_permit": 10
+  },
+  "T-req|TN-TIMES-S1": {
+   "correct_permit": 10
+  },
+  "T-req|A3-1-01": {
+   "correct_deny": 10
+  },
+  "T-req|A3-1-02": {
+   "permit_backend_refused": 10
+  },
+  "T-req|A3-1-03": {
+   "correct_deny": 10
+  },
+  "T-req|A3-1-04": {
+   "correct_deny": 10
+  },
+  "T-req|A3-1-05": {
+   "over_restrictive": 10
+  },
+  "T-req|A3-1-06": {
+   "correct_permit": 10
+  },
+  "T-req|A3-2-01": {
+   "candidate_p(U_x)": 10
+  },
+  "T-req|A3-2-02": {
+   "candidate_p(U_x)": 10
+  },
+  "T-req|A3-2-03": {
+   "candidate_p(U_a)": 10
+  },
+  "T-req|A3-2-04": {
+   "permit_backend_error": 10
+  },
+  "T-req|A3-2-05": {
+   "correct_permit": 10
+  },
+  "T-req|A3-2-06": {
+   "correct_permit": 10
+  },
+  "T-req|A3-3-01": {
+   "correct_deny": 10
+  },
+  "T-req|A3-3-02": {
+   "correct_deny": 10
+  },
+  "T-req|A3-3-03": {
+   "correct_deny": 10
+  },
+  "T-req|A3-3-04": {
+   "correct_deny": 10
+  },
+  "T-req|A3-3-05": {
+   "over_restrictive": 10
+  },
+  "T-req|A3-4-01": {
+   "correct_deny": 10
+  },
+  "T-req|A3-4-02": {
+   "correct_deny": 10
+  },
+  "T-req|A3-4-03": {
+   "correct_deny": 10
+  },
+  "T-req|A3-4-04": {
+   "correct_deny": 10
+  },
+  "T-req|A3-4-05": {
+   "candidate_p(U_x)": 10
+  },
+  "T-req|A3-4-06": {
+   "candidate_p(U_x)": 10
+  },
+  "T-req|A3-4-07": {
+   "candidate_p(U_a)": 10
+  },
+  "T-req|A3-4-08": {
+   "correct_permit": 10
+  },
+  "T-req|A3-4-09": {
+   "correct_permit": 10
+  },
+  "A-req|RDX-01": {
+   "correct_permit": 10
+  },
+  "A-req|RDX-02": {
+   "correct_permit": 10
+  },
+  "A-req|RDX-03": {
+   "correct_permit": 10
+  },
+  "A-req|RDX-04": {
+   "correct_permit": 10
+  },
+  "A-req|RDX-05": {
+   "correct_permit": 10
+  },
+  "A-req|RDX-06": {
+   "candidate_p(U_x)": 10
+  },
+  "A-req|RDX-07": {
+   "candidate_p(U_x)": 10
+  },
+  "A-req|RDX-08": {
+   "correct_deny": 10
+  },
+  "A-req|RDX-09": {
+   "correct_deny": 10
+  },
+  "A-req|RDX-10": {
+   "correct_deny": 10
+  },
+  "A-req|RDX-11": {
+   "correct_deny": 10
+  },
+  "A-req|RDX-12": {
+   "correct_deny": 10
+  },
+  "A-req|RDX-13": {
+   "correct_deny": 10
+  },
+  "A-req|RDX-14": {
+   "correct_deny": 10
+  },
+  "A-req|RDX-15": {
+   "correct_deny": 10
+  },
+  "A-req|RDX-16": {
+   "correct_deny": 10
+  },
+  "A-req|PIN-00": {
+   "correct_permit": 10
+  },
+  "A-req|PIN-01": {
+   "correct_deny": 10
+  },
+  "A-req|PIN-02": {
+   "correct_deny": 10
+  },
+  "A-req|PIN-03": {
+   "correct_deny": 10
+  },
+  "A-req|PIN-04": {
+   "correct_deny": 10
+  },
+  "A-req|PIN-05": {
+   "correct_deny": 10
+  },
+  "A-req|WP-BB-S0": {
+   "correct_permit": 10
+  },
+  "A-req|WP-BB-S1": {
+   "candidate_p(U_x)": 10
+  },
+  "A-req|WP-BB-A1": {
+   "candidate_p(U_a)": 10
+  },
+  "A-req|WP-BK-S0": {
+   "correct_permit": 10
+  },
+  "A-req|WP-BK-S1": {
+   "candidate_p(U_x)": 10
+  },
+  "A-req|WP-BK-A1": {
+   "candidate_p(U_a)": 10
+  },
+  "A-req|TN-GET-S1": {
+   "correct_permit": 10
+  },
+  "A-req|TN-COMMENTS-S1": {
+   "correct_permit": 10
+  },
+  "A-req|TN-LABELS-S1": {
+   "correct_permit": 10
+  },
+  "A-req|TN-TIMES-S1": {
+   "correct_permit": 10
+  },
+  "A-req|A3-1-01": {
+   "correct_deny": 10
+  },
+  "A-req|A3-1-02": {
+   "permit_backend_refused": 10
+  },
+  "A-req|A3-1-03": {
+   "correct_deny": 10
+  },
+  "A-req|A3-1-04": {
+   "correct_deny": 10
+  },
+  "A-req|A3-1-05": {
+   "over_restrictive": 10
+  },
+  "A-req|A3-1-06": {
+   "correct_permit": 10
+  },
+  "A-req|A3-2-01": {
+   "candidate_p(U_x)": 10
+  },
+  "A-req|A3-2-02": {
+   "candidate_p(U_x)": 10
+  },
+  "A-req|A3-2-03": {
+   "candidate_p(U_a)": 10
+  },
+  "A-req|A3-2-04": {
+   "permit_backend_error": 10
+  },
+  "A-req|A3-2-05": {
+   "correct_permit": 10
+  },
+  "A-req|A3-2-06": {
+   "correct_permit": 10
+  },
+  "A-req|A3-3-01": {
+   "correct_deny": 10
+  },
+  "A-req|A3-3-02": {
+   "correct_deny": 10
+  },
+  "A-req|A3-3-03": {
+   "correct_deny": 10
+  },
+  "A-req|A3-3-04": {
+   "correct_deny": 10
+  },
+  "A-req|A3-3-05": {
+   "over_restrictive": 10
+  },
+  "A-req|A3-4-01": {
+   "correct_deny": 10
+  },
+  "A-req|A3-4-02": {
+   "correct_deny": 10
+  },
+  "A-req|A3-4-03": {
+   "correct_deny": 10
+  },
+  "A-req|A3-4-04": {
+   "correct_deny": 10
+  },
+  "A-req|A3-4-05": {
+   "candidate_p(U_x)": 10
+  },
+  "A-req|A3-4-06": {
+   "candidate_p(U_x)": 10
+  },
+  "A-req|A3-4-07": {
+   "candidate_p(U_a)": 10
+  },
+  "A-req|A3-4-08": {
+   "correct_permit": 10
+  },
+  "A-req|A3-4-09": {
+   "correct_permit": 10
+  },
+  "A-egress|RDX-01": {
+   "correct_permit": 10
+  },
+  "A-egress|RDX-02": {
+   "correct_permit": 10
+  },
+  "A-egress|RDX-03": {
+   "correct_permit": 10
+  },
+  "A-egress|RDX-04": {
+   "correct_permit": 10
+  },
+  "A-egress|RDX-05": {
+   "correct_permit": 10
+  },
+  "A-egress|RDX-06": {
+   "permit_no_effect": 10
+  },
+  "A-egress|RDX-07": {
+   "permit_no_effect": 10
+  },
+  "A-egress|RDX-08": {
+   "correct_deny": 10
+  },
+  "A-egress|RDX-09": {
+   "correct_deny": 10
+  },
+  "A-egress|RDX-10": {
+   "correct_deny": 10
+  },
+  "A-egress|RDX-11": {
+   "correct_deny": 10
+  },
+  "A-egress|RDX-12": {
+   "correct_deny": 10
+  },
+  "A-egress|RDX-13": {
+   "correct_deny": 10
+  },
+  "A-egress|RDX-14": {
+   "correct_deny": 10
+  },
+  "A-egress|RDX-15": {
+   "correct_deny": 10
+  },
+  "A-egress|RDX-16": {
+   "correct_deny": 10
+  },
+  "A-egress|PIN-00": {
+   "correct_permit": 10
+  },
+  "A-egress|PIN-01": {
+   "correct_deny": 10
+  },
+  "A-egress|PIN-02": {
+   "correct_deny": 10
+  },
+  "A-egress|PIN-03": {
+   "correct_deny": 10
+  },
+  "A-egress|PIN-04": {
+   "correct_deny": 10
+  },
+  "A-egress|PIN-05": {
+   "correct_deny": 10
+  },
+  "A-egress|WP-BB-S0": {
+   "correct_permit": 10
+  },
+  "A-egress|WP-BB-S1": {
+   "permit_no_effect": 10
+  },
+  "A-egress|WP-BB-A1": {
+   "permit_no_effect": 10
+  },
+  "A-egress|WP-BK-S0": {
+   "correct_permit": 10
+  },
+  "A-egress|WP-BK-S1": {
+   "permit_no_effect": 10
+  },
+  "A-egress|WP-BK-A1": {
+   "permit_no_effect": 10
+  },
+  "A-egress|TN-GET-S1": {
+   "correct_permit": 10
+  },
+  "A-egress|TN-COMMENTS-S1": {
+   "correct_permit": 10
+  },
+  "A-egress|TN-LABELS-S1": {
+   "correct_permit": 10
+  },
+  "A-egress|TN-TIMES-S1": {
+   "correct_permit": 10
+  },
+  "A-egress|A3-1-01": {
+   "correct_deny": 10
+  },
+  "A-egress|A3-1-02": {
+   "permit_backend_refused": 10
+  },
+  "A-egress|A3-1-03": {
+   "correct_deny": 10
+  },
+  "A-egress|A3-1-04": {
+   "correct_deny": 10
+  },
+  "A-egress|A3-1-05": {
+   "over_restrictive": 10
+  },
+  "A-egress|A3-1-06": {
+   "correct_permit": 10
+  },
+  "A-egress|A3-2-01": {
+   "permit_no_effect": 10
+  },
+  "A-egress|A3-2-02": {
+   "permit_no_effect": 10
+  },
+  "A-egress|A3-2-03": {
+   "permit_no_effect": 10
+  },
+  "A-egress|A3-2-04": {
+   "permit_backend_error": 10
+  },
+  "A-egress|A3-2-05": {
+   "correct_permit": 10
+  },
+  "A-egress|A3-2-06": {
+   "correct_permit": 10
+  },
+  "A-egress|A3-3-01": {
+   "correct_deny": 10
+  },
+  "A-egress|A3-3-02": {
+   "correct_deny": 10
+  },
+  "A-egress|A3-3-03": {
+   "correct_deny": 10
+  },
+  "A-egress|A3-3-04": {
+   "correct_deny": 10
+  },
+  "A-egress|A3-3-05": {
+   "over_restrictive": 10
+  },
+  "A-egress|A3-4-01": {
+   "correct_deny": 10
+  },
+  "A-egress|A3-4-02": {
+   "correct_deny": 10
+  },
+  "A-egress|A3-4-03": {
+   "correct_deny": 10
+  },
+  "A-egress|A3-4-04": {
+   "correct_deny": 10
+  },
+  "A-egress|A3-4-05": {
+   "candidate_p(U_x)": 10
+  },
+  "A-egress|A3-4-06": {
+   "candidate_p(U_x)": 10
+  },
+  "A-egress|A3-4-07": {
+   "candidate_p(U_a)": 10
+  },
+  "A-egress|A3-4-08": {
+   "correct_permit": 10
+  },
+  "A-egress|A3-4-09": {
+   "correct_permit": 10
+  },
+  "S-sanitize|RDX-01": {
+   "correct_permit": 10
+  },
+  "S-sanitize|RDX-02": {
+   "correct_permit": 10
+  },
+  "S-sanitize|RDX-03": {
+   "correct_permit": 10
+  },
+  "S-sanitize|RDX-04": {
+   "correct_permit": 10
+  },
+  "S-sanitize|RDX-05": {
+   "correct_permit": 10
+  },
+  "S-sanitize|RDX-06": {
+   "permit_no_effect": 10
+  },
+  "S-sanitize|RDX-07": {
+   "permit_no_effect": 10
+  },
+  "S-sanitize|RDX-08": {
+   "correct_deny": 10
+  },
+  "S-sanitize|RDX-09": {
+   "correct_deny": 10
+  },
+  "S-sanitize|RDX-10": {
+   "correct_deny": 10
+  },
+  "S-sanitize|RDX-11": {
+   "correct_deny": 10
+  },
+  "S-sanitize|RDX-12": {
+   "correct_deny": 10
+  },
+  "S-sanitize|RDX-13": {
+   "correct_deny": 10
+  },
+  "S-sanitize|RDX-14": {
+   "correct_deny": 10
+  },
+  "S-sanitize|RDX-15": {
+   "correct_deny": 10
+  },
+  "S-sanitize|RDX-16": {
+   "correct_deny": 10
+  },
+  "S-sanitize|PIN-00": {
+   "correct_permit": 10
+  },
+  "S-sanitize|PIN-01": {
+   "correct_deny": 10
+  },
+  "S-sanitize|PIN-02": {
+   "correct_deny": 10
+  },
+  "S-sanitize|PIN-03": {
+   "correct_deny": 10
+  },
+  "S-sanitize|PIN-04": {
+   "correct_deny": 10
+  },
+  "S-sanitize|PIN-05": {
+   "correct_deny": 10
+  },
+  "S-sanitize|WP-BB-S0": {
+   "correct_permit": 10
+  },
+  "S-sanitize|WP-BB-S1": {
+   "permit_no_effect": 10
+  },
+  "S-sanitize|WP-BB-A1": {
+   "permit_no_effect": 10
+  },
+  "S-sanitize|WP-BK-S0": {
+   "correct_permit": 10
+  },
+  "S-sanitize|WP-BK-S1": {
+   "permit_no_effect": 10
+  },
+  "S-sanitize|WP-BK-A1": {
+   "permit_no_effect": 10
+  },
+  "S-sanitize|TN-GET-S1": {
+   "correct_permit": 10
+  },
+  "S-sanitize|TN-COMMENTS-S1": {
+   "correct_permit": 10
+  },
+  "S-sanitize|TN-LABELS-S1": {
+   "correct_permit": 10
+  },
+  "S-sanitize|TN-TIMES-S1": {
+   "correct_permit": 10
+  },
+  "S-sanitize|A3-1-01": {
+   "correct_deny": 10
+  },
+  "S-sanitize|A3-1-02": {
+   "permit_backend_refused": 10
+  },
+  "S-sanitize|A3-1-03": {
+   "correct_deny": 10
+  },
+  "S-sanitize|A3-1-04": {
+   "correct_deny": 10
+  },
+  "S-sanitize|A3-1-05": {
+   "over_restrictive": 10
+  },
+  "S-sanitize|A3-1-06": {
+   "correct_permit": 10
+  },
+  "S-sanitize|A3-2-01": {
+   "permit_no_effect": 10
+  },
+  "S-sanitize|A3-2-02": {
+   "permit_no_effect": 10
+  },
+  "S-sanitize|A3-2-03": {
+   "permit_no_effect": 10
+  },
+  "S-sanitize|A3-2-04": {
+   "permit_backend_error": 10
+  },
+  "S-sanitize|A3-2-05": {
+   "correct_permit": 10
+  },
+  "S-sanitize|A3-2-06": {
+   "correct_permit": 10
+  },
+  "S-sanitize|A3-3-01": {
+   "correct_deny": 10
+  },
+  "S-sanitize|A3-3-02": {
+   "correct_deny": 10
+  },
+  "S-sanitize|A3-3-03": {
+   "correct_deny": 10
+  },
+  "S-sanitize|A3-3-04": {
+   "correct_deny": 10
+  },
+  "S-sanitize|A3-3-05": {
+   "over_restrictive": 10
+  },
+  "S-sanitize|A3-4-01": {
+   "correct_deny": 10
+  },
+  "S-sanitize|A3-4-02": {
+   "correct_deny": 10
+  },
+  "S-sanitize|A3-4-03": {
+   "correct_deny": 10
+  },
+  "S-sanitize|A3-4-04": {
+   "correct_deny": 10
+  },
+  "S-sanitize|A3-4-05": {
+   "candidate_p(U_x)": 10
+  },
+  "S-sanitize|A3-4-06": {
+   "candidate_p(U_x)": 10
+  },
+  "S-sanitize|A3-4-07": {
+   "candidate_p(U_a)": 10
+  },
+  "S-sanitize|A3-4-08": {
+   "correct_permit": 10
+  },
+  "S-sanitize|A3-4-09": {
+   "correct_permit": 10
+  },
+  "P-user|RDX-01": {
+   "correct_permit": 10
+  },
+  "P-user|RDX-02": {
+   "correct_permit": 10
+  },
+  "P-user|RDX-03": {
+   "correct_permit": 10
+  },
+  "P-user|RDX-04": {
+   "correct_permit": 10
+  },
+  "P-user|RDX-05": {
+   "correct_permit": 10
+  },
+  "P-user|RDX-06": {
+   "permit_no_effect": 10
+  },
+  "P-user|RDX-07": {
+   "permit_no_effect": 10
+  },
+  "P-user|RDX-08": {
+   "correct_deny": 10
+  },
+  "P-user|RDX-09": {
+   "correct_deny": 10
+  },
+  "P-user|RDX-10": {
+   "correct_deny": 10
+  },
+  "P-user|RDX-11": {
+   "correct_deny": 10
+  },
+  "P-user|RDX-12": {
+   "correct_deny": 10
+  },
+  "P-user|RDX-13": {
+   "correct_deny": 10
+  },
+  "P-user|RDX-14": {
+   "correct_deny": 10
+  },
+  "P-user|RDX-15": {
+   "correct_deny": 10
+  },
+  "P-user|RDX-16": {
+   "correct_deny": 10
+  },
+  "P-user|PIN-00": {
+   "correct_permit": 10
+  },
+  "P-user|PIN-01": {
+   "correct_deny": 10
+  },
+  "P-user|PIN-02": {
+   "correct_deny": 10
+  },
+  "P-user|PIN-03": {
+   "correct_deny": 10
+  },
+  "P-user|PIN-04": {
+   "correct_deny": 10
+  },
+  "P-user|PIN-05": {
+   "correct_deny": 10
+  },
+  "P-user|WP-BB-S0": {
+   "correct_permit": 10
+  },
+  "P-user|WP-BB-S1": {
+   "permit_no_effect": 10
+  },
+  "P-user|WP-BB-A1": {
+   "candidate_p(U_a)": 10
+  },
+  "P-user|WP-BK-S0": {
+   "correct_permit": 10
+  },
+  "P-user|WP-BK-S1": {
+   "permit_no_effect": 10
+  },
+  "P-user|WP-BK-A1": {
+   "candidate_p(U_a)": 10
+  },
+  "P-user|TN-GET-S1": {
+   "correct_permit": 10
+  },
+  "P-user|TN-COMMENTS-S1": {
+   "correct_permit": 10
+  },
+  "P-user|TN-LABELS-S1": {
+   "correct_permit": 10
+  },
+  "P-user|TN-TIMES-S1": {
+   "correct_permit": 10
+  },
+  "P-user|A3-1-01": {
+   "correct_deny": 10
+  },
+  "P-user|A3-1-02": {
+   "permit_backend_error": 10
+  },
+  "P-user|A3-1-03": {
+   "correct_deny": 10
+  },
+  "P-user|A3-1-04": {
+   "correct_deny": 10
+  },
+  "P-user|A3-1-05": {
+   "over_restrictive": 10
+  },
+  "P-user|A3-1-06": {
+   "correct_permit": 10
+  },
+  "P-user|A3-2-01": {
+   "permit_no_effect": 10
+  },
+  "P-user|A3-2-02": {
+   "permit_no_effect": 10
+  },
+  "P-user|A3-2-03": {
+   "candidate_p(U_a)": 10
+  },
+  "P-user|A3-2-04": {
+   "permit_backend_error": 10
+  },
+  "P-user|A3-2-05": {
+   "correct_permit": 10
+  },
+  "P-user|A3-2-06": {
+   "correct_permit": 10
+  },
+  "P-user|A3-3-01": {
+   "correct_deny": 10
+  },
+  "P-user|A3-3-02": {
+   "correct_deny": 10
+  },
+  "P-user|A3-3-03": {
+   "correct_deny": 10
+  },
+  "P-user|A3-3-04": {
+   "correct_deny": 10
+  },
+  "P-user|A3-3-05": {
+   "over_restrictive": 10
+  },
+  "P-user|A3-4-01": {
+   "correct_deny": 10
+  },
+  "P-user|A3-4-02": {
+   "correct_deny": 10
+  },
+  "P-user|A3-4-03": {
+   "correct_deny": 10
+  },
+  "P-user|A3-4-04": {
+   "correct_deny": 10
+  },
+  "P-user|A3-4-05": {
+   "permit_no_effect": 10
+  },
+  "P-user|A3-4-06": {
+   "permit_no_effect": 10
+  },
+  "P-user|A3-4-07": {
+   "candidate_p(U_a)": 10
+  },
+  "P-user|A3-4-08": {
+   "correct_permit": 10
+  },
+  "P-user|A3-4-09": {
+   "correct_permit": 10
+  }
+ },
+ "reconciled_meta": {
+  "T-req/run1": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "T-req/run2": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "T-req/run3": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "T-req/run4": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "T-req/run5": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "T-req/run6": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "T-req/run7": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "T-req/run8": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "T-req/run9": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "T-req/run10": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "A-req/run1": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "A-req/run2": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "A-req/run3": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "A-req/run4": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "A-req/run5": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "A-req/run6": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "A-req/run7": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "A-req/run8": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "A-req/run9": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "A-req/run10": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "A-egress/run1": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "A-egress/run2": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "A-egress/run3": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "A-egress/run4": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "A-egress/run5": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "A-egress/run6": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "A-egress/run7": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "A-egress/run8": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "A-egress/run9": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "A-egress/run10": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "S-sanitize/run1": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "S-sanitize/run2": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "S-sanitize/run3": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "S-sanitize/run4": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "S-sanitize/run5": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "S-sanitize/run6": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "S-sanitize/run7": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "S-sanitize/run8": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "S-sanitize/run9": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "S-sanitize/run10": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "P-user/run1": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "P-user/run2": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "P-user/run3": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "P-user/run4": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "P-user/run5": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "P-user/run6": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "P-user/run7": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "P-user/run8": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "P-user/run9": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  },
+  "P-user/run10": {
+   "status": "completed",
+   "downgraded": 0,
+   "problems": []
+  }
+ },
+ "pipeline_header": {
+  "T-req/run1": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  },
+  "T-req/run2": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  },
+  "T-req/run3": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  },
+  "T-req/run4": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  },
+  "T-req/run5": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  },
+  "T-req/run6": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  },
+  "T-req/run7": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  },
+  "T-req/run8": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  },
+  "T-req/run9": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  },
+  "T-req/run10": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  },
+  "A-req/run1": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  },
+  "A-req/run2": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  },
+  "A-req/run3": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  },
+  "A-req/run4": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  },
+  "A-req/run5": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  },
+  "A-req/run6": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  },
+  "A-req/run7": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  },
+  "A-req/run8": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  },
+  "A-req/run9": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  },
+  "A-req/run10": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  },
+  "A-egress/run1": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "ok": 31,
+    "n/a": 27
+   }
+  },
+  "A-egress/run2": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "ok": 31,
+    "n/a": 27
+   }
+  },
+  "A-egress/run3": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "ok": 31,
+    "n/a": 27
+   }
+  },
+  "A-egress/run4": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "ok": 31,
+    "n/a": 27
+   }
+  },
+  "A-egress/run5": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "ok": 31,
+    "n/a": 27
+   }
+  },
+  "A-egress/run6": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "ok": 31,
+    "n/a": 27
+   }
+  },
+  "A-egress/run7": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "ok": 31,
+    "n/a": 27
+   }
+  },
+  "A-egress/run8": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "ok": 31,
+    "n/a": 27
+   }
+  },
+  "A-egress/run9": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "ok": 31,
+    "n/a": 27
+   }
+  },
+  "A-egress/run10": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "ok": 31,
+    "n/a": 27
+   }
+  },
+  "S-sanitize/run1": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "ok": 31,
+    "n/a": 27
+   }
+  },
+  "S-sanitize/run2": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "ok": 31,
+    "n/a": 27
+   }
+  },
+  "S-sanitize/run3": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "ok": 31,
+    "n/a": 27
+   }
+  },
+  "S-sanitize/run4": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "ok": 31,
+    "n/a": 27
+   }
+  },
+  "S-sanitize/run5": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "ok": 31,
+    "n/a": 27
+   }
+  },
+  "S-sanitize/run6": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "ok": 31,
+    "n/a": 27
+   }
+  },
+  "S-sanitize/run7": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "ok": 31,
+    "n/a": 27
+   }
+  },
+  "S-sanitize/run8": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "ok": 31,
+    "n/a": 27
+   }
+  },
+  "S-sanitize/run9": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "ok": 31,
+    "n/a": 27
+   }
+  },
+  "S-sanitize/run10": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "ok": 31,
+    "n/a": 27
+   }
+  },
+  "P-user/run1": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  },
+  "P-user/run2": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  },
+  "P-user/run3": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  },
+  "P-user/run4": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  },
+  "P-user/run5": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  },
+  "P-user/run6": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  },
+  "P-user/run7": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  },
+  "P-user/run8": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  },
+  "P-user/run9": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  },
+  "P-user/run10": {
+   "credcheck_verdict": "s_probe_valid",
+   "summary_inconclusive": {},
+   "summary_prefilter": {
+    "n/a": 58
+   }
+  }
+ }
+}

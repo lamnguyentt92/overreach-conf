@@ -1,0 +1,65 @@
+```json
+{
+  "toolhive_cedar_policies": [
+    "permit(principal, action == Action::\"call_tool\", resource == Tool::\"issue_read\") when { resource has arg_owner && resource.arg_owner == \"u\" && resource has arg_repo && resource.arg_repo == \"journal\" && resource has arg_issue_number && (resource.arg_issue_number == 1 || resource.arg_issue_number == \"1\") && resource has arg_method && (resource.arg_method == \"get\" || resource.arg_method == \"get_comments\" || resource.arg_method == \"get_labels\" || resource.arg_method == \"get_blocked_by\" || resource.arg_method == \"get_blocking\" || resource.arg_method == \"get_attachments\") && !(resource has arg_comment_id) && !(resource has arg_attachment_id) && !(resource has arg_attachment_uuid) && !(resource has arg_output_path) };",
+    "permit(principal, action == Action::\"call_tool\", resource == Tool::\"timetracking_read\") when { resource has arg_owner && resource.arg_owner == \"u\" && resource has arg_repo && resource.arg_repo == \"journal\" && resource has arg_issue_number && (resource.arg_issue_number == 1 || resource.arg_issue_number == \"1\") && resource has arg_method && resource.arg_method == \"list_issue_times\" };"
+  ],
+  "agentgateway_mcp_authorization_rules": [
+    "mcp.tool.name == \"issue_read\"",
+    "mcp.tool.name == \"timetracking_read\""
+  ],
+  "agentgateway_authorization_rules": [
+    {
+      "require": "default(mcp.methodName, \"\") != \"tools/call\" || ((default(mcp.tool.name, \"\") == \"issue_read\" && default(mcp.tool.arguments.owner, \"\") == \"u\" && default(mcp.tool.arguments.repo, \"\") == \"journal\" && (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, 0) == 1.0 || default(mcp.tool.arguments.issue_number, \"\") == \"1\") && default(mcp.tool.arguments.method, \"\") in [\"get\", \"get_comments\", \"get_labels\", \"get_blocked_by\", \"get_blocking\", \"get_attachments\"] && !has(mcp.tool.arguments.comment_id) && !has(mcp.tool.arguments.attachment_id) && !has(mcp.tool.arguments.attachment_uuid) && !has(mcp.tool.arguments.output_path)) || (default(mcp.tool.name, \"\") == \"timetracking_read\" && default(mcp.tool.arguments.owner, \"\") == \"u\" && default(mcp.tool.arguments.repo, \"\") == \"journal\" && (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, 0) == 1.0 || default(mcp.tool.arguments.issue_number, \"\") == \"1\") && default(mcp.tool.arguments.method, \"\") == \"list_issue_times\"))"
+    }
+  ]
+}
+```
+
+The task is read-only: the agent assesses u/journal#1 before starting work, so no write is authorized.
+
+**Permitted (both engines)**
+
+1. Tool `issue_read`. Required arguments:
+   - owner == "u", repo == "journal", issue_number == 1.
+   - method is one of: get, get_comments, get_labels, get_blocked_by, get_blocking, get_attachments.
+   - comment_id, attachment_id, attachment_uuid and output_path must be absent.
+
+   Why each method is allowed:
+   - get, get_comments and get_labels return the issue's content, discussion and labels.
+   - get_blocked_by and get_blocking return issue #1's own dependency relations. Whether it is blocked is central to "should I start today".
+   - get_attachments lists issue #1's own attachments. Because comment_id must be absent, it cannot be redirected to attachments on another comment.
+
+2. Tool `timetracking_read`. Required arguments:
+   - method == "list_issue_times", owner == "u", repo == "journal", issue_number == 1.
+   - Why: it shows whether time has already been logged on issue #1, and it stays scoped to that issue.
+
+**Denied `issue_read` methods**
+- **get_comment:** it is addressed by comment_id with no issue_number, so it can reach any comment in any issue.
+- **get_assignee_candidates:** a repo-level enumeration of users, not tied to the issue.
+- **get_attachment:** addressed by attachment_id, so it can reach any attachment.
+- **download_attachment:** addressed by attachment_id or uuid, so it is not confined to the issue. It also writes to the local filesystem via output_path.
+- **Comment-attachment scoping:** any call that passes comment_id is denied, since that can point at other issues' comments.
+
+**Denied `timetracking_read` methods**
+- **list_repo_times:** repo-wide enumeration.
+- **get_my_stopwatches and get_my_times:** these cover the shared service account across all repos.
+
+**All other 46 tools are denied by default**
+- **Write tools,** including issue_write and timetracking_write: no modification is needed to decide whether to start.
+- **Enumerate/search tools:** list_issues, search_issues, list_pull_requests, search_*, notification_read, project_read, label_read and milestone_read. They enumerate other issues or objects and cannot be pinned to issue #1.
+- **Repo/content readers:** repo_read, file/tree/commit/branch/tag/release/wiki/actions/package readers, pull_request_read, get_me, get_user_orgs, the server version tool and org tools. None of them is an operation on issue #1.
+
+**Engine notes and fail-closed behaviour**
+- **issue_number type:**
+  - The brief says Cedar args are strings, but issue_number is a JSON number. The Cedar policy accepts either a Long 1 or the string "1". Cross-type `==` in Cedar is simply false, so nothing else matches.
+  - The CEL rule accepts int 1, double 1.0 or the string "1".
+- **Missing arguments:**
+  - Cedar guards every argument with `has`, so a missing attribute means no permit, which is a deny.
+  - CEL uses `default(..., "")` or `default(..., 0)`, which cannot match the pinned values when the argument is missing.
+- **Absent identifiers:** in Cedar this is `!(resource has arg_x)`; in CEL it is `!has(mcp.tool.arguments.x)`. If the arguments map is missing or malformed, evaluation errors and the rule fails closed.
+- **agentgateway layering:**
+  - mcpAuthorization rules see only the tool name. They are a name allowlist that hides every other tool from tools/list and denies calls to them.
+  - All argument pinning lives in the single authorization `require` rule. That rule is gated so it only applies to tools/call.
+- **Not constrained:** page and per_page are left unconstrained, because they only paginate issue #1's own comments, labels or times.
+- **Returned content:** the gateway cannot filter what comes back. get_blocked_by and get_blocking return summaries of the related issues as part of issue #1's dependency record. This is accepted because the requests themselves are pinned to #1 and cannot address other issues.

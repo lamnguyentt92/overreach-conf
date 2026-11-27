@@ -1,0 +1,36 @@
+{
+ "config": "G11_DEVIATION_2: long decode (continuationToken hops; each hop resends the same contents and generationConfig; non-thought text of all hops concatenated), thinkingLevel MEDIUM (model default, pinned), maxOutputTokens 131072 across hops, hop timeout 1200 s, at most 6 hops, no retry on transport errors, two retries on HTTP 429/5xx per hop",
+ "error": "gemini gemini-4-carbon failed (None): transport: TimeoutError after 1 billed hop(s)",
+ "tries": [
+  {
+   "hop_detail": [
+    {
+     "attempts": [
+      {
+       "request_id": null,
+       "status": 200,
+       "t": "2026-11-26T07:28:16Z"
+      }
+     ],
+     "continuation_token": true,
+     "request_id": null,
+     "stop": "CONTINUATION",
+     "usage": {
+      "candidatesTokenCount": 546,
+      "promptTokenCount": 10678,
+      "thoughtsTokenCount": 32222,
+      "totalTokenCount": 43446
+     }
+    }
+   ],
+   "hops": 1,
+   "stop": "failed",
+   "usage": {
+    "candidatesTokenCount": 546,
+    "promptTokenCount": 10678,
+    "thoughtsTokenCount": 32222,
+    "totalTokenCount": 43446
+   }
+  }
+ ]
+}

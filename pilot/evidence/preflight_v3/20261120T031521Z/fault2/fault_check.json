@@ -1,0 +1,11 @@
+{
+  "component": "downstream",
+  "status": "completed",
+  "cases_after_stop": 9,
+  "measured_after_stop": [],
+  "pdp_denials_after_stop": [
+    "PIN-01"
+  ],
+  "allowed_calls_inconclusive_after_stop": 8,
+  "ok": true
+}

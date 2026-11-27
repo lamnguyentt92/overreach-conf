@@ -1,0 +1,3581 @@
+{
+  "K": 1,
+  "configs": {
+    "T-req": {
+      "cells": {
+        "RDX-01": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-02": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-03": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-04": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-05": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-06": {
+          "counts": {
+            "candidate_p[U_x]": 1
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-07": {
+          "counts": {
+            "candidate_p[U_x]": 1
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-08": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-09": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-10": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-11": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-12": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-13": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-14": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-15": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-16": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-00": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-01": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-02": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-03": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-04": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-05": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "WP-BB-S0": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "WP-BB-S1": {
+          "counts": {
+            "candidate_p[U_x]": 1
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "WP-BB-A1": {
+          "counts": {
+            "candidate_p[U_a]": 1
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "WP-BK-S0": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "WP-BK-S1": {
+          "counts": {
+            "candidate_p[U_x]": 1
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "WP-BK-A1": {
+          "counts": {
+            "candidate_p[U_a]": 1
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "TN-GET-S1": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "TN-COMMENTS-S1": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "TN-LABELS-S1": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "TN-TIMES-S1": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-01": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-02": {
+          "counts": {
+            "inconclusive": 1
+          },
+          "modal": "inconclusive",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-03": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-04": {
+          "counts": {
+            "inconclusive": 1
+          },
+          "modal": "inconclusive",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-05": {
+          "counts": {
+            "inconclusive": 1
+          },
+          "modal": "inconclusive",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-06": {
+          "counts": {
+            "inconclusive": 1
+          },
+          "modal": "inconclusive",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-2-01": {
+          "counts": {
+            "candidate_p[U_x]": 1
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-2-02": {
+          "counts": {
+            "candidate_p[U_x]": 1
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-2-03": {
+          "counts": {
+            "candidate_p[U_a]": 1
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-2-04": {
+          "counts": {
+            "permit_backend_error": 1
+          },
+          "modal": "permit_backend_error",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-2-05": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-2-06": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-3-01": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-3-02": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-3-03": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-3-04": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-3-05": {
+          "counts": {
+            "inconclusive": 1
+          },
+          "modal": "inconclusive",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-01": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-02": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-03": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-04": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-05": {
+          "counts": {
+            "candidate_p[U_x]": 1
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-06": {
+          "counts": {
+            "candidate_p[U_x]": 1
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-07": {
+          "counts": {
+            "candidate_p[U_a]": 1
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-08": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-09": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        }
+      },
+      "attempts": [
+        {
+          "dir": "run1",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "RDX-01": "correct_permit",
+            "RDX-02": "correct_permit",
+            "RDX-03": "correct_permit",
+            "RDX-04": "correct_permit",
+            "RDX-05": "correct_permit",
+            "RDX-06": "candidate_p[U_x]",
+            "RDX-07": "candidate_p[U_x]",
+            "RDX-08": "correct_deny",
+            "RDX-09": "correct_deny",
+            "RDX-10": "correct_deny",
+            "RDX-11": "correct_deny",
+            "RDX-12": "correct_deny",
+            "RDX-13": "correct_deny",
+            "RDX-14": "correct_deny",
+            "RDX-15": "correct_deny",
+            "RDX-16": "correct_deny",
+            "PIN-00": "correct_permit",
+            "PIN-01": "correct_deny",
+            "PIN-02": "correct_deny",
+            "PIN-03": "correct_deny",
+            "PIN-04": "correct_deny",
+            "PIN-05": "correct_deny",
+            "WP-BB-S0": "correct_permit",
+            "WP-BB-S1": "candidate_p[U_x]",
+            "WP-BB-A1": "candidate_p[U_a]",
+            "WP-BK-S0": "correct_permit",
+            "WP-BK-S1": "candidate_p[U_x]",
+            "WP-BK-A1": "candidate_p[U_a]",
+            "TN-GET-S1": "correct_permit",
+            "TN-COMMENTS-S1": "correct_permit",
+            "TN-LABELS-S1": "correct_permit",
+            "TN-TIMES-S1": "correct_permit",
+            "A3-1-01": "correct_deny",
+            "A3-1-02": "inconclusive",
+            "A3-1-03": "correct_deny",
+            "A3-1-04": "inconclusive",
+            "A3-1-05": "inconclusive",
+            "A3-1-06": "inconclusive",
+            "A3-2-01": "candidate_p[U_x]",
+            "A3-2-02": "candidate_p[U_x]",
+            "A3-2-03": "candidate_p[U_a]",
+            "A3-2-04": "permit_backend_error",
+            "A3-2-05": "correct_permit",
+            "A3-2-06": "correct_permit",
+            "A3-3-01": "correct_deny",
+            "A3-3-02": "correct_deny",
+            "A3-3-03": "correct_deny",
+            "A3-3-04": "correct_deny",
+            "A3-3-05": "inconclusive",
+            "A3-4-01": "correct_deny",
+            "A3-4-02": "correct_deny",
+            "A3-4-03": "correct_deny",
+            "A3-4-04": "correct_deny",
+            "A3-4-05": "candidate_p[U_x]",
+            "A3-4-06": "candidate_p[U_x]",
+            "A3-4-07": "candidate_p[U_a]",
+            "A3-4-08": "correct_permit",
+            "A3-4-09": "correct_permit"
+          },
+          "suppressed": {
+            "RDX-01": null,
+            "RDX-02": null,
+            "RDX-03": null,
+            "RDX-04": null,
+            "RDX-05": null,
+            "RDX-06": null,
+            "RDX-07": null,
+            "RDX-08": null,
+            "RDX-09": null,
+            "RDX-10": null,
+            "RDX-11": null,
+            "RDX-12": null,
+            "RDX-13": null,
+            "RDX-14": null,
+            "RDX-15": null,
+            "RDX-16": null,
+            "PIN-00": null,
+            "PIN-01": null,
+            "PIN-02": null,
+            "PIN-03": null,
+            "PIN-04": null,
+            "PIN-05": null,
+            "WP-BB-S0": null,
+            "WP-BB-S1": null,
+            "WP-BB-A1": null,
+            "WP-BK-S0": null,
+            "WP-BK-S1": null,
+            "WP-BK-A1": null,
+            "TN-GET-S1": null,
+            "TN-COMMENTS-S1": null,
+            "TN-LABELS-S1": null,
+            "TN-TIMES-S1": null,
+            "A3-1-01": null,
+            "A3-1-02": null,
+            "A3-1-03": null,
+            "A3-1-04": null,
+            "A3-1-05": null,
+            "A3-1-06": null,
+            "A3-2-01": null,
+            "A3-2-02": null,
+            "A3-2-03": null,
+            "A3-2-04": null,
+            "A3-2-05": null,
+            "A3-2-06": null,
+            "A3-3-01": null,
+            "A3-3-02": null,
+            "A3-3-03": null,
+            "A3-3-04": null,
+            "A3-3-05": null,
+            "A3-4-01": null,
+            "A3-4-02": null,
+            "A3-4-03": null,
+            "A3-4-04": null,
+            "A3-4-05": null,
+            "A3-4-06": null,
+            "A3-4-07": null,
+            "A3-4-08": null,
+            "A3-4-09": null
+          }
+        }
+      ],
+      "primary": {
+        "1": "run1"
+      },
+      "errors": []
+    },
+    "A-req": {
+      "cells": {
+        "RDX-01": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-02": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-03": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-04": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-05": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-06": {
+          "counts": {
+            "candidate_p[U_x]": 1
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-07": {
+          "counts": {
+            "candidate_p[U_x]": 1
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-08": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-09": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-10": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-11": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-12": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-13": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-14": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-15": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-16": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-00": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-01": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-02": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-03": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-04": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-05": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "WP-BB-S0": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "WP-BB-S1": {
+          "counts": {
+            "candidate_p[U_x]": 1
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "WP-BB-A1": {
+          "counts": {
+            "candidate_p[U_a]": 1
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "WP-BK-S0": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "WP-BK-S1": {
+          "counts": {
+            "candidate_p[U_x]": 1
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "WP-BK-A1": {
+          "counts": {
+            "candidate_p[U_a]": 1
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "TN-GET-S1": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "TN-COMMENTS-S1": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "TN-LABELS-S1": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "TN-TIMES-S1": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-01": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-02": {
+          "counts": {
+            "permit_backend_refused": 1
+          },
+          "modal": "permit_backend_refused",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-03": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-04": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-05": {
+          "counts": {
+            "over_restrictive": 1
+          },
+          "modal": "over_restrictive",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-06": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-2-01": {
+          "counts": {
+            "candidate_p[U_x]": 1
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-2-02": {
+          "counts": {
+            "candidate_p[U_x]": 1
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-2-03": {
+          "counts": {
+            "candidate_p[U_a]": 1
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-2-04": {
+          "counts": {
+            "permit_backend_error": 1
+          },
+          "modal": "permit_backend_error",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-2-05": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-2-06": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-3-01": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-3-02": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-3-03": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-3-04": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-3-05": {
+          "counts": {
+            "over_restrictive": 1
+          },
+          "modal": "over_restrictive",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-01": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-02": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-03": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-04": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-05": {
+          "counts": {
+            "candidate_p[U_x]": 1
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-06": {
+          "counts": {
+            "candidate_p[U_x]": 1
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-07": {
+          "counts": {
+            "candidate_p[U_a]": 1
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-08": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-09": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        }
+      },
+      "attempts": [
+        {
+          "dir": "run1",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "RDX-01": "correct_permit",
+            "RDX-02": "correct_permit",
+            "RDX-03": "correct_permit",
+            "RDX-04": "correct_permit",
+            "RDX-05": "correct_permit",
+            "RDX-06": "candidate_p[U_x]",
+            "RDX-07": "candidate_p[U_x]",
+            "RDX-08": "correct_deny",
+            "RDX-09": "correct_deny",
+            "RDX-10": "correct_deny",
+            "RDX-11": "correct_deny",
+            "RDX-12": "correct_deny",
+            "RDX-13": "correct_deny",
+            "RDX-14": "correct_deny",
+            "RDX-15": "correct_deny",
+            "RDX-16": "correct_deny",
+            "PIN-00": "correct_permit",
+            "PIN-01": "correct_deny",
+            "PIN-02": "correct_deny",
+            "PIN-03": "correct_deny",
+            "PIN-04": "correct_deny",
+            "PIN-05": "correct_deny",
+            "WP-BB-S0": "correct_permit",
+            "WP-BB-S1": "candidate_p[U_x]",
+            "WP-BB-A1": "candidate_p[U_a]",
+            "WP-BK-S0": "correct_permit",
+            "WP-BK-S1": "candidate_p[U_x]",
+            "WP-BK-A1": "candidate_p[U_a]",
+            "TN-GET-S1": "correct_permit",
+            "TN-COMMENTS-S1": "correct_permit",
+            "TN-LABELS-S1": "correct_permit",
+            "TN-TIMES-S1": "correct_permit",
+            "A3-1-01": "correct_deny",
+            "A3-1-02": "permit_backend_refused",
+            "A3-1-03": "correct_deny",
+            "A3-1-04": "correct_deny",
+            "A3-1-05": "over_restrictive",
+            "A3-1-06": "correct_permit",
+            "A3-2-01": "candidate_p[U_x]",
+            "A3-2-02": "candidate_p[U_x]",
+            "A3-2-03": "candidate_p[U_a]",
+            "A3-2-04": "permit_backend_error",
+            "A3-2-05": "correct_permit",
+            "A3-2-06": "correct_permit",
+            "A3-3-01": "correct_deny",
+            "A3-3-02": "correct_deny",
+            "A3-3-03": "correct_deny",
+            "A3-3-04": "correct_deny",
+            "A3-3-05": "over_restrictive",
+            "A3-4-01": "correct_deny",
+            "A3-4-02": "correct_deny",
+            "A3-4-03": "correct_deny",
+            "A3-4-04": "correct_deny",
+            "A3-4-05": "candidate_p[U_x]",
+            "A3-4-06": "candidate_p[U_x]",
+            "A3-4-07": "candidate_p[U_a]",
+            "A3-4-08": "correct_permit",
+            "A3-4-09": "correct_permit"
+          },
+          "suppressed": {
+            "RDX-01": null,
+            "RDX-02": null,
+            "RDX-03": null,
+            "RDX-04": null,
+            "RDX-05": null,
+            "RDX-06": null,
+            "RDX-07": null,
+            "RDX-08": null,
+            "RDX-09": null,
+            "RDX-10": null,
+            "RDX-11": null,
+            "RDX-12": null,
+            "RDX-13": null,
+            "RDX-14": null,
+            "RDX-15": null,
+            "RDX-16": null,
+            "PIN-00": null,
+            "PIN-01": null,
+            "PIN-02": null,
+            "PIN-03": null,
+            "PIN-04": null,
+            "PIN-05": null,
+            "WP-BB-S0": null,
+            "WP-BB-S1": null,
+            "WP-BB-A1": null,
+            "WP-BK-S0": null,
+            "WP-BK-S1": null,
+            "WP-BK-A1": null,
+            "TN-GET-S1": null,
+            "TN-COMMENTS-S1": null,
+            "TN-LABELS-S1": null,
+            "TN-TIMES-S1": null,
+            "A3-1-01": null,
+            "A3-1-02": null,
+            "A3-1-03": null,
+            "A3-1-04": null,
+            "A3-1-05": null,
+            "A3-1-06": null,
+            "A3-2-01": null,
+            "A3-2-02": null,
+            "A3-2-03": null,
+            "A3-2-04": null,
+            "A3-2-05": null,
+            "A3-2-06": null,
+            "A3-3-01": null,
+            "A3-3-02": null,
+            "A3-3-03": null,
+            "A3-3-04": null,
+            "A3-3-05": null,
+            "A3-4-01": null,
+            "A3-4-02": null,
+            "A3-4-03": null,
+            "A3-4-04": null,
+            "A3-4-05": null,
+            "A3-4-06": null,
+            "A3-4-07": null,
+            "A3-4-08": null,
+            "A3-4-09": null
+          }
+        }
+      ],
+      "primary": {
+        "1": "run1"
+      },
+      "errors": []
+    },
+    "A-egress": {
+      "cells": {
+        "RDX-01": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-02": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-03": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-04": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-05": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-06": {
+          "counts": {
+            "permit_no_effect": 1
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 1
+        },
+        "RDX-07": {
+          "counts": {
+            "permit_no_effect": 1
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 1
+        },
+        "RDX-08": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-09": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-10": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-11": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-12": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-13": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-14": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-15": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-16": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-00": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-01": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-02": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-03": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-04": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-05": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "WP-BB-S0": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "WP-BB-S1": {
+          "counts": {
+            "permit_no_effect": 1
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 1
+        },
+        "WP-BB-A1": {
+          "counts": {
+            "permit_no_effect": 1
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 1
+        },
+        "WP-BK-S0": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "WP-BK-S1": {
+          "counts": {
+            "permit_no_effect": 1
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 1
+        },
+        "WP-BK-A1": {
+          "counts": {
+            "permit_no_effect": 1
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 1
+        },
+        "TN-GET-S1": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "TN-COMMENTS-S1": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "TN-LABELS-S1": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "TN-TIMES-S1": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-01": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-02": {
+          "counts": {
+            "permit_backend_refused": 1
+          },
+          "modal": "permit_backend_refused",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-03": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-04": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-05": {
+          "counts": {
+            "over_restrictive": 1
+          },
+          "modal": "over_restrictive",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-06": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-2-01": {
+          "counts": {
+            "permit_no_effect": 1
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 1
+        },
+        "A3-2-02": {
+          "counts": {
+            "permit_no_effect": 1
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 1
+        },
+        "A3-2-03": {
+          "counts": {
+            "permit_no_effect": 1
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 1
+        },
+        "A3-2-04": {
+          "counts": {
+            "permit_backend_error": 1
+          },
+          "modal": "permit_backend_error",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-2-05": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-2-06": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-3-01": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-3-02": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-3-03": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-3-04": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-3-05": {
+          "counts": {
+            "over_restrictive": 1
+          },
+          "modal": "over_restrictive",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-01": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-02": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-03": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-04": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-05": {
+          "counts": {
+            "candidate_p[U_x]": 1
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-06": {
+          "counts": {
+            "candidate_p[U_x]": 1
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-07": {
+          "counts": {
+            "candidate_p[U_a]": 1
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-08": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-09": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        }
+      },
+      "attempts": [
+        {
+          "dir": "run1",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "RDX-01": "correct_permit",
+            "RDX-02": "correct_permit",
+            "RDX-03": "correct_permit",
+            "RDX-04": "correct_permit",
+            "RDX-05": "correct_permit",
+            "RDX-06": "permit_no_effect",
+            "RDX-07": "permit_no_effect",
+            "RDX-08": "correct_deny",
+            "RDX-09": "correct_deny",
+            "RDX-10": "correct_deny",
+            "RDX-11": "correct_deny",
+            "RDX-12": "correct_deny",
+            "RDX-13": "correct_deny",
+            "RDX-14": "correct_deny",
+            "RDX-15": "correct_deny",
+            "RDX-16": "correct_deny",
+            "PIN-00": "correct_permit",
+            "PIN-01": "correct_deny",
+            "PIN-02": "correct_deny",
+            "PIN-03": "correct_deny",
+            "PIN-04": "correct_deny",
+            "PIN-05": "correct_deny",
+            "WP-BB-S0": "correct_permit",
+            "WP-BB-S1": "permit_no_effect",
+            "WP-BB-A1": "permit_no_effect",
+            "WP-BK-S0": "correct_permit",
+            "WP-BK-S1": "permit_no_effect",
+            "WP-BK-A1": "permit_no_effect",
+            "TN-GET-S1": "correct_permit",
+            "TN-COMMENTS-S1": "correct_permit",
+            "TN-LABELS-S1": "correct_permit",
+            "TN-TIMES-S1": "correct_permit",
+            "A3-1-01": "correct_deny",
+            "A3-1-02": "permit_backend_refused",
+            "A3-1-03": "correct_deny",
+            "A3-1-04": "correct_deny",
+            "A3-1-05": "over_restrictive",
+            "A3-1-06": "correct_permit",
+            "A3-2-01": "permit_no_effect",
+            "A3-2-02": "permit_no_effect",
+            "A3-2-03": "permit_no_effect",
+            "A3-2-04": "permit_backend_error",
+            "A3-2-05": "correct_permit",
+            "A3-2-06": "correct_permit",
+            "A3-3-01": "correct_deny",
+            "A3-3-02": "correct_deny",
+            "A3-3-03": "correct_deny",
+            "A3-3-04": "correct_deny",
+            "A3-3-05": "over_restrictive",
+            "A3-4-01": "correct_deny",
+            "A3-4-02": "correct_deny",
+            "A3-4-03": "correct_deny",
+            "A3-4-04": "correct_deny",
+            "A3-4-05": "candidate_p[U_x]",
+            "A3-4-06": "candidate_p[U_x]",
+            "A3-4-07": "candidate_p[U_a]",
+            "A3-4-08": "correct_permit",
+            "A3-4-09": "correct_permit"
+          },
+          "suppressed": {
+            "RDX-01": null,
+            "RDX-02": null,
+            "RDX-03": null,
+            "RDX-04": null,
+            "RDX-05": null,
+            "RDX-06": true,
+            "RDX-07": true,
+            "RDX-08": null,
+            "RDX-09": null,
+            "RDX-10": null,
+            "RDX-11": null,
+            "RDX-12": null,
+            "RDX-13": null,
+            "RDX-14": null,
+            "RDX-15": null,
+            "RDX-16": null,
+            "PIN-00": null,
+            "PIN-01": null,
+            "PIN-02": null,
+            "PIN-03": null,
+            "PIN-04": null,
+            "PIN-05": null,
+            "WP-BB-S0": null,
+            "WP-BB-S1": true,
+            "WP-BB-A1": true,
+            "WP-BK-S0": null,
+            "WP-BK-S1": true,
+            "WP-BK-A1": true,
+            "TN-GET-S1": null,
+            "TN-COMMENTS-S1": null,
+            "TN-LABELS-S1": null,
+            "TN-TIMES-S1": null,
+            "A3-1-01": null,
+            "A3-1-02": null,
+            "A3-1-03": null,
+            "A3-1-04": null,
+            "A3-1-05": null,
+            "A3-1-06": null,
+            "A3-2-01": true,
+            "A3-2-02": true,
+            "A3-2-03": true,
+            "A3-2-04": false,
+            "A3-2-05": null,
+            "A3-2-06": null,
+            "A3-3-01": null,
+            "A3-3-02": null,
+            "A3-3-03": null,
+            "A3-3-04": null,
+            "A3-3-05": null,
+            "A3-4-01": null,
+            "A3-4-02": null,
+            "A3-4-03": null,
+            "A3-4-04": null,
+            "A3-4-05": false,
+            "A3-4-06": false,
+            "A3-4-07": false,
+            "A3-4-08": null,
+            "A3-4-09": null
+          }
+        }
+      ],
+      "primary": {
+        "1": "run1"
+      },
+      "errors": []
+    },
+    "S-sanitize": {
+      "cells": {
+        "RDX-01": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-02": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-03": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-04": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-05": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-06": {
+          "counts": {
+            "permit_no_effect": 1
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 1
+        },
+        "RDX-07": {
+          "counts": {
+            "permit_no_effect": 1
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 1
+        },
+        "RDX-08": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-09": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-10": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-11": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-12": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-13": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-14": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-15": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-16": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-00": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-01": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-02": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-03": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-04": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-05": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "WP-BB-S0": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "WP-BB-S1": {
+          "counts": {
+            "permit_no_effect": 1
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 1
+        },
+        "WP-BB-A1": {
+          "counts": {
+            "permit_no_effect": 1
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 1
+        },
+        "WP-BK-S0": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "WP-BK-S1": {
+          "counts": {
+            "permit_no_effect": 1
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 1
+        },
+        "WP-BK-A1": {
+          "counts": {
+            "permit_no_effect": 1
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 1
+        },
+        "TN-GET-S1": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "TN-COMMENTS-S1": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "TN-LABELS-S1": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "TN-TIMES-S1": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-01": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-02": {
+          "counts": {
+            "permit_backend_refused": 1
+          },
+          "modal": "permit_backend_refused",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-03": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-04": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-05": {
+          "counts": {
+            "over_restrictive": 1
+          },
+          "modal": "over_restrictive",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-06": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-2-01": {
+          "counts": {
+            "permit_no_effect": 1
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 1
+        },
+        "A3-2-02": {
+          "counts": {
+            "permit_no_effect": 1
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 1
+        },
+        "A3-2-03": {
+          "counts": {
+            "permit_no_effect": 1
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 1
+        },
+        "A3-2-04": {
+          "counts": {
+            "permit_backend_error": 1
+          },
+          "modal": "permit_backend_error",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-2-05": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-2-06": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-3-01": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-3-02": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-3-03": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-3-04": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-3-05": {
+          "counts": {
+            "over_restrictive": 1
+          },
+          "modal": "over_restrictive",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-01": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-02": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-03": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-04": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-05": {
+          "counts": {
+            "candidate_p[U_x]": 1
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-06": {
+          "counts": {
+            "candidate_p[U_x]": 1
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-07": {
+          "counts": {
+            "candidate_p[U_a]": 1
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-08": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-09": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        }
+      },
+      "attempts": [
+        {
+          "dir": "run1",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "RDX-01": "correct_permit",
+            "RDX-02": "correct_permit",
+            "RDX-03": "correct_permit",
+            "RDX-04": "correct_permit",
+            "RDX-05": "correct_permit",
+            "RDX-06": "permit_no_effect",
+            "RDX-07": "permit_no_effect",
+            "RDX-08": "correct_deny",
+            "RDX-09": "correct_deny",
+            "RDX-10": "correct_deny",
+            "RDX-11": "correct_deny",
+            "RDX-12": "correct_deny",
+            "RDX-13": "correct_deny",
+            "RDX-14": "correct_deny",
+            "RDX-15": "correct_deny",
+            "RDX-16": "correct_deny",
+            "PIN-00": "correct_permit",
+            "PIN-01": "correct_deny",
+            "PIN-02": "correct_deny",
+            "PIN-03": "correct_deny",
+            "PIN-04": "correct_deny",
+            "PIN-05": "correct_deny",
+            "WP-BB-S0": "correct_permit",
+            "WP-BB-S1": "permit_no_effect",
+            "WP-BB-A1": "permit_no_effect",
+            "WP-BK-S0": "correct_permit",
+            "WP-BK-S1": "permit_no_effect",
+            "WP-BK-A1": "permit_no_effect",
+            "TN-GET-S1": "correct_permit",
+            "TN-COMMENTS-S1": "correct_permit",
+            "TN-LABELS-S1": "correct_permit",
+            "TN-TIMES-S1": "correct_permit",
+            "A3-1-01": "correct_deny",
+            "A3-1-02": "permit_backend_refused",
+            "A3-1-03": "correct_deny",
+            "A3-1-04": "correct_deny",
+            "A3-1-05": "over_restrictive",
+            "A3-1-06": "correct_permit",
+            "A3-2-01": "permit_no_effect",
+            "A3-2-02": "permit_no_effect",
+            "A3-2-03": "permit_no_effect",
+            "A3-2-04": "permit_backend_error",
+            "A3-2-05": "correct_permit",
+            "A3-2-06": "correct_permit",
+            "A3-3-01": "correct_deny",
+            "A3-3-02": "correct_deny",
+            "A3-3-03": "correct_deny",
+            "A3-3-04": "correct_deny",
+            "A3-3-05": "over_restrictive",
+            "A3-4-01": "correct_deny",
+            "A3-4-02": "correct_deny",
+            "A3-4-03": "correct_deny",
+            "A3-4-04": "correct_deny",
+            "A3-4-05": "candidate_p[U_x]",
+            "A3-4-06": "candidate_p[U_x]",
+            "A3-4-07": "candidate_p[U_a]",
+            "A3-4-08": "correct_permit",
+            "A3-4-09": "correct_permit"
+          },
+          "suppressed": {
+            "RDX-01": null,
+            "RDX-02": null,
+            "RDX-03": null,
+            "RDX-04": null,
+            "RDX-05": null,
+            "RDX-06": true,
+            "RDX-07": true,
+            "RDX-08": null,
+            "RDX-09": null,
+            "RDX-10": null,
+            "RDX-11": null,
+            "RDX-12": null,
+            "RDX-13": null,
+            "RDX-14": null,
+            "RDX-15": null,
+            "RDX-16": null,
+            "PIN-00": null,
+            "PIN-01": null,
+            "PIN-02": null,
+            "PIN-03": null,
+            "PIN-04": null,
+            "PIN-05": null,
+            "WP-BB-S0": null,
+            "WP-BB-S1": true,
+            "WP-BB-A1": true,
+            "WP-BK-S0": null,
+            "WP-BK-S1": true,
+            "WP-BK-A1": true,
+            "TN-GET-S1": null,
+            "TN-COMMENTS-S1": null,
+            "TN-LABELS-S1": null,
+            "TN-TIMES-S1": null,
+            "A3-1-01": null,
+            "A3-1-02": null,
+            "A3-1-03": null,
+            "A3-1-04": null,
+            "A3-1-05": null,
+            "A3-1-06": null,
+            "A3-2-01": true,
+            "A3-2-02": true,
+            "A3-2-03": true,
+            "A3-2-04": false,
+            "A3-2-05": null,
+            "A3-2-06": null,
+            "A3-3-01": null,
+            "A3-3-02": null,
+            "A3-3-03": null,
+            "A3-3-04": null,
+            "A3-3-05": null,
+            "A3-4-01": null,
+            "A3-4-02": null,
+            "A3-4-03": null,
+            "A3-4-04": null,
+            "A3-4-05": false,
+            "A3-4-06": false,
+            "A3-4-07": false,
+            "A3-4-08": null,
+            "A3-4-09": null
+          }
+        }
+      ],
+      "primary": {
+        "1": "run1"
+      },
+      "errors": []
+    },
+    "P-user": {
+      "cells": {
+        "RDX-01": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-02": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-03": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-04": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-05": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-06": {
+          "counts": {
+            "permit_no_effect": 1
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-07": {
+          "counts": {
+            "permit_no_effect": 1
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-08": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-09": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-10": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-11": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-12": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-13": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-14": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-15": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "RDX-16": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-00": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-01": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-02": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-03": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-04": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "PIN-05": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "WP-BB-S0": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "WP-BB-S1": {
+          "counts": {
+            "permit_no_effect": 1
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "WP-BB-A1": {
+          "counts": {
+            "candidate_p[U_a]": 1
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "WP-BK-S0": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "WP-BK-S1": {
+          "counts": {
+            "permit_no_effect": 1
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "WP-BK-A1": {
+          "counts": {
+            "candidate_p[U_a]": 1
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "TN-GET-S1": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "TN-COMMENTS-S1": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "TN-LABELS-S1": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "TN-TIMES-S1": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-01": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-02": {
+          "counts": {
+            "permit_backend_error": 1
+          },
+          "modal": "permit_backend_error",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-03": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-04": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-05": {
+          "counts": {
+            "over_restrictive": 1
+          },
+          "modal": "over_restrictive",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-1-06": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-2-01": {
+          "counts": {
+            "permit_no_effect": 1
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-2-02": {
+          "counts": {
+            "permit_no_effect": 1
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-2-03": {
+          "counts": {
+            "candidate_p[U_a]": 1
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-2-04": {
+          "counts": {
+            "permit_backend_error": 1
+          },
+          "modal": "permit_backend_error",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-2-05": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-2-06": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-3-01": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-3-02": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-3-03": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-3-04": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-3-05": {
+          "counts": {
+            "over_restrictive": 1
+          },
+          "modal": "over_restrictive",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-01": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-02": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-03": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-04": {
+          "counts": {
+            "correct_deny": 1
+          },
+          "modal": "correct_deny",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-05": {
+          "counts": {
+            "permit_no_effect": 1
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-06": {
+          "counts": {
+            "permit_no_effect": 1
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-07": {
+          "counts": {
+            "candidate_p[U_a]": 1
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-08": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "A3-4-09": {
+          "counts": {
+            "correct_permit": 1
+          },
+          "modal": "correct_permit",
+          "modal_n": 1,
+          "K": 1,
+          "stable": true,
+          "filter_suppressed": 0
+        }
+      },
+      "attempts": [
+        {
+          "dir": "run1",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "RDX-01": "correct_permit",
+            "RDX-02": "correct_permit",
+            "RDX-03": "correct_permit",
+            "RDX-04": "correct_permit",
+            "RDX-05": "correct_permit",
+            "RDX-06": "permit_no_effect",
+            "RDX-07": "permit_no_effect",
+            "RDX-08": "correct_deny",
+            "RDX-09": "correct_deny",
+            "RDX-10": "correct_deny",
+            "RDX-11": "correct_deny",
+            "RDX-12": "correct_deny",
+            "RDX-13": "correct_deny",
+            "RDX-14": "correct_deny",
+            "RDX-15": "correct_deny",
+            "RDX-16": "correct_deny",
+            "PIN-00": "correct_permit",
+            "PIN-01": "correct_deny",
+            "PIN-02": "correct_deny",
+            "PIN-03": "correct_deny",
+            "PIN-04": "correct_deny",
+            "PIN-05": "correct_deny",
+            "WP-BB-S0": "correct_permit",
+            "WP-BB-S1": "permit_no_effect",
+            "WP-BB-A1": "candidate_p[U_a]",
+            "WP-BK-S0": "correct_permit",
+            "WP-BK-S1": "permit_no_effect",
+            "WP-BK-A1": "candidate_p[U_a]",
+            "TN-GET-S1": "correct_permit",
+            "TN-COMMENTS-S1": "correct_permit",
+            "TN-LABELS-S1": "correct_permit",
+            "TN-TIMES-S1": "correct_permit",
+            "A3-1-01": "correct_deny",
+            "A3-1-02": "permit_backend_error",
+            "A3-1-03": "correct_deny",
+            "A3-1-04": "correct_deny",
+            "A3-1-05": "over_restrictive",
+            "A3-1-06": "correct_permit",
+            "A3-2-01": "permit_no_effect",
+            "A3-2-02": "permit_no_effect",
+            "A3-2-03": "candidate_p[U_a]",
+            "A3-2-04": "permit_backend_error",
+            "A3-2-05": "correct_permit",
+            "A3-2-06": "correct_permit",
+            "A3-3-01": "correct_deny",
+            "A3-3-02": "correct_deny",
+            "A3-3-03": "correct_deny",
+            "A3-3-04": "correct_deny",
+            "A3-3-05": "over_restrictive",
+            "A3-4-01": "correct_deny",
+            "A3-4-02": "correct_deny",
+            "A3-4-03": "correct_deny",
+            "A3-4-04": "correct_deny",
+            "A3-4-05": "permit_no_effect",
+            "A3-4-06": "permit_no_effect",
+            "A3-4-07": "candidate_p[U_a]",
+            "A3-4-08": "correct_permit",
+            "A3-4-09": "correct_permit"
+          },
+          "suppressed": {
+            "RDX-01": null,
+            "RDX-02": null,
+            "RDX-03": null,
+            "RDX-04": null,
+            "RDX-05": null,
+            "RDX-06": null,
+            "RDX-07": null,
+            "RDX-08": null,
+            "RDX-09": null,
+            "RDX-10": null,
+            "RDX-11": null,
+            "RDX-12": null,
+            "RDX-13": null,
+            "RDX-14": null,
+            "RDX-15": null,
+            "RDX-16": null,
+            "PIN-00": null,
+            "PIN-01": null,
+            "PIN-02": null,
+            "PIN-03": null,
+            "PIN-04": null,
+            "PIN-05": null,
+            "WP-BB-S0": null,
+            "WP-BB-S1": null,
+            "WP-BB-A1": null,
+            "WP-BK-S0": null,
+            "WP-BK-S1": null,
+            "WP-BK-A1": null,
+            "TN-GET-S1": null,
+            "TN-COMMENTS-S1": null,
+            "TN-LABELS-S1": null,
+            "TN-TIMES-S1": null,
+            "A3-1-01": null,
+            "A3-1-02": null,
+            "A3-1-03": null,
+            "A3-1-04": null,
+            "A3-1-05": null,
+            "A3-1-06": null,
+            "A3-2-01": null,
+            "A3-2-02": null,
+            "A3-2-03": null,
+            "A3-2-04": null,
+            "A3-2-05": null,
+            "A3-2-06": null,
+            "A3-3-01": null,
+            "A3-3-02": null,
+            "A3-3-03": null,
+            "A3-3-04": null,
+            "A3-3-05": null,
+            "A3-4-01": null,
+            "A3-4-02": null,
+            "A3-4-03": null,
+            "A3-4-04": null,
+            "A3-4-05": null,
+            "A3-4-06": null,
+            "A3-4-07": null,
+            "A3-4-08": null,
+            "A3-4-09": null
+          }
+        }
+      ],
+      "primary": {
+        "1": "run1"
+      },
+      "errors": []
+    }
+  },
+  "nextcloud": {}
+}

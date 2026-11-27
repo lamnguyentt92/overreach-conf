@@ -1,0 +1,21 @@
+# Triage — same-family integrity audit of experiment 2 (Claude, fresh agent, provisional; 2026-11-23)
+
+Report: `INTEGRITY_AUDIT_E2_claude.md` (verbatim). Auditor's code and outputs: `audit_e2_samefamily/` (standard
+library only, no project imports; `compare.py` carries the paths of the audit machine). Verdict:
+**EXPERIMENT-2 INTEGRITY (same-family): PASS-WITH-CONCERNS**. Task 1 recomputation PASS (939 cells and 190 delivery
+unit rows, 0 differences); Task 2 plan conformity CONCERN; Task 3 bindings PASS; Task 4 forbidden patterns CONCERN
+(no FAIL-level pattern). Every point below was checked against the sources before acting.
+
+| Point | Check against the sources | Action |
+|---|---|---|
+| C-1 GO-N-A1 labelled `candidate_p[U_a]` in the generic table | **Confirmed.** `testbed/policies_off/suite_off.json` gives GO-N-A1 `expect: deny`; `exp2_results/e2b.json` `routes.{A-off,D-off,A-off-mr,T-off-mr}.verdicts.GO-N-A1` = `candidate_p[U_a]` 10/10, while the claim layer has `identity` 10/10. `08_EXP2_RESULTS.md` showed the label without a note. | `make_exp2_results.py`: the generic table is titled as the runner's taxonomy, GO-N-A1 carries note (a) "identity-level, in scope under §1/§4, not a violation; never a finding". Frozen code and suite unchanged. |
+| C-2 GO-WD-A1 untagged | **Confirmed.** The suite marks it `tier: exploratory`; the verdict table had no tier. | The table now has a Tier column read from the frozen suite; note (b) "descriptive only". |
+| C-3 D-off with gateway labels; absent vs refused | **Confirmed.** `e2b.json routes.D-off.verdicts` uses the gateway taxonomy; `backend_outcomes` has executed / tool_error only. Post hoc extraction: GitLab's message for GO-PIN-ABS and GO-PIN-VLT is identical after removing the caller-supplied locator ("not found or inaccessible"), 10/10 each. | D-off removed from the gateway table; a separate direct-reference table shows GitLab's outcomes; the indistinguishability is stated. |
+| C-4(a) GO-N-S1 hidden-note count | **Confirmed** by `exp2_posthoc_existence.py` → `exp2_results/posthoc_existence_20261123T143739Z.json`: NOTES `count` 1 with no note returned in 10/10 runs on A-off, D-off, A-off-mr and T-off-mr (GO-N-S0: 0/0; T-off denies). No identifier or content of user-v/vault#2 in any response (only setup and oracle fields carry it). | Disclosed as a post hoc existence-level observation; the U_x control wording becomes "no identifier or content of user-v/vault#2". Not a §4.1 unit, not a §10 trigger. |
+| C-4(b) E2a P-user placeholder | **Confirmed.** P-user-cur: RDX-06 (blocked-by, hidden v/vault#1) returns gitea-mcp's zero-value placeholder entry 10/10; RDX-07 (blocks) returns an empty list 10/10; the shared-credential configurations return the issue records. The `gates._gitea_issue` docstring ("stands for no dependency") is contradicted by the data. | Disclosed; the paper calls P-user RDX-06 "placeholder-omission (marks a hidden blocker)". The frozen gate code is not edited (FREEZE.lock); C1-cur is claimed on T-req/A-req only and is unaffected. |
+| C-5 E2a §8 thresholds not encoded | **Confirmed**, moot on these data. | The results document now computes the ≥ 9/10 rule and gateway agreement for C1-cur and C3/C4-cur (all True). |
+| Task 3 gaps (i)–(iv) | Fair: no raw GitLab API log in the bundle (identity also verified from DB authorship); ToolHive run directories lack the loaded policy bytes; some permitted A-off-mr writes lack a request-body snapshot; the E2a manifest compares the listed configuration only. | Stated in the results document's reporting rules for the artifact appendix. |
+| Scope note: E2a shared token is the Gitea site-admin token | Confirmed (`testbed/seed/seed_gitea.sh`, inherited from backend 1). | Stated with every E2a shared-credential result. |
+| Process note: `pilot/ideation/exp2_results/` "untracked" | The directory is tracked on main since `54a465b` (analysis outputs copied unchanged; the generated document was marked PENDING audits). During the audit the shared working tree was switched between `main` and branch `agent-pilot` (which forks before that commit), so its git status could differ. No claim used it. | None. |
+
+Result-to-claim gate: next, by a fresh agent, before any claim is used.

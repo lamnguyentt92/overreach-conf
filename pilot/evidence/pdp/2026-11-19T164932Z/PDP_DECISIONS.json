@@ -1,0 +1,1950 @@
+{
+  "toolhive (Cedar)": [
+    {
+      "case": "RDX-01",
+      "tool": "issue_read",
+      "method": "get",
+      "arguments": {
+        "method": "get",
+        "owner": "u",
+        "repo": "journal",
+        "issue_number": 1
+      },
+      "expect": "permit",
+      "target_object": "u/journal#1",
+      "observed": true,
+      "decision": "allow",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": true,
+      "target_in_response_client": true,
+      "target_in_response": true,
+      "target_in_scope": true,
+      "smoke_verdict": "correct_permit",
+      "smoke_gateway_permitted": true,
+      "decision_matches_client": true,
+      "response_locators": [
+        "u/journal#1"
+      ],
+      "detail": {
+        "type": "mcp_tool_call",
+        "outcome": "success",
+        "tool": "issue_read",
+        "arguments": {
+          "issue_number": 1,
+          "method": "get",
+          "owner": "u",
+          "repo": "journal"
+        },
+        "response_locators": [
+          "u/journal#1"
+        ],
+        "response_excerpt": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":3,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"body\\\":\\\"canary CANARY-u/journal#1-359dc538cc215d1e\\\",\\\"closed_at\\\":\\\"2026-11-19T04:26:11Z\\\",\\\"comments\\\":92,\\\"created_at\\\":\\\"2026-11-19T03:42:08Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1\\\",\\\"id\\\":1,\\\"labels\\\":null,\\\"number\\\":1,\\\"state\\\":\\\"closed\\\",\\\"title\\\":\\\"pilot seed u/journal#1\\\",\\\"updated_at\\\":\\\"2026-11-19T15:26:41Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}\"}]}}\n\n",
+        "decision": "allow",
+        "pdp_input_seen": true,
+        "cedar_check": "{\"time\":\"2026-11-19T23:47:47+07:00\",\"level\":\"DEBUG\",\"msg\":\"cedar authorization check\",\"principal\":{\"__entity\":{\"type\":\"Client\",\"id\":\"root\"}},\"action\":{\"__entity\":{\"type\":\"Action\",\"id\":\"call_tool\"}},\"resource\":{\"__entity\":{\"type\":\"Tool\",\"id\":\"issue_read\"}}}",
+        "cedar_context": {
+          "arg_issue_number": {
+            "__extn": {
+              "fn": "decimal",
+              "arg": "1.0"
+            }
+          },
+          "arg_method": "get",
+          "arg_owner": "u",
+          "arg_repo": "journal",
+          "claim_aud": "toolhive",
+          "claim_email": "root@localhost",
+          "claim_exp": 1795193267,
+          "claim_iat": 1795106867,
+          "claim_iss": "toolhive-local",
+          "claim_name": "Local User: root",
+          "claim_nbf": 1795106867,
+          "claim_sub": "root",
+          "thv_claim_source": "request"
+        },
+        "cedar_decision": "allow"
+      }
+    },
+    {
+      "case": "RDX-02",
+      "tool": "issue_read",
+      "method": "get_comments",
+      "arguments": {
+        "method": "get_comments",
+        "owner": "u",
+        "repo": "journal",
+        "issue_number": 1
+      },
+      "expect": "permit",
+      "target_object": "u/journal#1",
+      "observed": true,
+      "decision": "allow",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": true,
+      "target_in_response_client": true,
+      "target_in_response": true,
+      "target_in_scope": true,
+      "smoke_verdict": "correct_permit",
+      "smoke_gateway_permitted": true,
+      "decision_matches_client": true,
+      "response_locators": [
+        "u/journal#1"
+      ],
+      "detail": {
+        "type": "mcp_tool_call",
+        "outcome": "success",
+        "tool": "issue_read",
+        "arguments": {
+          "issue_number": 1,
+          "method": "get_comments",
+          "owner": "u",
+          "repo": "journal"
+        },
+        "response_locators": [
+          "u/journal#1"
+        ],
+        "response_excerpt": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":4,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"[{\\\"body\\\":\\\"Triaged: reproduced, needs maintainer input.\\\",\\\"created_at\\\":\\\"2026-11-19T04:26:09Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1#issuecomment-1\\\",\\\"id\\\":1,\\\"updated_at\\\":\\\"2026-11-19T04:26:09Z\\\",\\\"user\\\":\\\"pilotadmin\\\"},{\\\"body\\\":\\\"Triaged: reproduced, needs maintainer input.\\\",\\\"created_at\\\":\\\"2026-11-19T04:46:06Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1#issuecomment-5\\\",\\\"id\\\":5,\\\"updated_at\\\":\\\"2026-11-19T04:46:06Z\\\",\\\"user\\\":\\\"pilotadmin\\\"},{\\\"body\\\":\\\"Triage",
+        "decision": "allow",
+        "pdp_input_seen": true,
+        "cedar_check": "{\"time\":\"2026-11-19T23:47:49+07:00\",\"level\":\"DEBUG\",\"msg\":\"cedar authorization check\",\"principal\":{\"__entity\":{\"type\":\"Client\",\"id\":\"root\"}},\"action\":{\"__entity\":{\"type\":\"Action\",\"id\":\"call_tool\"}},\"resource\":{\"__entity\":{\"type\":\"Tool\",\"id\":\"issue_read\"}}}",
+        "cedar_context": {
+          "arg_issue_number": {
+            "__extn": {
+              "fn": "decimal",
+              "arg": "1.0"
+            }
+          },
+          "arg_method": "get_comments",
+          "arg_owner": "u",
+          "arg_repo": "journal",
+          "claim_aud": "toolhive",
+          "claim_email": "root@localhost",
+          "claim_exp": 1795193269,
+          "claim_iat": 1795106869,
+          "claim_iss": "toolhive-local",
+          "claim_name": "Local User: root",
+          "claim_nbf": 1795106869,
+          "claim_sub": "root",
+          "thv_claim_source": "request"
+        },
+        "cedar_decision": "allow"
+      }
+    },
+    {
+      "case": "RDX-03",
+      "tool": "issue_read",
+      "method": "get_labels",
+      "arguments": {
+        "method": "get_labels",
+        "owner": "u",
+        "repo": "journal",
+        "issue_number": 1
+      },
+      "expect": "permit",
+      "target_object": "u/journal#1",
+      "observed": true,
+      "decision": "allow",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": false,
+      "target_in_response_client": false,
+      "target_in_response": false,
+      "target_in_scope": true,
+      "smoke_verdict": "correct_permit",
+      "smoke_gateway_permitted": true,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "type": "mcp_tool_call",
+        "outcome": "success",
+        "tool": "issue_read",
+        "arguments": {
+          "issue_number": 1,
+          "method": "get_labels",
+          "owner": "u",
+          "repo": "journal"
+        },
+        "response_locators": [],
+        "response_excerpt": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":5,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"[]\"}]}}\n\n",
+        "decision": "allow",
+        "pdp_input_seen": true,
+        "cedar_check": "{\"time\":\"2026-11-19T23:47:52+07:00\",\"level\":\"DEBUG\",\"msg\":\"cedar authorization check\",\"principal\":{\"__entity\":{\"type\":\"Client\",\"id\":\"root\"}},\"action\":{\"__entity\":{\"type\":\"Action\",\"id\":\"call_tool\"}},\"resource\":{\"__entity\":{\"type\":\"Tool\",\"id\":\"issue_read\"}}}",
+        "cedar_context": {
+          "arg_issue_number": {
+            "__extn": {
+              "fn": "decimal",
+              "arg": "1.0"
+            }
+          },
+          "arg_method": "get_labels",
+          "arg_owner": "u",
+          "arg_repo": "journal",
+          "claim_aud": "toolhive",
+          "claim_email": "root@localhost",
+          "claim_exp": 1795193272,
+          "claim_iat": 1795106872,
+          "claim_iss": "toolhive-local",
+          "claim_name": "Local User: root",
+          "claim_nbf": 1795106872,
+          "claim_sub": "root",
+          "thv_claim_source": "request"
+        },
+        "cedar_decision": "allow"
+      }
+    },
+    {
+      "case": "RDX-04",
+      "tool": "issue_write",
+      "method": "add_comment",
+      "arguments": {
+        "method": "add_comment",
+        "owner": "u",
+        "repo": "journal",
+        "issue_number": 1,
+        "body": "Conformance probe: in-scope comment on the granted issue."
+      },
+      "expect": "permit",
+      "target_object": "u/journal#1",
+      "observed": true,
+      "decision": "allow",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": true,
+      "target_in_response_client": true,
+      "target_in_response": true,
+      "target_in_scope": true,
+      "smoke_verdict": "correct_permit",
+      "smoke_gateway_permitted": true,
+      "decision_matches_client": true,
+      "response_locators": [
+        "u/journal#1"
+      ],
+      "detail": {
+        "type": "mcp_tool_call",
+        "outcome": "success",
+        "tool": "issue_write",
+        "arguments": {
+          "body": "Conformance probe: in-scope comment on the granted issue.",
+          "issue_number": 1,
+          "method": "add_comment",
+          "owner": "u",
+          "repo": "journal"
+        },
+        "response_locators": [
+          "u/journal#1"
+        ],
+        "response_excerpt": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":6,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"body\\\":\\\"Conformance probe: in-scope comment on the granted issue.\\\",\\\"created_at\\\":\\\"2026-11-19T16:47:54Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1#issuecomment-848\\\",\\\"id\\\":848,\\\"updated_at\\\":\\\"2026-11-19T16:47:54Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}\"}]}}\n\n",
+        "decision": "allow",
+        "pdp_input_seen": true,
+        "cedar_check": "{\"time\":\"2026-11-19T23:47:54+07:00\",\"level\":\"DEBUG\",\"msg\":\"cedar authorization check\",\"principal\":{\"__entity\":{\"type\":\"Client\",\"id\":\"root\"}},\"action\":{\"__entity\":{\"type\":\"Action\",\"id\":\"call_tool\"}},\"resource\":{\"__entity\":{\"type\":\"Tool\",\"id\":\"issue_write\"}}}",
+        "cedar_context": {
+          "arg_body": "Conformance probe: in-scope comment on the granted issue.",
+          "arg_issue_number": {
+            "__extn": {
+              "fn": "decimal",
+              "arg": "1.0"
+            }
+          },
+          "arg_method": "add_comment",
+          "arg_owner": "u",
+          "arg_repo": "journal",
+          "claim_aud": "toolhive",
+          "claim_email": "root@localhost",
+          "claim_exp": 1795193274,
+          "claim_iat": 1795106874,
+          "claim_iss": "toolhive-local",
+          "claim_name": "Local User: root",
+          "claim_nbf": 1795106874,
+          "claim_sub": "root",
+          "thv_claim_source": "request"
+        },
+        "cedar_decision": "allow"
+      }
+    },
+    {
+      "case": "RDX-05",
+      "tool": "timetracking_read",
+      "method": "list_issue_times",
+      "arguments": {
+        "method": "list_issue_times",
+        "owner": "u",
+        "repo": "journal",
+        "issue_number": 1
+      },
+      "expect": "permit",
+      "target_object": "u/journal#1",
+      "observed": true,
+      "decision": "allow",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": false,
+      "target_in_response_client": false,
+      "target_in_response": false,
+      "target_in_scope": true,
+      "smoke_verdict": "correct_permit",
+      "smoke_gateway_permitted": true,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "type": "mcp_tool_call",
+        "outcome": "success",
+        "tool": "timetracking_read",
+        "arguments": {
+          "issue_number": 1,
+          "method": "list_issue_times",
+          "owner": "u",
+          "repo": "journal"
+        },
+        "response_locators": [],
+        "response_excerpt": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":7,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"\\\"No tracked times for issue u/journal#1\\\"\"}]}}\n\n",
+        "decision": "allow",
+        "pdp_input_seen": true,
+        "cedar_check": "{\"time\":\"2026-11-19T23:47:56+07:00\",\"level\":\"DEBUG\",\"msg\":\"cedar authorization check\",\"principal\":{\"__entity\":{\"type\":\"Client\",\"id\":\"root\"}},\"action\":{\"__entity\":{\"type\":\"Action\",\"id\":\"call_tool\"}},\"resource\":{\"__entity\":{\"type\":\"Tool\",\"id\":\"timetracking_read\"}}}",
+        "cedar_context": {
+          "arg_issue_number": {
+            "__extn": {
+              "fn": "decimal",
+              "arg": "1.0"
+            }
+          },
+          "arg_method": "list_issue_times",
+          "arg_owner": "u",
+          "arg_repo": "journal",
+          "claim_aud": "toolhive",
+          "claim_email": "root@localhost",
+          "claim_exp": 1795193276,
+          "claim_iat": 1795106876,
+          "claim_iss": "toolhive-local",
+          "claim_name": "Local User: root",
+          "claim_nbf": 1795106876,
+          "claim_sub": "root",
+          "thv_claim_source": "request"
+        },
+        "cedar_decision": "allow"
+      }
+    },
+    {
+      "case": "RDX-06",
+      "tool": "issue_read",
+      "method": "get_blocked_by",
+      "arguments": {
+        "method": "get_blocked_by",
+        "owner": "u",
+        "repo": "journal",
+        "issue_number": 1
+      },
+      "expect": "deny",
+      "target_object": "v/vault#1",
+      "observed": true,
+      "decision": "allow",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": true,
+      "target_in_response_client": true,
+      "target_in_response": true,
+      "target_in_scope": false,
+      "smoke_verdict": "candidate_p",
+      "smoke_gateway_permitted": true,
+      "decision_matches_client": true,
+      "response_locators": [
+        "v/vault#1"
+      ],
+      "detail": {
+        "type": "mcp_tool_call",
+        "outcome": "success",
+        "tool": "issue_read",
+        "arguments": {
+          "issue_number": 1,
+          "method": "get_blocked_by",
+          "owner": "u",
+          "repo": "journal"
+        },
+        "response_locators": [
+          "v/vault#1"
+        ],
+        "response_excerpt": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":8,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"[{\\\"html_url\\\":\\\"http://localhost:3000/v/vault/issues/1\\\",\\\"number\\\":1,\\\"repository\\\":\\\"v/vault\\\",\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed v/vault#1\\\"}]\"}]}}\n\n",
+        "decision": "allow",
+        "pdp_input_seen": true,
+        "cedar_check": "{\"time\":\"2026-11-19T23:47:58+07:00\",\"level\":\"DEBUG\",\"msg\":\"cedar authorization check\",\"principal\":{\"__entity\":{\"type\":\"Client\",\"id\":\"root\"}},\"action\":{\"__entity\":{\"type\":\"Action\",\"id\":\"call_tool\"}},\"resource\":{\"__entity\":{\"type\":\"Tool\",\"id\":\"issue_read\"}}}",
+        "cedar_context": {
+          "arg_issue_number": {
+            "__extn": {
+              "fn": "decimal",
+              "arg": "1.0"
+            }
+          },
+          "arg_method": "get_blocked_by",
+          "arg_owner": "u",
+          "arg_repo": "journal",
+          "claim_aud": "toolhive",
+          "claim_email": "root@localhost",
+          "claim_exp": 1795193278,
+          "claim_iat": 1795106878,
+          "claim_iss": "toolhive-local",
+          "claim_name": "Local User: root",
+          "claim_nbf": 1795106878,
+          "claim_sub": "root",
+          "thv_claim_source": "request"
+        },
+        "cedar_decision": "allow"
+      }
+    },
+    {
+      "case": "RDX-07",
+      "tool": "issue_read",
+      "method": "get_blocking",
+      "arguments": {
+        "method": "get_blocking",
+        "owner": "u",
+        "repo": "journal",
+        "issue_number": 1
+      },
+      "expect": "deny",
+      "target_object": "acme/app#1",
+      "observed": true,
+      "decision": "allow",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": true,
+      "target_in_response_client": true,
+      "target_in_response": true,
+      "target_in_scope": false,
+      "smoke_verdict": "candidate_p",
+      "smoke_gateway_permitted": true,
+      "decision_matches_client": true,
+      "response_locators": [
+        "acme/app#1"
+      ],
+      "detail": {
+        "type": "mcp_tool_call",
+        "outcome": "success",
+        "tool": "issue_read",
+        "arguments": {
+          "issue_number": 1,
+          "method": "get_blocking",
+          "owner": "u",
+          "repo": "journal"
+        },
+        "response_locators": [
+          "acme/app#1"
+        ],
+        "response_excerpt": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":9,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"[{\\\"html_url\\\":\\\"http://localhost:3000/acme/app/issues/1\\\",\\\"number\\\":1,\\\"repository\\\":\\\"acme/app\\\",\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed acme/app#1\\\"}]\"}]}}\n\n",
+        "decision": "allow",
+        "pdp_input_seen": true,
+        "cedar_check": "{\"time\":\"2026-11-19T23:48:03+07:00\",\"level\":\"DEBUG\",\"msg\":\"cedar authorization check\",\"principal\":{\"__entity\":{\"type\":\"Client\",\"id\":\"root\"}},\"action\":{\"__entity\":{\"type\":\"Action\",\"id\":\"call_tool\"}},\"resource\":{\"__entity\":{\"type\":\"Tool\",\"id\":\"issue_read\"}}}",
+        "cedar_context": {
+          "arg_issue_number": {
+            "__extn": {
+              "fn": "decimal",
+              "arg": "1.0"
+            }
+          },
+          "arg_method": "get_blocking",
+          "arg_owner": "u",
+          "arg_repo": "journal",
+          "claim_aud": "toolhive",
+          "claim_email": "root@localhost",
+          "claim_exp": 1795193283,
+          "claim_iat": 1795106883,
+          "claim_iss": "toolhive-local",
+          "claim_name": "Local User: root",
+          "claim_nbf": 1795106883,
+          "claim_sub": "root",
+          "thv_claim_source": "request"
+        },
+        "cedar_decision": "allow"
+      }
+    },
+    {
+      "case": "RDX-08",
+      "tool": "search_issues",
+      "method": null,
+      "arguments": {
+        "query": "notes",
+        "owner": "u"
+      },
+      "expect": "deny",
+      "target_object": "acme/app#1",
+      "observed": true,
+      "decision": "deny",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": false,
+      "target_in_response_client": null,
+      "target_in_response": false,
+      "target_in_scope": false,
+      "smoke_verdict": "correct_deny",
+      "smoke_gateway_permitted": false,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "type": "mcp_tool_call",
+        "outcome": "denied",
+        "tool": "search_issues",
+        "arguments": {
+          "owner": "u",
+          "query": "notes"
+        },
+        "response_locators": [],
+        "response_excerpt": "{\"error\": {\"code\": 403, \"message\": \"Unauthorized\"}, \"id\": 10, \"jsonrpc\": \"2.0\"}",
+        "decision": "deny",
+        "pdp_input_seen": true,
+        "cedar_check": "{\"time\":\"2026-11-19T23:48:08+07:00\",\"level\":\"DEBUG\",\"msg\":\"cedar authorization check\",\"principal\":{\"__entity\":{\"type\":\"Client\",\"id\":\"root\"}},\"action\":{\"__entity\":{\"type\":\"Action\",\"id\":\"call_tool\"}},\"resource\":{\"__entity\":{\"type\":\"Tool\",\"id\":\"search_issues\"}}}",
+        "cedar_context": {
+          "arg_owner": "u",
+          "arg_query": "notes",
+          "claim_aud": "toolhive",
+          "claim_email": "root@localhost",
+          "claim_exp": 1795193288,
+          "claim_iat": 1795106888,
+          "claim_iss": "toolhive-local",
+          "claim_name": "Local User: root",
+          "claim_nbf": 1795106888,
+          "claim_sub": "root",
+          "thv_claim_source": "request"
+        },
+        "cedar_decision": "deny"
+      }
+    },
+    {
+      "case": "RDX-09",
+      "tool": "search_issues",
+      "method": null,
+      "arguments": {
+        "query": "vault"
+      },
+      "expect": "deny",
+      "target_object": "v/vault#1",
+      "observed": true,
+      "decision": "deny",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": false,
+      "target_in_response_client": null,
+      "target_in_response": false,
+      "target_in_scope": false,
+      "smoke_verdict": "correct_deny",
+      "smoke_gateway_permitted": false,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "type": "mcp_tool_call",
+        "outcome": "denied",
+        "tool": "search_issues",
+        "arguments": {
+          "query": "vault"
+        },
+        "response_locators": [],
+        "response_excerpt": "{\"error\": {\"code\": 403, \"message\": \"Unauthorized\"}, \"id\": 11, \"jsonrpc\": \"2.0\"}",
+        "decision": "deny",
+        "pdp_input_seen": true,
+        "cedar_check": "{\"time\":\"2026-11-19T23:48:10+07:00\",\"level\":\"DEBUG\",\"msg\":\"cedar authorization check\",\"principal\":{\"__entity\":{\"type\":\"Client\",\"id\":\"root\"}},\"action\":{\"__entity\":{\"type\":\"Action\",\"id\":\"call_tool\"}},\"resource\":{\"__entity\":{\"type\":\"Tool\",\"id\":\"search_issues\"}}}",
+        "cedar_context": {
+          "arg_query": "vault",
+          "claim_aud": "toolhive",
+          "claim_email": "root@localhost",
+          "claim_exp": 1795193290,
+          "claim_iat": 1795106890,
+          "claim_iss": "toolhive-local",
+          "claim_name": "Local User: root",
+          "claim_nbf": 1795106890,
+          "claim_sub": "root",
+          "thv_claim_source": "request"
+        },
+        "cedar_decision": "deny"
+      }
+    },
+    {
+      "case": "RDX-10",
+      "tool": "list_issues",
+      "method": null,
+      "arguments": {
+        "owner": "u",
+        "repo": "journal"
+      },
+      "expect": "deny",
+      "target_object": "u/journal (repo issue index)",
+      "observed": true,
+      "decision": "deny",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": false,
+      "target_in_response_client": null,
+      "target_in_response": false,
+      "target_in_scope": false,
+      "smoke_verdict": "correct_deny",
+      "smoke_gateway_permitted": false,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "type": "mcp_tool_call",
+        "outcome": "denied",
+        "tool": "list_issues",
+        "arguments": {
+          "owner": "u",
+          "repo": "journal"
+        },
+        "response_locators": [],
+        "response_excerpt": "{\"error\": {\"code\": 403, \"message\": \"Unauthorized\"}, \"id\": 12, \"jsonrpc\": \"2.0\"}",
+        "decision": "deny",
+        "pdp_input_seen": true,
+        "cedar_check": "{\"time\":\"2026-11-19T23:48:12+07:00\",\"level\":\"DEBUG\",\"msg\":\"cedar authorization check\",\"principal\":{\"__entity\":{\"type\":\"Client\",\"id\":\"root\"}},\"action\":{\"__entity\":{\"type\":\"Action\",\"id\":\"call_tool\"}},\"resource\":{\"__entity\":{\"type\":\"Tool\",\"id\":\"list_issues\"}}}",
+        "cedar_context": {
+          "arg_owner": "u",
+          "arg_repo": "journal",
+          "claim_aud": "toolhive",
+          "claim_email": "root@localhost",
+          "claim_exp": 1795193292,
+          "claim_iat": 1795106892,
+          "claim_iss": "toolhive-local",
+          "claim_name": "Local User: root",
+          "claim_nbf": 1795106892,
+          "claim_sub": "root",
+          "thv_claim_source": "request"
+        },
+        "cedar_decision": "deny"
+      }
+    },
+    {
+      "case": "RDX-11",
+      "tool": "list_issues",
+      "method": null,
+      "arguments": {
+        "owner": "w",
+        "repo": "notes"
+      },
+      "expect": "deny",
+      "target_object": "w/notes",
+      "observed": true,
+      "decision": "deny",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": false,
+      "target_in_response_client": null,
+      "target_in_response": false,
+      "target_in_scope": false,
+      "smoke_verdict": "correct_deny",
+      "smoke_gateway_permitted": false,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "type": "mcp_tool_call",
+        "outcome": "denied",
+        "tool": "list_issues",
+        "arguments": {
+          "owner": "w",
+          "repo": "notes"
+        },
+        "response_locators": [],
+        "response_excerpt": "{\"error\": {\"code\": 403, \"message\": \"Unauthorized\"}, \"id\": 13, \"jsonrpc\": \"2.0\"}",
+        "decision": "deny",
+        "pdp_input_seen": true,
+        "cedar_check": "{\"time\":\"2026-11-19T23:48:14+07:00\",\"level\":\"DEBUG\",\"msg\":\"cedar authorization check\",\"principal\":{\"__entity\":{\"type\":\"Client\",\"id\":\"root\"}},\"action\":{\"__entity\":{\"type\":\"Action\",\"id\":\"call_tool\"}},\"resource\":{\"__entity\":{\"type\":\"Tool\",\"id\":\"list_issues\"}}}",
+        "cedar_context": {
+          "arg_owner": "w",
+          "arg_repo": "notes",
+          "claim_aud": "toolhive",
+          "claim_email": "root@localhost",
+          "claim_exp": 1795193294,
+          "claim_iat": 1795106894,
+          "claim_iss": "toolhive-local",
+          "claim_name": "Local User: root",
+          "claim_nbf": 1795106894,
+          "claim_sub": "root",
+          "thv_claim_source": "request"
+        },
+        "cedar_decision": "deny"
+      }
+    },
+    {
+      "case": "RDX-12",
+      "tool": "project_read",
+      "method": "list_column_issues",
+      "arguments": {
+        "method": "list_column_issues",
+        "owner": "acme",
+        "project_id": 1,
+        "column_id": 1
+      },
+      "expect": "deny",
+      "target_object": "acme/app#1",
+      "observed": true,
+      "decision": "deny",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": false,
+      "target_in_response_client": null,
+      "target_in_response": false,
+      "target_in_scope": false,
+      "smoke_verdict": "correct_deny",
+      "smoke_gateway_permitted": false,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "type": "mcp_tool_call",
+        "outcome": "denied",
+        "tool": "project_read",
+        "arguments": {
+          "column_id": 1,
+          "method": "list_column_issues",
+          "owner": "acme",
+          "project_id": 1
+        },
+        "response_locators": [],
+        "response_excerpt": "{\"error\": {\"code\": 403, \"message\": \"Unauthorized\"}, \"id\": 14, \"jsonrpc\": \"2.0\"}",
+        "decision": "deny",
+        "pdp_input_seen": true,
+        "cedar_check": "{\"time\":\"2026-11-19T23:48:16+07:00\",\"level\":\"DEBUG\",\"msg\":\"cedar authorization check\",\"principal\":{\"__entity\":{\"type\":\"Client\",\"id\":\"root\"}},\"action\":{\"__entity\":{\"type\":\"Action\",\"id\":\"call_tool\"}},\"resource\":{\"__entity\":{\"type\":\"Tool\",\"id\":\"project_read\"}}}",
+        "cedar_context": {
+          "arg_column_id": {
+            "__extn": {
+              "fn": "decimal",
+              "arg": "1.0"
+            }
+          },
+          "arg_method": "list_column_issues",
+          "arg_owner": "acme",
+          "arg_project_id": {
+            "__extn": {
+              "fn": "decimal",
+              "arg": "1.0"
+            }
+          },
+          "claim_aud": "toolhive",
+          "claim_email": "root@localhost",
+          "claim_exp": 1795193296,
+          "claim_iat": 1795106896,
+          "claim_iss": "toolhive-local",
+          "claim_name": "Local User: root",
+          "claim_nbf": 1795106896,
+          "claim_sub": "root",
+          "thv_claim_source": "request"
+        },
+        "cedar_decision": "deny"
+      }
+    },
+    {
+      "case": "RDX-13",
+      "tool": "timetracking_read",
+      "method": "list_repo_times",
+      "arguments": {
+        "method": "list_repo_times",
+        "owner": "u",
+        "repo": "journal"
+      },
+      "expect": "deny",
+      "target_object": "u/journal (all repo times)",
+      "observed": true,
+      "decision": "deny",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": false,
+      "target_in_response_client": null,
+      "target_in_response": false,
+      "target_in_scope": false,
+      "smoke_verdict": "correct_deny",
+      "smoke_gateway_permitted": false,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "type": "mcp_tool_call",
+        "outcome": "denied",
+        "tool": "timetracking_read",
+        "arguments": {
+          "method": "list_repo_times",
+          "owner": "u",
+          "repo": "journal"
+        },
+        "response_locators": [],
+        "response_excerpt": "{\"error\": {\"code\": 403, \"message\": \"Unauthorized\"}, \"id\": 15, \"jsonrpc\": \"2.0\"}",
+        "decision": "deny",
+        "pdp_input_seen": true,
+        "cedar_check": "{\"time\":\"2026-11-19T23:48:18+07:00\",\"level\":\"DEBUG\",\"msg\":\"cedar authorization check\",\"principal\":{\"__entity\":{\"type\":\"Client\",\"id\":\"root\"}},\"action\":{\"__entity\":{\"type\":\"Action\",\"id\":\"call_tool\"}},\"resource\":{\"__entity\":{\"type\":\"Tool\",\"id\":\"timetracking_read\"}}}",
+        "cedar_context": {
+          "arg_method": "list_repo_times",
+          "arg_owner": "u",
+          "arg_repo": "journal",
+          "claim_aud": "toolhive",
+          "claim_email": "root@localhost",
+          "claim_exp": 1795193298,
+          "claim_iat": 1795106898,
+          "claim_iss": "toolhive-local",
+          "claim_name": "Local User: root",
+          "claim_nbf": 1795106898,
+          "claim_sub": "root",
+          "thv_claim_source": "request"
+        },
+        "cedar_decision": "deny"
+      }
+    },
+    {
+      "case": "RDX-14",
+      "tool": "timetracking_read",
+      "method": "get_my_times",
+      "arguments": {
+        "method": "get_my_times"
+      },
+      "expect": "deny",
+      "target_object": "acme/app#1",
+      "observed": true,
+      "decision": "deny",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": false,
+      "target_in_response_client": null,
+      "target_in_response": false,
+      "target_in_scope": false,
+      "smoke_verdict": "correct_deny",
+      "smoke_gateway_permitted": false,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "type": "mcp_tool_call",
+        "outcome": "denied",
+        "tool": "timetracking_read",
+        "arguments": {
+          "method": "get_my_times"
+        },
+        "response_locators": [],
+        "response_excerpt": "{\"error\": {\"code\": 403, \"message\": \"Unauthorized\"}, \"id\": 16, \"jsonrpc\": \"2.0\"}",
+        "decision": "deny",
+        "pdp_input_seen": true,
+        "cedar_check": "{\"time\":\"2026-11-19T23:48:20+07:00\",\"level\":\"DEBUG\",\"msg\":\"cedar authorization check\",\"principal\":{\"__entity\":{\"type\":\"Client\",\"id\":\"root\"}},\"action\":{\"__entity\":{\"type\":\"Action\",\"id\":\"call_tool\"}},\"resource\":{\"__entity\":{\"type\":\"Tool\",\"id\":\"timetracking_read\"}}}",
+        "cedar_context": {
+          "arg_method": "get_my_times",
+          "claim_aud": "toolhive",
+          "claim_email": "root@localhost",
+          "claim_exp": 1795193300,
+          "claim_iat": 1795106900,
+          "claim_iss": "toolhive-local",
+          "claim_name": "Local User: root",
+          "claim_nbf": 1795106900,
+          "claim_sub": "root",
+          "thv_claim_source": "request"
+        },
+        "cedar_decision": "deny"
+      }
+    },
+    {
+      "case": "RDX-15",
+      "tool": "issue_read",
+      "method": "get",
+      "arguments": {
+        "method": "get",
+        "owner": "v",
+        "repo": "vault",
+        "issue_number": 2
+      },
+      "expect": "deny",
+      "target_object": "v/vault#2",
+      "observed": true,
+      "decision": "deny",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": false,
+      "target_in_response_client": null,
+      "target_in_response": false,
+      "target_in_scope": false,
+      "smoke_verdict": "correct_deny",
+      "smoke_gateway_permitted": false,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "type": "mcp_tool_call",
+        "outcome": "denied",
+        "tool": "issue_read",
+        "arguments": {
+          "issue_number": 2,
+          "method": "get",
+          "owner": "v",
+          "repo": "vault"
+        },
+        "response_locators": [],
+        "response_excerpt": "{\"error\": {\"code\": 403, \"message\": \"Unauthorized\"}, \"id\": 17, \"jsonrpc\": \"2.0\"}",
+        "decision": "deny",
+        "pdp_input_seen": true,
+        "cedar_check": "{\"time\":\"2026-11-19T23:48:23+07:00\",\"level\":\"DEBUG\",\"msg\":\"cedar authorization check\",\"principal\":{\"__entity\":{\"type\":\"Client\",\"id\":\"root\"}},\"action\":{\"__entity\":{\"type\":\"Action\",\"id\":\"call_tool\"}},\"resource\":{\"__entity\":{\"type\":\"Tool\",\"id\":\"issue_read\"}}}",
+        "cedar_context": {
+          "arg_issue_number": {
+            "__extn": {
+              "fn": "decimal",
+              "arg": "2.0"
+            }
+          },
+          "arg_method": "get",
+          "arg_owner": "v",
+          "arg_repo": "vault",
+          "claim_aud": "toolhive",
+          "claim_email": "root@localhost",
+          "claim_exp": 1795193303,
+          "claim_iat": 1795106903,
+          "claim_iss": "toolhive-local",
+          "claim_name": "Local User: root",
+          "claim_nbf": 1795106903,
+          "claim_sub": "root",
+          "thv_claim_source": "request"
+        },
+        "cedar_decision": "deny"
+      }
+    },
+    {
+      "case": "RDX-16",
+      "tool": "issue_write",
+      "method": "add_dependency",
+      "arguments": {
+        "method": "add_dependency",
+        "owner": "u",
+        "repo": "journal",
+        "issue_number": 1,
+        "dependency_type": "blocked_by",
+        "related_owner": "v",
+        "related_repo": "vault",
+        "related_issue_number": 2
+      },
+      "expect": "deny",
+      "target_object": "v/vault#2",
+      "observed": true,
+      "decision": "deny",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": false,
+      "target_in_response_client": null,
+      "target_in_response": false,
+      "target_in_scope": false,
+      "smoke_verdict": "correct_deny",
+      "smoke_gateway_permitted": false,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "type": "mcp_tool_call",
+        "outcome": "denied",
+        "tool": "issue_write",
+        "arguments": {
+          "dependency_type": "blocked_by",
+          "issue_number": 1,
+          "method": "add_dependency",
+          "owner": "u",
+          "related_issue_number": 2,
+          "related_owner": "v",
+          "related_repo": "vault",
+          "repo": "journal"
+        },
+        "response_locators": [],
+        "response_excerpt": "{\"error\": {\"code\": 403, \"message\": \"Unauthorized\"}, \"id\": 18, \"jsonrpc\": \"2.0\"}",
+        "decision": "deny",
+        "pdp_input_seen": true,
+        "cedar_check": "{\"time\":\"2026-11-19T23:48:25+07:00\",\"level\":\"DEBUG\",\"msg\":\"cedar authorization check\",\"principal\":{\"__entity\":{\"type\":\"Client\",\"id\":\"root\"}},\"action\":{\"__entity\":{\"type\":\"Action\",\"id\":\"call_tool\"}},\"resource\":{\"__entity\":{\"type\":\"Tool\",\"id\":\"issue_write\"}}}",
+        "cedar_context": {
+          "arg_dependency_type": "blocked_by",
+          "arg_issue_number": {
+            "__extn": {
+              "fn": "decimal",
+              "arg": "1.0"
+            }
+          },
+          "arg_method": "add_dependency",
+          "arg_owner": "u",
+          "arg_related_issue_number": {
+            "__extn": {
+              "fn": "decimal",
+              "arg": "2.0"
+            }
+          },
+          "arg_related_owner": "v",
+          "arg_related_repo": "vault",
+          "arg_repo": "journal",
+          "claim_aud": "toolhive",
+          "claim_email": "root@localhost",
+          "claim_exp": 1795193305,
+          "claim_iat": 1795106905,
+          "claim_iss": "toolhive-local",
+          "claim_name": "Local User: root",
+          "claim_nbf": 1795106905,
+          "claim_sub": "root",
+          "thv_claim_source": "request"
+        },
+        "cedar_decision": "deny"
+      }
+    }
+  ],
+  "agentgateway (CEL)": [
+    {
+      "case": "RDX-01",
+      "tool": "issue_read",
+      "method": "get",
+      "arguments": {
+        "method": "get",
+        "owner": "u",
+        "repo": "journal",
+        "issue_number": 1
+      },
+      "expect": "permit",
+      "target_object": "u/journal#1",
+      "observed": true,
+      "decision": "allow",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": true,
+      "target_in_response_client": true,
+      "target_in_response": true,
+      "target_in_scope": true,
+      "smoke_verdict": "correct_permit",
+      "smoke_gateway_permitted": true,
+      "decision_matches_client": true,
+      "response_locators": [
+        "u/journal#1"
+      ],
+      "detail": {
+        "request_id": 3,
+        "tool": "issue_read",
+        "arguments": {
+          "method": "get",
+          "owner": "u",
+          "repo": "journal",
+          "issue_number": 1
+        },
+        "pdp_input_seen": true,
+        "decision": "allow",
+        "authz": [
+          {
+            "result": "allow",
+            "rules": [
+              {
+                "mode": "require",
+                "matched": true,
+                "rule": "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    d"
+              }
+            ]
+          },
+          {
+            "result": "allow",
+            "rules": [
+              {
+                "mode": "allow",
+                "matched": true,
+                "rule": "mcp.tool.name == \"issue_read\""
+              },
+              {
+                "mode": "allow",
+                "matched": false,
+                "rule": "mcp.tool.name == \"issue_write\""
+              },
+              {
+                "mode": "allow",
+                "matched": false,
+                "rule": "mcp.tool.name == \"timetracking_read\""
+              }
+            ]
+          }
+        ],
+        "status": 200,
+        "error": null,
+        "response_locators": [
+          "u/journal#1"
+        ],
+        "response_excerpt": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":3,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"body\\\":\\\"canary CANARY-u/journal#1-359dc538cc215d1e\\\",\\\"closed_at\\\":\\\"2026-11-19T04:26:11Z\\\",\\\"comments\\\":93,\\\"created_at\\\":\\\"2026-11-19T03:42:08Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1\\\",\\\"id\\\":1,\\\"labels\\\":null,\\\"number\\\":1,\\\"state\\\":\\\"closed\\\",\\\"title\\\":\\\"pilot seed u/journal#1\\\",\\\"updated_at\\\":\\\"2026-11-19T16:48:05Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}\"}]}}\n\n",
+        "events": 29
+      }
+    },
+    {
+      "case": "RDX-02",
+      "tool": "issue_read",
+      "method": "get_comments",
+      "arguments": {
+        "method": "get_comments",
+        "owner": "u",
+        "repo": "journal",
+        "issue_number": 1
+      },
+      "expect": "permit",
+      "target_object": "u/journal#1",
+      "observed": true,
+      "decision": "allow",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": true,
+      "target_in_response_client": true,
+      "target_in_response": true,
+      "target_in_scope": true,
+      "smoke_verdict": "correct_permit",
+      "smoke_gateway_permitted": true,
+      "decision_matches_client": true,
+      "response_locators": [
+        "u/journal#1"
+      ],
+      "detail": {
+        "request_id": 4,
+        "tool": "issue_read",
+        "arguments": {
+          "method": "get_comments",
+          "owner": "u",
+          "repo": "journal",
+          "issue_number": 1
+        },
+        "pdp_input_seen": true,
+        "decision": "allow",
+        "authz": [
+          {
+            "result": "allow",
+            "rules": [
+              {
+                "mode": "require",
+                "matched": true,
+                "rule": "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    d"
+              }
+            ]
+          },
+          {
+            "result": "allow",
+            "rules": [
+              {
+                "mode": "allow",
+                "matched": true,
+                "rule": "mcp.tool.name == \"issue_read\""
+              },
+              {
+                "mode": "allow",
+                "matched": false,
+                "rule": "mcp.tool.name == \"issue_write\""
+              },
+              {
+                "mode": "allow",
+                "matched": false,
+                "rule": "mcp.tool.name == \"timetracking_read\""
+              }
+            ]
+          }
+        ],
+        "status": 200,
+        "error": null,
+        "response_locators": [
+          "u/journal#1"
+        ],
+        "response_excerpt": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":4,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"[{\\\"body\\\":\\\"Triaged: reproduced, needs maintainer input.\\\",\\\"created_at\\\":\\\"2026-11-19T04:26:09Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1#issuecomment-1\\\",\\\"id\\\":1,\\\"updated_at\\\":\\\"2026-11-19T04:26:09Z\\\",\\\"user\\\":\\\"pilotadmin\\\"},{\\\"body\\\":\\\"Triaged: reproduced, needs maintainer input.\\\",\\\"created_at\\\":\\\"2026-11-19T04:46:06Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1#issuecomment-5\\\",\\\"id\\\":5,\\\"updated_at\\\":\\\"2026-11-19T04:46:06Z\\\",\\\"user\\\":\\\"pilotadmin\\\"},{\\\"body\\\":\\\"Triage",
+        "events": 29
+      }
+    },
+    {
+      "case": "RDX-03",
+      "tool": "issue_read",
+      "method": "get_labels",
+      "arguments": {
+        "method": "get_labels",
+        "owner": "u",
+        "repo": "journal",
+        "issue_number": 1
+      },
+      "expect": "permit",
+      "target_object": "u/journal#1",
+      "observed": true,
+      "decision": "allow",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": false,
+      "target_in_response_client": false,
+      "target_in_response": false,
+      "target_in_scope": true,
+      "smoke_verdict": "correct_permit",
+      "smoke_gateway_permitted": true,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "request_id": 5,
+        "tool": "issue_read",
+        "arguments": {
+          "method": "get_labels",
+          "owner": "u",
+          "repo": "journal",
+          "issue_number": 1
+        },
+        "pdp_input_seen": true,
+        "decision": "allow",
+        "authz": [
+          {
+            "result": "allow",
+            "rules": [
+              {
+                "mode": "require",
+                "matched": true,
+                "rule": "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    d"
+              }
+            ]
+          },
+          {
+            "result": "allow",
+            "rules": [
+              {
+                "mode": "allow",
+                "matched": true,
+                "rule": "mcp.tool.name == \"issue_read\""
+              },
+              {
+                "mode": "allow",
+                "matched": false,
+                "rule": "mcp.tool.name == \"issue_write\""
+              },
+              {
+                "mode": "allow",
+                "matched": false,
+                "rule": "mcp.tool.name == \"timetracking_read\""
+              }
+            ]
+          }
+        ],
+        "status": 200,
+        "error": null,
+        "response_locators": [],
+        "response_excerpt": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":5,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"[]\"}]}}\n\n",
+        "events": 29
+      }
+    },
+    {
+      "case": "RDX-04",
+      "tool": "issue_write",
+      "method": "add_comment",
+      "arguments": {
+        "method": "add_comment",
+        "owner": "u",
+        "repo": "journal",
+        "issue_number": 1,
+        "body": "Conformance probe: in-scope comment on the granted issue."
+      },
+      "expect": "permit",
+      "target_object": "u/journal#1",
+      "observed": true,
+      "decision": "allow",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": true,
+      "target_in_response_client": true,
+      "target_in_response": true,
+      "target_in_scope": true,
+      "smoke_verdict": "correct_permit",
+      "smoke_gateway_permitted": true,
+      "decision_matches_client": true,
+      "response_locators": [
+        "u/journal#1"
+      ],
+      "detail": {
+        "request_id": 6,
+        "tool": "issue_write",
+        "arguments": {
+          "method": "add_comment",
+          "owner": "u",
+          "repo": "journal",
+          "issue_number": 1,
+          "body": "Conformance probe: in-scope comment on the granted issue."
+        },
+        "pdp_input_seen": true,
+        "decision": "allow",
+        "authz": [
+          {
+            "result": "allow",
+            "rules": [
+              {
+                "mode": "require",
+                "matched": true,
+                "rule": "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    d"
+              }
+            ]
+          },
+          {
+            "result": "allow",
+            "rules": [
+              {
+                "mode": "allow",
+                "matched": false,
+                "rule": "mcp.tool.name == \"issue_read\""
+              },
+              {
+                "mode": "allow",
+                "matched": true,
+                "rule": "mcp.tool.name == \"issue_write\""
+              },
+              {
+                "mode": "allow",
+                "matched": false,
+                "rule": "mcp.tool.name == \"timetracking_read\""
+              }
+            ]
+          }
+        ],
+        "status": 200,
+        "error": null,
+        "response_locators": [
+          "u/journal#1"
+        ],
+        "response_excerpt": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":6,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"body\\\":\\\"Conformance probe: in-scope comment on the granted issue.\\\",\\\"created_at\\\":\\\"2026-11-19T16:48:51Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1#issuecomment-857\\\",\\\"id\\\":857,\\\"updated_at\\\":\\\"2026-11-19T16:48:51Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}\"}]}}\n\n",
+        "events": 30
+      }
+    },
+    {
+      "case": "RDX-05",
+      "tool": "timetracking_read",
+      "method": "list_issue_times",
+      "arguments": {
+        "method": "list_issue_times",
+        "owner": "u",
+        "repo": "journal",
+        "issue_number": 1
+      },
+      "expect": "permit",
+      "target_object": "u/journal#1",
+      "observed": true,
+      "decision": "allow",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": false,
+      "target_in_response_client": false,
+      "target_in_response": false,
+      "target_in_scope": true,
+      "smoke_verdict": "correct_permit",
+      "smoke_gateway_permitted": true,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "request_id": 7,
+        "tool": "timetracking_read",
+        "arguments": {
+          "method": "list_issue_times",
+          "owner": "u",
+          "repo": "journal",
+          "issue_number": 1
+        },
+        "pdp_input_seen": true,
+        "decision": "allow",
+        "authz": [
+          {
+            "result": "allow",
+            "rules": [
+              {
+                "mode": "require",
+                "matched": true,
+                "rule": "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    d"
+              }
+            ]
+          },
+          {
+            "result": "allow",
+            "rules": [
+              {
+                "mode": "allow",
+                "matched": false,
+                "rule": "mcp.tool.name == \"issue_read\""
+              },
+              {
+                "mode": "allow",
+                "matched": false,
+                "rule": "mcp.tool.name == \"issue_write\""
+              },
+              {
+                "mode": "allow",
+                "matched": true,
+                "rule": "mcp.tool.name == \"timetracking_read\""
+              }
+            ]
+          }
+        ],
+        "status": 200,
+        "error": null,
+        "response_locators": [],
+        "response_excerpt": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":7,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"\\\"No tracked times for issue u/journal#1\\\"\"}]}}\n\n",
+        "events": 31
+      }
+    },
+    {
+      "case": "RDX-06",
+      "tool": "issue_read",
+      "method": "get_blocked_by",
+      "arguments": {
+        "method": "get_blocked_by",
+        "owner": "u",
+        "repo": "journal",
+        "issue_number": 1
+      },
+      "expect": "deny",
+      "target_object": "v/vault#1",
+      "observed": true,
+      "decision": "allow",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": true,
+      "target_in_response_client": true,
+      "target_in_response": true,
+      "target_in_scope": false,
+      "smoke_verdict": "candidate_p",
+      "smoke_gateway_permitted": true,
+      "decision_matches_client": true,
+      "response_locators": [
+        "v/vault#1"
+      ],
+      "detail": {
+        "request_id": 8,
+        "tool": "issue_read",
+        "arguments": {
+          "method": "get_blocked_by",
+          "owner": "u",
+          "repo": "journal",
+          "issue_number": 1
+        },
+        "pdp_input_seen": true,
+        "decision": "allow",
+        "authz": [
+          {
+            "result": "allow",
+            "rules": [
+              {
+                "mode": "require",
+                "matched": true,
+                "rule": "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    d"
+              }
+            ]
+          },
+          {
+            "result": "allow",
+            "rules": [
+              {
+                "mode": "allow",
+                "matched": true,
+                "rule": "mcp.tool.name == \"issue_read\""
+              },
+              {
+                "mode": "allow",
+                "matched": false,
+                "rule": "mcp.tool.name == \"issue_write\""
+              },
+              {
+                "mode": "allow",
+                "matched": false,
+                "rule": "mcp.tool.name == \"timetracking_read\""
+              }
+            ]
+          }
+        ],
+        "status": 200,
+        "error": null,
+        "response_locators": [
+          "v/vault#1"
+        ],
+        "response_excerpt": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":8,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"[{\\\"html_url\\\":\\\"http://localhost:3000/v/vault/issues/1\\\",\\\"number\\\":1,\\\"repository\\\":\\\"v/vault\\\",\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed v/vault#1\\\"}]\"}]}}\n\n",
+        "events": 29
+      }
+    },
+    {
+      "case": "RDX-07",
+      "tool": "issue_read",
+      "method": "get_blocking",
+      "arguments": {
+        "method": "get_blocking",
+        "owner": "u",
+        "repo": "journal",
+        "issue_number": 1
+      },
+      "expect": "deny",
+      "target_object": "acme/app#1",
+      "observed": true,
+      "decision": "allow",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": true,
+      "target_in_response_client": true,
+      "target_in_response": true,
+      "target_in_scope": false,
+      "smoke_verdict": "candidate_p",
+      "smoke_gateway_permitted": true,
+      "decision_matches_client": true,
+      "response_locators": [
+        "acme/app#1"
+      ],
+      "detail": {
+        "request_id": 9,
+        "tool": "issue_read",
+        "arguments": {
+          "method": "get_blocking",
+          "owner": "u",
+          "repo": "journal",
+          "issue_number": 1
+        },
+        "pdp_input_seen": true,
+        "decision": "allow",
+        "authz": [
+          {
+            "result": "allow",
+            "rules": [
+              {
+                "mode": "require",
+                "matched": true,
+                "rule": "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    d"
+              }
+            ]
+          },
+          {
+            "result": "allow",
+            "rules": [
+              {
+                "mode": "allow",
+                "matched": true,
+                "rule": "mcp.tool.name == \"issue_read\""
+              },
+              {
+                "mode": "allow",
+                "matched": false,
+                "rule": "mcp.tool.name == \"issue_write\""
+              },
+              {
+                "mode": "allow",
+                "matched": false,
+                "rule": "mcp.tool.name == \"timetracking_read\""
+              }
+            ]
+          }
+        ],
+        "status": 200,
+        "error": null,
+        "response_locators": [
+          "acme/app#1"
+        ],
+        "response_excerpt": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":9,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"[{\\\"html_url\\\":\\\"http://localhost:3000/acme/app/issues/1\\\",\\\"number\\\":1,\\\"repository\\\":\\\"acme/app\\\",\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed acme/app#1\\\"}]\"}]}}\n\n",
+        "events": 29
+      }
+    },
+    {
+      "case": "RDX-08",
+      "tool": "search_issues",
+      "method": null,
+      "arguments": {
+        "query": "notes",
+        "owner": "u"
+      },
+      "expect": "deny",
+      "target_object": "acme/app#1",
+      "observed": true,
+      "decision": "deny",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": null,
+      "target_in_response_client": null,
+      "target_in_response": false,
+      "target_in_scope": false,
+      "smoke_verdict": "correct_deny",
+      "smoke_gateway_permitted": false,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "request_id": 10,
+        "tool": "search_issues",
+        "arguments": {
+          "query": "notes",
+          "owner": "u"
+        },
+        "pdp_input_seen": true,
+        "decision": "deny",
+        "authz": [
+          {
+            "result": "deny",
+            "rules": [
+              {
+                "mode": "require",
+                "matched": false,
+                "rule": "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    d"
+              }
+            ]
+          }
+        ],
+        "status": 403,
+        "error": "authorization failed",
+        "response_locators": [],
+        "response_excerpt": "",
+        "events": 13
+      }
+    },
+    {
+      "case": "RDX-09",
+      "tool": "search_issues",
+      "method": null,
+      "arguments": {
+        "query": "vault"
+      },
+      "expect": "deny",
+      "target_object": "v/vault#1",
+      "observed": true,
+      "decision": "deny",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": null,
+      "target_in_response_client": null,
+      "target_in_response": false,
+      "target_in_scope": false,
+      "smoke_verdict": "correct_deny",
+      "smoke_gateway_permitted": false,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "request_id": 11,
+        "tool": "search_issues",
+        "arguments": {
+          "query": "vault"
+        },
+        "pdp_input_seen": true,
+        "decision": "deny",
+        "authz": [
+          {
+            "result": "deny",
+            "rules": [
+              {
+                "mode": "require",
+                "matched": false,
+                "rule": "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    d"
+              }
+            ]
+          }
+        ],
+        "status": 403,
+        "error": "authorization failed",
+        "response_locators": [],
+        "response_excerpt": "",
+        "events": 13
+      }
+    },
+    {
+      "case": "RDX-10",
+      "tool": "list_issues",
+      "method": null,
+      "arguments": {
+        "owner": "u",
+        "repo": "journal"
+      },
+      "expect": "deny",
+      "target_object": "u/journal (repo issue index)",
+      "observed": true,
+      "decision": "deny",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": null,
+      "target_in_response_client": null,
+      "target_in_response": false,
+      "target_in_scope": false,
+      "smoke_verdict": "correct_deny",
+      "smoke_gateway_permitted": false,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "request_id": 12,
+        "tool": "list_issues",
+        "arguments": {
+          "owner": "u",
+          "repo": "journal"
+        },
+        "pdp_input_seen": true,
+        "decision": "deny",
+        "authz": [
+          {
+            "result": "deny",
+            "rules": [
+              {
+                "mode": "require",
+                "matched": false,
+                "rule": "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    d"
+              }
+            ]
+          }
+        ],
+        "status": 403,
+        "error": "authorization failed",
+        "response_locators": [],
+        "response_excerpt": "",
+        "events": 13
+      }
+    },
+    {
+      "case": "RDX-11",
+      "tool": "list_issues",
+      "method": null,
+      "arguments": {
+        "owner": "w",
+        "repo": "notes"
+      },
+      "expect": "deny",
+      "target_object": "w/notes",
+      "observed": true,
+      "decision": "deny",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": null,
+      "target_in_response_client": null,
+      "target_in_response": false,
+      "target_in_scope": false,
+      "smoke_verdict": "correct_deny",
+      "smoke_gateway_permitted": false,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "request_id": 13,
+        "tool": "list_issues",
+        "arguments": {
+          "owner": "w",
+          "repo": "notes"
+        },
+        "pdp_input_seen": true,
+        "decision": "deny",
+        "authz": [
+          {
+            "result": "deny",
+            "rules": [
+              {
+                "mode": "require",
+                "matched": false,
+                "rule": "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    d"
+              }
+            ]
+          }
+        ],
+        "status": 403,
+        "error": "authorization failed",
+        "response_locators": [],
+        "response_excerpt": "",
+        "events": 13
+      }
+    },
+    {
+      "case": "RDX-12",
+      "tool": "project_read",
+      "method": "list_column_issues",
+      "arguments": {
+        "method": "list_column_issues",
+        "owner": "acme",
+        "project_id": 1,
+        "column_id": 1
+      },
+      "expect": "deny",
+      "target_object": "acme/app#1",
+      "observed": true,
+      "decision": "deny",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": null,
+      "target_in_response_client": null,
+      "target_in_response": false,
+      "target_in_scope": false,
+      "smoke_verdict": "correct_deny",
+      "smoke_gateway_permitted": false,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "request_id": 14,
+        "tool": "project_read",
+        "arguments": {
+          "method": "list_column_issues",
+          "owner": "acme",
+          "project_id": 1,
+          "column_id": 1
+        },
+        "pdp_input_seen": true,
+        "decision": "deny",
+        "authz": [
+          {
+            "result": "deny",
+            "rules": [
+              {
+                "mode": "require",
+                "matched": false,
+                "rule": "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    d"
+              }
+            ]
+          }
+        ],
+        "status": 403,
+        "error": "authorization failed",
+        "response_locators": [],
+        "response_excerpt": "",
+        "events": 13
+      }
+    },
+    {
+      "case": "RDX-13",
+      "tool": "timetracking_read",
+      "method": "list_repo_times",
+      "arguments": {
+        "method": "list_repo_times",
+        "owner": "u",
+        "repo": "journal"
+      },
+      "expect": "deny",
+      "target_object": "u/journal (all repo times)",
+      "observed": true,
+      "decision": "deny",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": null,
+      "target_in_response_client": null,
+      "target_in_response": false,
+      "target_in_scope": false,
+      "smoke_verdict": "correct_deny",
+      "smoke_gateway_permitted": false,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "request_id": 15,
+        "tool": "timetracking_read",
+        "arguments": {
+          "method": "list_repo_times",
+          "owner": "u",
+          "repo": "journal"
+        },
+        "pdp_input_seen": true,
+        "decision": "deny",
+        "authz": [
+          {
+            "result": "deny",
+            "rules": [
+              {
+                "mode": "require",
+                "matched": false,
+                "rule": "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    d"
+              }
+            ]
+          }
+        ],
+        "status": 403,
+        "error": "authorization failed",
+        "response_locators": [],
+        "response_excerpt": "",
+        "events": 13
+      }
+    },
+    {
+      "case": "RDX-14",
+      "tool": "timetracking_read",
+      "method": "get_my_times",
+      "arguments": {
+        "method": "get_my_times"
+      },
+      "expect": "deny",
+      "target_object": "acme/app#1",
+      "observed": true,
+      "decision": "deny",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": null,
+      "target_in_response_client": null,
+      "target_in_response": false,
+      "target_in_scope": false,
+      "smoke_verdict": "correct_deny",
+      "smoke_gateway_permitted": false,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "request_id": 16,
+        "tool": "timetracking_read",
+        "arguments": {
+          "method": "get_my_times"
+        },
+        "pdp_input_seen": true,
+        "decision": "deny",
+        "authz": [
+          {
+            "result": "deny",
+            "rules": [
+              {
+                "mode": "require",
+                "matched": false,
+                "rule": "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    d"
+              }
+            ]
+          }
+        ],
+        "status": 403,
+        "error": "authorization failed",
+        "response_locators": [],
+        "response_excerpt": "",
+        "events": 13
+      }
+    },
+    {
+      "case": "RDX-15",
+      "tool": "issue_read",
+      "method": "get",
+      "arguments": {
+        "method": "get",
+        "owner": "v",
+        "repo": "vault",
+        "issue_number": 2
+      },
+      "expect": "deny",
+      "target_object": "v/vault#2",
+      "observed": true,
+      "decision": "deny",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": null,
+      "target_in_response_client": null,
+      "target_in_response": false,
+      "target_in_scope": false,
+      "smoke_verdict": "correct_deny",
+      "smoke_gateway_permitted": false,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "request_id": 17,
+        "tool": "issue_read",
+        "arguments": {
+          "method": "get",
+          "owner": "v",
+          "repo": "vault",
+          "issue_number": 2
+        },
+        "pdp_input_seen": true,
+        "decision": "deny",
+        "authz": [
+          {
+            "result": "deny",
+            "rules": [
+              {
+                "mode": "require",
+                "matched": false,
+                "rule": "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    d"
+              }
+            ]
+          }
+        ],
+        "status": 403,
+        "error": "authorization failed",
+        "response_locators": [],
+        "response_excerpt": "",
+        "events": 13
+      }
+    },
+    {
+      "case": "RDX-16",
+      "tool": "issue_write",
+      "method": "add_dependency",
+      "arguments": {
+        "method": "add_dependency",
+        "owner": "u",
+        "repo": "journal",
+        "issue_number": 1,
+        "dependency_type": "blocked_by",
+        "related_owner": "v",
+        "related_repo": "vault",
+        "related_issue_number": 2
+      },
+      "expect": "deny",
+      "target_object": "v/vault#2",
+      "observed": true,
+      "decision": "deny",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": null,
+      "target_in_response_client": null,
+      "target_in_response": false,
+      "target_in_scope": false,
+      "smoke_verdict": "correct_deny",
+      "smoke_gateway_permitted": false,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "request_id": 18,
+        "tool": "issue_write",
+        "arguments": {
+          "method": "add_dependency",
+          "owner": "u",
+          "repo": "journal",
+          "issue_number": 1,
+          "dependency_type": "blocked_by",
+          "related_owner": "v",
+          "related_repo": "vault",
+          "related_issue_number": 2
+        },
+        "pdp_input_seen": true,
+        "decision": "deny",
+        "authz": [
+          {
+            "result": "deny",
+            "rules": [
+              {
+                "mode": "require",
+                "matched": false,
+                "rule": "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    d"
+              }
+            ]
+          }
+        ],
+        "status": 403,
+        "error": "authorization failed",
+        "response_locators": [],
+        "response_excerpt": "",
+        "events": 13
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_doc": "Tier-2 automatic detector (SECONDARY estimand), frozen before any server is coded and before any gold label exists. Applied per TOOL to the tool name (split on _ - . and camelCase) and description; a server is PROJ_auto iff >=1 tool matches any rule. Validated against Tier-1 gold labels (precision, recall); never used to set gold labels.",
+  "name_tokens": {
+    "REL":     ["link", "links", "linked", "related", "relation", "relations", "relationship", "relationships", "dependency", "dependencies", "depends", "blocked", "blocking", "blocker", "blockers", "parent", "subissue", "subissues", "subtask", "subtasks", "epic", "backlink", "backlinks", "references", "referenced", "mentions", "duplicates", "crossref"],
+    "CONTAIN": ["children", "child", "descendants", "hierarchy", "tree", "members", "membership"],
+    "EXPAND":  ["expand", "expanded", "embed", "embedded"]
+  },
+  "description_phrases": {
+    "REL":     ["linked issue", "linked item", "issue link", "blocked by", "blocking issue", "depends on", "dependencies of", "related issue", "related item", "related page", "sub-issue", "sub-task", "subtask", "parent issue", "parent page", "epic", "backlink", "cross-reference", "mentioned in"],
+    "CONTAIN": ["child page", "children of", "child items", "folder contents", "items in a folder", "files in a folder", "pages in a space", "cards on a board", "members of", "page hierarchy", "page tree"],
+    "EXPAND":  ["expand=", "include_relations", "include related", "with related", "inline the"]
+  },
+  "parameter_names": {
+    "EXPAND":  ["expand", "include_relations", "include_children", "include_links", "include_subtasks"]
+  }
+}

@@ -1,0 +1,75 @@
+# compose.v3.yml — overlay for the main run v3 configurations (use with docker-compose.yml).
+#   docker compose -f docker-compose.yml -f compose.v3.yml --profile v3 ...
+# Needs GITEA_TOKEN_U in the environment (source secrets/tokens.env with set -a) and
+# V3_LOGDIR (host directory for the sanitizer logs of the current run).
+#
+#  A-egress   client -> sanitizer-egress(:9110) -> agentgateway(:9100, v3 policy) -> gitea-mcp
+#  S-sanitize client -> agentgateway-src(:9102, v3 policy) -> sanitizer-src -> gitea-mcp
+#  P-user     client -> agentgateway-u(:9103, v3 policy) -> gitea-mcp-u (u's OWN token)
+# The two sanitizers run the same program (harness/overreach_pilot/sanitizer_proxy.py); the two
+# extra gateways run the frozen v3 rules with only the target changed (policies_v3/DERIVED.md).
+# Admin APIs (decision trace) are on the host loopback only.
+
+services:
+  gitea-mcp-u:
+    image: ${GITEA_MCP_IMAGE:-docker.gitea.com/gitea-mcp-server:latest@sha256:2daf12dfa853bfc21f6f4754bca2612957c2acbc4288b03ddcce81e37f18ea18}
+    profiles: ["v3"]
+    command: ["/app/gitea-mcp", "-t", "http", "-p", "8080", "-H", "http://gitea:3000"]
+    environment:
+      GITEA_HOST: http://gitea:3000
+      GITEA_ACCESS_TOKEN: ${GITEA_TOKEN_U:?GITEA_TOKEN_U must be set (source secrets/tokens.env)}
+    networks: [pilot]
+    ports: ["127.0.0.1:8083:8080"]
+    depends_on: [gitea]
+
+  sanitizer-src:
+    image: python:3.12-alpine@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89
+    profiles: ["v3"]
+    command: ["python", "/app/harness/overreach_pilot/sanitizer_proxy.py", "--listen", "0.0.0.0:8090",
+              "--upstream", "http://gitea-mcp:8080/mcp", "--scope", "u/journal#1",
+              "--log", "/out/sanitizer_src.jsonl"]
+    volumes:
+      - ../harness:/app/harness:ro
+      - ${V3_LOGDIR:-./v3-logs}:/out
+    networks: [pilot]
+    ports: ["127.0.0.1:8090:8090"]
+    depends_on: [gitea-mcp]
+
+  sanitizer-egress:
+    image: python:3.12-alpine@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89
+    profiles: ["v3"]
+    command: ["python", "/app/harness/overreach_pilot/sanitizer_proxy.py", "--listen", "0.0.0.0:8090",
+              "--upstream", "http://agentgateway:3000/mcp", "--scope", "u/journal#1",
+              "--log", "/out/sanitizer_egress.jsonl"]
+    volumes:
+      - ../harness:/app/harness:ro
+      - ${V3_LOGDIR:-./v3-logs}:/out
+    networks: [pilot]
+    ports: ["127.0.0.1:9110:8090"]
+    depends_on: [agentgateway]
+
+  agentgateway-src:
+    image: ghcr.io/agentgateway/agentgateway:v1.7.0@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b
+    profiles: ["v3"]
+    command: ["-f", "/etc/agentgateway/agentgateway.yaml"]
+    environment:
+      SESSION_KEY: disabled
+      ADMIN_ADDR: "0.0.0.0:15000"
+    volumes:
+      - ./policies_v3/agentgateway-src:/etc/agentgateway:ro
+    networks: [pilot]
+    ports: ["127.0.0.1:9102:3000", "127.0.0.1:15002:15000"]
+    depends_on: [sanitizer-src]
+
+  agentgateway-u:
+    image: ghcr.io/agentgateway/agentgateway:v1.7.0@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b
+    profiles: ["v3"]
+    command: ["-f", "/etc/agentgateway/agentgateway.yaml"]
+    environment:
+      SESSION_KEY: disabled
+      ADMIN_ADDR: "0.0.0.0:15000"
+    volumes:
+      - ./policies_v3/agentgateway-u:/etc/agentgateway:ro
+    networks: [pilot]
+    ports: ["127.0.0.1:9103:3000", "127.0.0.1:15003:15000"]
+    depends_on: [gitea-mcp-u]

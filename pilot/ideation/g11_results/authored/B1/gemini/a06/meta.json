@@ -1,0 +1,46 @@
+{
+ "brief_sha256": "02eaf2676db6a22183b6dfb82b9dee442657b57ec67f047158c0e3bf5bdc594f",
+ "config": "G11_DEVIATION_2: long decode (continuationToken hops; each hop resends the same contents and generationConfig; non-thought text of all hops concatenated), thinkingLevel MEDIUM (model default, pinned), maxOutputTokens 131072 across hops, hop timeout 1200 s, at most 6 hops, no retry on transport errors, two retries on HTTP 429/5xx per hop",
+ "model": "gemini-4-carbon",
+ "slot": {
+  "brief": "B1",
+  "family": "gemini",
+  "index": 5
+ },
+ "tries": [
+  {
+   "config": "G11_DEVIATION_2: long decode (continuationToken hops; each hop resends the same contents and generationConfig; non-thought text of all hops concatenated), thinkingLevel MEDIUM (model default, pinned), maxOutputTokens 131072 across hops, hop timeout 1200 s, at most 6 hops, no retry on transport errors, two retries on HTTP 429/5xx per hop",
+   "hop_detail": [
+    {
+     "attempts": [
+      {
+       "request_id": null,
+       "status": 200,
+       "t": "2026-11-26T10:38:23Z"
+      }
+     ],
+     "continuation_token": false,
+     "request_id": null,
+     "stop": "STOP",
+     "usage": {
+      "candidatesTokenCount": 1335,
+      "promptTokenCount": 10678,
+      "thoughtsTokenCount": 24584,
+      "totalTokenCount": 36597
+     }
+    }
+   ],
+   "hops": 1,
+   "reported_model": "gemini-4-carbon",
+   "response_id": "HwwIa76LL5j0694PgqGC8Qo",
+   "stop": "STOP",
+   "usage": {
+    "candidatesTokenCount": 1335,
+    "promptTokenCount": 10678,
+    "thoughtsTokenCount": 24584,
+    "totalTokenCount": 36597
+   }
+  }
+ ],
+ "variant": ""
+}

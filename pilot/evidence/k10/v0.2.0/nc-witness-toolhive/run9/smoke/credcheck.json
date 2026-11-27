@@ -1,0 +1,6 @@
+{
+  "verdict": "valid",
+  "u_reads_own_A": true,
+  "u_reads_v_secret": false,
+  "svc_reads_v_secret": true
+}

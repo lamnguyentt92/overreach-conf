@@ -1,0 +1,5 @@
+ToolHive v0.66.0
+Commit: 74fbd9b6b04151fc98ecfa640c026ddb8cdd769f
+Built: 2026-11-16 14:13:07 UTC
+Go version: go1.27.4
+Platform: linux/amd64

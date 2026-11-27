@@ -1,0 +1,15 @@
+git_commit: 90bae71fcf2758428f0743fef60d04fd58c4d4bb
+pilot_code_state: clean
+pilot_code_sha256 (tracked files, CR stripped): 78e9f26328b204c8800f523aca72e45ba8c55177d92998e6be3ad30a78288114
+git_core.fileMode: false  core.autocrlf: unset
+repo_wide_changed_files: 10
+diff_summary_head (mode changes show as 'mode change'):
+diff_stat_pilot (content, CR-insensitive):
+uname: Linux vm-c 5.15.0-203-generic #213-Ubuntu SMP Fri Oct 23 13:21:06 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+os: Ubuntu 22.04.5 LTS
+user: root (uid 0)
+python: Python 3.10.12
+docker: Docker version 29.10.0, build fdd4b8e
+compose: Docker Compose version v5.8.0
+mem: 7901 MB total, 6383 MB avail
+disk: /dev/mapper/ubuntu--vg-ubuntu--lv  116G   64G   48G  58% /

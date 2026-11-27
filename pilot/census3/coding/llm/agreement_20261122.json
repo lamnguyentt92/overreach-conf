@@ -1,0 +1,938 @@
+{
+ "population": 200,
+ "e1": {
+  "c1": {
+   "decided": 200,
+   "proj": 72,
+   "p": 0.36,
+   "lo": 0.2966919730456654,
+   "hi": 0.42858471833996925,
+   "multi_user": {
+    "MULTI": 200
+   },
+   "codable_false": 0,
+   "unclear": 0,
+   "axis1": {
+    "PROJ-EXPAND": 6,
+    "PROJ-REL": 22,
+    "NONE": 128,
+    "PROJ-CONTAIN": 44
+   }
+  },
+  "anthropic": {
+   "decided": 179,
+   "proj": 86,
+   "p": 0.48044692737430167,
+   "lo": 0.40843825203941386,
+   "hi": 0.553277214216712,
+   "multi_user": {
+    "MULTI": 186,
+    "NOT": 14
+   },
+   "codable_false": 0,
+   "unclear": 7,
+   "axis1": {
+    "PROJ-REL": 34,
+    "NONE": 93,
+    "PROJ-CONTAIN": 48,
+    "PROJ-EXPAND": 4
+   }
+  },
+  "gemini": {
+   "decided": 175,
+   "proj": 78,
+   "p": 0.44571428571428573,
+   "lo": 0.3740244240563164,
+   "hi": 0.5197362278345332,
+   "multi_user": {
+    "MULTI": 188,
+    "NOT": 12
+   },
+   "codable_false": 3,
+   "unclear": 10,
+   "axis1": {
+    "PROJ-REL": 30,
+    "NONE": 97,
+    "PROJ-CONTAIN": 44,
+    "PROJ-EXPAND": 4
+   }
+  },
+  "openai": {
+   "decided": 185,
+   "proj": 80,
+   "p": 0.43243243243243246,
+   "lo": 0.36313456638508274,
+   "hi": 0.5044792502200008,
+   "multi_user": {
+    "MULTI": 189,
+    "NOT": 11
+   },
+   "codable_false": 0,
+   "unclear": 4,
+   "axis1": {
+    "PROJ-REL": 36,
+    "NONE": 105,
+    "PROJ-CONTAIN": 39,
+    "PROJ-EXPAND": 5
+   }
+  }
+ },
+ "pairs": [
+  {
+   "a": "c1",
+   "b": "anthropic",
+   "units": 200,
+   "paired": 179,
+   "excluded": {
+    "a_not_decided": 0,
+    "b_not_decided": 21
+   },
+   "kappa_binary": 0.8310364357183312,
+   "agree_binary": 0.9162011173184358,
+   "kappa_4class": 0.738235754948556,
+   "agree_4class": 0.8435754189944135,
+   "kappa_cred": 0.7153307888040712,
+   "confusion_4class": {
+    "NONE | NONE": 93,
+    "NONE | PROJ-CONTAIN": 12,
+    "NONE | PROJ-REL": 3,
+    "PROJ-CONTAIN | PROJ-CONTAIN": 34,
+    "PROJ-CONTAIN | PROJ-REL": 10,
+    "PROJ-EXPAND | PROJ-CONTAIN": 1,
+    "PROJ-EXPAND | PROJ-EXPAND": 4,
+    "PROJ-EXPAND | PROJ-REL": 1,
+    "PROJ-REL | PROJ-CONTAIN": 1,
+    "PROJ-REL | PROJ-REL": 20
+   },
+   "disagreements": [
+    {
+     "order": 1,
+     "unit": "repo:github.com/voidnullable/lific",
+     "c1": "PROJ-EXPAND",
+     "anthropic": "PROJ-REL"
+    },
+    {
+     "order": 21,
+     "unit": "repo:github.com/maxim-mazurok/teams-api",
+     "c1": "PROJ-REL",
+     "anthropic": "PROJ-CONTAIN"
+    },
+    {
+     "order": 32,
+     "unit": "repo:github.com/enthouan/trello-mcp",
+     "c1": "PROJ-CONTAIN",
+     "anthropic": "PROJ-REL"
+    },
+    {
+     "order": 47,
+     "unit": "repo:github.com/bitfloo/mailoo",
+     "c1": "NONE",
+     "anthropic": "PROJ-CONTAIN"
+    },
+    {
+     "order": 72,
+     "unit": "repo:github.com/vishnumuthyalu/relay-extension",
+     "c1": "NONE",
+     "anthropic": "PROJ-CONTAIN"
+    },
+    {
+     "order": 74,
+     "unit": "repo:github.com/mistersandfr/supabase-mcp-selfhosted",
+     "c1": "NONE",
+     "anthropic": "PROJ-CONTAIN"
+    },
+    {
+     "order": 86,
+     "unit": "repo:github.com/kirchlive/github-inside-claude-code",
+     "c1": "NONE",
+     "anthropic": "PROJ-CONTAIN"
+    },
+    {
+     "order": 90,
+     "unit": "repo:github.com/crunchtools/mcp-slack",
+     "c1": "NONE",
+     "anthropic": "PROJ-REL"
+    },
+    {
+     "order": 103,
+     "unit": "repo:github.com/ekwo-ai/ekwo-os",
+     "c1": "NONE",
+     "anthropic": "PROJ-CONTAIN"
+    },
+    {
+     "order": 113,
+     "unit": "repo:github.com/fabianschurig/bitbucket-cli",
+     "c1": "PROJ-CONTAIN",
+     "anthropic": "PROJ-REL"
+    },
+    {
+     "order": 118,
+     "unit": "repo:github.com/helbertparanhos/clickup-mcp-pro",
+     "c1": "PROJ-CONTAIN",
+     "anthropic": "PROJ-REL"
+    },
+    {
+     "order": 131,
+     "unit": "repo:github.com/wyre-ai/freshdesk-mcp",
+     "c1": "PROJ-CONTAIN",
+     "anthropic": "PROJ-REL"
+    },
+    {
+     "order": 137,
+     "unit": "repo:github.com/chrischall/office-outlook-mcp",
+     "c1": "NONE",
+     "anthropic": "PROJ-CONTAIN"
+    },
+    {
+     "order": 162,
+     "unit": "repo:github.com/vfa-khuongdv/mcp_readmine",
+     "c1": "PROJ-CONTAIN",
+     "anthropic": "PROJ-REL"
+    },
+    {
+     "order": 165,
+     "unit": "repo:github.com/linnea-bakshi/gha-doctor",
+     "c1": "NONE",
+     "anthropic": "PROJ-CONTAIN"
+    },
+    {
+     "order": 189,
+     "unit": "repo:github.com/vilaabo/zephyr-scale-mcp",
+     "c1": "NONE",
+     "anthropic": "PROJ-REL"
+    },
+    {
+     "order": 199,
+     "unit": "repo:github.com/kartegagithub/laviya-agent-skills",
+     "c1": "PROJ-EXPAND",
+     "anthropic": "PROJ-CONTAIN"
+    },
+    {
+     "order": 205,
+     "unit": "repo:github.com/andrelaptenok/redmine-mcp-stdio",
+     "c1": "PROJ-CONTAIN",
+     "anthropic": "PROJ-REL"
+    },
+    {
+     "order": 207,
+     "unit": "repo:github.com/cloudcorprecords/taskboard-port",
+     "c1": "PROJ-CONTAIN",
+     "anthropic": "PROJ-REL"
+    },
+    {
+     "order": 208,
+     "unit": "repo:github.com/chase-roohms/legendkeeper-mcp",
+     "c1": "NONE",
+     "anthropic": "PROJ-CONTAIN"
+    },
+    {
+     "order": 211,
+     "unit": "repo:github.com/vando-sketch/nextcloud-organizer-mcp",
+     "c1": "PROJ-CONTAIN",
+     "anthropic": "PROJ-REL"
+    },
+    {
+     "order": 214,
+     "unit": "pkg:npm:@mcp-z/mcp-drive",
+     "c1": "PROJ-CONTAIN",
+     "anthropic": "PROJ-REL"
+    },
+    {
+     "order": 216,
+     "unit": "repo:github.com/kojott/mailmcp-dist",
+     "c1": "NONE",
+     "anthropic": "PROJ-CONTAIN"
+    },
+    {
+     "order": 252,
+     "unit": "repo:github.com/craft-agent/github-tools",
+     "c1": "PROJ-CONTAIN",
+     "anthropic": "PROJ-REL"
+    },
+    {
+     "order": 259,
+     "unit": "repo:github.com/usejunior/email-agent-mcp",
+     "c1": "NONE",
+     "anthropic": "PROJ-CONTAIN"
+    },
+    {
+     "order": 288,
+     "unit": "repo:github.com/fr4nz82/mwe-mcp",
+     "c1": "NONE",
+     "anthropic": "PROJ-CONTAIN"
+    },
+    {
+     "order": 290,
+     "unit": "repo:github.com/simplepush/simplepush-mcp",
+     "c1": "NONE",
+     "anthropic": "PROJ-REL"
+    },
+    {
+     "order": 291,
+     "unit": "repo:github.com/sincekmori/asana-gate",
+     "c1": "NONE",
+     "anthropic": "PROJ-CONTAIN"
+    }
+   ]
+  },
+  {
+   "a": "c1",
+   "b": "gemini",
+   "units": 200,
+   "paired": 175,
+   "excluded": {
+    "a_not_decided": 0,
+    "b_not_decided": 25
+   },
+   "kappa_binary": 0.8947262883497094,
+   "agree_binary": 0.9485714285714286,
+   "kappa_4class": 0.7840354518427105,
+   "agree_4class": 0.8742857142857143,
+   "kappa_cred": 0.6666303815381267,
+   "confusion_4class": {
+    "NONE | NONE": 97,
+    "NONE | PROJ-CONTAIN": 5,
+    "NONE | PROJ-REL": 4,
+    "PROJ-CONTAIN | PROJ-CONTAIN": 35,
+    "PROJ-CONTAIN | PROJ-REL": 8,
+    "PROJ-EXPAND | PROJ-CONTAIN": 1,
+    "PROJ-EXPAND | PROJ-EXPAND": 4,
+    "PROJ-EXPAND | PROJ-REL": 1,
+    "PROJ-REL | PROJ-CONTAIN": 3,
+    "PROJ-REL | PROJ-REL": 17
+   },
+   "disagreements": [
+    {
+     "order": 1,
+     "unit": "repo:github.com/voidnullable/lific",
+     "c1": "PROJ-EXPAND",
+     "gemini": "PROJ-REL"
+    },
+    {
+     "order": 6,
+     "unit": "repo:github.com/beever-ai/beever-atlas",
+     "c1": "PROJ-REL",
+     "gemini": "PROJ-CONTAIN"
+    },
+    {
+     "order": 21,
+     "unit": "repo:github.com/maxim-mazurok/teams-api",
+     "c1": "PROJ-REL",
+     "gemini": "PROJ-CONTAIN"
+    },
+    {
+     "order": 32,
+     "unit": "repo:github.com/enthouan/trello-mcp",
+     "c1": "PROJ-CONTAIN",
+     "gemini": "PROJ-REL"
+    },
+    {
+     "order": 47,
+     "unit": "repo:github.com/bitfloo/mailoo",
+     "c1": "NONE",
+     "gemini": "PROJ-REL"
+    },
+    {
+     "order": 86,
+     "unit": "repo:github.com/kirchlive/github-inside-claude-code",
+     "c1": "NONE",
+     "gemini": "PROJ-CONTAIN"
+    },
+    {
+     "order": 90,
+     "unit": "repo:github.com/crunchtools/mcp-slack",
+     "c1": "NONE",
+     "gemini": "PROJ-REL"
+    },
+    {
+     "order": 103,
+     "unit": "repo:github.com/ekwo-ai/ekwo-os",
+     "c1": "NONE",
+     "gemini": "PROJ-CONTAIN"
+    },
+    {
+     "order": 113,
+     "unit": "repo:github.com/fabianschurig/bitbucket-cli",
+     "c1": "PROJ-CONTAIN",
+     "gemini": "PROJ-REL"
+    },
+    {
+     "order": 131,
+     "unit": "repo:github.com/wyre-ai/freshdesk-mcp",
+     "c1": "PROJ-CONTAIN",
+     "gemini": "PROJ-REL"
+    },
+    {
+     "order": 137,
+     "unit": "repo:github.com/chrischall/office-outlook-mcp",
+     "c1": "NONE",
+     "gemini": "PROJ-CONTAIN"
+    },
+    {
+     "order": 162,
+     "unit": "repo:github.com/vfa-khuongdv/mcp_readmine",
+     "c1": "PROJ-CONTAIN",
+     "gemini": "PROJ-REL"
+    },
+    {
+     "order": 165,
+     "unit": "repo:github.com/linnea-bakshi/gha-doctor",
+     "c1": "NONE",
+     "gemini": "PROJ-CONTAIN"
+    },
+    {
+     "order": 179,
+     "unit": "repo:github.com/kar-thik/openproject-mcp",
+     "c1": "PROJ-REL",
+     "gemini": "PROJ-CONTAIN"
+    },
+    {
+     "order": 189,
+     "unit": "repo:github.com/vilaabo/zephyr-scale-mcp",
+     "c1": "NONE",
+     "gemini": "PROJ-REL"
+    },
+    {
+     "order": 199,
+     "unit": "repo:github.com/kartegagithub/laviya-agent-skills",
+     "c1": "PROJ-EXPAND",
+     "gemini": "PROJ-CONTAIN"
+    },
+    {
+     "order": 205,
+     "unit": "repo:github.com/andrelaptenok/redmine-mcp-stdio",
+     "c1": "PROJ-CONTAIN",
+     "gemini": "PROJ-REL"
+    },
+    {
+     "order": 207,
+     "unit": "repo:github.com/cloudcorprecords/taskboard-port",
+     "c1": "PROJ-CONTAIN",
+     "gemini": "PROJ-REL"
+    },
+    {
+     "order": 208,
+     "unit": "repo:github.com/chase-roohms/legendkeeper-mcp",
+     "c1": "NONE",
+     "gemini": "PROJ-REL"
+    },
+    {
+     "order": 211,
+     "unit": "repo:github.com/vando-sketch/nextcloud-organizer-mcp",
+     "c1": "PROJ-CONTAIN",
+     "gemini": "PROJ-REL"
+    },
+    {
+     "order": 252,
+     "unit": "repo:github.com/craft-agent/github-tools",
+     "c1": "PROJ-CONTAIN",
+     "gemini": "PROJ-REL"
+    },
+    {
+     "order": 291,
+     "unit": "repo:github.com/sincekmori/asana-gate",
+     "c1": "NONE",
+     "gemini": "PROJ-CONTAIN"
+    }
+   ]
+  },
+  {
+   "a": "c1",
+   "b": "openai",
+   "units": 200,
+   "paired": 185,
+   "excluded": {
+    "a_not_decided": 0,
+    "b_not_decided": 15
+   },
+   "kappa_binary": 0.8882175226586103,
+   "agree_binary": 0.9459459459459459,
+   "kappa_4class": 0.7650375939849625,
+   "agree_4class": 0.8648648648648649,
+   "kappa_cred": 0.6707076538221005,
+   "confusion_4class": {
+    "NONE | NONE": 105,
+    "NONE | PROJ-CONTAIN": 7,
+    "NONE | PROJ-REL": 3,
+    "PROJ-CONTAIN | PROJ-CONTAIN": 31,
+    "PROJ-CONTAIN | PROJ-REL": 13,
+    "PROJ-EXPAND | PROJ-EXPAND": 5,
+    "PROJ-EXPAND | PROJ-REL": 1,
+    "PROJ-REL | PROJ-CONTAIN": 1,
+    "PROJ-REL | PROJ-REL": 19
+   },
+   "disagreements": [
+    {
+     "order": 1,
+     "unit": "repo:github.com/voidnullable/lific",
+     "c1": "PROJ-EXPAND",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 6,
+     "unit": "repo:github.com/beever-ai/beever-atlas",
+     "c1": "PROJ-REL",
+     "openai": "PROJ-CONTAIN"
+    },
+    {
+     "order": 32,
+     "unit": "repo:github.com/enthouan/trello-mcp",
+     "c1": "PROJ-CONTAIN",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 45,
+     "unit": "repo:github.com/risingwavelabs/risingwave-mcp",
+     "c1": "NONE",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 47,
+     "unit": "repo:github.com/bitfloo/mailoo",
+     "c1": "NONE",
+     "openai": "PROJ-CONTAIN"
+    },
+    {
+     "order": 86,
+     "unit": "repo:github.com/kirchlive/github-inside-claude-code",
+     "c1": "NONE",
+     "openai": "PROJ-CONTAIN"
+    },
+    {
+     "order": 99,
+     "unit": "repo:github.com/littlebearapps/outlook-assistant",
+     "c1": "PROJ-CONTAIN",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 103,
+     "unit": "repo:github.com/ekwo-ai/ekwo-os",
+     "c1": "NONE",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 113,
+     "unit": "repo:github.com/fabianschurig/bitbucket-cli",
+     "c1": "PROJ-CONTAIN",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 115,
+     "unit": "repo:github.com/littlebearapps/outlook-mcp",
+     "c1": "PROJ-CONTAIN",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 118,
+     "unit": "repo:github.com/helbertparanhos/clickup-mcp-pro",
+     "c1": "PROJ-CONTAIN",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 131,
+     "unit": "repo:github.com/wyre-ai/freshdesk-mcp",
+     "c1": "PROJ-CONTAIN",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 137,
+     "unit": "repo:github.com/chrischall/office-outlook-mcp",
+     "c1": "NONE",
+     "openai": "PROJ-CONTAIN"
+    },
+    {
+     "order": 140,
+     "unit": "repo:github.com/stuga-dev/stuga",
+     "c1": "PROJ-CONTAIN",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 162,
+     "unit": "repo:github.com/vfa-khuongdv/mcp_readmine",
+     "c1": "PROJ-CONTAIN",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 165,
+     "unit": "repo:github.com/linnea-bakshi/gha-doctor",
+     "c1": "NONE",
+     "openai": "PROJ-CONTAIN"
+    },
+    {
+     "order": 193,
+     "unit": "repo:github.com/callobuzz/cob-rag-mcp",
+     "c1": "NONE",
+     "openai": "PROJ-CONTAIN"
+    },
+    {
+     "order": 205,
+     "unit": "repo:github.com/andrelaptenok/redmine-mcp-stdio",
+     "c1": "PROJ-CONTAIN",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 207,
+     "unit": "repo:github.com/cloudcorprecords/taskboard-port",
+     "c1": "PROJ-CONTAIN",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 208,
+     "unit": "repo:github.com/chase-roohms/legendkeeper-mcp",
+     "c1": "NONE",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 211,
+     "unit": "repo:github.com/vando-sketch/nextcloud-organizer-mcp",
+     "c1": "PROJ-CONTAIN",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 214,
+     "unit": "pkg:npm:@mcp-z/mcp-drive",
+     "c1": "PROJ-CONTAIN",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 216,
+     "unit": "repo:github.com/kojott/mailmcp-dist",
+     "c1": "NONE",
+     "openai": "PROJ-CONTAIN"
+    },
+    {
+     "order": 252,
+     "unit": "repo:github.com/craft-agent/github-tools",
+     "c1": "PROJ-CONTAIN",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 291,
+     "unit": "repo:github.com/sincekmori/asana-gate",
+     "c1": "NONE",
+     "openai": "PROJ-CONTAIN"
+    }
+   ]
+  },
+  {
+   "a": "anthropic",
+   "b": "gemini",
+   "units": 200,
+   "paired": 170,
+   "excluded": {
+    "a_not_decided": 21,
+    "b_not_decided": 25
+   },
+   "kappa_binary": 0.9645685702375989,
+   "agree_binary": 0.9823529411764705,
+   "kappa_4class": 0.9138998311761395,
+   "agree_4class": 0.9470588235294117,
+   "kappa_cred": 0.9053030303030303,
+   "confusion_4class": {
+    "NONE | NONE": 89,
+    "PROJ-CONTAIN | NONE": 2,
+    "PROJ-CONTAIN | PROJ-CONTAIN": 40,
+    "PROJ-CONTAIN | PROJ-REL": 2,
+    "PROJ-EXPAND | PROJ-EXPAND": 4,
+    "PROJ-REL | NONE": 1,
+    "PROJ-REL | PROJ-CONTAIN": 4,
+    "PROJ-REL | PROJ-REL": 28
+   },
+   "disagreements": [
+    {
+     "order": 6,
+     "unit": "repo:github.com/beever-ai/beever-atlas",
+     "anthropic": "PROJ-REL",
+     "gemini": "PROJ-CONTAIN"
+    },
+    {
+     "order": 47,
+     "unit": "repo:github.com/bitfloo/mailoo",
+     "anthropic": "PROJ-CONTAIN",
+     "gemini": "PROJ-REL"
+    },
+    {
+     "order": 72,
+     "unit": "repo:github.com/vishnumuthyalu/relay-extension",
+     "anthropic": "PROJ-CONTAIN",
+     "gemini": "NONE"
+    },
+    {
+     "order": 74,
+     "unit": "repo:github.com/mistersandfr/supabase-mcp-selfhosted",
+     "anthropic": "PROJ-CONTAIN",
+     "gemini": "NONE"
+    },
+    {
+     "order": 118,
+     "unit": "repo:github.com/helbertparanhos/clickup-mcp-pro",
+     "anthropic": "PROJ-REL",
+     "gemini": "PROJ-CONTAIN"
+    },
+    {
+     "order": 179,
+     "unit": "repo:github.com/kar-thik/openproject-mcp",
+     "anthropic": "PROJ-REL",
+     "gemini": "PROJ-CONTAIN"
+    },
+    {
+     "order": 208,
+     "unit": "repo:github.com/chase-roohms/legendkeeper-mcp",
+     "anthropic": "PROJ-CONTAIN",
+     "gemini": "PROJ-REL"
+    },
+    {
+     "order": 214,
+     "unit": "pkg:npm:@mcp-z/mcp-drive",
+     "anthropic": "PROJ-REL",
+     "gemini": "PROJ-CONTAIN"
+    },
+    {
+     "order": 290,
+     "unit": "repo:github.com/simplepush/simplepush-mcp",
+     "anthropic": "PROJ-REL",
+     "gemini": "NONE"
+    }
+   ]
+  },
+  {
+   "a": "anthropic",
+   "b": "openai",
+   "units": 200,
+   "paired": 177,
+   "excluded": {
+    "a_not_decided": 21,
+    "b_not_decided": 15
+   },
+   "kappa_binary": 0.9091608929946112,
+   "agree_binary": 0.9548022598870056,
+   "kappa_4class": 0.8530129236518399,
+   "agree_4class": 0.9096045197740112,
+   "kappa_cred": 0.9189312977099237,
+   "confusion_4class": {
+    "NONE | NONE": 91,
+    "NONE | PROJ-CONTAIN": 1,
+    "NONE | PROJ-REL": 1,
+    "PROJ-CONTAIN | NONE": 3,
+    "PROJ-CONTAIN | PROJ-CONTAIN": 37,
+    "PROJ-CONTAIN | PROJ-EXPAND": 1,
+    "PROJ-CONTAIN | PROJ-REL": 6,
+    "PROJ-EXPAND | PROJ-EXPAND": 4,
+    "PROJ-REL | NONE": 3,
+    "PROJ-REL | PROJ-CONTAIN": 1,
+    "PROJ-REL | PROJ-REL": 29
+   },
+   "disagreements": [
+    {
+     "order": 6,
+     "unit": "repo:github.com/beever-ai/beever-atlas",
+     "anthropic": "PROJ-REL",
+     "openai": "PROJ-CONTAIN"
+    },
+    {
+     "order": 21,
+     "unit": "repo:github.com/maxim-mazurok/teams-api",
+     "anthropic": "PROJ-CONTAIN",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 45,
+     "unit": "repo:github.com/risingwavelabs/risingwave-mcp",
+     "anthropic": "NONE",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 72,
+     "unit": "repo:github.com/vishnumuthyalu/relay-extension",
+     "anthropic": "PROJ-CONTAIN",
+     "openai": "NONE"
+    },
+    {
+     "order": 74,
+     "unit": "repo:github.com/mistersandfr/supabase-mcp-selfhosted",
+     "anthropic": "PROJ-CONTAIN",
+     "openai": "NONE"
+    },
+    {
+     "order": 90,
+     "unit": "repo:github.com/crunchtools/mcp-slack",
+     "anthropic": "PROJ-REL",
+     "openai": "NONE"
+    },
+    {
+     "order": 99,
+     "unit": "repo:github.com/littlebearapps/outlook-assistant",
+     "anthropic": "PROJ-CONTAIN",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 103,
+     "unit": "repo:github.com/ekwo-ai/ekwo-os",
+     "anthropic": "PROJ-CONTAIN",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 115,
+     "unit": "repo:github.com/littlebearapps/outlook-mcp",
+     "anthropic": "PROJ-CONTAIN",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 140,
+     "unit": "repo:github.com/stuga-dev/stuga",
+     "anthropic": "PROJ-CONTAIN",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 189,
+     "unit": "repo:github.com/vilaabo/zephyr-scale-mcp",
+     "anthropic": "PROJ-REL",
+     "openai": "NONE"
+    },
+    {
+     "order": 193,
+     "unit": "repo:github.com/callobuzz/cob-rag-mcp",
+     "anthropic": "NONE",
+     "openai": "PROJ-CONTAIN"
+    },
+    {
+     "order": 199,
+     "unit": "repo:github.com/kartegagithub/laviya-agent-skills",
+     "anthropic": "PROJ-CONTAIN",
+     "openai": "PROJ-EXPAND"
+    },
+    {
+     "order": 208,
+     "unit": "repo:github.com/chase-roohms/legendkeeper-mcp",
+     "anthropic": "PROJ-CONTAIN",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 288,
+     "unit": "repo:github.com/fr4nz82/mwe-mcp",
+     "anthropic": "PROJ-CONTAIN",
+     "openai": "NONE"
+    },
+    {
+     "order": 290,
+     "unit": "repo:github.com/simplepush/simplepush-mcp",
+     "anthropic": "PROJ-REL",
+     "openai": "NONE"
+    }
+   ]
+  },
+  {
+   "a": "gemini",
+   "b": "openai",
+   "units": 200,
+   "paired": 173,
+   "excluded": {
+    "a_not_decided": 25,
+    "b_not_decided": 15
+   },
+   "kappa_binary": 0.953306342780027,
+   "agree_binary": 0.976878612716763,
+   "kappa_4class": 0.8667473591549295,
+   "agree_4class": 0.9190751445086706,
+   "kappa_cred": 0.8900831259596549,
+   "confusion_4class": {
+    "NONE | NONE": 93,
+    "NONE | PROJ-CONTAIN": 1,
+    "NONE | PROJ-REL": 1,
+    "PROJ-CONTAIN | PROJ-CONTAIN": 35,
+    "PROJ-CONTAIN | PROJ-EXPAND": 1,
+    "PROJ-CONTAIN | PROJ-REL": 8,
+    "PROJ-EXPAND | PROJ-EXPAND": 4,
+    "PROJ-REL | NONE": 2,
+    "PROJ-REL | PROJ-CONTAIN": 1,
+    "PROJ-REL | PROJ-REL": 27
+   },
+   "disagreements": [
+    {
+     "order": 21,
+     "unit": "repo:github.com/maxim-mazurok/teams-api",
+     "gemini": "PROJ-CONTAIN",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 45,
+     "unit": "repo:github.com/risingwavelabs/risingwave-mcp",
+     "gemini": "NONE",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 47,
+     "unit": "repo:github.com/bitfloo/mailoo",
+     "gemini": "PROJ-REL",
+     "openai": "PROJ-CONTAIN"
+    },
+    {
+     "order": 90,
+     "unit": "repo:github.com/crunchtools/mcp-slack",
+     "gemini": "PROJ-REL",
+     "openai": "NONE"
+    },
+    {
+     "order": 99,
+     "unit": "repo:github.com/littlebearapps/outlook-assistant",
+     "gemini": "PROJ-CONTAIN",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 103,
+     "unit": "repo:github.com/ekwo-ai/ekwo-os",
+     "gemini": "PROJ-CONTAIN",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 115,
+     "unit": "repo:github.com/littlebearapps/outlook-mcp",
+     "gemini": "PROJ-CONTAIN",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 118,
+     "unit": "repo:github.com/helbertparanhos/clickup-mcp-pro",
+     "gemini": "PROJ-CONTAIN",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 140,
+     "unit": "repo:github.com/stuga-dev/stuga",
+     "gemini": "PROJ-CONTAIN",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 179,
+     "unit": "repo:github.com/kar-thik/openproject-mcp",
+     "gemini": "PROJ-CONTAIN",
+     "openai": "PROJ-REL"
+    },
+    {
+     "order": 189,
+     "unit": "repo:github.com/vilaabo/zephyr-scale-mcp",
+     "gemini": "PROJ-REL",
+     "openai": "NONE"
+    },
+    {
+     "order": 193,
+     "unit": "repo:github.com/callobuzz/cob-rag-mcp",
+     "gemini": "NONE",
+     "openai": "PROJ-CONTAIN"
+    },
+    {
+     "order": 199,
+     "unit": "repo:github.com/kartegagithub/laviya-agent-skills",
+     "gemini": "PROJ-CONTAIN",
+     "openai": "PROJ-EXPAND"
+    },
+    {
+     "order": 214,
+     "unit": "pkg:npm:@mcp-z/mcp-drive",
+     "gemini": "PROJ-CONTAIN",
+     "openai": "PROJ-REL"
+    }
+   ]
+  }
+ ]
+}

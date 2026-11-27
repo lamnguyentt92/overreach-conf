@@ -1,0 +1,41 @@
+{
+ "label": "post hoc, descriptive only (CENSUS3_POSTHOC_RECHECK.md)",
+ "pairs": {
+  "c1_frozen_gold vs anthropic": {
+   "paired": 179,
+   "kappa_binary": 0.854,
+   "c1_NONE_llm_PROJ": 13,
+   "c1_PROJ_llm_NONE": 0
+  },
+  "c1_posthoc vs anthropic": {
+   "paired": 179,
+   "kappa_binary": 0.865,
+   "c1_NONE_llm_PROJ": 12,
+   "c1_PROJ_llm_NONE": 0
+  },
+  "c1_frozen_gold vs gemini": {
+   "paired": 175,
+   "kappa_binary": 0.907,
+   "c1_NONE_llm_PROJ": 8,
+   "c1_PROJ_llm_NONE": 0
+  },
+  "c1_posthoc vs gemini": {
+   "paired": 175,
+   "kappa_binary": 0.918,
+   "c1_NONE_llm_PROJ": 7,
+   "c1_PROJ_llm_NONE": 0
+  },
+  "c1_frozen_gold vs openai": {
+   "paired": 185,
+   "kappa_binary": 0.866,
+   "c1_NONE_llm_PROJ": 10,
+   "c1_PROJ_llm_NONE": 2
+  },
+  "c1_posthoc vs openai": {
+   "paired": 185,
+   "kappa_binary": 0.878,
+   "c1_NONE_llm_PROJ": 9,
+   "c1_PROJ_llm_NONE": 2
+  }
+ }
+}

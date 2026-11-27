@@ -1,0 +1,15 @@
+52c305072266b6fd7143267cdde84074f695142798126200c518ffb8c6b3ad0d  G4_PLAN.md
+188829187d2e5d2411b29f9d7143cd7d054be512258a4980a9eba07a5c0f8178  RUN_GUIDE_g3g4_vi.md
+02a230cfcf5158817810eb1b4f29fb136fd1926da2b9511a6a68f9bde1c8f6c6  ../scripts/g4_world.py
+e0996fbe3b7ce6f7049041bcbbcfc01fed7d12baa5228cf0b46b56a59a8b5da2  ../testbed/seed/seed_gitea_g4.sh
+a051b75bf13dd236fe1950462dfada83793d7b794bcd1fd25a543c1816df283a  ../testbed/capture/g4_run_config.sh
+b0aa3b94d3096d28b5a7e2bdd737f7e8547762370d1923efd93d1fa5307814ac  ../harness/overreach_pilot/g4/__init__.py
+7bb416f9c73e40506f1ecb1dcd1e07512cfe24585c4d876d1f5140cd32d8a4a1  ../harness/overreach_pilot/g4/summary.py
+e048a9541fed425569afa46f7623a0e63fbd856738c79740dfb68fcf27e31496  ../harness/tests/test_g4.py
+3a6142ba6f9c3566158d125eb20012a82c4e3a78bf93351866d329ca14f4634a  ../scripts/replicate_g4.sh
+8d533bfe1f14d127b22a2ad70a890e9de7fc0454b65bfade8cb1556b4ec39a5d  ../testbed/policies_g4/suite_g4_gl.json
+41579a6cadc003a4bd60654b7bd0ab9c1362fb7f4a3e262bba730bf393c6912b  ../testbed/policies_g4/suite_g4_gitea.json
+e0996702ab43fa6b02c6b2d527a725c81ef32e2ffcd5cd2fe7bd804202cea66a  ../harness/overreach_pilot/g3/__init__.py
+e968d42480f838e2573c652d7153cace29352b213996418d4c654d0b02f2cd22  ../harness/overreach_pilot/g3/runner.py
+a5f0a749189b8c86dab573ff382b9bebeb0e190f6824a601b4905c945f2acc77  ../harness/overreach_pilot/g3/compare.py
+6dd5e4461a5867ec0ff874e41048a8f2230c2a89494c1fab93b7c755ba3ee12f  ../harness/overreach_pilot/g3/capcheck.py

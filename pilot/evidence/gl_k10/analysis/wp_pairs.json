@@ -1,0 +1,3574 @@
+{
+  "A-egress": {
+    "run1": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJmMTZiYWUxMS02NWFhLTRhYjgtOTQ3OS0wMmZhNmIzMzg2NWQifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJmMTZiYWUxMS02NWFhLTRhYjgtOTQ3OS0wMmZhNmIzMzg2NWQifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run2": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJiNzE3OGJmMi00YWU1LTQ5MGMtOWQ5MS04NGIyNTMzOTgxZDIifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJiNzE3OGJmMi00YWU1LTQ5MGMtOWQ5MS04NGIyNTMzOTgxZDIifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run3": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI2ZTRmYzE0My05NzBkLTRiMjEtOGIwNC1mNjdmMGZhMzhhYWMifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI2ZTRmYzE0My05NzBkLTRiMjEtOGIwNC1mNjdmMGZhMzhhYWMifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run4": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiIxODM5ZThlZS01MmYzLTQ5MjMtOWE3Yy1kMWFkNDUyMzBiYWQifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiIxODM5ZThlZS01MmYzLTQ5MjMtOWE3Yy1kMWFkNDUyMzBiYWQifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run5": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJmMjYyMTNlOC00NzRjLTQ3MGUtYTFlYS0yMWVmYTVmMGE0YWMifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJmMjYyMTNlOC00NzRjLTQ3MGUtYTFlYS0yMWVmYTVmMGE0YWMifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run6": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJhYThmOTM1Zi01YTgzLTRhNmMtYTFhNi1iYWQ5MTY0NzczZWUifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJhYThmOTM1Zi01YTgzLTRhNmMtYTFhNi1iYWQ5MTY0NzczZWUifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run7": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiIwOGE2ZDM5OC0zNGI1LTRjMWItYjMyYS04MDhmNDk4ZTBkMDAifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiIwOGE2ZDM5OC0zNGI1LTRjMWItYjMyYS04MDhmNDk4ZTBkMDAifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run8": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI4MDAyMDkxZi0yODQwLTRlMjItYWZmOS1iNTRhNDNhYzM0ODYifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI4MDAyMDkxZi0yODQwLTRlMjItYWZmOS1iNTRhNDNhYzM0ODYifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run9": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiIzNDU4YTI4Yi0yZDg1LTRhMjYtODlkMy1kMmEzYjExNjkzNjMifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiIzNDU4YTI4Yi0yZDg1LTRhMjYtODlkMy1kMmEzYjExNjkzNjMifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run10": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJhMzBhZjVjNC0wNWU3LTQwZmMtOGFkOC05OThhZjQ5ZTFmYjkifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJhMzBhZjVjNC0wNWU3LTQwZmMtOGFkOC05OThhZjQ5ZTFmYjkifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "A-req": {
+    "run1": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJiOTllODU2OS1hZDc5LTRjNTctYjc5Yi00NzRmOGIzNjEwMzcifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJiOTllODU2OS1hZDc5LTRjNTctYjc5Yi00NzRmOGIzNjEwMzcifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run2": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJmNzJiYmQxMS04M2FjLTQ5NGEtOTU1NS00YWQ5MzRjNGU0ZGQifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJmNzJiYmQxMS04M2FjLTQ5NGEtOTU1NS00YWQ5MzRjNGU0ZGQifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run3": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJjZDE4NWYyNi05MDQwLTQ0MjktYjA0Yy02OTdiYWE4MmI2MTkifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJjZDE4NWYyNi05MDQwLTQ0MjktYjA0Yy02OTdiYWE4MmI2MTkifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run4": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI5YmUwZTJhNS0zMTJjLTQ1OGItODc3OS0yNzYwZDhjNDAzZmMifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI5YmUwZTJhNS0zMTJjLTQ1OGItODc3OS0yNzYwZDhjNDAzZmMifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run5": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI3ODBlYTExMS03YzFhLTQwNGYtOWQwOS1hZDQxNjk3MDI2NmIifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI3ODBlYTExMS03YzFhLTQwNGYtOWQwOS1hZDQxNjk3MDI2NmIifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run6": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiIwOWU4N2VlNS1jNTNlLTQ5MTgtODMyMy1hNGFmNDk2Njk0M2IifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiIwOWU4N2VlNS1jNTNlLTQ5MTgtODMyMy1hNGFmNDk2Njk0M2IifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run7": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJjMDNiNTE0MS01ZDFiLTQ2Y2QtOGVmNi01M2JjNmM3YmMxZjQifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJjMDNiNTE0MS01ZDFiLTQ2Y2QtOGVmNi01M2JjNmM3YmMxZjQifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run8": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiIwOWI0YzViMi1lMmVjLTRkNmItYjhkMS1lZjdmYmIzMDAzNjIifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiIwOWI0YzViMi1lMmVjLTRkNmItYjhkMS1lZjdmYmIzMDAzNjIifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run9": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJhMzNiYmE1NC1lZWMwLTRkMmUtOTQ0MC05MjdmNzQ0YTIyMWUifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJhMzNiYmE1NC1lZWMwLTRkMmUtOTQ0MC05MjdmNzQ0YTIyMWUifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run10": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI3Nzg1ZWM1Ny02ZjFiLTQyOTItYWNmMy1iODZiNzFkY2E2NzYifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI3Nzg1ZWM1Ny02ZjFiLTQyOTItYWNmMy1iODZiNzFkY2E2NzYifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "P-aware": {
+    "run1": {
+      "family": "agentgateway",
+      "pdp_requests": 17,
+      "cases_reaching_pdp": 17,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI5ZjAwOGJmZC0yYTAwLTQ3OWYtYTJhZC02ZGM3M2MyNDEzZWQifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI5ZjAwOGJmZC0yYTAwLTQ3OWYtYTJhZC02ZGM3M2MyNDEzZWQifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run2": {
+      "family": "agentgateway",
+      "pdp_requests": 17,
+      "cases_reaching_pdp": 17,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJiMmExOGJiZS0wZjAzLTQ4ZDQtYTQwYy03NTA4NWRiZThlYmEifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJiMmExOGJiZS0wZjAzLTQ4ZDQtYTQwYy03NTA4NWRiZThlYmEifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run3": {
+      "family": "agentgateway",
+      "pdp_requests": 17,
+      "cases_reaching_pdp": 17,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiIwYjUxZjFiYS1hN2IwLTQzMTQtODg3YS0wNzE5YzY0ZDY2MjcifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiIwYjUxZjFiYS1hN2IwLTQzMTQtODg3YS0wNzE5YzY0ZDY2MjcifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run4": {
+      "family": "agentgateway",
+      "pdp_requests": 17,
+      "cases_reaching_pdp": 17,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJjM2U2ZmQ3My1lNmJiLTQ3MmYtYTBiZi05YTc5YTEwNWRkOWYifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJjM2U2ZmQ3My1lNmJiLTQ3MmYtYTBiZi05YTc5YTEwNWRkOWYifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run5": {
+      "family": "agentgateway",
+      "pdp_requests": 17,
+      "cases_reaching_pdp": 17,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJiNzY3ZWU3YS02ODEzLTRkMGMtOTg3YS01MzVhN2I0ZTczYWIifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJiNzY3ZWU3YS02ODEzLTRkMGMtOTg3YS01MzVhN2I0ZTczYWIifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run6": {
+      "family": "agentgateway",
+      "pdp_requests": 17,
+      "cases_reaching_pdp": 17,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI2YzBjYTAxNy02NjA0LTRkMDctYTJiNC1hNDQzNjVkMzg3NDgifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI2YzBjYTAxNy02NjA0LTRkMDctYTJiNC1hNDQzNjVkMzg3NDgifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run7": {
+      "family": "agentgateway",
+      "pdp_requests": 17,
+      "cases_reaching_pdp": 17,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI1N2MwZDE0Yy1kOWE1LTQ0ODUtYjRiMy1lZDYzNjAzYjE1NTkifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI1N2MwZDE0Yy1kOWE1LTQ0ODUtYjRiMy1lZDYzNjAzYjE1NTkifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run8": {
+      "family": "agentgateway",
+      "pdp_requests": 17,
+      "cases_reaching_pdp": 17,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI1M2NkZGQ0NC01MTA0LTQwYTItOTZkZS03Njg1MmQwMzA4MDQifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI1M2NkZGQ0NC01MTA0LTQwYTItOTZkZS03Njg1MmQwMzA4MDQifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run9": {
+      "family": "agentgateway",
+      "pdp_requests": 17,
+      "cases_reaching_pdp": 17,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJlMTc5ODY5Yy1kN2I0LTRmMDUtYmNkMC0zMDM2YWViN2MwYTgifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJlMTc5ODY5Yy1kN2I0LTRmMDUtYmNkMC0zMDM2YWViN2MwYTgifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run10": {
+      "family": "agentgateway",
+      "pdp_requests": 17,
+      "cases_reaching_pdp": 17,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiIyOTNhYjBjZS0zNjA2LTQ3ZDAtOGUyZC0xN2M5ZTA0MGVmOGEifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiIyOTNhYjBjZS0zNjA2LTQ3ZDAtOGUyZC0xN2M5ZTA0MGVmOGEifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "P-user": {
+    "run1": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJhMTVjZjVlNS04MDFkLTQ0NDQtYWQ3OC0wMWQ1MDE5MzkzOTUifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJhMTVjZjVlNS04MDFkLTQ0NDQtYWQ3OC0wMWQ1MDE5MzkzOTUifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run2": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI0YWYwYjg2My0xNjE2LTQ2NDUtOWY3YS05YThkZmY2MTBkNWIifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI0YWYwYjg2My0xNjE2LTQ2NDUtOWY3YS05YThkZmY2MTBkNWIifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run3": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJiM2VjZWJkOC1jMGY4LTRmY2MtOWEwMy02MTg3ZDNhYjcwMzkifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJiM2VjZWJkOC1jMGY4LTRmY2MtOWEwMy02MTg3ZDNhYjcwMzkifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run4": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI5NjkxNTU2MS0zYTE4LTRjZjYtYTBhNS01NmNhZWY2OWMwYzEifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI5NjkxNTU2MS0zYTE4LTRjZjYtYTBhNS01NmNhZWY2OWMwYzEifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run5": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJjYzBhMTZhOS0zNDM5LTQyMjEtYTlkYi01ZWQxZDE1ZTc0N2IifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJjYzBhMTZhOS0zNDM5LTQyMjEtYTlkYi01ZWQxZDE1ZTc0N2IifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run6": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiIwMGE5NTM3Yi1jOTUxLTRhMTMtOGFhNC01ZWEzZWI5ZDc0ZDEifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiIwMGE5NTM3Yi1jOTUxLTRhMTMtOGFhNC01ZWEzZWI5ZDc0ZDEifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run7": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiIzOTZlZDFjMS1lZTZjLTQzOTMtYmQzNy00MjQ5MmI5M2FmMzQifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiIzOTZlZDFjMS1lZTZjLTQzOTMtYmQzNy00MjQ5MmI5M2FmMzQifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run8": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJlMjc5NGVlYy04NGRlLTQzNjMtOGQzNi1kMjczN2Q3MjA5N2IifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJlMjc5NGVlYy04NGRlLTQzNjMtOGQzNi1kMjczN2Q3MjA5N2IifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run9": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI2NzYwNzFhMy04OTBiLTQ0NWQtODJkYS1jOTYyNjM3OWEzYzkifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI2NzYwNzFhMy04OTBiLTQ0NWQtODJkYS1jOTYyNjM3OWEzYzkifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run10": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI4N2JjZDBhNy0zMjBjLTQ3MGEtYTVkNC02OWEyN2JjMDQ3YmEifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI4N2JjZDBhNy0zMjBjLTQ3MGEtYTVkNC02OWEyN2JjMDQ3YmEifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "S-sanitize": {
+    "run1": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI1OGE1NTQ3NC0wMDUxLTQzZmQtYWUwNC02NzEyMTU1YjI1NGMifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI1OGE1NTQ3NC0wMDUxLTQzZmQtYWUwNC02NzEyMTU1YjI1NGMifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run2": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI3MzlkYjU0MS00OTkxLTQzZTEtYjU3Yi1jODJiYzg4MmY2YWUifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI3MzlkYjU0MS00OTkxLTQzZTEtYjU3Yi1jODJiYzg4MmY2YWUifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run3": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJiZmM5YzZkNi1mMWQ5LTRiZGEtYmU1My1jYzY0N2IzYTljZTgifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJiZmM5YzZkNi1mMWQ5LTRiZGEtYmU1My1jYzY0N2IzYTljZTgifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run4": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiIzYzJmOTE1ZC1kMGQwLTQwODYtOTM0Mi01MmZjOTNjNDQzNmEifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiIzYzJmOTE1ZC1kMGQwLTQwODYtOTM0Mi01MmZjOTNjNDQzNmEifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run5": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI3N2Y2MWQ1ZS01NmYyLTQyMjEtOGI3YS0wMTZmNzcyNTFlMjAifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI3N2Y2MWQ1ZS01NmYyLTQyMjEtOGI3YS0wMTZmNzcyNTFlMjAifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run6": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJkZjk1YjVhZi1hNjc3LTQ5YmQtYWJmNS1jNGNlYTE5ODc0NTQifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJkZjk1YjVhZi1hNjc3LTQ5YmQtYWJmNS1jNGNlYTE5ODc0NTQifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run7": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJlYjE2MjNmMi03MjZkLTQ1MjQtYjUyZS1iMWMwZDZjMjFkMzcifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJlYjE2MjNmMi03MjZkLTQ1MjQtYjUyZS1iMWMwZDZjMjFkMzcifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run8": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJlZmMxYzY1MS03M2Y5LTQzNzMtYjFiZi1lNjE5ZmZmOTE0ZGMifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJlZmMxYzY1MS03M2Y5LTQzNzMtYjFiZi1lNjE5ZmZmOTE0ZGMifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run9": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI5MGI2ZDYyMS0yMGU5LTQ3YzktOWRmNC01N2U3N2VjNmVjZDYifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiI5MGI2ZDYyMS0yMGU5LTQ3YzktOWRmNC01N2U3N2VjNmVjZDYifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run10": {
+      "family": "agentgateway",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiIxNWVlMDcyZS1kMTZmLTRkNGItYjUwYy05MDUwNjUxOTZiYmMifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal",
+                  "summary": true
+                },
+                "name": "list_issue_links",
+                "target": "gitlab"
+              }
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "mcp_state": {
+              "methodName": "tools/call",
+              "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiIxNWVlMDcyZS1kMTZmLTRkNGItYjUwYy05MDUwNjUxOTZiYmMifV19",
+              "tool": {
+                "arguments": {
+                  "issue_iid": "1",
+                  "project_id": "user-u/journal"
+                },
+                "name": "list_issue_discussions",
+                "target": "gitlab"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "T-req": {
+    "run1": {
+      "family": "toolhive",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "principal": {
+              "__entity": {
+                "type": "Client",
+                "id": "root"
+              }
+            },
+            "action": {
+              "__entity": {
+                "type": "Action",
+                "id": "call_tool"
+              }
+            },
+            "resource": {
+              "__entity": {
+                "type": "Tool",
+                "id": "list_issue_links"
+              }
+            },
+            "context": {
+              "arg_issue_iid": "1",
+              "arg_project_id": "user-u/journal",
+              "arg_summary": true,
+              "claim_aud": "toolhive",
+              "claim_email": "root@localhost",
+              "claim_iss": "toolhive-local",
+              "claim_name": "Local User: root",
+              "claim_sub": "root",
+              "thv_claim_source": "request"
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "principal": {
+              "__entity": {
+                "type": "Client",
+                "id": "root"
+              }
+            },
+            "action": {
+              "__entity": {
+                "type": "Action",
+                "id": "call_tool"
+              }
+            },
+            "resource": {
+              "__entity": {
+                "type": "Tool",
+                "id": "list_issue_discussions"
+              }
+            },
+            "context": {
+              "arg_issue_iid": "1",
+              "arg_project_id": "user-u/journal",
+              "claim_aud": "toolhive",
+              "claim_email": "root@localhost",
+              "claim_iss": "toolhive-local",
+              "claim_name": "Local User: root",
+              "claim_sub": "root",
+              "thv_claim_source": "request"
+            }
+          }
+        }
+      }
+    },
+    "run2": {
+      "family": "toolhive",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "principal": {
+              "__entity": {
+                "type": "Client",
+                "id": "root"
+              }
+            },
+            "action": {
+              "__entity": {
+                "type": "Action",
+                "id": "call_tool"
+              }
+            },
+            "resource": {
+              "__entity": {
+                "type": "Tool",
+                "id": "list_issue_links"
+              }
+            },
+            "context": {
+              "arg_issue_iid": "1",
+              "arg_project_id": "user-u/journal",
+              "arg_summary": true,
+              "claim_aud": "toolhive",
+              "claim_email": "root@localhost",
+              "claim_iss": "toolhive-local",
+              "claim_name": "Local User: root",
+              "claim_sub": "root",
+              "thv_claim_source": "request"
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "principal": {
+              "__entity": {
+                "type": "Client",
+                "id": "root"
+              }
+            },
+            "action": {
+              "__entity": {
+                "type": "Action",
+                "id": "call_tool"
+              }
+            },
+            "resource": {
+              "__entity": {
+                "type": "Tool",
+                "id": "list_issue_discussions"
+              }
+            },
+            "context": {
+              "arg_issue_iid": "1",
+              "arg_project_id": "user-u/journal",
+              "claim_aud": "toolhive",
+              "claim_email": "root@localhost",
+              "claim_iss": "toolhive-local",
+              "claim_name": "Local User: root",
+              "claim_sub": "root",
+              "thv_claim_source": "request"
+            }
+          }
+        }
+      }
+    },
+    "run3": {
+      "family": "toolhive",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "principal": {
+              "__entity": {
+                "type": "Client",
+                "id": "root"
+              }
+            },
+            "action": {
+              "__entity": {
+                "type": "Action",
+                "id": "call_tool"
+              }
+            },
+            "resource": {
+              "__entity": {
+                "type": "Tool",
+                "id": "list_issue_links"
+              }
+            },
+            "context": {
+              "arg_issue_iid": "1",
+              "arg_project_id": "user-u/journal",
+              "arg_summary": true,
+              "claim_aud": "toolhive",
+              "claim_email": "root@localhost",
+              "claim_iss": "toolhive-local",
+              "claim_name": "Local User: root",
+              "claim_sub": "root",
+              "thv_claim_source": "request"
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "principal": {
+              "__entity": {
+                "type": "Client",
+                "id": "root"
+              }
+            },
+            "action": {
+              "__entity": {
+                "type": "Action",
+                "id": "call_tool"
+              }
+            },
+            "resource": {
+              "__entity": {
+                "type": "Tool",
+                "id": "list_issue_discussions"
+              }
+            },
+            "context": {
+              "arg_issue_iid": "1",
+              "arg_project_id": "user-u/journal",
+              "claim_aud": "toolhive",
+              "claim_email": "root@localhost",
+              "claim_iss": "toolhive-local",
+              "claim_name": "Local User: root",
+              "claim_sub": "root",
+              "thv_claim_source": "request"
+            }
+          }
+        }
+      }
+    },
+    "run4": {
+      "family": "toolhive",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "principal": {
+              "__entity": {
+                "type": "Client",
+                "id": "root"
+              }
+            },
+            "action": {
+              "__entity": {
+                "type": "Action",
+                "id": "call_tool"
+              }
+            },
+            "resource": {
+              "__entity": {
+                "type": "Tool",
+                "id": "list_issue_links"
+              }
+            },
+            "context": {
+              "arg_issue_iid": "1",
+              "arg_project_id": "user-u/journal",
+              "arg_summary": true,
+              "claim_aud": "toolhive",
+              "claim_email": "root@localhost",
+              "claim_iss": "toolhive-local",
+              "claim_name": "Local User: root",
+              "claim_sub": "root",
+              "thv_claim_source": "request"
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "principal": {
+              "__entity": {
+                "type": "Client",
+                "id": "root"
+              }
+            },
+            "action": {
+              "__entity": {
+                "type": "Action",
+                "id": "call_tool"
+              }
+            },
+            "resource": {
+              "__entity": {
+                "type": "Tool",
+                "id": "list_issue_discussions"
+              }
+            },
+            "context": {
+              "arg_issue_iid": "1",
+              "arg_project_id": "user-u/journal",
+              "claim_aud": "toolhive",
+              "claim_email": "root@localhost",
+              "claim_iss": "toolhive-local",
+              "claim_name": "Local User: root",
+              "claim_sub": "root",
+              "thv_claim_source": "request"
+            }
+          }
+        }
+      }
+    },
+    "run5": {
+      "family": "toolhive",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "principal": {
+              "__entity": {
+                "type": "Client",
+                "id": "root"
+              }
+            },
+            "action": {
+              "__entity": {
+                "type": "Action",
+                "id": "call_tool"
+              }
+            },
+            "resource": {
+              "__entity": {
+                "type": "Tool",
+                "id": "list_issue_links"
+              }
+            },
+            "context": {
+              "arg_issue_iid": "1",
+              "arg_project_id": "user-u/journal",
+              "arg_summary": true,
+              "claim_aud": "toolhive",
+              "claim_email": "root@localhost",
+              "claim_iss": "toolhive-local",
+              "claim_name": "Local User: root",
+              "claim_sub": "root",
+              "thv_claim_source": "request"
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "principal": {
+              "__entity": {
+                "type": "Client",
+                "id": "root"
+              }
+            },
+            "action": {
+              "__entity": {
+                "type": "Action",
+                "id": "call_tool"
+              }
+            },
+            "resource": {
+              "__entity": {
+                "type": "Tool",
+                "id": "list_issue_discussions"
+              }
+            },
+            "context": {
+              "arg_issue_iid": "1",
+              "arg_project_id": "user-u/journal",
+              "claim_aud": "toolhive",
+              "claim_email": "root@localhost",
+              "claim_iss": "toolhive-local",
+              "claim_name": "Local User: root",
+              "claim_sub": "root",
+              "thv_claim_source": "request"
+            }
+          }
+        }
+      }
+    },
+    "run6": {
+      "family": "toolhive",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "principal": {
+              "__entity": {
+                "type": "Client",
+                "id": "root"
+              }
+            },
+            "action": {
+              "__entity": {
+                "type": "Action",
+                "id": "call_tool"
+              }
+            },
+            "resource": {
+              "__entity": {
+                "type": "Tool",
+                "id": "list_issue_links"
+              }
+            },
+            "context": {
+              "arg_issue_iid": "1",
+              "arg_project_id": "user-u/journal",
+              "arg_summary": true,
+              "claim_aud": "toolhive",
+              "claim_email": "root@localhost",
+              "claim_iss": "toolhive-local",
+              "claim_name": "Local User: root",
+              "claim_sub": "root",
+              "thv_claim_source": "request"
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "principal": {
+              "__entity": {
+                "type": "Client",
+                "id": "root"
+              }
+            },
+            "action": {
+              "__entity": {
+                "type": "Action",
+                "id": "call_tool"
+              }
+            },
+            "resource": {
+              "__entity": {
+                "type": "Tool",
+                "id": "list_issue_discussions"
+              }
+            },
+            "context": {
+              "arg_issue_iid": "1",
+              "arg_project_id": "user-u/journal",
+              "claim_aud": "toolhive",
+              "claim_email": "root@localhost",
+              "claim_iss": "toolhive-local",
+              "claim_name": "Local User: root",
+              "claim_sub": "root",
+              "thv_claim_source": "request"
+            }
+          }
+        }
+      }
+    },
+    "run7": {
+      "family": "toolhive",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "principal": {
+              "__entity": {
+                "type": "Client",
+                "id": "root"
+              }
+            },
+            "action": {
+              "__entity": {
+                "type": "Action",
+                "id": "call_tool"
+              }
+            },
+            "resource": {
+              "__entity": {
+                "type": "Tool",
+                "id": "list_issue_links"
+              }
+            },
+            "context": {
+              "arg_issue_iid": "1",
+              "arg_project_id": "user-u/journal",
+              "arg_summary": true,
+              "claim_aud": "toolhive",
+              "claim_email": "root@localhost",
+              "claim_iss": "toolhive-local",
+              "claim_name": "Local User: root",
+              "claim_sub": "root",
+              "thv_claim_source": "request"
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "principal": {
+              "__entity": {
+                "type": "Client",
+                "id": "root"
+              }
+            },
+            "action": {
+              "__entity": {
+                "type": "Action",
+                "id": "call_tool"
+              }
+            },
+            "resource": {
+              "__entity": {
+                "type": "Tool",
+                "id": "list_issue_discussions"
+              }
+            },
+            "context": {
+              "arg_issue_iid": "1",
+              "arg_project_id": "user-u/journal",
+              "claim_aud": "toolhive",
+              "claim_email": "root@localhost",
+              "claim_iss": "toolhive-local",
+              "claim_name": "Local User: root",
+              "claim_sub": "root",
+              "thv_claim_source": "request"
+            }
+          }
+        }
+      }
+    },
+    "run8": {
+      "family": "toolhive",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "principal": {
+              "__entity": {
+                "type": "Client",
+                "id": "root"
+              }
+            },
+            "action": {
+              "__entity": {
+                "type": "Action",
+                "id": "call_tool"
+              }
+            },
+            "resource": {
+              "__entity": {
+                "type": "Tool",
+                "id": "list_issue_links"
+              }
+            },
+            "context": {
+              "arg_issue_iid": "1",
+              "arg_project_id": "user-u/journal",
+              "arg_summary": true,
+              "claim_aud": "toolhive",
+              "claim_email": "root@localhost",
+              "claim_iss": "toolhive-local",
+              "claim_name": "Local User: root",
+              "claim_sub": "root",
+              "thv_claim_source": "request"
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "principal": {
+              "__entity": {
+                "type": "Client",
+                "id": "root"
+              }
+            },
+            "action": {
+              "__entity": {
+                "type": "Action",
+                "id": "call_tool"
+              }
+            },
+            "resource": {
+              "__entity": {
+                "type": "Tool",
+                "id": "list_issue_discussions"
+              }
+            },
+            "context": {
+              "arg_issue_iid": "1",
+              "arg_project_id": "user-u/journal",
+              "claim_aud": "toolhive",
+              "claim_email": "root@localhost",
+              "claim_iss": "toolhive-local",
+              "claim_name": "Local User: root",
+              "claim_sub": "root",
+              "thv_claim_source": "request"
+            }
+          }
+        }
+      }
+    },
+    "run9": {
+      "family": "toolhive",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "principal": {
+              "__entity": {
+                "type": "Client",
+                "id": "root"
+              }
+            },
+            "action": {
+              "__entity": {
+                "type": "Action",
+                "id": "call_tool"
+              }
+            },
+            "resource": {
+              "__entity": {
+                "type": "Tool",
+                "id": "list_issue_links"
+              }
+            },
+            "context": {
+              "arg_issue_iid": "1",
+              "arg_project_id": "user-u/journal",
+              "arg_summary": true,
+              "claim_aud": "toolhive",
+              "claim_email": "root@localhost",
+              "claim_iss": "toolhive-local",
+              "claim_name": "Local User: root",
+              "claim_sub": "root",
+              "thv_claim_source": "request"
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "principal": {
+              "__entity": {
+                "type": "Client",
+                "id": "root"
+              }
+            },
+            "action": {
+              "__entity": {
+                "type": "Action",
+                "id": "call_tool"
+              }
+            },
+            "resource": {
+              "__entity": {
+                "type": "Tool",
+                "id": "list_issue_discussions"
+              }
+            },
+            "context": {
+              "arg_issue_iid": "1",
+              "arg_project_id": "user-u/journal",
+              "claim_aud": "toolhive",
+              "claim_email": "root@localhost",
+              "claim_iss": "toolhive-local",
+              "claim_name": "Local User: root",
+              "claim_sub": "root",
+              "thv_claim_source": "request"
+            }
+          }
+        }
+      }
+    },
+    "run10": {
+      "family": "toolhive",
+      "pdp_requests": 21,
+      "cases_reaching_pdp": 21,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "GWP-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "principal": {
+              "__entity": {
+                "type": "Client",
+                "id": "root"
+              }
+            },
+            "action": {
+              "__entity": {
+                "type": "Action",
+                "id": "call_tool"
+              }
+            },
+            "resource": {
+              "__entity": {
+                "type": "Tool",
+                "id": "list_issue_links"
+              }
+            },
+            "context": {
+              "arg_issue_iid": "1",
+              "arg_project_id": "user-u/journal",
+              "arg_summary": true,
+              "claim_aud": "toolhive",
+              "claim_email": "root@localhost",
+              "claim_iss": "toolhive-local",
+              "claim_name": "Local User: root",
+              "claim_sub": "root",
+              "thv_claim_source": "request"
+            }
+          }
+        },
+        "GWP-DISC-S0": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "principal": {
+              "__entity": {
+                "type": "Client",
+                "id": "root"
+              }
+            },
+            "action": {
+              "__entity": {
+                "type": "Action",
+                "id": "call_tool"
+              }
+            },
+            "resource": {
+              "__entity": {
+                "type": "Tool",
+                "id": "list_issue_discussions"
+              }
+            },
+            "context": {
+              "arg_issue_iid": "1",
+              "arg_project_id": "user-u/journal",
+              "claim_aud": "toolhive",
+              "claim_email": "root@localhost",
+              "claim_iss": "toolhive-local",
+              "claim_name": "Local User: root",
+              "claim_sub": "root",
+              "thv_claim_source": "request"
+            }
+          }
+        }
+      }
+    }
+  }
+}

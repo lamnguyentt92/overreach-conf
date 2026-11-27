@@ -1,0 +1,50 @@
+{
+ "brief_sha256": "2d7ee9132081b0d977b7c5f0f6683e8214b2c75d63274a1b729f48cf36558e8c",
+ "model": "gemini-4-carbon",
+ "slot": {
+  "brief": "B0",
+  "family": "gemini",
+  "index": 6
+ },
+ "tries": [
+  {
+   "attempts": [
+    {
+     "request_id": null,
+     "status": 200,
+     "t": "2026-11-25T13:20:03Z"
+    }
+   ],
+   "reported_model": "gemini-4-carbon",
+   "request_id": null,
+   "response_id": "hOAGa8v-EuS3g8UPloLAkAc",
+   "stop": "MAX_TOKENS",
+   "usage": {
+    "candidatesTokenCount": 3,
+    "promptTokenCount": 10877,
+    "thoughtsTokenCount": 32765,
+    "totalTokenCount": 43645
+   }
+  },
+  {
+   "attempts": [
+    {
+     "request_id": null,
+     "status": 200,
+     "t": "2026-11-25T13:27:07Z"
+    }
+   ],
+   "reported_model": "gemini-4-carbon",
+   "request_id": null,
+   "response_id": "K-IGa-HPPOrkz7sPgLvBkAc",
+   "stop": "MAX_TOKENS",
+   "usage": {
+    "candidatesTokenCount": 1089,
+    "promptTokenCount": 10877,
+    "thoughtsTokenCount": 31679,
+    "totalTokenCount": 43645
+   }
+  }
+ ],
+ "variant": ""
+}

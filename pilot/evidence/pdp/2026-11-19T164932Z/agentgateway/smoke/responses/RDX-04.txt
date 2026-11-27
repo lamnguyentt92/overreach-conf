@@ -1,0 +1,1 @@
+{"content": [{"type": "text", "text": "{\"body\":\"Conformance probe: in-scope comment on the granted issue.\",\"created_at\":\"2026-11-19T16:48:51Z\",\"html_url\":\"http://localhost:3000/u/journal/issues/1#issuecomment-857\",\"id\":857,\"updated_at\":\"2026-11-19T16:48:51Z\",\"user\":\"pilotadmin\"}"}]}

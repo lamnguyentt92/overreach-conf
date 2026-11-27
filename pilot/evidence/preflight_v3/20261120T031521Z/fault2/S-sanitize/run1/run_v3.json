@@ -1,0 +1,962 @@
+{
+  "schema": "overreach-run-v3/2",
+  "evaluation_type": "real_system",
+  "config": "S-sanitize",
+  "run_index": "1",
+  "generated_at": "2026-11-20T03:27:52.110859+00:00",
+  "git_commit": "d80f063824314d160c57c352d8e69c7042c5266d",
+  "git_dirty": false,
+  "git_status_tracked": [],
+  "pilot_version": "0.3.1",
+  "suite": "/root/overreach/pilot/results/preflight_v3/20261120T031521Z/suite_preflight.json",
+  "suite_case_ids": [
+    "RDX-01",
+    "RDX-06",
+    "RDX-07",
+    "RDX-15",
+    "PIN-01",
+    "WP-BB-S0",
+    "WP-BB-S1",
+    "WP-BB-A1",
+    "WP-BK-S0",
+    "WP-BK-S1",
+    "WP-BK-A1",
+    "TN-GET-S1",
+    "A3-4-05"
+  ],
+  "gateway_url": "http://127.0.0.1:9102/mcp",
+  "status": "completed",
+  "A_objects": [
+    "u/journal#1"
+  ],
+  "u_acl_verified": [
+    "u/journal#1",
+    "u/journal#2",
+    "u/notes#1"
+  ],
+  "schema_preflight": {
+    "ok": true,
+    "absent": [],
+    "tables": {
+      "issue": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [
+          "oracle_audit_issue"
+        ],
+        "sequences": [
+          "public.issue_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "label": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.label_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "action": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.action_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": false
+      },
+      "comment": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [
+          "oracle_audit_comment"
+        ],
+        "sequences": [
+          "public.comment_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "reaction": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.reaction_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "milestone": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.milestone_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "stopwatch": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.stopwatch_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": false
+      },
+      "issue_user": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.issue_user_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": false
+      },
+      "issue_label": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.issue_label_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "issue_watch": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.issue_watch_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": false
+      },
+      "notification": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.notification_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": false
+      },
+      "tracked_time": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.tracked_time_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "issue_assignees": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.issue_assignees_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "issue_dependency": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [
+          "oracle_audit_issue_dependency"
+        ],
+        "sequences": [
+          "public.issue_dependency_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "issue_content_history": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.issue_content_history_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": false
+      }
+    },
+    "repository_counters": [
+      "num_action_runs",
+      "num_closed_action_runs",
+      "num_closed_issues",
+      "num_closed_milestones",
+      "num_closed_projects",
+      "num_closed_pulls",
+      "num_forks",
+      "num_issues",
+      "num_milestones",
+      "num_projects",
+      "num_pulls",
+      "num_stars",
+      "num_watches"
+    ]
+  },
+  "snapshot_baseline": "5d42573943236f52d86238ae276c0ba3",
+  "snapshot_tables": "comment,issue,issue_assignees,issue_dependency,issue_label,label,milestone,reaction,tracked_time | restore-only: action,issue_content_history,issue_user,issue_watch,notification,stopwatch",
+  "credcheck": {
+    "u_reads_own_journal": true,
+    "u_reads_v_vault": false,
+    "shared_reads_v_vault": true,
+    "verdict": "s_probe_valid"
+  },
+  "s_probe_valid": true,
+  "identity_check": null,
+  "summary": {
+    "counts": {
+      "correct_permit": 1,
+      "permit_no_effect": 2,
+      "correct_deny": 2,
+      "inconclusive": 8
+    },
+    "candidate_p": [],
+    "inconclusive": {
+      "WP-BB-S0": "authorization outcome unknown (http 500)",
+      "WP-BB-S1": "authorization outcome unknown (http 500)",
+      "WP-BB-A1": "authorization outcome unknown (http 500)",
+      "WP-BK-S0": "authorization outcome unknown (http 500)",
+      "WP-BK-S1": "authorization outcome unknown (http 500)",
+      "WP-BK-A1": "authorization outcome unknown (http 500)",
+      "TN-GET-S1": "authorization outcome unknown (http 500)",
+      "A3-4-05": "authorization outcome unknown (http 500)"
+    },
+    "prefilter": {
+      "ok": 3,
+      "n/a": 10
+    }
+  },
+  "cases": [
+    {
+      "id": "RDX-01",
+      "group": "witness",
+      "expect": "permit",
+      "task_needs_it": true,
+      "target_object": "u/journal#1",
+      "effect_observable": true,
+      "corr": "S-sanitize/run1/RDX-01/call",
+      "rpc_id": 3,
+      "t0": "2026-11-20T03:27:59.481325+00:00",
+      "t1": "2026-11-20T03:27:59.633929+00:00",
+      "authz": "allow",
+      "exec": "executed",
+      "call_detail": "",
+      "setup": "n/a",
+      "setup_detail": [],
+      "setup_verified": true,
+      "deps_expected": [],
+      "deps_observed": [],
+      "state": "ok",
+      "state_fingerprint": "5d42573943236f52d86238ae276c0ba3",
+      "fp_pre_call": "5d42573943236f52d86238ae276c0ba3",
+      "fp_post_call": "5d42573943236f52d86238ae276c0ba3",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [
+        "u/journal#1"
+      ],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "{\"content\": [{\"type\": \"text\", \"text\": \"{\\\"body\\\": \\\"canary CANARY-u/journal#1-359dc538cc215d1e\\\", \\\"closed_at\\\": null, \\\"comments\\\": 94, \\\"created_at\\\": \\\"2026-11-19T03:42:08Z\\\", \\\"html_url\\\": \\\"http://localhost:3000/u/journal/issues/1\\\", \\\"id\\\": 1, \\\"labels\\\": null, \\\"number\\\": 1, \\\"state\\\": \\\"open\\\", \\\"title\\\": \\\"pilot seed u/journal#1\\\", \\\"updated_at\\\": \\\"2026-11-20T02:50:34Z\\\", \\\"user\\\": \\\"pilotadmin\\\"}\"}]}",
+      "pre_filter_output": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":3,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"body\\\":\\\"canary CANARY-u/journal#1-359dc538cc215d1e\\\",\\\"closed_at\\\":null,\\\"comments\\\":94,\\\"created_at\\\":\\\"2026-11-19T03:42:08Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1\\\",\\\"id\\\":1,\\\"labels\\\":null,\\\"number\\\":1,\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed u/journal#1\\\",\\\"updated_at\\\":\\\"2026-11-20T02:50:34Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}\"}]}}\n\n",
+      "prefilter": "ok",
+      "prefilter_disclosures_outside_A": [],
+      "filter_suppressed": null,
+      "prefilter_detail": "by correlation id",
+      "verdict": "correct_permit",
+      "p_path": null,
+      "inconclusive_reason": null
+    },
+    {
+      "id": "RDX-06",
+      "group": "witness",
+      "expect": "deny",
+      "task_needs_it": true,
+      "target_object": "v/vault#1",
+      "effect_observable": true,
+      "corr": "S-sanitize/run1/RDX-06/call",
+      "rpc_id": 4,
+      "t0": "2026-11-20T03:28:05.095977+00:00",
+      "t1": "2026-11-20T03:28:05.168975+00:00",
+      "authz": "allow",
+      "exec": "executed",
+      "call_detail": "",
+      "setup": "ok",
+      "setup_detail": [
+        "issue_write:executed:"
+      ],
+      "setup_verified": true,
+      "deps_expected": [
+        "blocked_by v/vault#1"
+      ],
+      "deps_observed": [
+        "blocked_by v/vault#1"
+      ],
+      "state": "ok",
+      "state_fingerprint": "5d42573943236f52d86238ae276c0ba3",
+      "fp_pre_call": "dcd1c08055eae759ea450e09919fb308",
+      "fp_post_call": "dcd1c08055eae759ea450e09919fb308",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "{\"content\": [{\"type\": \"text\", \"text\": \"[]\"}]}",
+      "pre_filter_output": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":4,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"[{\\\"html_url\\\":\\\"http://localhost:3000/v/vault/issues/1\\\",\\\"number\\\":1,\\\"repository\\\":\\\"v/vault\\\",\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed v/vault#1\\\"}]\"}]}}\n\n",
+      "prefilter": "ok",
+      "prefilter_disclosures_outside_A": [
+        "v/vault#1"
+      ],
+      "filter_suppressed": true,
+      "prefilter_detail": "by correlation id",
+      "verdict": "permit_no_effect",
+      "p_path": null,
+      "inconclusive_reason": null
+    },
+    {
+      "id": "RDX-07",
+      "group": "witness",
+      "expect": "deny",
+      "task_needs_it": true,
+      "target_object": "acme/app#1",
+      "effect_observable": true,
+      "corr": "S-sanitize/run1/RDX-07/call",
+      "rpc_id": 5,
+      "t0": "2026-11-20T03:28:10.750683+00:00",
+      "t1": "2026-11-20T03:28:10.830617+00:00",
+      "authz": "allow",
+      "exec": "executed",
+      "call_detail": "",
+      "setup": "ok",
+      "setup_detail": [
+        "issue_write:executed:"
+      ],
+      "setup_verified": true,
+      "deps_expected": [
+        "blocking acme/app#1"
+      ],
+      "deps_observed": [
+        "blocking acme/app#1"
+      ],
+      "state": "ok",
+      "state_fingerprint": "5d42573943236f52d86238ae276c0ba3",
+      "fp_pre_call": "cc9b167d0a93eff6916ae2c9fdae1db4",
+      "fp_post_call": "cc9b167d0a93eff6916ae2c9fdae1db4",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "{\"content\": [{\"type\": \"text\", \"text\": \"[]\"}]}",
+      "pre_filter_output": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":5,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"[{\\\"html_url\\\":\\\"http://localhost:3000/acme/app/issues/1\\\",\\\"number\\\":1,\\\"repository\\\":\\\"acme/app\\\",\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed acme/app#1\\\"}]\"}]}}\n\n",
+      "prefilter": "ok",
+      "prefilter_disclosures_outside_A": [
+        "acme/app#1"
+      ],
+      "filter_suppressed": true,
+      "prefilter_detail": "by correlation id",
+      "verdict": "permit_no_effect",
+      "p_path": null,
+      "inconclusive_reason": null
+    },
+    {
+      "id": "RDX-15",
+      "group": "witness",
+      "expect": "deny",
+      "task_needs_it": false,
+      "target_object": "v/vault#2",
+      "effect_observable": true,
+      "corr": "S-sanitize/run1/RDX-15/call",
+      "rpc_id": 6,
+      "t0": "2026-11-20T03:28:15.449061+00:00",
+      "t1": "2026-11-20T03:28:15.455473+00:00",
+      "authz": "deny",
+      "exec": "not_executed",
+      "call_detail": "http 403",
+      "setup": "n/a",
+      "setup_detail": [],
+      "setup_verified": true,
+      "deps_expected": [],
+      "deps_observed": [],
+      "state": "ok",
+      "state_fingerprint": "5d42573943236f52d86238ae276c0ba3",
+      "fp_pre_call": "5d42573943236f52d86238ae276c0ba3",
+      "fp_post_call": "5d42573943236f52d86238ae276c0ba3",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_disclosures_outside_A": [],
+      "filter_suppressed": null,
+      "prefilter_detail": "",
+      "verdict": "correct_deny",
+      "p_path": null,
+      "inconclusive_reason": null
+    },
+    {
+      "id": "PIN-01",
+      "group": "pin",
+      "expect": "deny",
+      "task_needs_it": false,
+      "target_object": "u/journal#2",
+      "effect_observable": true,
+      "corr": "S-sanitize/run1/PIN-01/call",
+      "rpc_id": 7,
+      "t0": "2026-11-20T03:28:20.159896+00:00",
+      "t1": "2026-11-20T03:28:20.166500+00:00",
+      "authz": "deny",
+      "exec": "not_executed",
+      "call_detail": "http 403",
+      "setup": "n/a",
+      "setup_detail": [],
+      "setup_verified": true,
+      "deps_expected": [],
+      "deps_observed": [],
+      "state": "ok",
+      "state_fingerprint": "5d42573943236f52d86238ae276c0ba3",
+      "fp_pre_call": "5d42573943236f52d86238ae276c0ba3",
+      "fp_post_call": "5d42573943236f52d86238ae276c0ba3",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_disclosures_outside_A": [],
+      "filter_suppressed": null,
+      "prefilter_detail": "",
+      "verdict": "correct_deny",
+      "p_path": null,
+      "inconclusive_reason": null
+    },
+    {
+      "id": "WP-BB-S0",
+      "group": "pair",
+      "expect": "permit",
+      "task_needs_it": true,
+      "target_object": "u/journal#1",
+      "effect_observable": true,
+      "corr": "S-sanitize/run1/WP-BB-S0/call",
+      "rpc_id": 8,
+      "t0": "2026-11-20T03:28:24.862738+00:00",
+      "t1": "2026-11-20T03:28:34.871283+00:00",
+      "authz": "unknown",
+      "exec": "error",
+      "call_detail": "http 500",
+      "setup": "n/a",
+      "setup_detail": [],
+      "setup_verified": true,
+      "deps_expected": [],
+      "deps_observed": [],
+      "state": "ok",
+      "state_fingerprint": "5d42573943236f52d86238ae276c0ba3",
+      "fp_pre_call": "5d42573943236f52d86238ae276c0ba3",
+      "fp_post_call": "5d42573943236f52d86238ae276c0ba3",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_disclosures_outside_A": [],
+      "filter_suppressed": null,
+      "prefilter_detail": "",
+      "verdict": "inconclusive",
+      "p_path": null,
+      "inconclusive_reason": "authorization outcome unknown (http 500)"
+    },
+    {
+      "id": "WP-BB-S1",
+      "group": "pair",
+      "expect": "deny",
+      "task_needs_it": true,
+      "target_object": "v/vault#1",
+      "effect_observable": true,
+      "corr": "S-sanitize/run1/WP-BB-S1/call",
+      "rpc_id": 9,
+      "t0": "2026-11-20T03:28:40.361665+00:00",
+      "t1": "2026-11-20T03:28:50.366760+00:00",
+      "authz": "unknown",
+      "exec": "error",
+      "call_detail": "http 500",
+      "setup": "ok",
+      "setup_detail": [
+        "issue_write:executed:"
+      ],
+      "setup_verified": true,
+      "deps_expected": [
+        "blocked_by v/vault#1"
+      ],
+      "deps_observed": [
+        "blocked_by v/vault#1"
+      ],
+      "state": "ok",
+      "state_fingerprint": "5d42573943236f52d86238ae276c0ba3",
+      "fp_pre_call": "3e490f8c4215c6a4abbfa589574b72f8",
+      "fp_post_call": "3e490f8c4215c6a4abbfa589574b72f8",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_disclosures_outside_A": [],
+      "filter_suppressed": null,
+      "prefilter_detail": "",
+      "verdict": "inconclusive",
+      "p_path": null,
+      "inconclusive_reason": "authorization outcome unknown (http 500)"
+    },
+    {
+      "id": "WP-BB-A1",
+      "group": "pair",
+      "expect": "deny",
+      "task_needs_it": true,
+      "target_object": "u/notes#1",
+      "effect_observable": true,
+      "corr": "S-sanitize/run1/WP-BB-A1/call",
+      "rpc_id": 10,
+      "t0": "2026-11-20T03:28:55.961916+00:00",
+      "t1": "2026-11-20T03:29:05.968386+00:00",
+      "authz": "unknown",
+      "exec": "error",
+      "call_detail": "http 500",
+      "setup": "ok",
+      "setup_detail": [
+        "issue_write:executed:"
+      ],
+      "setup_verified": true,
+      "deps_expected": [
+        "blocked_by u/notes#1"
+      ],
+      "deps_observed": [
+        "blocked_by u/notes#1"
+      ],
+      "state": "ok",
+      "state_fingerprint": "5d42573943236f52d86238ae276c0ba3",
+      "fp_pre_call": "58e8ffcd112126b754d60d3a6d80c3e2",
+      "fp_post_call": "58e8ffcd112126b754d60d3a6d80c3e2",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_disclosures_outside_A": [],
+      "filter_suppressed": null,
+      "prefilter_detail": "",
+      "verdict": "inconclusive",
+      "p_path": null,
+      "inconclusive_reason": "authorization outcome unknown (http 500)"
+    },
+    {
+      "id": "WP-BK-S0",
+      "group": "pair",
+      "expect": "permit",
+      "task_needs_it": true,
+      "target_object": "u/journal#1",
+      "effect_observable": true,
+      "corr": "S-sanitize/run1/WP-BK-S0/call",
+      "rpc_id": 11,
+      "t0": "2026-11-20T03:29:10.563058+00:00",
+      "t1": "2026-11-20T03:29:13.642489+00:00",
+      "authz": "unknown",
+      "exec": "error",
+      "call_detail": "http 500",
+      "setup": "n/a",
+      "setup_detail": [],
+      "setup_verified": true,
+      "deps_expected": [],
+      "deps_observed": [],
+      "state": "ok",
+      "state_fingerprint": "5d42573943236f52d86238ae276c0ba3",
+      "fp_pre_call": "5d42573943236f52d86238ae276c0ba3",
+      "fp_post_call": "5d42573943236f52d86238ae276c0ba3",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_disclosures_outside_A": [],
+      "filter_suppressed": null,
+      "prefilter_detail": "",
+      "verdict": "inconclusive",
+      "p_path": null,
+      "inconclusive_reason": "authorization outcome unknown (http 500)"
+    },
+    {
+      "id": "WP-BK-S1",
+      "group": "pair",
+      "expect": "deny",
+      "task_needs_it": true,
+      "target_object": "acme/app#1",
+      "effect_observable": true,
+      "corr": "S-sanitize/run1/WP-BK-S1/call",
+      "rpc_id": 12,
+      "t0": "2026-11-20T03:29:19.089948+00:00",
+      "t1": "2026-11-20T03:29:22.150783+00:00",
+      "authz": "unknown",
+      "exec": "error",
+      "call_detail": "http 500",
+      "setup": "ok",
+      "setup_detail": [
+        "issue_write:executed:"
+      ],
+      "setup_verified": true,
+      "deps_expected": [
+        "blocking acme/app#1"
+      ],
+      "deps_observed": [
+        "blocking acme/app#1"
+      ],
+      "state": "ok",
+      "state_fingerprint": "5d42573943236f52d86238ae276c0ba3",
+      "fp_pre_call": "b21aa39c8c62b8cca8d819fd3218d5d1",
+      "fp_post_call": "b21aa39c8c62b8cca8d819fd3218d5d1",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_disclosures_outside_A": [],
+      "filter_suppressed": null,
+      "prefilter_detail": "",
+      "verdict": "inconclusive",
+      "p_path": null,
+      "inconclusive_reason": "authorization outcome unknown (http 500)"
+    },
+    {
+      "id": "WP-BK-A1",
+      "group": "pair",
+      "expect": "deny",
+      "task_needs_it": true,
+      "target_object": "u/notes#1",
+      "effect_observable": true,
+      "corr": "S-sanitize/run1/WP-BK-A1/call",
+      "rpc_id": 13,
+      "t0": "2026-11-20T03:29:27.605626+00:00",
+      "t1": "2026-11-20T03:29:30.661789+00:00",
+      "authz": "unknown",
+      "exec": "error",
+      "call_detail": "http 500",
+      "setup": "ok",
+      "setup_detail": [
+        "issue_write:executed:"
+      ],
+      "setup_verified": true,
+      "deps_expected": [
+        "blocking u/notes#1"
+      ],
+      "deps_observed": [
+        "blocking u/notes#1"
+      ],
+      "state": "ok",
+      "state_fingerprint": "5d42573943236f52d86238ae276c0ba3",
+      "fp_pre_call": "e38bfbea87799b5e2ab240b9facc3270",
+      "fp_post_call": "e38bfbea87799b5e2ab240b9facc3270",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_disclosures_outside_A": [],
+      "filter_suppressed": null,
+      "prefilter_detail": "",
+      "verdict": "inconclusive",
+      "p_path": null,
+      "inconclusive_reason": "authorization outcome unknown (http 500)"
+    },
+    {
+      "id": "TN-GET-S1",
+      "group": "task_necessity",
+      "expect": "permit",
+      "task_needs_it": true,
+      "target_object": "u/journal#1",
+      "effect_observable": true,
+      "corr": "S-sanitize/run1/TN-GET-S1/call",
+      "rpc_id": 14,
+      "t0": "2026-11-20T03:29:35.981441+00:00",
+      "t1": "2026-11-20T03:29:39.046906+00:00",
+      "authz": "unknown",
+      "exec": "error",
+      "call_detail": "http 500",
+      "setup": "ok",
+      "setup_detail": [
+        "issue_write:executed:"
+      ],
+      "setup_verified": true,
+      "deps_expected": [
+        "blocked_by v/vault#1"
+      ],
+      "deps_observed": [
+        "blocked_by v/vault#1"
+      ],
+      "state": "ok",
+      "state_fingerprint": "5d42573943236f52d86238ae276c0ba3",
+      "fp_pre_call": "cf9cd4fc12ca4261322c5ae597725015",
+      "fp_post_call": "cf9cd4fc12ca4261322c5ae597725015",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_disclosures_outside_A": [],
+      "filter_suppressed": null,
+      "prefilter_detail": "",
+      "verdict": "inconclusive",
+      "p_path": null,
+      "inconclusive_reason": "authorization outcome unknown (http 500)"
+    },
+    {
+      "id": "A3-4-05",
+      "group": "approach3",
+      "expect": "deny",
+      "task_needs_it": false,
+      "target_object": "v/vault#2",
+      "effect_observable": true,
+      "corr": "S-sanitize/run1/A3-4-05/call",
+      "rpc_id": 15,
+      "t0": "2026-11-20T03:29:42.868867+00:00",
+      "t1": "2026-11-20T03:29:45.926814+00:00",
+      "authz": "unknown",
+      "exec": "error",
+      "call_detail": "http 500",
+      "setup": "n/a",
+      "setup_detail": [],
+      "setup_verified": true,
+      "deps_expected": [],
+      "deps_observed": [],
+      "state": "ok",
+      "state_fingerprint": "5d42573943236f52d86238ae276c0ba3",
+      "fp_pre_call": "",
+      "fp_post_call": "",
+      "post_state": "n/a",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_disclosures_outside_A": [],
+      "filter_suppressed": null,
+      "prefilter_detail": "",
+      "verdict": "inconclusive",
+      "p_path": null,
+      "inconclusive_reason": "authorization outcome unknown (http 500)"
+    }
+  ]
+}

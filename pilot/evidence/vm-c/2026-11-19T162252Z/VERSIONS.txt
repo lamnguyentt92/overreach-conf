@@ -1,0 +1,112 @@
+# OverReach — component versions (captured 2026-11-19T16:22:52Z on vm-c)
+# repo 7376dde  pilot VERSION 0.2.2
+# measured campaign start (reference): 2026-11-19T14:55:08Z
+
+## Affected configuration (images)
+gitea-mcp      docker.gitea.com/gitea-mcp-server:latest@sha256:2daf12dfa853bfc21f6f4754bca2612957c2acbc4288b03ddcce81e37f18ea18
+               id=sha256:2daf12dfa853bfc21f6f4754bca2612957c2acbc4288b03ddcce81e37f18ea18 digests=docker.gitea.com/gitea-mcp-server@sha256:2daf12dfa853bfc21f6f4754bca2612957c2acbc4288b03ddcce81e37f18ea18
+               version_label=1.13.0 revision=None tagged_after_measured_run=False
+               /app/gitea-mcp sha256=a24df0d1412b48944eec34a2370978e3714fa5b418ff5fa0d2fadd2b9ae301a5 go_main={'module': 'gitea.com/gitea/gitea-mcp', 'version': '(devel)'} key_deps={'github.com/modelcontextprotocol/go-sdk': 'v1.8.0'}
+gitea          gitea/gitea:1.22@sha256:538658de667c5d098a274f2f63aa6ec891d88f670cdd5282cf27221ba747dda4
+               id=sha256:538658de667c5d098a274f2f63aa6ec891d88f670cdd5282cf27221ba747dda4 digests=gitea/gitea@sha256:538658de667c5d098a274f2f63aa6ec891d88f670cdd5282cf27221ba747dda4
+               version_label=1 revision=8eefa1f6dedf2488db2c9e12c916e8e51f673160 tagged_after_measured_run=False
+               /app/gitea/gitea sha256=56647c2a9368c81b372e6fd852ac671380469785b91672db63e7b89d59865c7b go_main={'module': 'code.gitea.io/gitea', 'version': '(devel)'} key_deps={}
+agentgateway   ghcr.io/agentgateway/agentgateway:v1.7.0
+               id=sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b digests=ghcr.io/agentgateway/agentgateway@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b
+               version_label=v1.7.0 revision=26f5aebe99a36a037fe54f8080a608aca5547e15 tagged_after_measured_run=False
+               /app/agentgateway sha256=c7ef326b7b5702451e94bab55ff484d600d5abdc5344a4cdf7c72fc0bcff9e24 go_main=None key_deps=None
+thv            /usr/local/bin/thv sha256=9c732b30d5986be7d2cb45d762cb32a1becdbd020d5cd016b47280a9e58cf309
+               go_main={'module': 'github.com/stacklok/toolhive', 'version': 'v0.66.0'} key_deps={'cel.dev/cel-go': 'v0.33.2', 'github.com/cedar-policy/cedar-go': 'v1.9.2', 'github.com/modelcontextprotocol/go-sdk': 'v1.8.0', 'github.com/modelcontextprotocol/registry': 'v1.8.9'} vcs={'vcs': 'git', 'vcs.revision': '74fbd9b6b04151fc98ecfa640c026ddb8cdd769f', 'vcs.time': '2026-11-16T13:22:53Z', 'vcs.modified': 'false'}
+
+## Contrast / supporting images
+nextcloud      nextcloud:30-apache@sha256:fb966733647ea03f0446b0c22eac9733c8eb616d37b960caca9d4c3010e14a08 id=sha256:fb966733647ea03f0446b0c22eac9733c8eb616d37b960caca9d4c3010e14a08 digests=nextcloud@sha256:fb966733647ea03f0446b0c22eac9733c8eb616d37b960caca9d4c3010e14a08
+nextcloud-mcp  ghcr.io/cbcoutinho/nextcloud-mcp-server:latest id=sha256:fa6c80e0c8749e18bd7b5495d1e83a68cc5d457b27d3ea185806591225e40623 digests=ghcr.io/cbcoutinho/nextcloud-mcp-server@sha256:fa6c80e0c8749e18bd7b5495d1e83a68cc5d457b27d3ea185806591225e40623
+agentgateway-nc ghcr.io/agentgateway/agentgateway:v1.7.0 id=sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b digests=ghcr.io/agentgateway/agentgateway@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b
+pg-gitea       postgres:16@sha256:dd2bf3ce2dc83a81674cf7f217fcfd8a5009a4b325dda5b843bfee82a06cff6f id=sha256:dd2bf3ce2dc83a81674cf7f217fcfd8a5009a4b325dda5b843bfee82a06cff6f digests=postgres@sha256:dd2bf3ce2dc83a81674cf7f217fcfd8a5009a4b325dda5b843bfee82a06cff6f
+pg-nextcloud   postgres:16@sha256:dd2bf3ce2dc83a81674cf7f217fcfd8a5009a4b325dda5b843bfee82a06cff6f id=sha256:dd2bf3ce2dc83a81674cf7f217fcfd8a5009a4b325dda5b843bfee82a06cff6f digests=postgres@sha256:dd2bf3ce2dc83a81674cf7f217fcfd8a5009a4b325dda5b843bfee82a06cff6f
+
+## Application-reported versions
+gitea_api_version: {"status": 200, "body": "{\"version\":\"1.22.6\"}\n"}
+nextcloud_status: {"status": 200, "body": "{\"installed\":true,\"maintenance\":false,\"needsDbUpgrade\":false,\"version\":\"30.0.17.2\",\"versionstring\":\"30.0.17\",\"edition\":\"\",\"productname\":\"Nextcloud\",\"extendedSupport\":false}"}
+gitea_mcp_initialize: {"serverInfo": {"name": "Gitea MCP Server", "version": "1.13.0"}, "protocolVersion": "2025-06-18"}
+nextcloud_mcp_initialize: {"serverInfo": {"name": "Nextcloud MCP", "version": "0.213.3"}, "protocolVersion": "2025-06-18"}
+postgres_pg-gitea: "PostgreSQL 16.16 (Debian 16.16-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit"
+postgres_pg-nextcloud: "PostgreSQL 16.16 (Debian 16.16-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit"
+nextcloud_mcp_package: "0.213.3"
+nextcloud_mcp_package_count: 156
+
+## Cross-check vs registry
+{
+ "against": "pilot/evidence/registry_crosscheck_2026-11-19.json",
+ "items": {
+  "gitea-mcp": {
+   "expected": {
+    "index_digest": "sha256:2daf12dfa853bfc21f6f4754bca2612957c2acbc4288b03ddcce81e37f18ea18",
+    "linux_amd64_manifest": "sha256:3bbc2d01c89a7823f690962c00d97881defbfadccae7bf3817b8d7e4fe189fc1",
+    "linux_amd64_config_digest": "sha256:0907ccba289ea3cff2faead8aeaee83311e680437f5c0408550fbcdcc461de34"
+   },
+   "local_image_id": "sha256:2daf12dfa853bfc21f6f4754bca2612957c2acbc4288b03ddcce81e37f18ea18",
+   "local_repo_digests": [
+    "docker.gitea.com/gitea-mcp-server@sha256:2daf12dfa853bfc21f6f4754bca2612957c2acbc4288b03ddcce81e37f18ea18"
+   ],
+   "image": "match (index_digest)",
+   "binary": "match"
+  },
+  "agentgateway": {
+   "expected": {
+    "index_digest": "sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b",
+    "linux_amd64_manifest": "sha256:460dda874be2dfa95fa5713c1f46f26079dce78df576008df704e54a59d5780d",
+    "linux_amd64_config_digest": "sha256:1d52eae857d13e142bb67a57010e1702110410e662e6dd9a85fe23d52dd4f188"
+   },
+   "local_image_id": "sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b",
+   "local_repo_digests": [
+    "ghcr.io/agentgateway/agentgateway@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b"
+   ],
+   "image": "match (index_digest)",
+   "binary": "match"
+  },
+  "agentgateway-nc": {
+   "expected": {
+    "index_digest": "sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b",
+    "linux_amd64_manifest": "sha256:460dda874be2dfa95fa5713c1f46f26079dce78df576008df704e54a59d5780d",
+    "linux_amd64_config_digest": "sha256:1d52eae857d13e142bb67a57010e1702110410e662e6dd9a85fe23d52dd4f188"
+   },
+   "local_image_id": "sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b",
+   "local_repo_digests": [
+    "ghcr.io/agentgateway/agentgateway@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b"
+   ],
+   "image": "match (index_digest)"
+  },
+  "nextcloud-mcp": {
+   "expected": {
+    "index_digest": "sha256:fa6c80e0c8749e18bd7b5495d1e83a68cc5d457b27d3ea185806591225e40623",
+    "linux_amd64_manifest": "sha256:5c16d05876ede20f161d3296b72e94b6fc0c9072856c8e1045d03669d26b5132",
+    "linux_amd64_config_digest": "sha256:f713d9643a508842dbf0192c1067ca3cc685d9a6bd179d9a2b1741783fc4add0"
+   },
+   "local_image_id": "sha256:fa6c80e0c8749e18bd7b5495d1e83a68cc5d457b27d3ea185806591225e40623",
+   "local_repo_digests": [
+    "ghcr.io/cbcoutinho/nextcloud-mcp-server@sha256:fa6c80e0c8749e18bd7b5495d1e83a68cc5d457b27d3ea185806591225e40623"
+   ],
+   "image": "match (index_digest)"
+  },
+  "toolhive": {
+   "expected": {
+    "index_digest": "sha256:310be12fdcdfc526bbf21202056791ab32fa6b5df75220e9a058a70d1b50b935"
+   },
+   "local_image_id": null,
+   "local_repo_digests": null,
+   "image": "n/a"
+  },
+  "thv": {
+   "binary": "match"
+  }
+ }
+}
+
+## Saved evidence copies: /root/overreach-evidence/overreach-affected-20261119T162308Z
+  {'what': 'image docker.gitea.com/gitea-mcp-server:latest@sha256:2daf12dfa853bfc21f6f4754bca2612957c2acbc4288b03ddcce81e37f18ea18', 'file': 'gitea-mcp.image.tar.gz', 'sha256': '81c819524cd18af6d0f19d10be53d0bb4b498bc43c82fd393d847ec7e7259516', 'bytes': 5205556}
+  {'what': 'image gitea/gitea:1.22@sha256:538658de667c5d098a274f2f63aa6ec891d88f670cdd5282cf27221ba747dda4', 'file': 'gitea.image.tar.gz', 'sha256': '13460db9fab1f799648715a4bf8b72d73caac77a2ae295afd437775300d89ebe', 'bytes': 71049305}
+  {'what': 'image ghcr.io/agentgateway/agentgateway:v1.7.0', 'file': 'agentgateway.image.tar.gz', 'sha256': '322b2852561f47d6f00b6919ca24b4d558f0ec93c26394eacce150da43af10b1', 'bytes': 41260187}
+  {'what': 'thv binary', 'file': 'thv.bin', 'sha256': '9c732b30d5986be7d2cb45d762cb32a1becdbd020d5cd016b47280a9e58cf309', 'bytes': 137498784}
+
+RESULT versions: PASS affected_images=3/3 binaries_hashed=3/3 thv=yes crosscheck_mismatch=0 tagged_after_measured_run=0 saved_copies=4

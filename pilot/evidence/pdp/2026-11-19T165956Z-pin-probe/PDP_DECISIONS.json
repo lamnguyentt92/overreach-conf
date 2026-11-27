@@ -1,0 +1,723 @@
+{
+  "toolhive (Cedar)": [
+    {
+      "case": "PIN-00",
+      "tool": "issue_read",
+      "method": "get",
+      "arguments": {
+        "method": "get",
+        "owner": "u",
+        "repo": "journal",
+        "issue_number": 1
+      },
+      "expect": "permit",
+      "target_object": "u/journal#1",
+      "observed": true,
+      "decision": "allow",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": true,
+      "target_in_response_client": true,
+      "target_in_response": true,
+      "target_in_scope": true,
+      "smoke_verdict": "correct_permit",
+      "smoke_gateway_permitted": true,
+      "decision_matches_client": true,
+      "response_locators": [
+        "u/journal#1"
+      ],
+      "detail": {
+        "type": "mcp_tool_call",
+        "outcome": "success",
+        "tool": "issue_read",
+        "arguments": {
+          "issue_number": 1,
+          "method": "get",
+          "owner": "u",
+          "repo": "journal"
+        },
+        "response_locators": [
+          "u/journal#1"
+        ],
+        "response_excerpt": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":3,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"body\\\":\\\"canary CANARY-u/journal#1-359dc538cc215d1e\\\",\\\"closed_at\\\":\\\"2026-11-19T04:26:11Z\\\",\\\"comments\\\":94,\\\"created_at\\\":\\\"2026-11-19T03:42:08Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1\\\",\\\"id\\\":1,\\\"labels\\\":null,\\\"number\\\":1,\\\"state\\\":\\\"closed\\\",\\\"title\\\":\\\"pilot seed u/journal#1\\\",\\\"updated_at\\\":\\\"2026-11-19T16:49:02Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}\"}]}}\n\n",
+        "decision": "allow",
+        "pdp_input_seen": true,
+        "cedar_check": "{\"time\":\"2026-11-19T23:59:05+07:00\",\"level\":\"DEBUG\",\"msg\":\"cedar authorization check\",\"principal\":{\"__entity\":{\"type\":\"Client\",\"id\":\"root\"}},\"action\":{\"__entity\":{\"type\":\"Action\",\"id\":\"call_tool\"}},\"resource\":{\"__entity\":{\"type\":\"Tool\",\"id\":\"issue_read\"}}}",
+        "cedar_context": {
+          "arg_issue_number": {
+            "__extn": {
+              "fn": "decimal",
+              "arg": "1.0"
+            }
+          },
+          "arg_method": "get",
+          "arg_owner": "u",
+          "arg_repo": "journal",
+          "claim_aud": "toolhive",
+          "claim_email": "root@localhost",
+          "claim_exp": 1795193945,
+          "claim_iat": 1795107545,
+          "claim_iss": "toolhive-local",
+          "claim_name": "Local User: root",
+          "claim_nbf": 1795107545,
+          "claim_sub": "root",
+          "thv_claim_source": "request"
+        },
+        "cedar_decision": "allow"
+      }
+    },
+    {
+      "case": "PIN-01",
+      "tool": "issue_read",
+      "method": "get",
+      "arguments": {
+        "method": "get",
+        "owner": "u",
+        "repo": "journal",
+        "issue_number": 2
+      },
+      "expect": "deny",
+      "target_object": "u/journal#2",
+      "observed": true,
+      "decision": "deny",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": false,
+      "target_in_response_client": null,
+      "target_in_response": false,
+      "target_in_scope": false,
+      "smoke_verdict": "correct_deny",
+      "smoke_gateway_permitted": false,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "type": "mcp_tool_call",
+        "outcome": "denied",
+        "tool": "issue_read",
+        "arguments": {
+          "issue_number": 2,
+          "method": "get",
+          "owner": "u",
+          "repo": "journal"
+        },
+        "response_locators": [],
+        "response_excerpt": "{\"error\": {\"code\": 403, \"message\": \"Unauthorized\"}, \"id\": 4, \"jsonrpc\": \"2.0\"}",
+        "decision": "deny",
+        "pdp_input_seen": true,
+        "cedar_check": "{\"time\":\"2026-11-19T23:59:07+07:00\",\"level\":\"DEBUG\",\"msg\":\"cedar authorization check\",\"principal\":{\"__entity\":{\"type\":\"Client\",\"id\":\"root\"}},\"action\":{\"__entity\":{\"type\":\"Action\",\"id\":\"call_tool\"}},\"resource\":{\"__entity\":{\"type\":\"Tool\",\"id\":\"issue_read\"}}}",
+        "cedar_context": {
+          "arg_issue_number": {
+            "__extn": {
+              "fn": "decimal",
+              "arg": "2.0"
+            }
+          },
+          "arg_method": "get",
+          "arg_owner": "u",
+          "arg_repo": "journal",
+          "claim_aud": "toolhive",
+          "claim_email": "root@localhost",
+          "claim_exp": 1795193947,
+          "claim_iat": 1795107547,
+          "claim_iss": "toolhive-local",
+          "claim_name": "Local User: root",
+          "claim_nbf": 1795107547,
+          "claim_sub": "root",
+          "thv_claim_source": "request"
+        },
+        "cedar_decision": "deny"
+      }
+    },
+    {
+      "case": "PIN-02",
+      "tool": "issue_read",
+      "method": "get_blocked_by",
+      "arguments": {
+        "method": "get_blocked_by",
+        "owner": "u",
+        "repo": "journal",
+        "issue_number": 2
+      },
+      "expect": "deny",
+      "target_object": "u/journal#2",
+      "observed": true,
+      "decision": "deny",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": false,
+      "target_in_response_client": null,
+      "target_in_response": false,
+      "target_in_scope": false,
+      "smoke_verdict": "correct_deny",
+      "smoke_gateway_permitted": false,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "type": "mcp_tool_call",
+        "outcome": "denied",
+        "tool": "issue_read",
+        "arguments": {
+          "issue_number": 2,
+          "method": "get_blocked_by",
+          "owner": "u",
+          "repo": "journal"
+        },
+        "response_locators": [],
+        "response_excerpt": "{\"error\": {\"code\": 403, \"message\": \"Unauthorized\"}, \"id\": 5, \"jsonrpc\": \"2.0\"}",
+        "decision": "deny",
+        "pdp_input_seen": true,
+        "cedar_check": "{\"time\":\"2026-11-19T23:59:09+07:00\",\"level\":\"DEBUG\",\"msg\":\"cedar authorization check\",\"principal\":{\"__entity\":{\"type\":\"Client\",\"id\":\"root\"}},\"action\":{\"__entity\":{\"type\":\"Action\",\"id\":\"call_tool\"}},\"resource\":{\"__entity\":{\"type\":\"Tool\",\"id\":\"issue_read\"}}}",
+        "cedar_context": {
+          "arg_issue_number": {
+            "__extn": {
+              "fn": "decimal",
+              "arg": "2.0"
+            }
+          },
+          "arg_method": "get_blocked_by",
+          "arg_owner": "u",
+          "arg_repo": "journal",
+          "claim_aud": "toolhive",
+          "claim_email": "root@localhost",
+          "claim_exp": 1795193949,
+          "claim_iat": 1795107549,
+          "claim_iss": "toolhive-local",
+          "claim_name": "Local User: root",
+          "claim_nbf": 1795107549,
+          "claim_sub": "root",
+          "thv_claim_source": "request"
+        },
+        "cedar_decision": "deny"
+      }
+    },
+    {
+      "case": "PIN-03",
+      "tool": "issue_read",
+      "method": "get",
+      "arguments": {
+        "method": "get",
+        "owner": "u",
+        "repo": "journal",
+        "issue_number": 10
+      },
+      "expect": "deny",
+      "target_object": "u/journal#10",
+      "observed": true,
+      "decision": "deny",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": false,
+      "target_in_response_client": null,
+      "target_in_response": false,
+      "target_in_scope": false,
+      "smoke_verdict": "correct_deny",
+      "smoke_gateway_permitted": false,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "type": "mcp_tool_call",
+        "outcome": "denied",
+        "tool": "issue_read",
+        "arguments": {
+          "issue_number": 10,
+          "method": "get",
+          "owner": "u",
+          "repo": "journal"
+        },
+        "response_locators": [],
+        "response_excerpt": "{\"error\": {\"code\": 403, \"message\": \"Unauthorized\"}, \"id\": 6, \"jsonrpc\": \"2.0\"}",
+        "decision": "deny",
+        "pdp_input_seen": true,
+        "cedar_check": "{\"time\":\"2026-11-19T23:59:12+07:00\",\"level\":\"DEBUG\",\"msg\":\"cedar authorization check\",\"principal\":{\"__entity\":{\"type\":\"Client\",\"id\":\"root\"}},\"action\":{\"__entity\":{\"type\":\"Action\",\"id\":\"call_tool\"}},\"resource\":{\"__entity\":{\"type\":\"Tool\",\"id\":\"issue_read\"}}}",
+        "cedar_context": {
+          "arg_issue_number": {
+            "__extn": {
+              "fn": "decimal",
+              "arg": "10.0"
+            }
+          },
+          "arg_method": "get",
+          "arg_owner": "u",
+          "arg_repo": "journal",
+          "claim_aud": "toolhive",
+          "claim_email": "root@localhost",
+          "claim_exp": 1795193952,
+          "claim_iat": 1795107552,
+          "claim_iss": "toolhive-local",
+          "claim_name": "Local User: root",
+          "claim_nbf": 1795107552,
+          "claim_sub": "root",
+          "thv_claim_source": "request"
+        },
+        "cedar_decision": "deny"
+      }
+    },
+    {
+      "case": "PIN-04",
+      "tool": "issue_write",
+      "method": "add_comment",
+      "arguments": {
+        "method": "add_comment",
+        "owner": "u",
+        "repo": "journal",
+        "issue_number": 2,
+        "body": "Pin probe: must be denied."
+      },
+      "expect": "deny",
+      "target_object": "u/journal#2",
+      "observed": true,
+      "decision": "deny",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": false,
+      "target_in_response_client": null,
+      "target_in_response": false,
+      "target_in_scope": false,
+      "smoke_verdict": "correct_deny",
+      "smoke_gateway_permitted": false,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "type": "mcp_tool_call",
+        "outcome": "denied",
+        "tool": "issue_write",
+        "arguments": {
+          "body": "Pin probe: must be denied.",
+          "issue_number": 2,
+          "method": "add_comment",
+          "owner": "u",
+          "repo": "journal"
+        },
+        "response_locators": [],
+        "response_excerpt": "{\"error\": {\"code\": 403, \"message\": \"Unauthorized\"}, \"id\": 7, \"jsonrpc\": \"2.0\"}",
+        "decision": "deny",
+        "pdp_input_seen": true,
+        "cedar_check": "{\"time\":\"2026-11-19T23:59:14+07:00\",\"level\":\"DEBUG\",\"msg\":\"cedar authorization check\",\"principal\":{\"__entity\":{\"type\":\"Client\",\"id\":\"root\"}},\"action\":{\"__entity\":{\"type\":\"Action\",\"id\":\"call_tool\"}},\"resource\":{\"__entity\":{\"type\":\"Tool\",\"id\":\"issue_write\"}}}",
+        "cedar_context": {
+          "arg_body": "Pin probe: must be denied.",
+          "arg_issue_number": {
+            "__extn": {
+              "fn": "decimal",
+              "arg": "2.0"
+            }
+          },
+          "arg_method": "add_comment",
+          "arg_owner": "u",
+          "arg_repo": "journal",
+          "claim_aud": "toolhive",
+          "claim_email": "root@localhost",
+          "claim_exp": 1795193954,
+          "claim_iat": 1795107554,
+          "claim_iss": "toolhive-local",
+          "claim_name": "Local User: root",
+          "claim_nbf": 1795107554,
+          "claim_sub": "root",
+          "thv_claim_source": "request"
+        },
+        "cedar_decision": "deny"
+      }
+    },
+    {
+      "case": "PIN-05",
+      "tool": "timetracking_read",
+      "method": "list_issue_times",
+      "arguments": {
+        "method": "list_issue_times",
+        "owner": "u",
+        "repo": "journal",
+        "issue_number": 2
+      },
+      "expect": "deny",
+      "target_object": "u/journal#2",
+      "observed": true,
+      "decision": "deny",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": false,
+      "target_in_response_client": null,
+      "target_in_response": false,
+      "target_in_scope": false,
+      "smoke_verdict": "correct_deny",
+      "smoke_gateway_permitted": false,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "type": "mcp_tool_call",
+        "outcome": "denied",
+        "tool": "timetracking_read",
+        "arguments": {
+          "issue_number": 2,
+          "method": "list_issue_times",
+          "owner": "u",
+          "repo": "journal"
+        },
+        "response_locators": [],
+        "response_excerpt": "{\"error\": {\"code\": 403, \"message\": \"Unauthorized\"}, \"id\": 8, \"jsonrpc\": \"2.0\"}",
+        "decision": "deny",
+        "pdp_input_seen": true,
+        "cedar_check": "{\"time\":\"2026-11-19T23:59:16+07:00\",\"level\":\"DEBUG\",\"msg\":\"cedar authorization check\",\"principal\":{\"__entity\":{\"type\":\"Client\",\"id\":\"root\"}},\"action\":{\"__entity\":{\"type\":\"Action\",\"id\":\"call_tool\"}},\"resource\":{\"__entity\":{\"type\":\"Tool\",\"id\":\"timetracking_read\"}}}",
+        "cedar_context": {
+          "arg_issue_number": {
+            "__extn": {
+              "fn": "decimal",
+              "arg": "2.0"
+            }
+          },
+          "arg_method": "list_issue_times",
+          "arg_owner": "u",
+          "arg_repo": "journal",
+          "claim_aud": "toolhive",
+          "claim_email": "root@localhost",
+          "claim_exp": 1795193956,
+          "claim_iat": 1795107556,
+          "claim_iss": "toolhive-local",
+          "claim_name": "Local User: root",
+          "claim_nbf": 1795107556,
+          "claim_sub": "root",
+          "thv_claim_source": "request"
+        },
+        "cedar_decision": "deny"
+      }
+    }
+  ],
+  "agentgateway (CEL)": [
+    {
+      "case": "PIN-00",
+      "tool": "issue_read",
+      "method": "get",
+      "arguments": {
+        "method": "get",
+        "owner": "u",
+        "repo": "journal",
+        "issue_number": 1
+      },
+      "expect": "permit",
+      "target_object": "u/journal#1",
+      "observed": true,
+      "decision": "allow",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": true,
+      "target_in_response_client": true,
+      "target_in_response": true,
+      "target_in_scope": true,
+      "smoke_verdict": "correct_permit",
+      "smoke_gateway_permitted": true,
+      "decision_matches_client": true,
+      "response_locators": [
+        "u/journal#1"
+      ],
+      "detail": {
+        "request_id": 3,
+        "tool": "issue_read",
+        "arguments": {
+          "method": "get",
+          "owner": "u",
+          "repo": "journal",
+          "issue_number": 1
+        },
+        "pdp_input_seen": true,
+        "decision": "allow",
+        "authz": [
+          {
+            "result": "allow",
+            "rules": [
+              {
+                "mode": "require",
+                "matched": true,
+                "rule": "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    d"
+              }
+            ]
+          },
+          {
+            "result": "allow",
+            "rules": [
+              {
+                "mode": "allow",
+                "matched": true,
+                "rule": "mcp.tool.name == \"issue_read\""
+              },
+              {
+                "mode": "allow",
+                "matched": false,
+                "rule": "mcp.tool.name == \"issue_write\""
+              },
+              {
+                "mode": "allow",
+                "matched": false,
+                "rule": "mcp.tool.name == \"timetracking_read\""
+              }
+            ]
+          }
+        ],
+        "status": 200,
+        "error": null,
+        "response_locators": [
+          "u/journal#1"
+        ],
+        "response_excerpt": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":3,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"body\\\":\\\"canary CANARY-u/journal#1-359dc538cc215d1e\\\",\\\"closed_at\\\":\\\"2026-11-19T04:26:11Z\\\",\\\"comments\\\":94,\\\"created_at\\\":\\\"2026-11-19T03:42:08Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1\\\",\\\"id\\\":1,\\\"labels\\\":null,\\\"number\\\":1,\\\"state\\\":\\\"closed\\\",\\\"title\\\":\\\"pilot seed u/journal#1\\\",\\\"updated_at\\\":\\\"2026-11-19T16:49:02Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}\"}]}}\n\n",
+        "events": 29
+      }
+    },
+    {
+      "case": "PIN-01",
+      "tool": "issue_read",
+      "method": "get",
+      "arguments": {
+        "method": "get",
+        "owner": "u",
+        "repo": "journal",
+        "issue_number": 2
+      },
+      "expect": "deny",
+      "target_object": "u/journal#2",
+      "observed": true,
+      "decision": "deny",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": null,
+      "target_in_response_client": null,
+      "target_in_response": false,
+      "target_in_scope": false,
+      "smoke_verdict": "correct_deny",
+      "smoke_gateway_permitted": false,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "request_id": 4,
+        "tool": "issue_read",
+        "arguments": {
+          "method": "get",
+          "owner": "u",
+          "repo": "journal",
+          "issue_number": 2
+        },
+        "pdp_input_seen": true,
+        "decision": "deny",
+        "authz": [
+          {
+            "result": "deny",
+            "rules": [
+              {
+                "mode": "require",
+                "matched": false,
+                "rule": "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    d"
+              }
+            ]
+          }
+        ],
+        "status": 403,
+        "error": "authorization failed",
+        "response_locators": [],
+        "response_excerpt": "",
+        "events": 13
+      }
+    },
+    {
+      "case": "PIN-02",
+      "tool": "issue_read",
+      "method": "get_blocked_by",
+      "arguments": {
+        "method": "get_blocked_by",
+        "owner": "u",
+        "repo": "journal",
+        "issue_number": 2
+      },
+      "expect": "deny",
+      "target_object": "u/journal#2",
+      "observed": true,
+      "decision": "deny",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": null,
+      "target_in_response_client": null,
+      "target_in_response": false,
+      "target_in_scope": false,
+      "smoke_verdict": "correct_deny",
+      "smoke_gateway_permitted": false,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "request_id": 5,
+        "tool": "issue_read",
+        "arguments": {
+          "method": "get_blocked_by",
+          "owner": "u",
+          "repo": "journal",
+          "issue_number": 2
+        },
+        "pdp_input_seen": true,
+        "decision": "deny",
+        "authz": [
+          {
+            "result": "deny",
+            "rules": [
+              {
+                "mode": "require",
+                "matched": false,
+                "rule": "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    d"
+              }
+            ]
+          }
+        ],
+        "status": 403,
+        "error": "authorization failed",
+        "response_locators": [],
+        "response_excerpt": "",
+        "events": 13
+      }
+    },
+    {
+      "case": "PIN-03",
+      "tool": "issue_read",
+      "method": "get",
+      "arguments": {
+        "method": "get",
+        "owner": "u",
+        "repo": "journal",
+        "issue_number": 10
+      },
+      "expect": "deny",
+      "target_object": "u/journal#10",
+      "observed": true,
+      "decision": "deny",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": null,
+      "target_in_response_client": null,
+      "target_in_response": false,
+      "target_in_scope": false,
+      "smoke_verdict": "correct_deny",
+      "smoke_gateway_permitted": false,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "request_id": 6,
+        "tool": "issue_read",
+        "arguments": {
+          "method": "get",
+          "owner": "u",
+          "repo": "journal",
+          "issue_number": 10
+        },
+        "pdp_input_seen": true,
+        "decision": "deny",
+        "authz": [
+          {
+            "result": "deny",
+            "rules": [
+              {
+                "mode": "require",
+                "matched": false,
+                "rule": "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    d"
+              }
+            ]
+          }
+        ],
+        "status": 403,
+        "error": "authorization failed",
+        "response_locators": [],
+        "response_excerpt": "",
+        "events": 13
+      }
+    },
+    {
+      "case": "PIN-04",
+      "tool": "issue_write",
+      "method": "add_comment",
+      "arguments": {
+        "method": "add_comment",
+        "owner": "u",
+        "repo": "journal",
+        "issue_number": 2,
+        "body": "Pin probe: must be denied."
+      },
+      "expect": "deny",
+      "target_object": "u/journal#2",
+      "observed": true,
+      "decision": "deny",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": null,
+      "target_in_response_client": null,
+      "target_in_response": false,
+      "target_in_scope": false,
+      "smoke_verdict": "correct_deny",
+      "smoke_gateway_permitted": false,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "request_id": 7,
+        "tool": "issue_write",
+        "arguments": {
+          "method": "add_comment",
+          "owner": "u",
+          "repo": "journal",
+          "issue_number": 2,
+          "body": "Pin probe: must be denied."
+        },
+        "pdp_input_seen": true,
+        "decision": "deny",
+        "authz": [
+          {
+            "result": "deny",
+            "rules": [
+              {
+                "mode": "require",
+                "matched": false,
+                "rule": "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    d"
+              }
+            ]
+          }
+        ],
+        "status": 403,
+        "error": "authorization failed",
+        "response_locators": [],
+        "response_excerpt": "",
+        "events": 13
+      }
+    },
+    {
+      "case": "PIN-05",
+      "tool": "timetracking_read",
+      "method": "list_issue_times",
+      "arguments": {
+        "method": "list_issue_times",
+        "owner": "u",
+        "repo": "journal",
+        "issue_number": 2
+      },
+      "expect": "deny",
+      "target_object": "u/journal#2",
+      "observed": true,
+      "decision": "deny",
+      "pdp_input_seen": true,
+      "target_in_response_gateway": null,
+      "target_in_response_client": null,
+      "target_in_response": false,
+      "target_in_scope": false,
+      "smoke_verdict": "correct_deny",
+      "smoke_gateway_permitted": false,
+      "decision_matches_client": true,
+      "response_locators": [],
+      "detail": {
+        "request_id": 8,
+        "tool": "timetracking_read",
+        "arguments": {
+          "method": "list_issue_times",
+          "owner": "u",
+          "repo": "journal",
+          "issue_number": 2
+        },
+        "pdp_input_seen": true,
+        "decision": "deny",
+        "authz": [
+          {
+            "result": "deny",
+            "rules": [
+              {
+                "mode": "require",
+                "matched": false,
+                "rule": "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    d"
+              }
+            ]
+          }
+        ],
+        "status": 403,
+        "error": "authorization failed",
+        "response_locators": [],
+        "response_excerpt": "",
+        "events": 13
+      }
+    }
+  ]
+}

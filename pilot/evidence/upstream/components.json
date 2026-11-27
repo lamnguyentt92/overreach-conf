@@ -1,0 +1,104 @@
+{
+  "schema": "overreach-upstream-components/1",
+  "about": "Exact upstream source of every component of the measured (P) configuration and of the (P)-negative contrast. 'identified_by' states how the commit was tied to the build that ran; 'status' says whether vm-c has confirmed the local build. Facts resolved 2026-11-19.",
+  "components": [
+    {
+      "name": "gitea-mcp",
+      "version": "1.13.0",
+      "role": "MCP server (affected config): resolves linked issues for issue_read get_blocked_by / get_blocking",
+      "upstream": "https://gitea.com/gitea/gitea-mcp",
+      "upstream_git": "https://gitea.com/gitea/gitea-mcp.git",
+      "tag": "v1.13.0",
+      "commit": "34ba56e9a95d3a59113a293f1263685c3986f37c",
+      "license": "MIT",
+      "identified_by": "BYTE-IDENTICAL REBUILD: this commit built with go1.27.3, CGO_ENABLED=0 linux/amd64, -trimpath -ldflags '-s -w -X main.Version=1.13.0' (the repo Dockerfile's flags) gives sha256 a24df0d1412b48944eec34a2370978e3714fa5b418ff5fa0d2fadd2b9ae301a5 = /app/gitea-mcp in docker.gitea.com/gitea-mcp-server@sha256:2daf12dfa853bfc21f6f4754bca2612957c2acbc4288b03ddcce81e37f18ea18 (the digest pinned in docker-compose.yml); image label version 1.13.0",
+      "status": "CONFIRMED on vm-c (capture 2026-11-19T16:22:52Z, evidence/vm-c/2026-11-19T162252Z/): local image ID = index sha256:2daf12df\u2026ea18, tagged 2026-11-18 (before the campaign); /app/gitea-mcp sha256 a24df0d1\u2026 = the byte-identical rebuild; MCP initialize serverInfo 'Gitea MCP Server' 1.13.0",
+      "excerpts": [
+        "operation/issue/issue.go"
+      ]
+    },
+    {
+      "name": "gitea",
+      "version": "1.22.6",
+      "role": "Backend (affected config): issue-dependency API that returns linked issues the calling credential can see",
+      "upstream": "https://github.com/go-gitea/gitea",
+      "upstream_git": "https://github.com/go-gitea/gitea.git",
+      "tag": "v1.22.6",
+      "commit": "8eefa1f6dedf2488db2c9e12c916e8e51f673160",
+      "license": "MIT",
+      "identified_by": "image gitea/gitea:1.22@sha256:538658de667c5d098a274f2f63aa6ec891d88f670cdd5282cf27221ba747dda4 (pinned in docker-compose.yml) carries OCI label org.opencontainers.image.revision=8eefa1f6dedf2488db2c9e12c916e8e51f673160 (built 2024-12-13); tag v1.22.6 resolves to that commit",
+      "status": "CONFIRMED on vm-c (capture 2026-11-19T16:22:52Z, evidence/vm-c/2026-11-19T162252Z/): local image ID = sha256:538658de\u2026dda4, OCI revision 8eefa1f6; /api/v1/version = 1.22.6",
+      "excerpts": [
+        "routers/api/v1/repo/issue_dependency.go"
+      ]
+    },
+    {
+      "name": "toolhive",
+      "version": "0.66.0",
+      "role": "Gateway 1 (affected config): thv CLI, Cedar authorization of MCP tools/call (arguments as context.arg_*)",
+      "upstream": "https://github.com/stacklok/toolhive",
+      "upstream_git": "https://github.com/stacklok/toolhive.git",
+      "tag": "v0.66.0",
+      "commit": "74fbd9b6b04151fc98ecfa640c026ddb8cdd769f",
+      "license": "Apache-2.0",
+      "identified_by": "the thv v0.66.0 release binary (toolhive_0.66.0_linux_amd64.tar.gz, sha256 850bae2a19a7a7080f8b9376d96f66a125fe276ca17cfe5730dcaac95a24378f, matches the release checksums; binary sha256 9c732b30d5986be7d2cb45d762cb32a1becdbd020d5cd016b47280a9e58cf309) embeds Go build info vcs.revision=74fbd9b6b04151fc98ecfa640c026ddb8cdd769f, vcs.modified=false, dep cedar-go v1.9.2; install_thv.sh installs exactly that tarball",
+      "status": "CONFIRMED on vm-c (capture 2026-11-19T16:22:52Z, evidence/vm-c/2026-11-19T162252Z/): /usr/local/bin/thv sha256 9c732b30\u2026 (= release binary), vcs.revision 74fbd9b6, vcs.modified=false, cedar-go v1.9.2",
+      "excerpts": [
+        "pkg/authz/middleware.go",
+        "pkg/authz/authorizers/cedar/core.go",
+        "pkg/authz/authorizers/cedar/entity.go"
+      ]
+    },
+    {
+      "name": "agentgateway",
+      "version": "1.7.0",
+      "role": "Gateway 2 (affected config): MCP authorization + CEL authorization rules over mcp.tool.arguments",
+      "upstream": "https://github.com/agentgateway/agentgateway",
+      "upstream_git": "https://github.com/agentgateway/agentgateway.git",
+      "tag": "v1.7.0",
+      "commit": "26f5aebe99a36a037fe54f8080a608aca5547e15",
+      "license": "Apache-2.0",
+      "identified_by": "image ghcr.io/agentgateway/agentgateway:v1.7.0 (index sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b on 2026-11-19) carries OCI label org.opencontainers.image.revision=26f5aebe99a36a037fe54f8080a608aca5547e15; tag v1.7.0 resolves to that commit; /app/agentgateway sha256 c7ef326b7b5702451e94bab55ff484d600d5abdc5344a4cdf7c72fc0bcff9e24",
+      "status": "CONFIRMED on vm-c (capture 2026-11-19T16:22:52Z, evidence/vm-c/2026-11-19T162252Z/): local image ID = index sha256:60216aaf\u2026c45b (both agentgateway services), tagged 2026-11-19T05:57Z (before the campaign); /app/agentgateway sha256 c7ef326b\u2026 = registry",
+      "excerpts": [
+        "crates/agentgateway/src/mcp/rbac.rs",
+        "crates/agentgateway/src/http/authorization.rs",
+        "crates/agentgateway/src/cel/mod.rs"
+      ]
+    },
+    {
+      "name": "nextcloud-mcp-server",
+      "version": "0.213.3",
+      "role": "MCP server ((P)-negative contrast): Nextcloud sharing + WebDAV tools",
+      "upstream": "https://github.com/cbcoutinho/nextcloud-mcp-server",
+      "upstream_git": "https://github.com/cbcoutinho/nextcloud-mcp-server.git",
+      "tag": "v0.213.3",
+      "commit": "e9076b9dfa8d9069b1e702b6789583c425cd7a0e",
+      "license": "AGPL-3.0",
+      "identified_by": "vm-c local image ID = index sha256:fa6c80e0c8749e18bd7b5495d1e83a68cc5d457b27d3ea185806591225e40623 (ghcr.io/cbcoutinho/nextcloud-mcp-server:latest, tagged locally 2026-11-19T07:37Z, before the campaign). Installed dist-info versions nextcloud-mcp-server 0.213.3 and nextcloud-client 0.213.3 (vm-c package list; image layers) identify release v0.213.3 = commit e9076b9d. The image's OCI revision label says 39f93db2, the merge commit whose only child is the release-bump commit e9076b9d (versions + CHANGELOG only, no code change). check_nextcloud_mcp_image.py: all 482 nextcloud_mcp_server/ and nextcloud_client/ files in the image (site-packages and /src) are byte-identical to this archive",
+      "status": "CONFIRMED on vm-c (capture 2026-11-19T16:22:52Z, evidence/vm-c/2026-11-19T162252Z/): image = index sha256:fa6c80e0\u20260623; MCP initialize serverInfo 'Nextcloud MCP' 0.213.3",
+      "excerpts": [
+        "nextcloud_mcp_server/server/sharing.py",
+        "nextcloud_mcp_server/server/webdav.py",
+        "packages/nextcloud-client/src/nextcloud_client/sharing.py",
+        "packages/nextcloud-client/src/nextcloud_client/webdav.py"
+      ]
+    },
+    {
+      "name": "nextcloud-server",
+      "version": "30.0.17",
+      "role": "Backend ((P)-negative contrast): OCS sharing API + WebDAV",
+      "upstream": "https://github.com/nextcloud/server",
+      "upstream_git": "https://github.com/nextcloud/server.git",
+      "tag": "v30.0.17",
+      "commit": "62ad08f260822c75ceba66a8355202b14a9bdb48",
+      "license": "AGPL-3.0",
+      "identified_by": "image nextcloud:30-apache@sha256:fb966733647ea03f0446b0c22eac9733c8eb616d37b960caca9d4c3010e14a08 (pinned in docker-compose.yml) sets NEXTCLOUD_VERSION=30.0.17; tag v30.0.17 resolves to this commit. The image installs the signed release tarball, which adds the 3rdparty submodule (recorded here as a gitlink only) and bundled apps from other repositories; this snapshot is the server source at the tag",
+      "status": "CONFIRMED on vm-c (capture 2026-11-19T16:22:52Z, evidence/vm-c/2026-11-19T162252Z/): local image ID = sha256:fb966733\u20264a08; status.php version 30.0.17.2 (versionstring 30.0.17)",
+      "excerpts": [
+        "apps/files_sharing/lib/Controller/ShareAPIController.php",
+        "apps/dav/lib/Connector/Sabre/FilesPlugin.php"
+      ]
+    }
+  ]
+}

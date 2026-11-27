@@ -1,0 +1,13 @@
+{
+  "_doc": "Stage-A screen (frozen before sampling). Case-insensitive whole-word match on name + title + description. A hit assigns a PROVISIONAL backend category; multi-user status is confirmed by the coder at coding time (a non-multi-user draw is recorded SCREEN-FP, never coded). Category = first matching category in this order.",
+  "categories": [
+    ["code_hosting",   ["github", "gitlab", "gitea", "forgejo", "bitbucket", "azure devops", "codeberg", "gerrit"]],
+    ["issue_work",     ["jira", "linear", "asana", "trello", "clickup", "monday.com", "youtrack", "redmine", "taiga", "openproject", "shortcut", "basecamp", "wrike", "smartsheet", "issue tracker", "issue tracking", "project management", "work management"]],
+    ["docs_knowledge", ["confluence", "notion", "coda", "outline", "bookstack", "wiki.js", "wikijs", "mediawiki", "sharepoint", "google docs", "quip", "knowledge base", "wiki"]],
+    ["files",          ["google drive", "dropbox", "onedrive", "nextcloud", "owncloud", "seafile", "egnyte", "box.com"]],
+    ["chat",           ["slack", "discord", "microsoft teams", "ms teams", "mattermost", "rocket.chat", "zulip"]],
+    ["mail_calendar",  ["gmail", "outlook", "microsoft graph", "office 365", "microsoft 365", "google calendar", "exchange online"]],
+    ["crm_helpdesk",   ["salesforce", "hubspot", "zendesk", "freshdesk", "freshservice", "intercom", "pipedrive", "zoho", "servicenow", "help scout"]],
+    ["database",       ["postgres", "postgresql", "mysql", "mongodb", "supabase", "snowflake", "bigquery", "mssql", "sql server", "clickhouse"]]
+  ]
+}

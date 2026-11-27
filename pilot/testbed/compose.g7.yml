@@ -1,0 +1,20 @@
+# compose.g7.yml — overlay for G7 (ideation/G7_PLAN.md §2.1), used together with docker-compose.yml,
+# capture/compose.pdp-trace.yml and compose.v3.yml on the E2a stack:
+#
+#  A-placeholder  client -> sanitizer-placeholder(:9120) -> agentgateway(:9100, frozen v3 policy) -> gitea-mcp
+#
+# The same image, mounts and upstream as sanitizer-egress (compose.v3.yml); only the program (the frozen proxy in
+# placeholder mode), the host port and the log file differ. Admin APIs stay on the host loopback.
+services:
+  sanitizer-placeholder:
+    image: python:3.12-alpine@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89
+    profiles: ["v3"]
+    command: ["python", "/app/harness/overreach_pilot/placeholder_proxy.py", "--listen", "0.0.0.0:8090",
+              "--upstream", "http://agentgateway:3000/mcp", "--scope", "u/journal#1",
+              "--log", "/out/sanitizer_placeholder.jsonl"]
+    volumes:
+      - ../harness:/app/harness:ro
+      - ${V3_LOGDIR:-./v3-logs}:/out
+    networks: [pilot]
+    ports: ["127.0.0.1:9120:8090"]
+    depends_on: [agentgateway]

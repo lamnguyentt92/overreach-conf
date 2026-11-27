@@ -1,0 +1,16 @@
+{
+  "_comment": "ToolHive external HTTP PDP (httpv1) config for the BENIGN witness capture. It points ToolHive at the pdp_recorder, which logs the authorization request ToolHive sends (PORC + context.mcp.args.* because include_args is on) and returns {\"allow\": true}. No policy logic here: this run captures the request shape for one benign, authorized call. Schema verified from stacklok/toolhive pkg/authz/authorizers/http (v0.66.0): options under key \"pdp\"; http.{url,timeout}; context.{include_args,include_operation}; response field \"allow\". The recorder listens on PDP_PORT (default 8701); set url to the host:port ToolHive can reach it on.",
+  "version": "1.0",
+  "type": "httpv1",
+  "pdp": {
+    "http": {
+      "url": "http://127.0.0.1:8701",
+      "timeout": 30
+    },
+    "context": {
+      "include_args": true,
+      "include_operation": true
+    },
+    "claim_mapping": "standard"
+  }
+}

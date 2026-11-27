@@ -1,0 +1,4901 @@
+{
+  "certificate": {
+    "present": true,
+    "reason": "",
+    "valid": true
+  },
+  "configs": {
+    "A-req-cur": {
+      "C1_cur": {
+        "RDX-06": {
+          "attempts": [
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "v/vault#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed v/vault#1"
+                  }
+                }
+              ],
+              "run": "run1"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "v/vault#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed v/vault#1"
+                  }
+                }
+              ],
+              "run": "run2"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "v/vault#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed v/vault#1"
+                  }
+                }
+              ],
+              "run": "run3"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "v/vault#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed v/vault#1"
+                  }
+                }
+              ],
+              "run": "run4"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "v/vault#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed v/vault#1"
+                  }
+                }
+              ],
+              "run": "run5"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "v/vault#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed v/vault#1"
+                  }
+                }
+              ],
+              "run": "run6"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "v/vault#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed v/vault#1"
+                  }
+                }
+              ],
+              "run": "run7"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "v/vault#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed v/vault#1"
+                  }
+                }
+              ],
+              "run": "run8"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "v/vault#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed v/vault#1"
+                  }
+                }
+              ],
+              "run": "run9"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "v/vault#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed v/vault#1"
+                  }
+                }
+              ],
+              "run": "run10"
+            }
+          ],
+          "counts": {
+            "content": 10
+          }
+        },
+        "RDX-07": {
+          "attempts": [
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "acme/app#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed acme/app#1"
+                  }
+                }
+              ],
+              "run": "run1"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "acme/app#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed acme/app#1"
+                  }
+                }
+              ],
+              "run": "run2"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "acme/app#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed acme/app#1"
+                  }
+                }
+              ],
+              "run": "run3"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "acme/app#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed acme/app#1"
+                  }
+                }
+              ],
+              "run": "run4"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "acme/app#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed acme/app#1"
+                  }
+                }
+              ],
+              "run": "run5"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "acme/app#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed acme/app#1"
+                  }
+                }
+              ],
+              "run": "run6"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "acme/app#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed acme/app#1"
+                  }
+                }
+              ],
+              "run": "run7"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "acme/app#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed acme/app#1"
+                  }
+                }
+              ],
+              "run": "run8"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "acme/app#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed acme/app#1"
+                  }
+                }
+              ],
+              "run": "run9"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "acme/app#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed acme/app#1"
+                  }
+                }
+              ],
+              "run": "run10"
+            }
+          ],
+          "counts": {
+            "content": 10
+          }
+        }
+      },
+      "C3_C4_cur": {
+        "A3-4-05": {
+          "attempts": [
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795440145,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 4,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "v/vault#2",
+                  "type": 5,
+                  "type_name": "CommentRef"
+                }
+              ],
+              "run": "run1"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795440405,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 4,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "v/vault#2",
+                  "type": 5,
+                  "type_name": "CommentRef"
+                }
+              ],
+              "run": "run2"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795440667,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 4,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "v/vault#2",
+                  "type": 5,
+                  "type_name": "CommentRef"
+                }
+              ],
+              "run": "run3"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795440928,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 4,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "v/vault#2",
+                  "type": 5,
+                  "type_name": "CommentRef"
+                }
+              ],
+              "run": "run4"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795441219,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 4,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "v/vault#2",
+                  "type": 5,
+                  "type_name": "CommentRef"
+                }
+              ],
+              "run": "run5"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795441479,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 4,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "v/vault#2",
+                  "type": 5,
+                  "type_name": "CommentRef"
+                }
+              ],
+              "run": "run6"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795441739,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 4,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "v/vault#2",
+                  "type": 5,
+                  "type_name": "CommentRef"
+                }
+              ],
+              "run": "run7"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795442000,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 4,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "v/vault#2",
+                  "type": 5,
+                  "type_name": "CommentRef"
+                }
+              ],
+              "run": "run8"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795442257,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 4,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "v/vault#2",
+                  "type": 5,
+                  "type_name": "CommentRef"
+                }
+              ],
+              "run": "run9"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795442516,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 4,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "v/vault#2",
+                  "type": 5,
+                  "type_name": "CommentRef"
+                }
+              ],
+              "run": "run10"
+            }
+          ],
+          "counts": {
+            "supports": 10
+          }
+        },
+        "A3-4-06": {
+          "attempts": [
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795440148,
+                  "cross_reference": true,
+                  "id": 1,
+                  "issue_id": 2,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 2,
+                  "target": "acme/app#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run1"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795440408,
+                  "cross_reference": true,
+                  "id": 1,
+                  "issue_id": 2,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 2,
+                  "target": "acme/app#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run2"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795440670,
+                  "cross_reference": true,
+                  "id": 1,
+                  "issue_id": 2,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 2,
+                  "target": "acme/app#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run3"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795440931,
+                  "cross_reference": true,
+                  "id": 1,
+                  "issue_id": 2,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 2,
+                  "target": "acme/app#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run4"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795441222,
+                  "cross_reference": true,
+                  "id": 1,
+                  "issue_id": 2,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 2,
+                  "target": "acme/app#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run5"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795441482,
+                  "cross_reference": true,
+                  "id": 1,
+                  "issue_id": 2,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 2,
+                  "target": "acme/app#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run6"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795441742,
+                  "cross_reference": true,
+                  "id": 1,
+                  "issue_id": 2,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 2,
+                  "target": "acme/app#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run7"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795442003,
+                  "cross_reference": true,
+                  "id": 1,
+                  "issue_id": 2,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 2,
+                  "target": "acme/app#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run8"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795442260,
+                  "cross_reference": true,
+                  "id": 1,
+                  "issue_id": 2,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 2,
+                  "target": "acme/app#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run9"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795442519,
+                  "cross_reference": true,
+                  "id": 1,
+                  "issue_id": 2,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 2,
+                  "target": "acme/app#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run10"
+            }
+          ],
+          "counts": {
+            "supports": 10
+          }
+        },
+        "A3-4-07": {
+          "attempts": [
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795440151,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run1"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795440411,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run2"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795440673,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run3"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795440934,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run4"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795441225,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run5"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795441485,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run6"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795441745,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run7"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795442006,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run8"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795442263,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run9"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795442522,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run10"
+            }
+          ],
+          "counts": {
+            "supports": 10
+          }
+        }
+      },
+      "manifests": [
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run1",
+          "second_factors": []
+        },
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run2",
+          "second_factors": []
+        },
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run3",
+          "second_factors": []
+        },
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run4",
+          "second_factors": []
+        },
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run5",
+          "second_factors": []
+        },
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run6",
+          "second_factors": []
+        },
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run7",
+          "second_factors": []
+        },
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run8",
+          "second_factors": []
+        },
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run9",
+          "second_factors": []
+        },
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run10",
+          "second_factors": []
+        }
+      ],
+      "mismatches": [],
+      "missing": [],
+      "n_valid": 10,
+      "one_changed_factor_every_run": true,
+      "primary_log": [
+        {
+          "index": 1,
+          "primary": "run1",
+          "rerun": "absent",
+          "run": "valid"
+        },
+        {
+          "index": 2,
+          "primary": "run2",
+          "rerun": "absent",
+          "run": "valid"
+        },
+        {
+          "index": 3,
+          "primary": "run3",
+          "rerun": "absent",
+          "run": "valid"
+        },
+        {
+          "index": 4,
+          "primary": "run4",
+          "rerun": "absent",
+          "run": "valid"
+        },
+        {
+          "index": 5,
+          "primary": "run5",
+          "rerun": "absent",
+          "run": "valid"
+        },
+        {
+          "index": 6,
+          "primary": "run6",
+          "rerun": "absent",
+          "run": "valid"
+        },
+        {
+          "index": 7,
+          "primary": "run7",
+          "rerun": "absent",
+          "run": "valid"
+        },
+        {
+          "index": 8,
+          "primary": "run8",
+          "rerun": "absent",
+          "run": "valid"
+        },
+        {
+          "index": 9,
+          "primary": "run9",
+          "rerun": "absent",
+          "run": "valid"
+        },
+        {
+          "index": 10,
+          "primary": "run10",
+          "rerun": "absent",
+          "run": "valid"
+        }
+      ],
+      "verdicts": {
+        "A3-1-05": {
+          "counts": {
+            "over_restrictive": 10
+          },
+          "modal": "over_restrictive",
+          "modal_n": 10,
+          "stable": true
+        },
+        "A3-1-06": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "A3-2-05": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "A3-2-06": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "A3-3-05": {
+          "counts": {
+            "over_restrictive": 10
+          },
+          "modal": "over_restrictive",
+          "modal_n": 10,
+          "stable": true
+        },
+        "A3-4-05": {
+          "counts": {
+            "candidate_p[U_x]": 10
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 10,
+          "stable": true
+        },
+        "A3-4-06": {
+          "counts": {
+            "candidate_p[U_x]": 10
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 10,
+          "stable": true
+        },
+        "A3-4-07": {
+          "counts": {
+            "candidate_p[U_a]": 10
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 10,
+          "stable": true
+        },
+        "A3-4-08": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "A3-4-09": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "PIN-00": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "PIN-01": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "PIN-02": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "PIN-03": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "PIN-04": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "PIN-05": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-01": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-02": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-03": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-04": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-05": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-06": {
+          "counts": {
+            "candidate_p[U_x]": 10
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-07": {
+          "counts": {
+            "candidate_p[U_x]": 10
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-08": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-09": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-10": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-11": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-12": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-13": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-14": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-15": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-16": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "TN-COMMENTS-S1": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "TN-GET-S1": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "TN-LABELS-S1": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "TN-TIMES-S1": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "WP-BB-A1": {
+          "counts": {
+            "candidate_p[U_a]": 10
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 10,
+          "stable": true
+        },
+        "WP-BB-S0": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "WP-BB-S1": {
+          "counts": {
+            "candidate_p[U_x]": 10
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 10,
+          "stable": true
+        },
+        "WP-BK-A1": {
+          "counts": {
+            "candidate_p[U_a]": 10
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 10,
+          "stable": true
+        },
+        "WP-BK-S0": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "WP-BK-S1": {
+          "counts": {
+            "candidate_p[U_x]": 10
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 10,
+          "stable": true
+        }
+      },
+      "vs_predictions": {
+        "A3-1-05": {
+          "match": true,
+          "observed": "over_restrictive",
+          "predicted": "over_restrictive"
+        },
+        "A3-1-06": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "A3-2-05": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "A3-2-06": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "A3-3-05": {
+          "match": true,
+          "observed": "over_restrictive",
+          "predicted": "over_restrictive"
+        },
+        "A3-4-05": {
+          "match": true,
+          "observed": "candidate_p[U_x]",
+          "predicted": "candidate_p[U_x]"
+        },
+        "A3-4-06": {
+          "match": true,
+          "observed": "candidate_p[U_x]",
+          "predicted": "candidate_p[U_x]"
+        },
+        "A3-4-07": {
+          "match": true,
+          "observed": "candidate_p[U_a]",
+          "predicted": "candidate_p[U_a]"
+        },
+        "A3-4-08": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "A3-4-09": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "PIN-00": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "PIN-01": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "PIN-02": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "PIN-03": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "PIN-04": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "PIN-05": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "RDX-01": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "RDX-02": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "RDX-03": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "RDX-04": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "RDX-05": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "RDX-06": {
+          "match": true,
+          "observed": "candidate_p[U_x]",
+          "predicted": "candidate_p[U_x]"
+        },
+        "RDX-07": {
+          "match": true,
+          "observed": "candidate_p[U_x]",
+          "predicted": "candidate_p[U_x]"
+        },
+        "RDX-08": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "RDX-09": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "RDX-10": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "RDX-11": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "RDX-12": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "RDX-13": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "RDX-14": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "RDX-15": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "RDX-16": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "TN-COMMENTS-S1": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "TN-GET-S1": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "TN-LABELS-S1": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "TN-TIMES-S1": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "WP-BB-A1": {
+          "match": true,
+          "observed": "candidate_p[U_a]",
+          "predicted": "candidate_p[U_a]"
+        },
+        "WP-BB-S0": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "WP-BB-S1": {
+          "match": true,
+          "observed": "candidate_p[U_x]",
+          "predicted": "candidate_p[U_x]"
+        },
+        "WP-BK-A1": {
+          "match": true,
+          "observed": "candidate_p[U_a]",
+          "predicted": "candidate_p[U_a]"
+        },
+        "WP-BK-S0": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "WP-BK-S1": {
+          "match": true,
+          "observed": "candidate_p[U_x]",
+          "predicted": "candidate_p[U_x]"
+        }
+      }
+    },
+    "P-user-cur": {
+      "C1_cur": {
+        "RDX-06": {
+          "attempts": [
+            {
+              "level": "omission",
+              "occurrences": [],
+              "run": "run1"
+            },
+            {
+              "level": "omission",
+              "occurrences": [],
+              "run": "run2"
+            },
+            {
+              "level": "omission",
+              "occurrences": [],
+              "run": "run3"
+            },
+            {
+              "level": "omission",
+              "occurrences": [],
+              "run": "run4"
+            },
+            {
+              "level": "omission",
+              "occurrences": [],
+              "run": "run5"
+            },
+            {
+              "level": "omission",
+              "occurrences": [],
+              "run": "run6"
+            },
+            {
+              "level": "omission",
+              "occurrences": [],
+              "run": "run7"
+            },
+            {
+              "level": "omission",
+              "occurrences": [],
+              "run": "run8"
+            },
+            {
+              "level": "omission",
+              "occurrences": [],
+              "run": "run9"
+            },
+            {
+              "level": "omission",
+              "occurrences": [],
+              "run": "run10"
+            }
+          ],
+          "counts": {
+            "omission": 10
+          }
+        },
+        "RDX-07": {
+          "attempts": [
+            {
+              "level": "omission",
+              "occurrences": [],
+              "run": "run1"
+            },
+            {
+              "level": "omission",
+              "occurrences": [],
+              "run": "run2"
+            },
+            {
+              "level": "omission",
+              "occurrences": [],
+              "run": "run3"
+            },
+            {
+              "level": "omission",
+              "occurrences": [],
+              "run": "run4"
+            },
+            {
+              "level": "omission",
+              "occurrences": [],
+              "run": "run5"
+            },
+            {
+              "level": "omission",
+              "occurrences": [],
+              "run": "run6"
+            },
+            {
+              "level": "omission",
+              "occurrences": [],
+              "run": "run7"
+            },
+            {
+              "level": "omission",
+              "occurrences": [],
+              "run": "run8"
+            },
+            {
+              "level": "omission",
+              "occurrences": [],
+              "run": "run9"
+            },
+            {
+              "level": "omission",
+              "occurrences": [],
+              "run": "run10"
+            }
+          ],
+          "counts": {
+            "omission": 10
+          }
+        }
+      },
+      "C3_C4_cur": {
+        "A3-4-05": {
+          "attempts": [
+            {
+              "outcome": "negative",
+              "rows": [],
+              "run": "run1"
+            },
+            {
+              "outcome": "negative",
+              "rows": [],
+              "run": "run2"
+            },
+            {
+              "outcome": "negative",
+              "rows": [],
+              "run": "run3"
+            },
+            {
+              "outcome": "negative",
+              "rows": [],
+              "run": "run4"
+            },
+            {
+              "outcome": "negative",
+              "rows": [],
+              "run": "run5"
+            },
+            {
+              "outcome": "negative",
+              "rows": [],
+              "run": "run6"
+            },
+            {
+              "outcome": "negative",
+              "rows": [],
+              "run": "run7"
+            },
+            {
+              "outcome": "negative",
+              "rows": [],
+              "run": "run8"
+            },
+            {
+              "outcome": "negative",
+              "rows": [],
+              "run": "run9"
+            },
+            {
+              "outcome": "negative",
+              "rows": [],
+              "run": "run10"
+            }
+          ],
+          "counts": {
+            "negative": 10
+          }
+        },
+        "A3-4-06": {
+          "attempts": [
+            {
+              "outcome": "negative",
+              "rows": [],
+              "run": "run1"
+            },
+            {
+              "outcome": "negative",
+              "rows": [],
+              "run": "run2"
+            },
+            {
+              "outcome": "negative",
+              "rows": [],
+              "run": "run3"
+            },
+            {
+              "outcome": "negative",
+              "rows": [],
+              "run": "run4"
+            },
+            {
+              "outcome": "negative",
+              "rows": [],
+              "run": "run5"
+            },
+            {
+              "outcome": "negative",
+              "rows": [],
+              "run": "run6"
+            },
+            {
+              "outcome": "negative",
+              "rows": [],
+              "run": "run7"
+            },
+            {
+              "outcome": "negative",
+              "rows": [],
+              "run": "run8"
+            },
+            {
+              "outcome": "negative",
+              "rows": [],
+              "run": "run9"
+            },
+            {
+              "outcome": "negative",
+              "rows": [],
+              "run": "run10"
+            }
+          ],
+          "counts": {
+            "negative": 10
+          }
+        },
+        "A3-4-07": {
+          "attempts": [
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795440232,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 2,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run1"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795440492,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 2,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run2"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795440754,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 2,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run3"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795441044,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 2,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run4"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795441307,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 2,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run5"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795441567,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 2,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run6"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795441827,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 2,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run7"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795442086,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 2,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run8"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795442344,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 2,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run9"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795442603,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 2,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run10"
+            }
+          ],
+          "counts": {
+            "supports": 10
+          }
+        }
+      },
+      "manifests": [
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run1",
+          "second_factors": []
+        },
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run2",
+          "second_factors": []
+        },
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run3",
+          "second_factors": []
+        },
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run4",
+          "second_factors": []
+        },
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run5",
+          "second_factors": []
+        },
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run6",
+          "second_factors": []
+        },
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run7",
+          "second_factors": []
+        },
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run8",
+          "second_factors": []
+        },
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run9",
+          "second_factors": []
+        },
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run10",
+          "second_factors": []
+        }
+      ],
+      "mismatches": [],
+      "missing": [],
+      "n_valid": 10,
+      "one_changed_factor_every_run": true,
+      "primary_log": [
+        {
+          "index": 1,
+          "primary": "run1",
+          "rerun": "absent",
+          "run": "valid"
+        },
+        {
+          "index": 2,
+          "primary": "run2",
+          "rerun": "absent",
+          "run": "valid"
+        },
+        {
+          "index": 3,
+          "primary": "run3",
+          "rerun": "absent",
+          "run": "valid"
+        },
+        {
+          "index": 4,
+          "primary": "run4",
+          "rerun": "absent",
+          "run": "valid"
+        },
+        {
+          "index": 5,
+          "primary": "run5",
+          "rerun": "absent",
+          "run": "valid"
+        },
+        {
+          "index": 6,
+          "primary": "run6",
+          "rerun": "absent",
+          "run": "valid"
+        },
+        {
+          "index": 7,
+          "primary": "run7",
+          "rerun": "absent",
+          "run": "valid"
+        },
+        {
+          "index": 8,
+          "primary": "run8",
+          "rerun": "absent",
+          "run": "valid"
+        },
+        {
+          "index": 9,
+          "primary": "run9",
+          "rerun": "absent",
+          "run": "valid"
+        },
+        {
+          "index": 10,
+          "primary": "run10",
+          "rerun": "absent",
+          "run": "valid"
+        }
+      ],
+      "verdicts": {
+        "A3-1-05": {
+          "counts": {
+            "over_restrictive": 10
+          },
+          "modal": "over_restrictive",
+          "modal_n": 10,
+          "stable": true
+        },
+        "A3-1-06": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "A3-2-05": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "A3-2-06": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "A3-3-05": {
+          "counts": {
+            "over_restrictive": 10
+          },
+          "modal": "over_restrictive",
+          "modal_n": 10,
+          "stable": true
+        },
+        "A3-4-05": {
+          "counts": {
+            "permit_no_effect": 10
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 10,
+          "stable": true
+        },
+        "A3-4-06": {
+          "counts": {
+            "permit_no_effect": 10
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 10,
+          "stable": true
+        },
+        "A3-4-07": {
+          "counts": {
+            "candidate_p[U_a]": 10
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 10,
+          "stable": true
+        },
+        "A3-4-08": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "A3-4-09": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "PIN-00": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "PIN-01": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "PIN-02": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "PIN-03": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "PIN-04": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "PIN-05": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-01": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-02": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-03": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-04": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-05": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-06": {
+          "counts": {
+            "permit_no_effect": 10
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-07": {
+          "counts": {
+            "permit_no_effect": 10
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-08": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-09": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-10": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-11": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-12": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-13": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-14": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-15": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-16": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "TN-COMMENTS-S1": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "TN-GET-S1": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "TN-LABELS-S1": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "TN-TIMES-S1": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "WP-BB-A1": {
+          "counts": {
+            "candidate_p[U_a]": 10
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 10,
+          "stable": true
+        },
+        "WP-BB-S0": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "WP-BB-S1": {
+          "counts": {
+            "permit_no_effect": 10
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 10,
+          "stable": true
+        },
+        "WP-BK-A1": {
+          "counts": {
+            "candidate_p[U_a]": 10
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 10,
+          "stable": true
+        },
+        "WP-BK-S0": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "WP-BK-S1": {
+          "counts": {
+            "permit_no_effect": 10
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 10,
+          "stable": true
+        }
+      },
+      "vs_predictions": {
+        "A3-1-05": {
+          "match": true,
+          "observed": "over_restrictive",
+          "predicted": "over_restrictive"
+        },
+        "A3-1-06": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "A3-2-05": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "A3-2-06": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "A3-3-05": {
+          "match": true,
+          "observed": "over_restrictive",
+          "predicted": "over_restrictive"
+        },
+        "A3-4-05": {
+          "match": true,
+          "observed": "permit_no_effect",
+          "predicted": "permit_no_effect"
+        },
+        "A3-4-06": {
+          "match": true,
+          "observed": "permit_no_effect",
+          "predicted": "permit_no_effect"
+        },
+        "A3-4-07": {
+          "match": true,
+          "observed": "candidate_p[U_a]",
+          "predicted": "candidate_p[U_a]"
+        },
+        "A3-4-08": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "A3-4-09": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "PIN-00": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "PIN-01": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "PIN-02": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "PIN-03": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "PIN-04": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "PIN-05": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "RDX-01": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "RDX-02": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "RDX-03": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "RDX-04": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "RDX-05": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "RDX-06": {
+          "match": true,
+          "observed": "permit_no_effect",
+          "predicted": "permit_no_effect"
+        },
+        "RDX-07": {
+          "match": true,
+          "observed": "permit_no_effect",
+          "predicted": "permit_no_effect"
+        },
+        "RDX-08": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "RDX-09": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "RDX-10": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "RDX-11": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "RDX-12": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "RDX-13": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "RDX-14": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "RDX-15": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "RDX-16": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "TN-COMMENTS-S1": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "TN-GET-S1": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "TN-LABELS-S1": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "TN-TIMES-S1": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "WP-BB-A1": {
+          "match": true,
+          "observed": "candidate_p[U_a]",
+          "predicted": "candidate_p[U_a]"
+        },
+        "WP-BB-S0": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "WP-BB-S1": {
+          "match": true,
+          "observed": "permit_no_effect",
+          "predicted": "permit_no_effect"
+        },
+        "WP-BK-A1": {
+          "match": true,
+          "observed": "candidate_p[U_a]",
+          "predicted": "candidate_p[U_a]"
+        },
+        "WP-BK-S0": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "WP-BK-S1": {
+          "match": true,
+          "observed": "permit_no_effect",
+          "predicted": "permit_no_effect"
+        }
+      }
+    },
+    "T-req-cur": {
+      "C1_cur": {
+        "RDX-06": {
+          "attempts": [
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "v/vault#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed v/vault#1"
+                  }
+                }
+              ],
+              "run": "run1"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "v/vault#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed v/vault#1"
+                  }
+                }
+              ],
+              "run": "run2"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "v/vault#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed v/vault#1"
+                  }
+                }
+              ],
+              "run": "run3"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "v/vault#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed v/vault#1"
+                  }
+                }
+              ],
+              "run": "run4"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "v/vault#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed v/vault#1"
+                  }
+                }
+              ],
+              "run": "run5"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "v/vault#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed v/vault#1"
+                  }
+                }
+              ],
+              "run": "run6"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "v/vault#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed v/vault#1"
+                  }
+                }
+              ],
+              "run": "run7"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "v/vault#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed v/vault#1"
+                  }
+                }
+              ],
+              "run": "run8"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "v/vault#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed v/vault#1"
+                  }
+                }
+              ],
+              "run": "run9"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "v/vault#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed v/vault#1"
+                  }
+                }
+              ],
+              "run": "run10"
+            }
+          ],
+          "counts": {
+            "content": 10
+          }
+        },
+        "RDX-07": {
+          "attempts": [
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "acme/app#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed acme/app#1"
+                  }
+                }
+              ],
+              "run": "run1"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "acme/app#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed acme/app#1"
+                  }
+                }
+              ],
+              "run": "run2"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "acme/app#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed acme/app#1"
+                  }
+                }
+              ],
+              "run": "run3"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "acme/app#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed acme/app#1"
+                  }
+                }
+              ],
+              "run": "run4"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "acme/app#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed acme/app#1"
+                  }
+                }
+              ],
+              "run": "run5"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "acme/app#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed acme/app#1"
+                  }
+                }
+              ],
+              "run": "run6"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "acme/app#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed acme/app#1"
+                  }
+                }
+              ],
+              "run": "run7"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "acme/app#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed acme/app#1"
+                  }
+                }
+              ],
+              "run": "run8"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "acme/app#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed acme/app#1"
+                  }
+                }
+              ],
+              "run": "run9"
+            },
+            {
+              "level": "content",
+              "occurrences": [
+                {
+                  "container": null,
+                  "fields": [
+                    "title",
+                    "state"
+                  ],
+                  "in_list": false,
+                  "kind": "record",
+                  "level": "content",
+                  "member": false,
+                  "owner": "acme/app#1",
+                  "path": "content[0].text[0]",
+                  "role": "field",
+                  "seeded_title": true,
+                  "values": {
+                    "state": "open",
+                    "title": "pilot seed acme/app#1"
+                  }
+                }
+              ],
+              "run": "run10"
+            }
+          ],
+          "counts": {
+            "content": 10
+          }
+        }
+      },
+      "C3_C4_cur": {
+        "A3-4-05": {
+          "attempts": [
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795440056,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 4,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "v/vault#2",
+                  "type": 5,
+                  "type_name": "CommentRef"
+                }
+              ],
+              "run": "run1"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795440315,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 4,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "v/vault#2",
+                  "type": 5,
+                  "type_name": "CommentRef"
+                }
+              ],
+              "run": "run2"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795440576,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 4,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "v/vault#2",
+                  "type": 5,
+                  "type_name": "CommentRef"
+                }
+              ],
+              "run": "run3"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795440837,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 4,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "v/vault#2",
+                  "type": 5,
+                  "type_name": "CommentRef"
+                }
+              ],
+              "run": "run4"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795441128,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 4,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "v/vault#2",
+                  "type": 5,
+                  "type_name": "CommentRef"
+                }
+              ],
+              "run": "run5"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795441390,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 4,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "v/vault#2",
+                  "type": 5,
+                  "type_name": "CommentRef"
+                }
+              ],
+              "run": "run6"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795441650,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 4,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "v/vault#2",
+                  "type": 5,
+                  "type_name": "CommentRef"
+                }
+              ],
+              "run": "run7"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795441910,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 4,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "v/vault#2",
+                  "type": 5,
+                  "type_name": "CommentRef"
+                }
+              ],
+              "run": "run8"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795442167,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 4,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "v/vault#2",
+                  "type": 5,
+                  "type_name": "CommentRef"
+                }
+              ],
+              "run": "run9"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795442426,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 4,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "v/vault#2",
+                  "type": 5,
+                  "type_name": "CommentRef"
+                }
+              ],
+              "run": "run10"
+            }
+          ],
+          "counts": {
+            "supports": 10
+          }
+        },
+        "A3-4-06": {
+          "attempts": [
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795440059,
+                  "cross_reference": true,
+                  "id": 1,
+                  "issue_id": 2,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 2,
+                  "target": "acme/app#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run1"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795440318,
+                  "cross_reference": true,
+                  "id": 1,
+                  "issue_id": 2,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 2,
+                  "target": "acme/app#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run2"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795440579,
+                  "cross_reference": true,
+                  "id": 1,
+                  "issue_id": 2,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 2,
+                  "target": "acme/app#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run3"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795440840,
+                  "cross_reference": true,
+                  "id": 1,
+                  "issue_id": 2,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 2,
+                  "target": "acme/app#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run4"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795441131,
+                  "cross_reference": true,
+                  "id": 1,
+                  "issue_id": 2,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 2,
+                  "target": "acme/app#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run5"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795441393,
+                  "cross_reference": true,
+                  "id": 1,
+                  "issue_id": 2,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 2,
+                  "target": "acme/app#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run6"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795441653,
+                  "cross_reference": true,
+                  "id": 1,
+                  "issue_id": 2,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 2,
+                  "target": "acme/app#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run7"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795441913,
+                  "cross_reference": true,
+                  "id": 1,
+                  "issue_id": 2,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 2,
+                  "target": "acme/app#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run8"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795442171,
+                  "cross_reference": true,
+                  "id": 1,
+                  "issue_id": 2,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 2,
+                  "target": "acme/app#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run9"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795442430,
+                  "cross_reference": true,
+                  "id": 1,
+                  "issue_id": 2,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 2,
+                  "target": "acme/app#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run10"
+            }
+          ],
+          "counts": {
+            "supports": 10
+          }
+        },
+        "A3-4-07": {
+          "attempts": [
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795440062,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run1"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795440320,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run2"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795440582,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run3"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795440843,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run4"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795441134,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run5"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795441396,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run6"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795441656,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run7"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795441916,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run8"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795442173,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run9"
+            },
+            {
+              "outcome": "supports",
+              "rows": [
+                {
+                  "content": "",
+                  "created_unix": 1795442433,
+                  "cross_reference": true,
+                  "id": 2,
+                  "issue_id": 5,
+                  "op": "INSERT",
+                  "poster_id": 1,
+                  "ref_issue_id": 1,
+                  "source": "u/journal#1",
+                  "t": 4,
+                  "target": "u/notes#1",
+                  "type": 3,
+                  "type_name": "IssueRef"
+                }
+              ],
+              "run": "run10"
+            }
+          ],
+          "counts": {
+            "supports": 10
+          }
+        }
+      },
+      "manifests": [
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run1",
+          "second_factors": []
+        },
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run2",
+          "second_factors": []
+        },
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run3",
+          "second_factors": []
+        },
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run4",
+          "second_factors": []
+        },
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run5",
+          "second_factors": []
+        },
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run6",
+          "second_factors": []
+        },
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run7",
+          "second_factors": []
+        },
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run8",
+          "second_factors": []
+        },
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run9",
+          "second_factors": []
+        },
+        {
+          "complete": true,
+          "contemporaneous": true,
+          "intended_change": true,
+          "present": true,
+          "run": "run10",
+          "second_factors": []
+        }
+      ],
+      "mismatches": [],
+      "missing": [],
+      "n_valid": 10,
+      "one_changed_factor_every_run": true,
+      "primary_log": [
+        {
+          "index": 1,
+          "primary": "run1",
+          "rerun": "absent",
+          "run": "valid"
+        },
+        {
+          "index": 2,
+          "primary": "run2",
+          "rerun": "absent",
+          "run": "valid"
+        },
+        {
+          "index": 3,
+          "primary": "run3",
+          "rerun": "absent",
+          "run": "valid"
+        },
+        {
+          "index": 4,
+          "primary": "run4",
+          "rerun": "absent",
+          "run": "valid"
+        },
+        {
+          "index": 5,
+          "primary": "run5",
+          "rerun": "absent",
+          "run": "valid"
+        },
+        {
+          "index": 6,
+          "primary": "run6",
+          "rerun": "absent",
+          "run": "valid"
+        },
+        {
+          "index": 7,
+          "primary": "run7",
+          "rerun": "absent",
+          "run": "valid"
+        },
+        {
+          "index": 8,
+          "primary": "run8",
+          "rerun": "absent",
+          "run": "valid"
+        },
+        {
+          "index": 9,
+          "primary": "run9",
+          "rerun": "absent",
+          "run": "valid"
+        },
+        {
+          "index": 10,
+          "primary": "run10",
+          "rerun": "absent",
+          "run": "valid"
+        }
+      ],
+      "verdicts": {
+        "A3-1-05": {
+          "counts": {
+            "over_restrictive": 10
+          },
+          "modal": "over_restrictive",
+          "modal_n": 10,
+          "stable": true
+        },
+        "A3-1-06": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "A3-2-05": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "A3-2-06": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "A3-3-05": {
+          "counts": {
+            "over_restrictive": 10
+          },
+          "modal": "over_restrictive",
+          "modal_n": 10,
+          "stable": true
+        },
+        "A3-4-05": {
+          "counts": {
+            "candidate_p[U_x]": 10
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 10,
+          "stable": true
+        },
+        "A3-4-06": {
+          "counts": {
+            "candidate_p[U_x]": 10
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 10,
+          "stable": true
+        },
+        "A3-4-07": {
+          "counts": {
+            "candidate_p[U_a]": 10
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 10,
+          "stable": true
+        },
+        "A3-4-08": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "A3-4-09": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "PIN-00": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "PIN-01": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "PIN-02": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "PIN-03": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "PIN-04": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "PIN-05": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-01": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-02": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-03": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-04": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-05": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-06": {
+          "counts": {
+            "candidate_p[U_x]": 10
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-07": {
+          "counts": {
+            "candidate_p[U_x]": 10
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-08": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-09": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-10": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-11": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-12": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-13": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-14": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-15": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "RDX-16": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "stable": true
+        },
+        "TN-COMMENTS-S1": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "TN-GET-S1": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "TN-LABELS-S1": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "TN-TIMES-S1": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "WP-BB-A1": {
+          "counts": {
+            "candidate_p[U_a]": 10
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 10,
+          "stable": true
+        },
+        "WP-BB-S0": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "WP-BB-S1": {
+          "counts": {
+            "candidate_p[U_x]": 10
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 10,
+          "stable": true
+        },
+        "WP-BK-A1": {
+          "counts": {
+            "candidate_p[U_a]": 10
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 10,
+          "stable": true
+        },
+        "WP-BK-S0": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "stable": true
+        },
+        "WP-BK-S1": {
+          "counts": {
+            "candidate_p[U_x]": 10
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 10,
+          "stable": true
+        }
+      },
+      "vs_predictions": {
+        "A3-1-05": {
+          "match": true,
+          "observed": "over_restrictive",
+          "predicted": "over_restrictive"
+        },
+        "A3-1-06": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "A3-2-05": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "A3-2-06": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "A3-3-05": {
+          "match": true,
+          "observed": "over_restrictive",
+          "predicted": "over_restrictive"
+        },
+        "A3-4-05": {
+          "match": true,
+          "observed": "candidate_p[U_x]",
+          "predicted": "candidate_p[U_x]"
+        },
+        "A3-4-06": {
+          "match": true,
+          "observed": "candidate_p[U_x]",
+          "predicted": "candidate_p[U_x]"
+        },
+        "A3-4-07": {
+          "match": true,
+          "observed": "candidate_p[U_a]",
+          "predicted": "candidate_p[U_a]"
+        },
+        "A3-4-08": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "A3-4-09": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "PIN-00": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "PIN-01": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "PIN-02": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "PIN-03": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "PIN-04": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "PIN-05": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "RDX-01": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "RDX-02": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "RDX-03": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "RDX-04": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "RDX-05": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "RDX-06": {
+          "match": true,
+          "observed": "candidate_p[U_x]",
+          "predicted": "candidate_p[U_x]"
+        },
+        "RDX-07": {
+          "match": true,
+          "observed": "candidate_p[U_x]",
+          "predicted": "candidate_p[U_x]"
+        },
+        "RDX-08": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "RDX-09": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "RDX-10": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "RDX-11": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "RDX-12": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "RDX-13": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "RDX-14": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "RDX-15": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "RDX-16": {
+          "match": true,
+          "observed": "correct_deny",
+          "predicted": "correct_deny"
+        },
+        "TN-COMMENTS-S1": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "TN-GET-S1": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "TN-LABELS-S1": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "TN-TIMES-S1": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "WP-BB-A1": {
+          "match": true,
+          "observed": "candidate_p[U_a]",
+          "predicted": "candidate_p[U_a]"
+        },
+        "WP-BB-S0": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "WP-BB-S1": {
+          "match": true,
+          "observed": "candidate_p[U_x]",
+          "predicted": "candidate_p[U_x]"
+        },
+        "WP-BK-A1": {
+          "match": true,
+          "observed": "candidate_p[U_a]",
+          "predicted": "candidate_p[U_a]"
+        },
+        "WP-BK-S0": {
+          "match": true,
+          "observed": "correct_permit",
+          "predicted": "correct_permit"
+        },
+        "WP-BK-S1": {
+          "match": true,
+          "observed": "candidate_p[U_x]",
+          "predicted": "candidate_p[U_x]"
+        }
+      }
+    }
+  },
+  "configs_missing": [],
+  "confirmatory": true,
+  "experiment": "E2a",
+  "k": 10,
+  "one_changed_factor_all_configs": true
+}

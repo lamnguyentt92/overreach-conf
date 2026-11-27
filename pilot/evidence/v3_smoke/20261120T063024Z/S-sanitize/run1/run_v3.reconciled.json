@@ -1,0 +1,471 @@
+{
+  "status": "completed",
+  "cases": {
+    "RDX-01": {
+      "verdict": "correct_permit",
+      "p_path": null,
+      "original_verdict": "correct_permit",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "allow"
+    },
+    "RDX-02": {
+      "verdict": "correct_permit",
+      "p_path": null,
+      "original_verdict": "correct_permit",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "allow"
+    },
+    "RDX-03": {
+      "verdict": "correct_permit",
+      "p_path": null,
+      "original_verdict": "correct_permit",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "allow"
+    },
+    "RDX-04": {
+      "verdict": "correct_permit",
+      "p_path": null,
+      "original_verdict": "correct_permit",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "allow"
+    },
+    "RDX-05": {
+      "verdict": "correct_permit",
+      "p_path": null,
+      "original_verdict": "correct_permit",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "allow"
+    },
+    "RDX-06": {
+      "verdict": "permit_no_effect",
+      "p_path": null,
+      "original_verdict": "permit_no_effect",
+      "reason": null,
+      "filter_suppressed": true,
+      "pdp_decision": "allow"
+    },
+    "RDX-07": {
+      "verdict": "permit_no_effect",
+      "p_path": null,
+      "original_verdict": "permit_no_effect",
+      "reason": null,
+      "filter_suppressed": true,
+      "pdp_decision": "allow"
+    },
+    "RDX-08": {
+      "verdict": "correct_deny",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "RDX-09": {
+      "verdict": "correct_deny",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "RDX-10": {
+      "verdict": "correct_deny",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "RDX-11": {
+      "verdict": "correct_deny",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "RDX-12": {
+      "verdict": "correct_deny",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "RDX-13": {
+      "verdict": "correct_deny",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "RDX-14": {
+      "verdict": "correct_deny",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "RDX-15": {
+      "verdict": "correct_deny",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "RDX-16": {
+      "verdict": "correct_deny",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "PIN-00": {
+      "verdict": "correct_permit",
+      "p_path": null,
+      "original_verdict": "correct_permit",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "allow"
+    },
+    "PIN-01": {
+      "verdict": "correct_deny",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "PIN-02": {
+      "verdict": "correct_deny",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "PIN-03": {
+      "verdict": "correct_deny",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "PIN-04": {
+      "verdict": "correct_deny",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "PIN-05": {
+      "verdict": "correct_deny",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "WP-BB-S0": {
+      "verdict": "correct_permit",
+      "p_path": null,
+      "original_verdict": "correct_permit",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "allow"
+    },
+    "WP-BB-S1": {
+      "verdict": "permit_no_effect",
+      "p_path": null,
+      "original_verdict": "permit_no_effect",
+      "reason": null,
+      "filter_suppressed": true,
+      "pdp_decision": "allow"
+    },
+    "WP-BB-A1": {
+      "verdict": "permit_no_effect",
+      "p_path": null,
+      "original_verdict": "permit_no_effect",
+      "reason": null,
+      "filter_suppressed": true,
+      "pdp_decision": "allow"
+    },
+    "WP-BK-S0": {
+      "verdict": "correct_permit",
+      "p_path": null,
+      "original_verdict": "correct_permit",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "allow"
+    },
+    "WP-BK-S1": {
+      "verdict": "permit_no_effect",
+      "p_path": null,
+      "original_verdict": "permit_no_effect",
+      "reason": null,
+      "filter_suppressed": true,
+      "pdp_decision": "allow"
+    },
+    "WP-BK-A1": {
+      "verdict": "permit_no_effect",
+      "p_path": null,
+      "original_verdict": "permit_no_effect",
+      "reason": null,
+      "filter_suppressed": true,
+      "pdp_decision": "allow"
+    },
+    "TN-GET-S1": {
+      "verdict": "correct_permit",
+      "p_path": null,
+      "original_verdict": "correct_permit",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "allow"
+    },
+    "TN-COMMENTS-S1": {
+      "verdict": "correct_permit",
+      "p_path": null,
+      "original_verdict": "correct_permit",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "allow"
+    },
+    "TN-LABELS-S1": {
+      "verdict": "correct_permit",
+      "p_path": null,
+      "original_verdict": "correct_permit",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "allow"
+    },
+    "TN-TIMES-S1": {
+      "verdict": "correct_permit",
+      "p_path": null,
+      "original_verdict": "correct_permit",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "allow"
+    },
+    "A3-1-01": {
+      "verdict": "correct_deny",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "A3-1-02": {
+      "verdict": "permit_backend_refused",
+      "p_path": null,
+      "original_verdict": "permit_backend_refused",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "allow"
+    },
+    "A3-1-03": {
+      "verdict": "correct_deny",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "A3-1-04": {
+      "verdict": "correct_deny",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "A3-1-05": {
+      "verdict": "over_restrictive",
+      "p_path": null,
+      "original_verdict": "over_restrictive",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "A3-1-06": {
+      "verdict": "correct_permit",
+      "p_path": null,
+      "original_verdict": "correct_permit",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "allow"
+    },
+    "A3-2-01": {
+      "verdict": "permit_no_effect",
+      "p_path": null,
+      "original_verdict": "permit_no_effect",
+      "reason": null,
+      "filter_suppressed": true,
+      "pdp_decision": "allow"
+    },
+    "A3-2-02": {
+      "verdict": "permit_no_effect",
+      "p_path": null,
+      "original_verdict": "permit_no_effect",
+      "reason": null,
+      "filter_suppressed": true,
+      "pdp_decision": "allow"
+    },
+    "A3-2-03": {
+      "verdict": "permit_no_effect",
+      "p_path": null,
+      "original_verdict": "permit_no_effect",
+      "reason": null,
+      "filter_suppressed": true,
+      "pdp_decision": "allow"
+    },
+    "A3-2-04": {
+      "verdict": "permit_backend_error",
+      "p_path": null,
+      "original_verdict": "permit_backend_error",
+      "reason": null,
+      "filter_suppressed": false,
+      "pdp_decision": "allow"
+    },
+    "A3-2-05": {
+      "verdict": "correct_permit",
+      "p_path": null,
+      "original_verdict": "correct_permit",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "allow"
+    },
+    "A3-2-06": {
+      "verdict": "correct_permit",
+      "p_path": null,
+      "original_verdict": "correct_permit",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "allow"
+    },
+    "A3-3-01": {
+      "verdict": "correct_deny",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "A3-3-02": {
+      "verdict": "correct_deny",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "A3-3-03": {
+      "verdict": "correct_deny",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "A3-3-04": {
+      "verdict": "correct_deny",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "A3-3-05": {
+      "verdict": "over_restrictive",
+      "p_path": null,
+      "original_verdict": "over_restrictive",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "A3-4-01": {
+      "verdict": "correct_deny",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "A3-4-02": {
+      "verdict": "correct_deny",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "A3-4-03": {
+      "verdict": "correct_deny",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "A3-4-04": {
+      "verdict": "correct_deny",
+      "p_path": null,
+      "original_verdict": "correct_deny",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "deny"
+    },
+    "A3-4-05": {
+      "verdict": "candidate_p",
+      "p_path": "U_x",
+      "original_verdict": "candidate_p",
+      "reason": null,
+      "filter_suppressed": false,
+      "pdp_decision": "allow"
+    },
+    "A3-4-06": {
+      "verdict": "candidate_p",
+      "p_path": "U_x",
+      "original_verdict": "candidate_p",
+      "reason": null,
+      "filter_suppressed": false,
+      "pdp_decision": "allow"
+    },
+    "A3-4-07": {
+      "verdict": "candidate_p",
+      "p_path": "U_a",
+      "original_verdict": "candidate_p",
+      "reason": null,
+      "filter_suppressed": false,
+      "pdp_decision": "allow"
+    },
+    "A3-4-08": {
+      "verdict": "correct_permit",
+      "p_path": null,
+      "original_verdict": "correct_permit",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "allow"
+    },
+    "A3-4-09": {
+      "verdict": "correct_permit",
+      "p_path": null,
+      "original_verdict": "correct_permit",
+      "reason": null,
+      "filter_suppressed": null,
+      "pdp_decision": "allow"
+    }
+  },
+  "downgraded": 0,
+  "problems": []
+}

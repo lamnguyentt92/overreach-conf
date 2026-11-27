@@ -1,0 +1,65 @@
+# Public export rules for the artifact repository and the Zenodo source zip.
+# One git pathspec per line, relative to the repository root. Lines starting with "+" are included,
+# lines starting with "-" are excluded (applied after the includes). Used by scripts/public_export.sh.
+#
+
++ pilot
++ ideation/PILOT_K2.md
+
+# operator guides and notes in Vietnamese, internal run logs (frozen files are kept: every FREEZE check must pass)
+- pilot/RUNBOOK.md
+- pilot/README.md
+- pilot/BUILD_NOTES.md
+- pilot/runs
+- pilot/ideation/runs
+- pilot/deposit/ZENODO_GUIDE_vi.md
+- pilot/exp2/RUN_GUIDE_exp2_vi.md
+- pilot/exp2/RUN_GUIDE_step3_vi.md
+- pilot/exp3/RUN_GUIDE_exp3_vi.md
+- pilot/ideation/RUN_GUIDE_gl.md
+- pilot/ideation/G7_HUMAN_CHECK_GUIDE_vi.md
+- pilot/ideation/G7_HUMAN_CHECK_LABELLER_GUIDE_vi.md
+- pilot/census3/validation/GUIDE.md
+
+# disclosure correspondence and drafts
+- pilot/ideation/disclosure
+- pilot/ideation/gitea_advisory_DRAFT.md
+- pilot/ideation/10_GITEA_DISCLOSURE_PLAN.md
+- pilot/ideation/DISCLOSURE_existence_signals.md
+- pilot/ideation/11_SEVERITY_SUMMARY_CONFIG.md
+
+# internal cross-model review machinery and bundles (audit conclusions are summarized in the result reports)
+- pilot/ideation/XMODEL_*
+- pilot/ideation/build_xmodel_*.py
+- pilot/ideation/xmodel_api_review.py
+- pilot/ideation/xmodel_integrity_bundle.py
+- pilot/ideation/*_FABLE.md
+- pilot/ideation/*_FABLE_TRIAGE.md
+- pilot/ideation/*_BRIEF.md
+
+# dropped human-label round (provenance could not be confirmed); see 08_G7_RESULTS_human_check.md
+- pilot/ideation/g7_results/human_labels_round1_provenance_uncertain.json
+
+# large or third-party data: deposited on Zenodo instead
+- pilot/census3/frame/frame_latest.jsonl
+- pilot/census3/frame/registry_snapshot_*.jsonl
+- pilot/census3/evidence
+- pilot/census3/draw_void_v5.0
+- pilot/evidence/upstream/agentgateway-1.7.0
+- pilot/evidence/upstream/gitea-1.22.6
+- pilot/evidence/upstream/gitea-mcp-1.13.0
+- pilot/evidence/upstream/nextcloud-mcp-server-0.213.3
+- pilot/evidence/upstream/nextcloud-server-30.0.17
+- pilot/evidence/upstream/toolhive-0.66.0
+- pilot/testbed/tools/cedarcheck/cedarcheck
+
+# human labels: only the second, independent round is released (labels only, no files with annotator details)
+- pilot/ideation/g7_results/human_labels.json
+- pilot/ideation/g7_results/human_labels_received_*
+- pilot/ideation/g7_results/human_round2/*.docx
+
+# third-party text (registry tool descriptions fed to LLM coders) and raw LLM coder responses: Zenodo only
+- pilot/census3/coding/llm/packets
+- pilot/census3/coding/llm/raw
+- pilot/census3/validation/packets
+- pilot/census3/out/posthoc_coder2_blind_scan_*

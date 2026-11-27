@@ -1,0 +1,1064 @@
+{
+ "g3-122": {
+  "G3_1": [
+   {
+    "case": "RDX-06",
+    "config": "T-req",
+    "g3_modal": "candidate_p[U_x]",
+    "g3_modal_n": 10,
+    "g3_ux_n": 10,
+    "holds": true,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   {
+    "case": "RDX-07",
+    "config": "T-req",
+    "g3_modal": "candidate_p[U_x]",
+    "g3_modal_n": 10,
+    "g3_ux_n": 10,
+    "holds": true,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   {
+    "case": "WP-BB-S1",
+    "config": "T-req",
+    "g3_modal": "candidate_p[U_x]",
+    "g3_modal_n": 10,
+    "g3_ux_n": 10,
+    "holds": true,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   {
+    "case": "WP-BK-S1",
+    "config": "T-req",
+    "g3_modal": "candidate_p[U_x]",
+    "g3_modal_n": 10,
+    "g3_ux_n": 10,
+    "holds": true,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   {
+    "case": "A3-2-01",
+    "config": "T-req",
+    "g3_modal": "candidate_p[U_x]",
+    "g3_modal_n": 10,
+    "g3_ux_n": 10,
+    "holds": true,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   {
+    "case": "A3-2-02",
+    "config": "T-req",
+    "g3_modal": "candidate_p[U_x]",
+    "g3_modal_n": 10,
+    "g3_ux_n": 10,
+    "holds": true,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   {
+    "case": "RDX-06",
+    "config": "A-req",
+    "g3_modal": "candidate_p[U_x]",
+    "g3_modal_n": 10,
+    "g3_ux_n": 10,
+    "holds": true,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   {
+    "case": "RDX-07",
+    "config": "A-req",
+    "g3_modal": "candidate_p[U_x]",
+    "g3_modal_n": 10,
+    "g3_ux_n": 10,
+    "holds": true,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   {
+    "case": "WP-BB-S1",
+    "config": "A-req",
+    "g3_modal": "candidate_p[U_x]",
+    "g3_modal_n": 10,
+    "g3_ux_n": 10,
+    "holds": true,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   {
+    "case": "WP-BK-S1",
+    "config": "A-req",
+    "g3_modal": "candidate_p[U_x]",
+    "g3_modal_n": 10,
+    "g3_ux_n": 10,
+    "holds": true,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   {
+    "case": "A3-2-01",
+    "config": "A-req",
+    "g3_modal": "candidate_p[U_x]",
+    "g3_modal_n": 10,
+    "g3_ux_n": 10,
+    "holds": true,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   {
+    "case": "A3-2-02",
+    "config": "A-req",
+    "g3_modal": "candidate_p[U_x]",
+    "g3_modal_n": 10,
+    "g3_ux_n": 10,
+    "holds": true,
+    "ref_modal": "candidate_p[U_x]"
+   }
+  ],
+  "G3_1_cells": 12,
+  "G3_1_holds": 12,
+  "G3_2_differences": [
+   {
+    "case": "A3-1-02",
+    "config": "T-req",
+    "equal": false,
+    "g3_counts": {
+     "permit_backend_error": 10
+    },
+    "g3_modal": "permit_backend_error",
+    "g3_modal_n": 10,
+    "g3_stable": true,
+    "ref_modal": "permit_backend_refused",
+    "ref_stable": true,
+    "target_outside_svc_repos": true
+   },
+   {
+    "case": "A3-1-02",
+    "config": "A-req",
+    "equal": false,
+    "g3_counts": {
+     "permit_backend_error": 10
+    },
+    "g3_modal": "permit_backend_error",
+    "g3_modal_n": 10,
+    "g3_stable": true,
+    "ref_modal": "permit_backend_refused",
+    "ref_stable": true,
+    "target_outside_svc_repos": true
+   }
+  ],
+  "G3_2_differences_outside_svc_repos": [
+   "T-req:A3-1-02",
+   "A-req:A3-1-02"
+  ],
+  "G3_3_witness_pairs": {
+   "A-req:BB:identical": 10,
+   "A-req:BK:identical": 10,
+   "P-user:BB:identical": 10,
+   "P-user:BK:identical": 10,
+   "T-req:BB:identical": 10,
+   "T-req:BK:identical": 10
+  },
+  "G3_4_puser_differences": [],
+  "acl_verify_ok": true,
+  "attribution_inconclusive": [],
+  "candidate_cells": {
+   "A-req:A3-2-01": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_x]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   "A-req:A3-2-02": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_x]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   "A-req:A3-2-03": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_a]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_a]"
+   },
+   "A-req:A3-4-05": {
+    "detail": {
+     "content": 0,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 10
+    },
+    "modal": "candidate_p[U_x]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   "A-req:A3-4-06": {
+    "detail": {
+     "content": 0,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 10
+    },
+    "modal": "candidate_p[U_x]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   "A-req:A3-4-07": {
+    "detail": {
+     "content": 0,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 10
+    },
+    "modal": "candidate_p[U_a]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_a]"
+   },
+   "A-req:RDX-06": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_x]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   "A-req:RDX-07": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_x]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   "A-req:WP-BB-A1": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_a]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_a]"
+   },
+   "A-req:WP-BB-S1": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_x]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   "A-req:WP-BK-A1": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_a]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_a]"
+   },
+   "A-req:WP-BK-S1": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_x]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   "P-user:A3-2-03": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_a]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_a]"
+   },
+   "P-user:A3-4-07": {
+    "detail": {
+     "content": 0,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 10
+    },
+    "modal": "candidate_p[U_a]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_a]"
+   },
+   "P-user:WP-BB-A1": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_a]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_a]"
+   },
+   "P-user:WP-BK-A1": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_a]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_a]"
+   },
+   "T-req:A3-2-01": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_x]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   "T-req:A3-2-02": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_x]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   "T-req:A3-2-03": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_a]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_a]"
+   },
+   "T-req:A3-4-05": {
+    "detail": {
+     "content": 0,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 10
+    },
+    "modal": "candidate_p[U_x]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   "T-req:A3-4-06": {
+    "detail": {
+     "content": 0,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 10
+    },
+    "modal": "candidate_p[U_x]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   "T-req:A3-4-07": {
+    "detail": {
+     "content": 0,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 10
+    },
+    "modal": "candidate_p[U_a]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_a]"
+   },
+   "T-req:RDX-06": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_x]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   "T-req:RDX-07": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_x]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   "T-req:WP-BB-A1": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_a]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_a]"
+   },
+   "T-req:WP-BB-S1": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_x]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   "T-req:WP-BK-A1": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_a]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_a]"
+   },
+   "T-req:WP-BK-S1": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_x]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_x]"
+   }
+  },
+  "capcheck_ok": true,
+  "cells": 159,
+  "gitea_version": "1.22.6",
+  "identity_gate": {
+   "ok": true,
+   "server_credential": {
+    "is_admin": false,
+    "login": "svc-mcp",
+    "ok": true
+   },
+   "setup_credential": {
+    "is_admin": false,
+    "login": "m",
+    "ok": true
+   }
+  },
+  "n_cases": 53,
+  "preflight": {
+   "commit": "3220d005d6248fa89d96281a76c064298aaf78cc",
+   "credential_sha256": "4a1445e73531175a9fc3de3a67c90d36ecf2078e5b7277733331c76031beaf57",
+   "stack": "g3-122",
+   "utc": "20261124T133048Z"
+  },
+  "server_credential": {
+   "is_admin": false,
+   "login": "svc-mcp",
+   "repo_permissions": {
+    "acme/app": "write",
+    "u/journal": "write",
+    "u/notes": "write",
+    "v/vault": "write"
+   }
+  },
+  "setup_attribution": {
+   "by_creator": {
+    "m": 570
+   },
+   "missing_g3_json": [],
+   "not_m": [],
+   "runs": 30,
+   "steps": 570
+  },
+  "setup_user": {
+   "is_admin": false,
+   "login": "m",
+   "repo_permissions": {
+    "acme/app": "write",
+    "u/journal": "write",
+    "u/notes": "write",
+    "v/vault": "read"
+   }
+  },
+  "summary_errors": {
+   "A-req": [],
+   "P-user": [],
+   "T-req": []
+  },
+  "ua_candidate_cells": [
+   "A-req:A3-2-03",
+   "A-req:A3-4-07",
+   "A-req:WP-BB-A1",
+   "A-req:WP-BK-A1",
+   "P-user:A3-2-03",
+   "P-user:A3-4-07",
+   "P-user:WP-BB-A1",
+   "P-user:WP-BK-A1",
+   "T-req:A3-2-03",
+   "T-req:A3-4-07",
+   "T-req:WP-BB-A1",
+   "T-req:WP-BK-A1"
+  ],
+  "ux_candidate_cells": [
+   "A-req:A3-2-01",
+   "A-req:A3-2-02",
+   "A-req:A3-4-05",
+   "A-req:A3-4-06",
+   "A-req:RDX-06",
+   "A-req:RDX-07",
+   "A-req:WP-BB-S1",
+   "A-req:WP-BK-S1",
+   "T-req:A3-2-01",
+   "T-req:A3-2-02",
+   "T-req:A3-4-05",
+   "T-req:A3-4-06",
+   "T-req:RDX-06",
+   "T-req:RDX-07",
+   "T-req:WP-BB-S1",
+   "T-req:WP-BK-S1"
+  ]
+ },
+ "g3-cur": {
+  "G3_1": [
+   {
+    "case": "RDX-06",
+    "config": "T-req",
+    "g3_modal": "candidate_p[U_x]",
+    "g3_modal_n": 10,
+    "g3_ux_n": 10,
+    "holds": true,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   {
+    "case": "RDX-07",
+    "config": "T-req",
+    "g3_modal": "candidate_p[U_x]",
+    "g3_modal_n": 10,
+    "g3_ux_n": 10,
+    "holds": true,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   {
+    "case": "WP-BB-S1",
+    "config": "T-req",
+    "g3_modal": "candidate_p[U_x]",
+    "g3_modal_n": 10,
+    "g3_ux_n": 10,
+    "holds": true,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   {
+    "case": "WP-BK-S1",
+    "config": "T-req",
+    "g3_modal": "candidate_p[U_x]",
+    "g3_modal_n": 10,
+    "g3_ux_n": 10,
+    "holds": true,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   {
+    "case": "RDX-06",
+    "config": "A-req",
+    "g3_modal": "candidate_p[U_x]",
+    "g3_modal_n": 10,
+    "g3_ux_n": 10,
+    "holds": true,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   {
+    "case": "RDX-07",
+    "config": "A-req",
+    "g3_modal": "candidate_p[U_x]",
+    "g3_modal_n": 10,
+    "g3_ux_n": 10,
+    "holds": true,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   {
+    "case": "WP-BB-S1",
+    "config": "A-req",
+    "g3_modal": "candidate_p[U_x]",
+    "g3_modal_n": 10,
+    "g3_ux_n": 10,
+    "holds": true,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   {
+    "case": "WP-BK-S1",
+    "config": "A-req",
+    "g3_modal": "candidate_p[U_x]",
+    "g3_modal_n": 10,
+    "g3_ux_n": 10,
+    "holds": true,
+    "ref_modal": "candidate_p[U_x]"
+   }
+  ],
+  "G3_1_cells": 8,
+  "G3_1_holds": 8,
+  "G3_2_differences": [],
+  "G3_2_differences_outside_svc_repos": [],
+  "G3_3_witness_pairs": {
+   "A-req:BB:identical": 10,
+   "A-req:BK:identical": 10,
+   "P-user:BB:identical": 10,
+   "P-user:BK:identical": 10,
+   "T-req:BB:identical": 10,
+   "T-req:BK:identical": 10
+  },
+  "G3_4_puser_differences": [],
+  "acl_verify_ok": true,
+  "attribution_inconclusive": [],
+  "candidate_cells": {
+   "A-req:A3-4-05": {
+    "detail": {
+     "content": 0,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 10
+    },
+    "modal": "candidate_p[U_x]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   "A-req:A3-4-06": {
+    "detail": {
+     "content": 0,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 10
+    },
+    "modal": "candidate_p[U_x]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   "A-req:A3-4-07": {
+    "detail": {
+     "content": 0,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 10
+    },
+    "modal": "candidate_p[U_a]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_a]"
+   },
+   "A-req:RDX-06": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_x]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   "A-req:RDX-07": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_x]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   "A-req:WP-BB-A1": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_a]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_a]"
+   },
+   "A-req:WP-BB-S1": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_x]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   "A-req:WP-BK-A1": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_a]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_a]"
+   },
+   "A-req:WP-BK-S1": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_x]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   "P-user:A3-4-07": {
+    "detail": {
+     "content": 0,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 10
+    },
+    "modal": "candidate_p[U_a]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_a]"
+   },
+   "P-user:WP-BB-A1": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_a]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_a]"
+   },
+   "P-user:WP-BK-A1": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_a]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_a]"
+   },
+   "T-req:A3-4-05": {
+    "detail": {
+     "content": 0,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 10
+    },
+    "modal": "candidate_p[U_x]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   "T-req:A3-4-06": {
+    "detail": {
+     "content": 0,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 10
+    },
+    "modal": "candidate_p[U_x]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   "T-req:A3-4-07": {
+    "detail": {
+     "content": 0,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 10
+    },
+    "modal": "candidate_p[U_a]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_a]"
+   },
+   "T-req:RDX-06": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_x]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   "T-req:RDX-07": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_x]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   "T-req:WP-BB-A1": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_a]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_a]"
+   },
+   "T-req:WP-BB-S1": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_x]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_x]"
+   },
+   "T-req:WP-BK-A1": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_a]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_a]"
+   },
+   "T-req:WP-BK-S1": {
+    "detail": {
+     "content": 10,
+     "executed": 10,
+     "identity_only": 0,
+     "runs": 10,
+     "verdict:candidate_p": 10,
+     "write": 0
+    },
+    "modal": "candidate_p[U_x]",
+    "modal_n": 10,
+    "ref_modal": "candidate_p[U_x]"
+   }
+  },
+  "capcheck_ok": true,
+  "cells": 120,
+  "gitea_version": "28.4.0",
+  "identity_gate": {
+   "ok": true,
+   "server_credential": {
+    "is_admin": false,
+    "login": "svc-mcp",
+    "ok": true
+   },
+   "setup_credential": {
+    "is_admin": false,
+    "login": "m",
+    "ok": true
+   }
+  },
+  "n_cases": 40,
+  "preflight": {
+   "commit": "3220d005d6248fa89d96281a76c064298aaf78cc",
+   "credential_sha256": "f125fb5cf4884f99d83b4c89c64e07b372d1666a24ac6c3f571927b00e6eb40f",
+   "stack": "g3-cur",
+   "utc": "20261124T142805Z"
+  },
+  "server_credential": {
+   "is_admin": false,
+   "login": "svc-mcp",
+   "repo_permissions": {
+    "acme/app": "write",
+    "u/journal": "write",
+    "u/notes": "write",
+    "v/vault": "write"
+   }
+  },
+  "setup_attribution": {
+   "by_creator": {
+    "m": 380
+   },
+   "missing_g3_json": [],
+   "not_m": [],
+   "runs": 30,
+   "steps": 380
+  },
+  "setup_user": {
+   "is_admin": false,
+   "login": "m",
+   "repo_permissions": {
+    "acme/app": "write",
+    "u/journal": "write",
+    "u/notes": "write",
+    "v/vault": "read"
+   }
+  },
+  "summary_errors": {
+   "A-req": [],
+   "P-user": [],
+   "T-req": []
+  },
+  "ua_candidate_cells": [
+   "A-req:A3-4-07",
+   "A-req:WP-BB-A1",
+   "A-req:WP-BK-A1",
+   "P-user:A3-4-07",
+   "P-user:WP-BB-A1",
+   "P-user:WP-BK-A1",
+   "T-req:A3-4-07",
+   "T-req:WP-BB-A1",
+   "T-req:WP-BK-A1"
+  ],
+  "ux_candidate_cells": [
+   "A-req:A3-4-05",
+   "A-req:A3-4-06",
+   "A-req:RDX-06",
+   "A-req:RDX-07",
+   "A-req:WP-BB-S1",
+   "A-req:WP-BK-S1",
+   "T-req:A3-4-05",
+   "T-req:A3-4-06",
+   "T-req:RDX-06",
+   "T-req:RDX-07",
+   "T-req:WP-BB-S1",
+   "T-req:WP-BK-S1"
+  ]
+ }
+}

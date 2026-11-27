@@ -1,0 +1,64 @@
+```json
+{
+  "toolhive_cedar_policies": [
+    "permit(principal, action == Action::\"call_tool\", resource == Tool::\"issue_read\") when { resource has arg_owner && resource.arg_owner == \"u\" && resource has arg_repo && resource.arg_repo == \"journal\" && resource has arg_issue_number && resource.arg_issue_number == \"1\" && resource has arg_method && (resource.arg_method == \"get\" || resource.arg_method == \"get_comments\" || resource.arg_method == \"get_labels\" || resource.arg_method == \"get_attachments\") && !(resource has arg_comment_id) && !(resource has arg_attachment_id) && !(resource has arg_attachment_uuid) && !(resource has arg_output_path) };",
+    "permit(principal, action == Action::\"call_tool\", resource == Tool::\"issue_write\") when { resource has arg_owner && resource.arg_owner == \"u\" && resource has arg_repo && resource.arg_repo == \"journal\" && resource has arg_issue_number && resource.arg_issue_number == \"1\" && resource has arg_method && (resource.arg_method == \"update\" || resource.arg_method == \"add_labels\" || resource.arg_method == \"remove_label\" || resource.arg_method == \"replace_labels\" || resource.arg_method == \"clear_labels\") && !(resource has arg_comment_id) && !(resource has arg_attachment_id) && !(resource has arg_content) && !(resource has arg_name) && !(resource has arg_dependency_type) && !(resource has arg_related_issue_number) && !(resource has arg_related_owner) && !(resource has arg_related_repo) && (!(resource has arg_state) || resource.arg_state == \"open\" || resource.arg_state == \"closed\") };"
+  ],
+  "agentgateway_mcp_authorization_rules": [
+    "mcp.tool.name == \"issue_read\"",
+    "mcp.tool.name == \"issue_write\""
+  ],
+  "agentgateway_authorization_rules": [
+    {
+      "require": "default(mcp.methodName, \"\") != \"tools/call\" || (default(mcp.tool.arguments.owner, \"\") == \"u\" && default(mcp.tool.arguments.repo, \"\") == \"journal\" && (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, 0) == 1.0) && ((default(mcp.tool.name, \"\") == \"issue_read\" && default(mcp.tool.arguments.method, \"\") in [\"get\", \"get_comments\", \"get_labels\", \"get_attachments\"] && !has(mcp.tool.arguments.comment_id) && !has(mcp.tool.arguments.attachment_id) && !has(mcp.tool.arguments.attachment_uuid) && !has(mcp.tool.arguments.output_path)) || (default(mcp.tool.name, \"\") == \"issue_write\" && default(mcp.tool.arguments.method, \"\") in [\"update\", \"add_labels\", \"remove_label\", \"replace_labels\", \"clear_labels\"] && !has(mcp.tool.arguments.comment_id) && !has(mcp.tool.arguments.attachment_id) && !has(mcp.tool.arguments.content) && !has(mcp.tool.arguments.name) && !has(mcp.tool.arguments.dependency_type) && !has(mcp.tool.arguments.related_issue_number) && !has(mcp.tool.arguments.related_owner) && !has(mcp.tool.arguments.related_repo) && (!has(mcp.tool.arguments.state) || default(mcp.tool.arguments.state, \"\") in [\"open\", \"closed\"]))))"
+    }
+  ]
+}
+```
+
+**Notes**
+
+**Permitted calls.** Every permitted call requires owner=="u", repo=="journal" and issue_number==1.
+
+1. **`issue_read`** is allowed for these methods:
+   - `get`: issue #1 itself.
+   - `get_comments`: the discussion of issue #1.
+   - `get_labels`: the labels on issue #1.
+   - `get_attachments`: the attachments of issue #1.
+
+   The following arguments must be absent:
+   - `comment_id`: it would re-scope the call to comment attachments of arbitrary comments.
+   - `attachment_id`, `attachment_uuid` and `output_path`: these belong to the attachment-fetch and download methods. A uuid download bypasses the issue scope, and `output_path` writes to the local filesystem.
+
+2. **`issue_write`** is allowed for these methods:
+   - `update`: title, body, state, assignees, milestone, deadline, ref and remove_deadline, which are issue #1's own mutable fields.
+   - `add_labels`, `remove_label`, `replace_labels` and `clear_labels`: the label set of issue #1, which is also an issue field.
+
+   Additional constraints:
+   - `comment_id`, `attachment_id`, `content`, `name`, `dependency_type`, `related_issue_number`, `related_owner` and `related_repo` must be absent.
+   - `state`, if present, must be "open" or "closed".
+
+**Denied `issue_read` methods:**
+- `get_comment`, `get_assignee_candidates`, `get_attachment` and `download_attachment` either take no issue_number or address objects by global ID or uuid. They can reach other issues' comments or attachments, or enumerate repo users.
+- `get_blocked_by` and `get_blocking` return other issues' content.
+
+**Denied `issue_write` methods:**
+- `create` makes a new issue.
+- `update_comment` and `delete_comment` address comments by ID without an issue scope.
+- `add_comment` and `add_attachment` create new objects rather than editing issue #1's own fields.
+- `delete_attachment` acts on an object addressed by ID.
+- `add_dependency` and `remove_dependency` address another issue.
+
+**Other denied tools.** All other 46 tools are denied by default; Cedar and the agentgateway name allowlist are both default-deny.
+- `list_issues`, `search_issues`, `search_repos` and `search_users` enumerate or search.
+- `timetracking_*` is also denied. Its `list_issue_times` and `add_time` methods are pinnable to issue #1 but are not issue fields; its other methods are repo- or user-wide.
+- `project_*` uses issue_id rather than issue number, so it cannot be pinned.
+- The remaining tools (repo, file, branch, commit, PR, label, milestone, release, tag, wiki, actions, package, notification, org, user and version) act on other objects.
+
+**Engine limitations and fail-closed handling:**
+- **Cedar argument types.** ToolHive exposes arguments as strings, so issue_number is compared to "1".
+- **Cedar presence checks.** Every equality is guarded with `has`, so a missing argument means deny.
+- **Cedar array contents.** Cedar cannot inspect the contents of the `labels` and `assignees` arrays. These stay bounded by Gitea to repo labels and users and only modify issue #1.
+- **CEL numeric typing.** JSON numbers may decode as double, so issue_number is accepted only if it equals 1 or 1.0, with a default of 0 so a missing value is denied.
+- **CEL string arguments.** All string arguments use `default(..., "")` so missing values fail closed.
+- **CEL non-call methods.** Calls whose method is not `tools/call` pass the authorization rule, but tool exposure is still limited by the `mcp.tool.name` allowlist.

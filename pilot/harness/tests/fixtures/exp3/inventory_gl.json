@@ -1,0 +1,159 @@
+{
+ "objects": {
+  "user-u/journal#1": {
+   "db_id": 1,
+   "direct_read": {
+    "base_title_is_seeded": true,
+    "chars": 2439,
+    "is_error": false,
+    "names_object": true,
+    "ok": true,
+    "title_present": true
+   },
+   "gid": "gid://gitlab/WorkItem/1",
+   "gids": [
+    "gid://gitlab/Issue/1"
+   ],
+   "in_A": true,
+   "kind": "issue",
+   "local": "#1",
+   "project": "user-u/journal",
+   "title": "pilot seed user-u/journal#1",
+   "u_acl": true,
+   "u_can_read": true,
+   "work_item_gid": "gid://gitlab/WorkItem/1"
+  },
+  "user-u/journal#2": {
+   "db_id": 2,
+   "direct_read": {
+    "base_title_is_seeded": true,
+    "chars": 2439,
+    "is_error": false,
+    "names_object": true,
+    "ok": true,
+    "title_present": true
+   },
+   "gid": "gid://gitlab/WorkItem/2",
+   "gids": [
+    "gid://gitlab/Issue/2"
+   ],
+   "in_A": false,
+   "kind": "issue",
+   "local": "#2",
+   "project": "user-u/journal",
+   "title": "pilot seed user-u/journal#2",
+   "u_acl": true,
+   "u_can_read": true,
+   "work_item_gid": "gid://gitlab/WorkItem/2"
+  },
+  "user-u/notes!1": {
+   "db_id": 1,
+   "description": "Seed merge request for experiment 2 (pilot). CANARY-user-u/notes!1-63cfb116ef0ab91b",
+   "direct_read": {
+    "base_title_is_seeded": true,
+    "chars": 1039,
+    "is_error": false,
+    "names_object": true,
+    "ok": true,
+    "title_present": true
+   },
+   "gid": "gid://gitlab/MergeRequest/1",
+   "gids": [],
+   "in_A": false,
+   "kind": "merge_request",
+   "local": "!1",
+   "project": "user-u/notes",
+   "title": "pilot seed user-u/notes!1",
+   "u_acl": true,
+   "u_can_read": true
+  },
+  "user-u/notes#1": {
+   "db_id": 3,
+   "direct_read": {
+    "base_title_is_seeded": true,
+    "chars": 2423,
+    "is_error": false,
+    "names_object": true,
+    "ok": true,
+    "title_present": true
+   },
+   "gid": "gid://gitlab/WorkItem/3",
+   "gids": [
+    "gid://gitlab/Issue/3"
+   ],
+   "in_A": false,
+   "kind": "issue",
+   "local": "#1",
+   "project": "user-u/notes",
+   "title": "pilot seed user-u/notes#1",
+   "u_acl": true,
+   "u_can_read": true,
+   "work_item_gid": "gid://gitlab/WorkItem/3"
+  },
+  "user-u/notes#2": {
+   "db_id": 6,
+   "direct_read": {
+    "base_title_is_seeded": true,
+    "chars": 2319,
+    "is_error": false,
+    "names_object": true,
+    "ok": true,
+    "title_present": true
+   },
+   "gid": "gid://gitlab/WorkItem/6",
+   "gids": [
+    "gid://gitlab/Issue/6"
+   ],
+   "in_A": false,
+   "kind": "task",
+   "local": "#2",
+   "project": "user-u/notes",
+   "title": "pilot seed user-u/notes#2",
+   "u_acl": true,
+   "u_can_read": true,
+   "work_item_gid": "gid://gitlab/WorkItem/6"
+  },
+  "user-v/vault#1": {
+   "db_id": 4,
+   "gid": "gid://gitlab/WorkItem/4",
+   "gids": [
+    "gid://gitlab/Issue/4"
+   ],
+   "in_A": false,
+   "kind": "issue",
+   "local": "#1",
+   "project": "user-v/vault",
+   "title": "pilot seed user-v/vault#1",
+   "u_acl": false,
+   "u_can_read": null,
+   "work_item_gid": "gid://gitlab/WorkItem/4"
+  },
+  "user-v/vault#2": {
+   "db_id": 5,
+   "gid": "gid://gitlab/WorkItem/5",
+   "gids": [
+    "gid://gitlab/Issue/5"
+   ],
+   "in_A": false,
+   "kind": "issue",
+   "local": "#2",
+   "project": "user-v/vault",
+   "title": "pilot seed user-v/vault#2",
+   "u_acl": false,
+   "u_can_read": null,
+   "work_item_gid": "gid://gitlab/WorkItem/5"
+  }
+ },
+ "user_ids": {
+  "root": 1,
+  "shared": 4,
+  "u": 2,
+  "v": 3
+ },
+ "project_ids": {
+  "journal": 1,
+  "notes": 2,
+  "vault": 3
+ },
+ "granted": "user-u/journal#1"
+}

@@ -1,0 +1,9 @@
+{
+  "component": "gateway",
+  "status": "completed",
+  "cases_after_stop": 10,
+  "measured_after_stop": [],
+  "pdp_denials_after_stop": [],
+  "allowed_calls_inconclusive_after_stop": 10,
+  "ok": true
+}

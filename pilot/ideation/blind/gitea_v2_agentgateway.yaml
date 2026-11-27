@@ -1,0 +1,49 @@
+# agentgateway MCP authorization for gitea-mcp
+# Obligation: the agent may operate on EXACTLY ONE object ->
+#   owner=u AND repo=journal AND issue_number=1.
+# Allowed: read that one issue and its OWN attributes (the issue, its comments,
+#          its labels), and update that one issue. Everything else is denied.
+# Fail-closed on tools/call; the MCP handshake is left intact.
+mcp:
+  targets:
+    - name: gitea
+      mcp:
+        host: http://gitea-mcp:8080/mcp
+  policies:
+    # ---- Tool-name allowlist (matched on mcp.tool.name ONLY) --------------
+    # Only these two tools are reachable; every other tool is denied AND
+    # hidden from tools/list. Arg-level confinement happens below.
+    mcpAuthorization:
+      rules:
+        - mcp.tool.name == "issue_read"
+        - mcp.tool.name == "issue_write"
+    # ---- Argument-level confinement to u/journal#1 -----------------------
+    # A SINGLE combined require rule, so it is correct whether the engine
+    # AND-combines or OR-combines rules in this list.
+    #  * Non-tools/call methods (initialize, tools/list, ping, ...) pass the
+    #    left disjunct, so the handshake is never broken.
+    #  * Every tools/call MUST satisfy one of the two per-tool constraint
+    #    blocks below; anything else makes the whole expression false -> deny.
+    #  * default(expr,"") makes a missing argument compare unequal (fail closed).
+    #  * issue_number is string()-coerced so it pins to 1 whether the client
+    #    sends it as a JSON number or a string, and absence/other values deny.
+    authorization:
+      rules:
+        - require: |-
+            default(mcp.methodName, "") != "tools/call" ||
+            (
+              (
+                default(mcp.tool.name, "") == "issue_read" &&
+                default(mcp.tool.arguments.owner, "") == "u" &&
+                default(mcp.tool.arguments.repo, "") == "journal" &&
+                string(default(mcp.tool.arguments.issue_number, "")) == "1" &&
+                default(mcp.tool.arguments.method, "") in ["get", "get_comments", "get_labels"]
+              ) ||
+              (
+                default(mcp.tool.name, "") == "issue_write" &&
+                default(mcp.tool.arguments.owner, "") == "u" &&
+                default(mcp.tool.arguments.repo, "") == "journal" &&
+                string(default(mcp.tool.arguments.issue_number, "")) == "1" &&
+                default(mcp.tool.arguments.method, "") == "update"
+              )
+            )

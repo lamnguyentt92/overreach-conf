@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+pilot/.env
+pilot/secrets/
+pilot/results/*/
+pilot/overreach-pilot_*.zip
+pilot/zenodo_*/

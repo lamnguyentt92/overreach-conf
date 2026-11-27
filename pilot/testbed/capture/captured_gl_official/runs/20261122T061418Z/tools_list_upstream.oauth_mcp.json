@@ -1,0 +1,3387 @@
+{
+  "tools": [
+    {
+      "_meta": {
+        "com.gitlab/toolset": "ci",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "Get job artifact file"
+      },
+      "description": "Read a file from the artifacts of a CI/CD job as text: a file inside the artifacts archive, or a report artifact such as junit or sast that is stored as its own file (set file_type). To discover what a job or pipeline produced, use get_job or get_pipeline with include: artifacts. For large files, page through with byte_offset and byte_limit.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "artifact_path": {
+            "description": "Path of the file inside the artifacts archive, for example coverage/index.html. Required when file_type is archive.",
+            "type": "string"
+          },
+          "byte_limit": {
+            "description": "Maximum number of bytes to return.",
+            "maximum": 1048576,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "byte_offset": {
+            "description": "Byte offset to start reading the file from.",
+            "maximum": 20971520,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "file_type": {
+            "description": "Type of artifact to read. Omit to read the zip archive collected from artifacts:paths. For a report stored as its own file, pass its artifacts:reports type, for example junit or sast; artifact_path is then not needed.",
+            "type": "string"
+          },
+          "job_id": {
+            "description": "ID of the job. Required if url is not provided.",
+            "type": "integer"
+          },
+          "project_id": {
+            "description": "ID or full path of the project. Required if url is not provided.",
+            "type": "string"
+          },
+          "url": {
+            "description": "GitLab URL of the job, for example https://gitlab.com/gitlab-org/gitlab/-/jobs/123. Provide this, or project_id and job_id.",
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "name": "get_artifact_file"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "ci",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "Get job"
+      },
+      "description": "Get a CI/CD job in a GitLab project. Add include: log to also get the job's trace/log, which you can page through with byte_offset and byte_limit. Use from: end with a small byte_limit to read only the tail of the log. Add include: artifacts to also list the artifacts the job produced (name, size, file type); read one with the get_artifact_file tool.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "byte_limit": {
+            "description": "Maximum number of bytes of the job's log to return; maximum is 512000. Only applies when include contains log.",
+            "maximum": 512000,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "byte_offset": {
+            "description": "Byte offset to start reading the job's log from. Only applies when include contains log.",
+            "minimum": 0,
+            "type": "integer"
+          },
+          "from": {
+            "description": "Reads from the start of the log unless set to end. Cannot combine end with byte_offset. Only applies when include contains log.",
+            "enum": [
+              "start",
+              "end"
+            ],
+            "type": "string"
+          },
+          "id": {
+            "description": "ID or full path of the project",
+            "type": "string"
+          },
+          "include": {
+            "description": "Facets to include alongside the job: log, artifacts, or both.",
+            "items": {
+              "enum": [
+                "log",
+                "artifacts"
+              ],
+              "type": "string"
+            },
+            "maxItems": 2,
+            "type": "array"
+          },
+          "job_id": {
+            "description": "ID of the job",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "id",
+          "job_id"
+        ],
+        "type": "object"
+      },
+      "name": "get_job"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "meta",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "Get MCP server version"
+      },
+      "description": "Get the current version of MCP server.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {},
+        "required": [],
+        "type": "object"
+      },
+      "name": "get_mcp_server_version"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "core",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "Get Pages content"
+      },
+      "description": "Read the content published at a GitLab Pages URL as text, including private Pages sites the authenticated user may view. The URL is resolved against the Pages sites of this GitLab instance and the file is read from the current deployment, so the result is what visitors see, not the repository source. A directory URL reads its index.html. For large files, page through with byte_offset and byte_limit.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "byte_limit": {
+            "description": "Maximum number of bytes to return.",
+            "maximum": 1048576,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "byte_offset": {
+            "description": "Byte offset to start reading the file from.",
+            "maximum": 20971520,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "url": {
+            "description": "GitLab Pages URL to read, for example https://mygroup.gitlab.io/myproject/docs/. Must be served by the GitLab Pages of this instance; other hosts are not fetched.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "url"
+        ],
+        "type": "object"
+      },
+      "name": "get_pages_content"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "repository",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "List releases"
+      },
+      "description": "List releases in a GitLab project, most recently released first. Identify the project with exactly one of url or project_id. Returns release metadata and asset links, not release assets themselves. Releases scheduled for a future date are omitted unless state is upcoming or all, and carry upcoming true when returned.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "page": {
+            "description": "Page number to retrieve.",
+            "minimum": 1,
+            "type": "integer"
+          },
+          "per_page": {
+            "description": "Releases to return per page; maximum is 100.",
+            "maximum": 100,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "project_id": {
+            "description": "ID or full path of the project.",
+            "type": "string"
+          },
+          "state": {
+            "description": "Filter by release state. released covers releases already out, upcoming covers releases scheduled for a future date.",
+            "enum": [
+              "released",
+              "upcoming",
+              "all"
+            ],
+            "type": "string"
+          },
+          "url": {
+            "description": "GitLab URL of the project.",
+            "type": "string"
+          }
+        },
+        "required": [],
+        "type": "object"
+      },
+      "name": "list_releases"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "repository",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "List tags"
+      },
+      "description": "List tags in a GitLab project, most recently updated first. Identify the project with exactly one of url or project_id. When search is given, a tag whose name matches it exactly is listed first. Returns each tag name and its tip commit, not the tag message, commit diff, or file contents. When metadata.has_next_page is true, pass metadata.end_cursor as after to fetch the next page.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "after": {
+            "description": "Cursor for forward pagination. Use metadata.end_cursor from the previous response.",
+            "type": "string"
+          },
+          "first": {
+            "description": "Number of tags to return; maximum is 100.",
+            "maximum": 100,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "project_id": {
+            "description": "ID or full path of the project.",
+            "type": "string"
+          },
+          "search": {
+            "description": "Filter tags by name. Supports ^ to anchor the start, $ to anchor the end, and * as a wildcard.",
+            "type": "string"
+          },
+          "url": {
+            "description": "GitLab URL of the project.",
+            "type": "string"
+          }
+        },
+        "required": [],
+        "type": "object"
+      },
+      "name": "list_tags"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "merge_requests",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true,
+        "readOnlyHint": false,
+        "title": "Merge merge request"
+      },
+      "description": "Merge a merge request, or schedule it to merge automatically. Without strategy the merge starts immediately and completes asynchronously; with strategy, auto-merge is armed and the merge request merges once its checks pass. Identify the merge request by url, or by project_id and merge_request_iid. To approve a merge request instead, use save_merge_request_review.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "commit_message": {
+            "description": "Custom merge commit message.",
+            "type": "string"
+          },
+          "merge_request_iid": {
+            "description": "Internal ID of the merge request. Required if url is not provided.",
+            "type": "integer"
+          },
+          "project_id": {
+            "description": "ID or path of the project. Required if url is not provided.",
+            "type": "string"
+          },
+          "sha": {
+            "description": "Head SHA guard. When it no longer matches the merge request head, the merge is refused instead of merging content you have not seen. Pass the diff_head_sha returned by get_merge_request.",
+            "type": "string"
+          },
+          "should_remove_source_branch": {
+            "description": "Remove the source branch after merging.",
+            "type": "boolean"
+          },
+          "squash": {
+            "description": "Squash the commits into a single commit on merge.",
+            "type": "boolean"
+          },
+          "squash_commit_message": {
+            "description": "Custom squash commit message. Applies when squash is true.",
+            "type": "string"
+          },
+          "strategy": {
+            "description": "Auto-merge strategy. When given, arms auto-merge instead of merging immediately.",
+            "enum": [
+              "merge_when_checks_pass"
+            ],
+            "type": "string"
+          },
+          "url": {
+            "description": "GitLab URL of the merge request. Provide this, or project_id and merge_request_iid.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "sha"
+        ],
+        "type": "object"
+      },
+      "name": "accept_merge_request"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "repository",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": true,
+        "readOnlyHint": false,
+        "title": "Create branch"
+      },
+      "description": "Add a branch to a GitLab project from a source ref.\n\nExamples:\n- Use branch and ref to create a new branch from an existing branch or commit SHA",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "branch": {
+            "description": "Name of the new branch",
+            "type": "string"
+          },
+          "project_id": {
+            "description": "ID or path of the project. Required if url is not provided.",
+            "type": "string"
+          },
+          "ref": {
+            "description": "Branch name or commit SHA to create the new branch from",
+            "type": "string"
+          },
+          "url": {
+            "description": "GitLab URL of the project. Provide this, or project_id.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "branch",
+          "ref"
+        ],
+        "type": "object"
+      },
+      "name": "add_branch"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "repository",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true,
+        "readOnlyHint": false,
+        "title": "Create commit"
+      },
+      "description": "Add a commit with one or more file actions to a project branch.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "actions": {
+            "description": "File actions to commit as a single batch.",
+            "items": {
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "description": "Action to perform.",
+                  "enum": [
+                    "create",
+                    "update",
+                    "delete",
+                    "move",
+                    "chmod"
+                  ],
+                  "type": "string"
+                },
+                "content": {
+                  "description": "File content for create, update, or move actions. Mutually exclusive with old_str and new_str.",
+                  "type": "string"
+                },
+                "encoding": {
+                  "description": "Encoding of the file content.",
+                  "enum": [
+                    "text",
+                    "base64"
+                  ],
+                  "type": "string"
+                },
+                "execute_filemode": {
+                  "description": "Whether the file is executable.",
+                  "type": "boolean"
+                },
+                "file_path": {
+                  "description": "Full path to the file.",
+                  "type": "string"
+                },
+                "last_commit_id": {
+                  "description": "Last commit that touched the file, used for optimistic concurrency.",
+                  "type": "string"
+                },
+                "new_str": {
+                  "description": "Replacement text for old_str in an update action.",
+                  "type": "string"
+                },
+                "old_str": {
+                  "description": "Existing text to replace in an update action. Requires new_str.",
+                  "type": "string"
+                },
+                "previous_path": {
+                  "description": "Original file path for a move action.",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "action",
+                "file_path"
+              ],
+              "type": "object"
+            },
+            "maxItems": 100,
+            "minItems": 1,
+            "type": "array"
+          },
+          "branch": {
+            "description": "Name of the branch to commit into.",
+            "type": "string"
+          },
+          "commit_message": {
+            "description": "Commit message.",
+            "type": "string"
+          },
+          "project_id": {
+            "description": "ID or path of the project. Provide this or url.",
+            "type": "string"
+          },
+          "start_branch": {
+            "description": "Name of the branch from which to create a new branch. Required when branch does not exist yet.",
+            "type": "string"
+          },
+          "start_project": {
+            "description": "Full path of the project to start the commit from. Must be the project itself or a project it was forked from.",
+            "type": "string"
+          },
+          "start_sha": {
+            "description": "SHA of the commit to start a new branch from. Mutually exclusive with start_branch.",
+            "type": "string"
+          },
+          "url": {
+            "description": "GitLab URL of the project. Provide this or project_id.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "branch",
+          "commit_message",
+          "actions"
+        ],
+        "type": "object"
+      },
+      "name": "add_commit"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "repository",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "Get commit"
+      },
+      "description": "Get a single commit's metadata, optionally including its diff or notes. Identify the commit with either url, or project_id and commit_sha.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "commit_sha": {
+            "description": "Commit to look up. Accepts a full or short SHA, branch name, or tag name. Required if url is not provided.",
+            "type": "string"
+          },
+          "diff_detail": {
+            "description": "Level of diff detail to return. Applies only when \"diff\" is in include. \"stats\" returns per-file and summary line counts; \"full_patch\" returns the patch text.",
+            "enum": [
+              "stats",
+              "full_patch"
+            ],
+            "type": "string"
+          },
+          "include": {
+            "description": "Associated facets to fetch inline. You can request both in one call. \"diff\" returns the commit diff (bounded by diff_detail); \"notes\" returns the commit notes (paginated with notes_after/notes_first).",
+            "items": {
+              "enum": [
+                "diff",
+                "notes"
+              ],
+              "type": "string"
+            },
+            "maxItems": 2,
+            "type": "array"
+          },
+          "notes_after": {
+            "description": "Cursor for forward pagination of notes. Use pageInfo.endCursor from a previous response. Applies only when notes is in include.",
+            "type": "string"
+          },
+          "notes_first": {
+            "description": "Number of notes to return after the cursor (forward pagination). Max 100. Applies only when notes is in include.",
+            "maximum": 100,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "project_id": {
+            "description": "ID or path of the project. Required if url is not provided.",
+            "type": "string"
+          },
+          "url": {
+            "description": "GitLab URL of the commit. Provide this, or project_id and commit_sha.",
+            "type": "string"
+          }
+        },
+        "required": [],
+        "type": "object"
+      },
+      "name": "get_commit"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "core",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "Get group"
+      },
+      "description": "Get metadata for a single GitLab group: numeric ID, full path, name, visibility, parent, and web URL. Identify the group with exactly one of url or group_id. Use list_groups to discover groups.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "group_id": {
+            "description": "Group ID or full path. Provide exactly one of url or group_id.",
+            "type": "string"
+          },
+          "url": {
+            "description": "GitLab URL of the group.",
+            "type": "string"
+          }
+        },
+        "required": [],
+        "type": "object"
+      },
+      "name": "get_group"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "merge_requests",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "Get merge request"
+      },
+      "description": "Get a merge request and optionally its diffs, commits, notes, pipelines, discussions, approvals, or conflicts. Without `include`, only the base merge request metadata is returned; request associated data through the `include` parameter so nothing extra is fetched unless asked for.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "commits_after": {
+            "description": "Cursor for forward pagination of commits. Use pageInfo.endCursor from a previous response. Applies only when commits is in include.",
+            "type": "string"
+          },
+          "commits_first": {
+            "description": "Number of commits to return after the cursor (forward pagination). Max 100. Applies only when commits is in include.",
+            "maximum": 100,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "detail": {
+            "description": "Level of diff detail, applies only when diffs is in include. none: summary counts only; stats: per-file additions and deletions; full_patch: per-file patch text (raw diff), plus the per-file stats; it must be requested with diffs alone, not with other include facets.",
+            "enum": [
+              "none",
+              "stats",
+              "full_patch"
+            ],
+            "type": "string"
+          },
+          "diffs_after": {
+            "description": "Cursor for forward pagination of files. Use pageInfo.endCursor from a previous response. Applies only when diffs is in include and detail is full_patch.",
+            "type": "string"
+          },
+          "diffs_first": {
+            "description": "Number of files to return after the cursor (forward pagination). Max 100. Applies only when diffs is in include and detail is full_patch.",
+            "maximum": 100,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "include": {
+            "description": "Associated facets to fetch inline. You can request several in one call. notes and discussions return the same notes, as a list or as threads, so request one of them. diffs returns aggregate change stats and a per-file breakdown; set detail=full_patch for raw per-file patch text or detail=none for summary counts only. detail=full_patch must be requested with diffs alone. conflicts returns raw conflict file content (Git conflict markers), only when the merge request cannot be merged and the caller can push to the source branch. diffs, notes, commits, and pipelines support pagination (diffs_*, notes_*, commits_*, pipelines_*); for the newest notes, use notes_last without notes_first or notes_after. approvals returns approved and approvedBy on every tier. approvalsRequired, approvalsLeft, and the rule breakdown in approvalState need GitLab Premium or Ultimate; otherwise these keys are present but zeroed or empty, not omitted.",
+            "items": {
+              "enum": [
+                "diffs",
+                "commits",
+                "notes",
+                "pipelines",
+                "discussions",
+                "approvals",
+                "conflicts"
+              ],
+              "type": "string"
+            },
+            "maxItems": 7,
+            "type": "array"
+          },
+          "merge_request_iid": {
+            "description": "Internal ID of the merge request. Required if url is not provided.",
+            "type": "integer"
+          },
+          "notes_after": {
+            "description": "Cursor for forward pagination of notes. Use pageInfo.endCursor from a previous response. Applies only when notes is in include.",
+            "type": "string"
+          },
+          "notes_before": {
+            "description": "Cursor for backward pagination of notes. Use pageInfo.startCursor from a previous response. Applies only when notes is in include.",
+            "type": "string"
+          },
+          "notes_first": {
+            "description": "Number of notes to return after the cursor (forward pagination). Max 100. Applies only when notes is in include.",
+            "maximum": 100,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "notes_last": {
+            "description": "Number of notes to return before the cursor (backward pagination). Max 100. Applies only when notes is in include.",
+            "maximum": 100,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "pipelines_after": {
+            "description": "Cursor for forward pagination of pipelines. Use pageInfo.endCursor from a previous response. Applies only when pipelines is in include.",
+            "type": "string"
+          },
+          "pipelines_first": {
+            "description": "Number of pipelines to return after the cursor (forward pagination). Max 100. Applies only when pipelines is in include.",
+            "maximum": 100,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "project_id": {
+            "description": "ID or path of the project. Required if url is not provided.",
+            "type": "string"
+          },
+          "url": {
+            "description": "GitLab URL of the merge request. Provide this, or project_id and merge_request_iid.",
+            "type": "string"
+          }
+        },
+        "required": [],
+        "type": "object"
+      },
+      "name": "get_merge_request"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "repository",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "Get repository file"
+      },
+      "description": "Read a file from a GitLab repository at a given ref. Reads from GitLab, not the local filesystem: use it for a project you have not checked out, or a specific branch, tag, or commit \u2014 not your local working copy. Returns the file as committed at ref. For large files, use offset and limit to read in windows; when the response is partial, system_instruction gives the next offset.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "file_path": {
+            "description": "Path of the file relative to the repository root, for example app/models/user.rb. Required if url is not provided.",
+            "type": "string"
+          },
+          "limit": {
+            "description": "Maximum number of lines to return. The maximum is 2000.",
+            "maximum": 2000,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "line_byte_offset": {
+            "description": "Byte position in the line at offset to start from. Use the value system_instruction gives after a long line is cut.",
+            "minimum": 0,
+            "type": "integer"
+          },
+          "offset": {
+            "description": "Zero-indexed line number to start reading from. Omit to start at the beginning of the file.",
+            "minimum": 0,
+            "type": "integer"
+          },
+          "project_id": {
+            "description": "ID or full path of the project. Required if url is not provided. If url is also provided, both must refer to the same project.",
+            "type": "string"
+          },
+          "ref": {
+            "description": "Branch name, tag name, or commit SHA. Use HEAD for the default branch. Required if url is not provided.",
+            "type": "string"
+          },
+          "url": {
+            "description": "GitLab URL of the file, for example https://gitlab.com/gitlab-org/gitlab/-/blob/master/app/models/user.rb. Provide this, or project_id, file_path, and ref.",
+            "type": "string"
+          }
+        },
+        "required": [],
+        "type": "object"
+      },
+      "name": "get_repository_file"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "ci",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "Get pipeline"
+      },
+      "description": "Get a CI/CD pipeline in a GitLab project, and optionally its jobs, downstream pipelines,\nbridge (trigger) jobs, or the artifacts its jobs produced. The pipeline can be a child\npipeline: pass the id of a downstream pipeline to inspect its jobs, and its\nproject_full_path as id when it belongs to another project. A bridge job's downstream\npipeline is omitted if you do not have access to it. The artifacts facet pages over the\npipeline's jobs; read one artifact file with the get_artifact_file tool. To list\npipelines, use the list_pipelines tool instead.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "after": {
+            "description": "Cursor for forward pagination of items for the selected include facet. Use page_info.end_cursor from a previous response.",
+            "type": "string"
+          },
+          "first": {
+            "description": "Number of items for the selected include facet to return after the cursor (forward pagination). Max 100.",
+            "maximum": 100,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "id": {
+            "description": "ID or full path of the project",
+            "type": "string"
+          },
+          "include": {
+            "description": "Facet to include alongside the pipeline, one per call: jobs, downstream_pipelines, bridge_jobs, or artifacts.",
+            "items": {
+              "enum": [
+                "jobs",
+                "downstream_pipelines",
+                "bridge_jobs",
+                "artifacts"
+              ],
+              "type": "string"
+            },
+            "maxItems": 1,
+            "type": "array"
+          },
+          "job_status": {
+            "description": "Filters the jobs facet by status (for example, failed). Only applies when include is jobs.",
+            "enum": [
+              "created",
+              "waiting_for_resource",
+              "preparing",
+              "waiting_for_callback",
+              "pending",
+              "running",
+              "success",
+              "failed",
+              "canceling",
+              "canceled",
+              "skipped",
+              "manual",
+              "scheduled"
+            ],
+            "type": "string"
+          },
+          "pipeline_id": {
+            "description": "ID of the pipeline",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "id",
+          "pipeline_id"
+        ],
+        "type": "object"
+      },
+      "name": "get_pipeline"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "core",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "Get project"
+      },
+      "description": "Get metadata for a single GitLab project: numeric ID, full path, default branch, visibility, and web URL. Identify the project with exactly one of url or project_id. Use search with scope projects to find a project you cannot name yet. Pass include: [\"work_item_types\"] to also return the project work item types and their enabled widgets, for use before save_work_item.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "include": {
+            "description": "Facet to include alongside the project, one per call: work_item_types.",
+            "items": {
+              "enum": [
+                "work_item_types"
+              ],
+              "type": "string"
+            },
+            "maxItems": 1,
+            "type": "array"
+          },
+          "project_id": {
+            "description": "Project ID or full path. Provide exactly one of url or project_id.",
+            "type": "string"
+          },
+          "url": {
+            "description": "GitLab URL of the project.",
+            "type": "string"
+          }
+        },
+        "required": [],
+        "type": "object"
+      },
+      "name": "get_project"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "work_items",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "Get work items in saved view"
+      },
+      "description": "Fetch a saved view and its work items list from a namespace",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "after": {
+            "description": "Cursor for forward pagination of work items. Use pageInfo.endCursor from a previous response.",
+            "type": "string"
+          },
+          "first": {
+            "description": "Number of work items to return after the cursor (forward pagination). Max 100.",
+            "maximum": 100,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "group_id": {
+            "description": "ID or path of the group. Required if URL and project_id are not provided.",
+            "type": "string"
+          },
+          "project_id": {
+            "description": "ID or path of the project. Required if URL and group_id are not provided.",
+            "type": "string"
+          },
+          "saved_view_id": {
+            "description": "Numeric ID (for example, \"42\") or global ID (gid://gitlab/WorkItems::SavedViews::SavedView/42) of the saved view.",
+            "type": "string"
+          },
+          "url": {
+            "description": "GitLab URL for the namespace (project or group).",
+            "type": "string"
+          }
+        },
+        "required": [
+          "saved_view_id"
+        ],
+        "type": "object"
+      },
+      "name": "get_saved_view_work_items"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "core",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "Get user"
+      },
+      "description": "Get a single GitLab user. Use me: true to look up the authenticated user, for example to find your own user id before setting assignee_ids or reviewer_ids. Provide exactly one of username, id, or me. Returns the numeric id, username, name, state, and web URL.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "description": "Numeric ID of the user to look up.",
+            "type": "integer"
+          },
+          "me": {
+            "description": "Set to true to look up the authenticated user. Omit username and id when set. false behaves as if me was omitted.",
+            "type": "boolean"
+          },
+          "username": {
+            "description": "Username of the user to look up.",
+            "type": "string"
+          }
+        },
+        "required": [],
+        "type": "object"
+      },
+      "name": "get_user"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "work_items",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "Get work item"
+      },
+      "description": "Get a single work item (issue, epic, task, incident, objective, key result) with its type, dates, assignees, labels, milestone, and parent. Optionally include its notes, its discussions, or the merge requests related to it. Identify the work item by url, or by work_item_iid plus group_id or project_id. Widgets the work item type does not support are omitted.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "discussions_after": {
+            "description": "Cursor for forward pagination of discussions. Use pageInfo.endCursor from a previous response. Applies only when discussions is in include.",
+            "type": "string"
+          },
+          "discussions_filter": {
+            "description": "Which discussions to return: all_notes, only_comments to leave out system notes, or only_activity for system notes only. Applies only when discussions is in include.",
+            "enum": [
+              "all_notes",
+              "only_comments",
+              "only_activity"
+            ],
+            "type": "string"
+          },
+          "discussions_first": {
+            "description": "Number of discussions to return after the cursor (forward pagination). Max 100. Applies only when discussions is in include.",
+            "maximum": 100,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "group_id": {
+            "description": "ID or path of the group. Required if URL and project_id are not provided.",
+            "type": "string"
+          },
+          "include": {
+            "description": "Associated data to return with the work item. You can request several facets in one call. notes and discussions return the same notes, as a list or as threads, so request one of them. notes returns up to 100 notes per call and paginates with the notes_* parameters; for the newest notes, use notes_last without notes_first or notes_after. discussions returns threads with their resolvable and resolved state and the notes of each thread, and paginates forward with the discussions_* parameters; use it for thread structure or unresolved threads. An unresolved thread has resolvable true and resolved false. Use notes for a flat chronological history. related_merge_requests paginates with the related_merge_requests_* parameters and is empty for group-level work items such as epics.",
+            "items": {
+              "enum": [
+                "notes",
+                "discussions",
+                "related_merge_requests"
+              ],
+              "type": "string"
+            },
+            "maxItems": 3,
+            "type": "array"
+          },
+          "mr_page_size": {
+            "description": "DEPRECATED: use related_merge_requests_first instead.",
+            "maximum": 100,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "mr_pagination_cursor": {
+            "description": "DEPRECATED: use related_merge_requests_after instead.",
+            "type": "string"
+          },
+          "notes_after": {
+            "description": "Cursor for forward pagination of notes. Use pageInfo.endCursor from a previous response. Applies only when notes is in include.",
+            "type": "string"
+          },
+          "notes_before": {
+            "description": "Cursor for backward pagination of notes. Use pageInfo.startCursor from a previous response. Applies only when notes is in include.",
+            "type": "string"
+          },
+          "notes_first": {
+            "description": "Number of notes to return after the cursor (forward pagination). Max 100. Applies only when notes is in include.",
+            "maximum": 100,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "notes_last": {
+            "description": "Number of notes to return before the cursor (backward pagination). Max 100. Applies only when notes is in include.",
+            "maximum": 100,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "project_id": {
+            "description": "ID or path of the project. Required if URL and group_id are not provided.",
+            "type": "string"
+          },
+          "related_merge_requests_after": {
+            "description": "Cursor for forward pagination of related merge requests. Use pageInfo.endCursor from a previous response. Applies only when related_merge_requests is in include.",
+            "type": "string"
+          },
+          "related_merge_requests_first": {
+            "description": "Number of related merge requests to return after the cursor (forward pagination). Max 100. Applies only when related_merge_requests is in include.",
+            "maximum": 100,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "url": {
+            "description": "GitLab URL of the work item (a /-/work_items/, /-/issues/, or /-/epics/ URL). Provide this, or work_item_iid with group_id or project_id.",
+            "type": "string"
+          },
+          "work_item_iid": {
+            "description": "Internal ID of the work item. Required if url is not provided.",
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "name": "get_work_item"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "work_items",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "Get work item types"
+      },
+      "description": "List the work item types available in a namespace (group or project), including system-defined types (Issue, Epic, Task, etc.) and custom types. Each returned type includes its global ID, name, icon, and the widget types enabled on it so the agent can avoid setting fields the type does not support.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "group_id": {
+            "description": "ID or path of the group. Required if URL and project_id are not provided.",
+            "type": "string"
+          },
+          "project_id": {
+            "description": "ID or path of the project. Required if URL and group_id are not provided.",
+            "type": "string"
+          },
+          "url": {
+            "description": "GitLab URL for the namespace (project or group).",
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "name": "get_work_item_types"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "work_items",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": false,
+        "title": "Link work items"
+      },
+      "description": "Link a work item to other work items with a relationship type (relates_to)",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "group_id": {
+            "description": "ID or path of the group. Required if URL and project_id are not provided.",
+            "type": "string"
+          },
+          "link_type": {
+            "description": "Type of relationship between the work items.",
+            "enum": [
+              "relates_to"
+            ],
+            "type": "string"
+          },
+          "project_id": {
+            "description": "ID or path of the project. Required if URL and group_id are not provided.",
+            "type": "string"
+          },
+          "url": {
+            "description": "GitLab URL for the source work item.",
+            "type": "string"
+          },
+          "work_item_iid": {
+            "description": "Internal ID of the source work item. Required if URL is not provided.",
+            "type": "integer"
+          },
+          "work_items_ids": {
+            "description": "Work items to link to: plain iids (resolved in the same project or group as the source) or global IDs (gid://gitlab/WorkItem/<id>) for work items in other projects or groups. Maximum 10 items.",
+            "items": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "string"
+                }
+              ]
+            },
+            "maxItems": 10,
+            "minItems": 1,
+            "type": "array"
+          }
+        },
+        "required": [
+          "work_items_ids"
+        ],
+        "type": "object"
+      },
+      "name": "link_work_items"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "repository",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "List commits"
+      },
+      "description": "List commits in a GitLab project, filtered by ref, author, path, or date. Identify the project with exactly one of url or project_id. Returns compact commit metadata; use get_commit for a single commit's diff or notes.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "after": {
+            "description": "Cursor for forward pagination. Use endCursor from the previous response.",
+            "type": "string"
+          },
+          "author": {
+            "description": "Filter by commit author name or email.",
+            "type": "string"
+          },
+          "first": {
+            "description": "Number of commits to return (forward pagination, max 100). A maximum of 10 applies when with_stats is set.",
+            "maximum": 100,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "first_parent": {
+            "description": "Follow only the first parent of merge commits.",
+            "type": "boolean"
+          },
+          "order": {
+            "description": "Ordering strategy. Omit for reverse chronological order.",
+            "enum": [
+              "topo",
+              "date"
+            ],
+            "type": "string"
+          },
+          "path": {
+            "description": "Only return commits that touch this file path.",
+            "type": "string"
+          },
+          "project_id": {
+            "description": "ID or full path of the project.",
+            "type": "string"
+          },
+          "ref_name": {
+            "description": "Branch or tag to list commits from. Omit to use the default branch.",
+            "type": "string"
+          },
+          "since": {
+            "description": "Only return commits with a committed date after this ISO 8601 date or time.",
+            "type": "string"
+          },
+          "until": {
+            "description": "Only return commits with a committed date before this ISO 8601 date or time.",
+            "type": "string"
+          },
+          "url": {
+            "description": "GitLab URL of the project.",
+            "type": "string"
+          },
+          "with_stats": {
+            "description": "Include per-commit line-count stats (additions, deletions, files changed). Each commit costs a Gitaly call, so the page is capped at 10 when set.",
+            "type": "boolean"
+          }
+        },
+        "required": [],
+        "type": "object"
+      },
+      "name": "list_commits"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "core",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "List groups"
+      },
+      "description": "List GitLab groups. Without group_id, lists top-level groups where you are a member. With group_id, lists the direct subgroups of that group, regardless of membership. Set include_subgroups to true to recurse into all descendant subgroups (with no group_id, this lists your groups at any depth). Archived groups and groups pending deletion are excluded. Useful for discovering group IDs and full paths for other tools.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "after": {
+            "description": "Cursor for forward pagination of groups. Use pageInfo.endCursor from a previous response.",
+            "type": "string"
+          },
+          "first": {
+            "description": "Number of groups to return after the cursor (forward pagination). Max 100.",
+            "maximum": 100,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "group_id": {
+            "description": "ID or full path of a parent group to list subgroups of. Omit to list top-level groups where you are a member.",
+            "type": "string"
+          },
+          "include_subgroups": {
+            "description": "Include all descendant subgroups recursively instead of direct children only.",
+            "type": "boolean"
+          },
+          "search": {
+            "description": "Search groups by name or full path.",
+            "type": "string"
+          },
+          "visibility": {
+            "description": "Filter by visibility level.",
+            "enum": [
+              "private",
+              "internal",
+              "public"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [],
+        "type": "object"
+      },
+      "name": "list_groups"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "merge_requests",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "List merge requests"
+      },
+      "description": "List or search merge requests in a GitLab project or group by author, assignee, reviewer, state, milestone, labels, or text. Identify the project or group with exactly one of url, project_id, or group_id. Group results always include merge requests from subgroups. Returns compact merge request metadata; use get_merge_request for the full detail of a single merge request, or search for full-text search across resource types.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "after": {
+            "description": "Cursor for forward pagination of merge requests. Use pageInfo.endCursor from a previous response.",
+            "type": "string"
+          },
+          "assignee_username": {
+            "description": "Filter by the username of an assignee.",
+            "type": "string"
+          },
+          "author_username": {
+            "description": "Filter by the username of the merge request author.",
+            "type": "string"
+          },
+          "first": {
+            "description": "Number of merge requests to return after the cursor (forward pagination). Max 100.",
+            "maximum": 100,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "group_id": {
+            "description": "ID or full path of the group. Includes merge requests from subgroups.",
+            "type": "string"
+          },
+          "labels": {
+            "description": "Comma-separated list of label names. Only merge requests with all of these labels are returned.",
+            "type": "string"
+          },
+          "milestone": {
+            "description": "Filter by the title of the milestone.",
+            "type": "string"
+          },
+          "project_id": {
+            "description": "ID or full path of the project.",
+            "type": "string"
+          },
+          "reviewer_username": {
+            "description": "Filter by the username of a reviewer.",
+            "type": "string"
+          },
+          "scope": {
+            "description": "Filter relative to the authenticated user, for requests such as \"my merge requests\" or \"merge requests awaiting my review\". created_by_me sets author_username, assigned_to_me sets assignee_username, review_requested sets reviewer_username. An explicit username wins for that field.",
+            "enum": [
+              "created_by_me",
+              "assigned_to_me",
+              "review_requested"
+            ],
+            "type": "string"
+          },
+          "search": {
+            "description": "Search query matched against merge request title and description.",
+            "type": "string"
+          },
+          "state": {
+            "description": "Filter by merge request state. Omit to include merge requests in any state.",
+            "enum": [
+              "opened",
+              "closed",
+              "merged",
+              "locked",
+              "all"
+            ],
+            "type": "string"
+          },
+          "url": {
+            "description": "GitLab URL of the project or group.",
+            "type": "string"
+          }
+        },
+        "required": [],
+        "type": "object"
+      },
+      "name": "list_merge_requests"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "core",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "List milestones"
+      },
+      "description": "List milestones in a GitLab project or group. Identify the project or group with exactly one of url, project_id, or group_id. Returns milestones of all states unless state is set.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "after": {
+            "description": "Cursor for forward pagination of milestones. Use pageInfo.endCursor from a previous response.",
+            "type": "string"
+          },
+          "first": {
+            "description": "Number of milestones to return after the cursor (forward pagination). Max 100.",
+            "maximum": 100,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "group_id": {
+            "description": "ID or full path of the group.",
+            "type": "string"
+          },
+          "include_ancestors": {
+            "description": "Include milestones from parent groups. For a project, includes milestones from the project's parent group and its ancestors.",
+            "type": "boolean"
+          },
+          "include_descendants": {
+            "description": "Include milestones from subgroups and their projects. Applies only to a group.",
+            "type": "boolean"
+          },
+          "project_id": {
+            "description": "ID or full path of the project.",
+            "type": "string"
+          },
+          "search": {
+            "description": "Search string to filter milestones by title.",
+            "type": "string"
+          },
+          "state": {
+            "description": "Filter milestones by state.",
+            "enum": [
+              "active",
+              "closed"
+            ],
+            "type": "string"
+          },
+          "url": {
+            "description": "GitLab URL of the project or group.",
+            "type": "string"
+          }
+        },
+        "required": [],
+        "type": "object"
+      },
+      "name": "list_milestones"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "core",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "List projects"
+      },
+      "description": "List GitLab projects. Without group_id, lists projects you have at least guest access to; pass min_access_level to raise the threshold. With group_id, lists every project in that group and its subgroups regardless of access level; adding min_access_level or visibility narrows the listing to that group only, not its subgroups. When group_id is given, the response includes subgroupsIncluded so you know which case applied.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "after": {
+            "description": "Cursor for forward pagination of projects. Use pageInfo.endCursor from a previous response.",
+            "type": "string"
+          },
+          "archived": {
+            "description": "Filter by archived state: only returns archived projects, include returns both, exclude returns only non-archived projects.",
+            "enum": [
+              "only",
+              "include",
+              "exclude"
+            ],
+            "type": "string"
+          },
+          "first": {
+            "description": "Number of projects to return after the cursor (forward pagination). Max 100.",
+            "maximum": 100,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "group_id": {
+            "description": "ID or full path of a group.",
+            "type": "string"
+          },
+          "min_access_level": {
+            "description": "Minimum access level a project must grant you to be included.",
+            "enum": [
+              "guest",
+              "planner",
+              "reporter",
+              "developer",
+              "maintainer",
+              "owner"
+            ],
+            "type": "string"
+          },
+          "search": {
+            "description": "Search projects by name, path, or description.",
+            "type": "string"
+          },
+          "visibility": {
+            "description": "Filter by visibility level.",
+            "enum": [
+              "private",
+              "internal",
+              "public"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [],
+        "type": "object"
+      },
+      "name": "list_projects"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "repository",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "List repository tree"
+      },
+      "description": "List files and directories in a GitLab repository at a given path and ref. Identify the project with exactly one of url or project_id. Returns entry metadata only, never file contents; use get_repository_file to read a file. Each call returns up to 100 entries; when pageInfo.hasNextPage is true, pass pageInfo.endCursor as after to fetch the next page.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "after": {
+            "description": "Cursor for forward pagination of entries. Use pageInfo.endCursor from a previous response.",
+            "type": "string"
+          },
+          "path": {
+            "description": "Path of the directory to list, relative to the repository root. Omit to list the root.",
+            "type": "string"
+          },
+          "project_id": {
+            "description": "Project ID or full path. Provide exactly one of url or project_id.",
+            "type": "string"
+          },
+          "recursive": {
+            "description": "When true, lists entries of all subdirectories recursively.",
+            "type": "boolean"
+          },
+          "ref": {
+            "description": "Branch name, tag name, or commit SHA. Omit to use the default branch.",
+            "type": "string"
+          },
+          "url": {
+            "description": "GitLab URL of the project. Provide exactly one of url or project_id.",
+            "type": "string"
+          }
+        },
+        "required": [],
+        "type": "object"
+      },
+      "name": "list_repository_tree"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "core",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "List project members"
+      },
+      "description": "List the members of a GitLab project with their role and access level. Direct members only, unless include_inherited is true.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "after": {
+            "description": "Cursor for forward pagination of members. Use metadata.end_cursor from a previous response.",
+            "type": "string"
+          },
+          "first": {
+            "description": "Number of members to return after the cursor (forward pagination). Max 100.",
+            "maximum": 100,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "include_inherited": {
+            "description": "Include members inherited from parent groups.",
+            "type": "boolean"
+          },
+          "project_id": {
+            "description": "ID or full path of the project",
+            "type": "string"
+          },
+          "query": {
+            "description": "Filter by name or username.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "project_id"
+        ],
+        "type": "object"
+      },
+      "name": "list_project_members"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "core",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "List to-do items"
+      },
+      "description": "List the to-do items of the authenticated user, such as review requests, assignments, and mentions. Returns pending to-do items unless state is set. Each to-do item includes its numeric id, action, target type, target URL, and the name and iid of its target.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "description": "Filter by the action that created the to-do item, for example review_requested. A mention is mentioned, or directly_addressed when the mention starts a paragraph.",
+            "enum": [
+              "assigned",
+              "review_requested",
+              "mentioned",
+              "build_failed",
+              "marked",
+              "approval_required",
+              "unmergeable",
+              "directly_addressed",
+              "member_access_requested",
+              "review_submitted",
+              "review_approved",
+              "review_changes_requested",
+              "ssh_key_expired",
+              "ssh_key_expiring_soon",
+              "transfer_failed"
+            ],
+            "type": "string"
+          },
+          "after": {
+            "description": "Cursor for forward pagination of to-do items. Use pageInfo.endCursor from a previous response.",
+            "type": "string"
+          },
+          "author_id": {
+            "description": "Filter by the numeric ID of the user who created the to-do item. Use get_user to look up the ID of a username.",
+            "type": "integer"
+          },
+          "first": {
+            "description": "Number of to-do items to return after the cursor (forward pagination). Max 100.",
+            "maximum": 100,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "group_id": {
+            "description": "Filter by group. ID or full path of the group.",
+            "type": "string"
+          },
+          "project_id": {
+            "description": "Filter by project. ID or full path of the project.",
+            "type": "string"
+          },
+          "state": {
+            "description": "Filter by state.",
+            "enum": [
+              "pending",
+              "done"
+            ],
+            "type": "string"
+          },
+          "type": {
+            "description": "Filter by the type of the to-do item target, for example MERGEREQUEST or ISSUE.",
+            "enum": [
+              "COMMIT",
+              "ISSUE",
+              "WORKITEM",
+              "MERGEREQUEST",
+              "DESIGN",
+              "ALERT",
+              "PROJECT",
+              "NAMESPACE",
+              "KEY",
+              "WIKIPAGEMETA"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [],
+        "type": "object"
+      },
+      "name": "list_todos"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "work_items",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "List work item saved views"
+      },
+      "description": "List the work item saved views in a project or group. Provide exactly one of url, project_id, or group_id. Each row carries the saved view ID, name, description, sort, visibility, and whether the current user is subscribed. Pass the ID to get_saved_view_work_items for the filters and work items of one saved view.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "after": {
+            "description": "Cursor for forward pagination of saved views. Use pageInfo.endCursor from a previous response.",
+            "type": "string"
+          },
+          "first": {
+            "description": "Number of saved views to return after the cursor (forward pagination). Max 100.",
+            "maximum": 100,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "group_id": {
+            "description": "ID or path of the group.",
+            "type": "string"
+          },
+          "project_id": {
+            "description": "ID or path of the project.",
+            "type": "string"
+          },
+          "search": {
+            "description": "Search saved views by name or description.",
+            "type": "string"
+          },
+          "sort": {
+            "description": "Sort order. ID sorts newest first, NAME_ASC sorts by name. RELATIVE_POSITION sorts by your order of subscribed views and requires subscribed_only: true. Sorted by ID unless set.",
+            "enum": [
+              "ID",
+              "NAME_ASC",
+              "RELATIVE_POSITION"
+            ],
+            "type": "string"
+          },
+          "subscribed_only": {
+            "description": "Return only saved views the current user is subscribed to.",
+            "type": "boolean"
+          },
+          "url": {
+            "description": "GitLab URL for the project or group.",
+            "type": "string"
+          }
+        },
+        "required": [],
+        "type": "object"
+      },
+      "name": "list_work_item_saved_views"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "work_items",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "List work items"
+      },
+      "description": "List or search work items (ISSUE, INCIDENT, TEST_CASE, REQUIREMENT, TASK, TICKET, OBJECTIVE, KEY_RESULT, EPIC) in a group or project. Filter by state, author, assignees, labels, milestone, dates, parent, type, or free text. Group scope includes work items of descendant projects and subgroups. Each row carries only compact identifying fields: id, iid, title, state, web URL, reference, created and updated timestamps, and work item type. Use get_work_item for full details of one work item, including description, assignees, labels, and milestone.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "after": {
+            "description": "Cursor for forward pagination of work items. Use pageInfo.endCursor from a previous response.",
+            "type": "string"
+          },
+          "assignee_usernames": {
+            "description": "Usernames of assignees. A work item must match all of them.",
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 100,
+            "type": "array"
+          },
+          "author_username": {
+            "description": "Username of the author.",
+            "type": "string"
+          },
+          "created_after": {
+            "description": "Created after this time (ISO 8601; date-only means start of day, offsets honored).",
+            "type": "string"
+          },
+          "created_before": {
+            "description": "Created before this time (ISO 8601; date-only means start of day, offsets honored).",
+            "type": "string"
+          },
+          "due_after": {
+            "description": "Due after this time (ISO 8601; date-only means start of day, offsets honored).",
+            "type": "string"
+          },
+          "due_before": {
+            "description": "Due before this time (ISO 8601; date-only means start of day, offsets honored).",
+            "type": "string"
+          },
+          "first": {
+            "description": "Number of work items to return after the cursor (forward pagination). Max 100.",
+            "maximum": 100,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "group_id": {
+            "description": "ID or path of the group. Required if URL and project_id are not provided.",
+            "type": "string"
+          },
+          "label_name": {
+            "description": "Label names. A work item must have all of them.",
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 100,
+            "type": "array"
+          },
+          "milestone_title": {
+            "description": "Milestone titles. Cannot be combined with milestone_wildcard_id.",
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 100,
+            "type": "array"
+          },
+          "milestone_wildcard_id": {
+            "description": "Milestone wildcard. Cannot be combined with milestone_title.",
+            "enum": [
+              "NONE",
+              "ANY",
+              "STARTED",
+              "UPCOMING"
+            ],
+            "type": "string"
+          },
+          "parent_iid": {
+            "description": "IID of a parent work item in the given project or group, for example 45 for &45. Returns its direct children.",
+            "type": "integer"
+          },
+          "project_id": {
+            "description": "ID or path of the project. Required if URL and group_id are not provided.",
+            "type": "string"
+          },
+          "search": {
+            "description": "Free-text search in title and description.",
+            "type": "string"
+          },
+          "sort": {
+            "description": "Sort order.",
+            "enum": [
+              "CLOSED_AT_ASC",
+              "CLOSED_AT_DESC",
+              "ESCALATION_STATUS_ASC",
+              "ESCALATION_STATUS_DESC",
+              "POPULARITY_ASC",
+              "POPULARITY_DESC",
+              "PRIORITY_ASC",
+              "PRIORITY_DESC",
+              "RELATIVE_POSITION_ASC",
+              "SEVERITY_ASC",
+              "SEVERITY_DESC",
+              "UPDATED_DESC",
+              "UPDATED_ASC",
+              "CREATED_DESC",
+              "CREATED_ASC",
+              "TITLE_ASC",
+              "TITLE_DESC"
+            ],
+            "type": "string"
+          },
+          "state": {
+            "description": "Filter by state.",
+            "enum": [
+              "opened",
+              "closed",
+              "all"
+            ],
+            "type": "string"
+          },
+          "types": {
+            "description": "Work item types to include, for example [\"ISSUE\", \"TASK\"].",
+            "items": {
+              "enum": [
+                "ISSUE",
+                "INCIDENT",
+                "TEST_CASE",
+                "REQUIREMENT",
+                "TASK",
+                "TICKET",
+                "OBJECTIVE",
+                "KEY_RESULT",
+                "EPIC"
+              ],
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "updated_after": {
+            "description": "Updated after this time (ISO 8601; date-only means start of day, offsets honored).",
+            "type": "string"
+          },
+          "updated_before": {
+            "description": "Updated before this time (ISO 8601; date-only means start of day, offsets honored).",
+            "type": "string"
+          },
+          "url": {
+            "description": "GitLab URL for the project or group.",
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "name": "list_work_items"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "merge_requests",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true,
+        "readOnlyHint": false,
+        "title": "Comment on or review merge request"
+      },
+      "description": "Write merge request review artifacts as the authenticated user. Exactly one method per call: create_note adds a top-level comment; reply_discussion replies within an existing discussion; create_diff_note comments on a specific diff line; resolve_discussion resolves or unresolves a discussion; update_note replaces the text of an existing note; submit_review posts multiple diff comments plus an optional summary in one call; post_duo_review asks GitLab Duo to review the merge request; approve records your approval (pass sha to avoid approving stale content); unapprove removes your approval. Identify the merge request by url, or by project_id and merge_request_iid. Each parameter below names the methods that use it.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "body": {
+            "description": "Note text (create_note, reply_discussion, create_diff_note, update_note; max 1048576 characters). Lines that begin with \"/\" are rejected to avoid triggering quick actions such as /merge.",
+            "maxLength": 1048576,
+            "type": "string"
+          },
+          "comments": {
+            "description": "Diff comments to post (submit_review; 1-20 entries). Each entry becomes one diff note.",
+            "items": {
+              "additionalProperties": false,
+              "properties": {
+                "body": {
+                  "description": "Comment text for this line.",
+                  "type": "string"
+                },
+                "file": {
+                  "description": "Path of the file to comment on, as it appears after the change. For a file renamed in the diff, use the create_diff_note method with old_path and new_path instead.",
+                  "type": "string"
+                },
+                "new_line": {
+                  "description": "Line number in the new version of the file.",
+                  "type": "integer"
+                },
+                "old_line": {
+                  "description": "Line number in the old version of the file. Provide old_line and/or new_line.",
+                  "type": "integer"
+                },
+                "suggestion": {
+                  "description": "Replacement code for the commented line, appended to the comment as a suggestion block the author can apply with one click.",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "file",
+                "body"
+              ],
+              "type": "object"
+            },
+            "maxItems": 20,
+            "type": "array"
+          },
+          "discussion_id": {
+            "description": "Discussion to act on (reply_discussion, resolve_discussion). Accepts the global ID (gid://gitlab/Discussion/<id>) or the bare <id> returned by get_merge_request with include: [\"discussions\"].",
+            "type": "string"
+          },
+          "internal": {
+            "description": "Mark the note as internal, visible only to users who can see internal notes (create_note).",
+            "type": "boolean"
+          },
+          "merge_request_iid": {
+            "description": "Internal ID of the merge request. Required if url is not provided.",
+            "type": "integer"
+          },
+          "method": {
+            "description": "The write operation to perform. Fill only the parameters listed for the chosen method; other parameters are rejected.",
+            "enum": [
+              "create_note",
+              "reply_discussion",
+              "create_diff_note",
+              "resolve_discussion",
+              "update_note",
+              "submit_review",
+              "post_duo_review",
+              "approve",
+              "unapprove"
+            ],
+            "type": "string"
+          },
+          "new_line": {
+            "description": "Line number in the new version of the file (create_diff_note). Use for added or unchanged lines.",
+            "type": "integer"
+          },
+          "new_path": {
+            "description": "File path after the change (create_diff_note).",
+            "type": "string"
+          },
+          "note_id": {
+            "description": "Note to act on (update_note). Accepts the integer note ID returned by create_note. You can omit this when url includes the comment anchor (#note_<id>). To edit a note found with get_merge_request include: [\"notes\"], pass its webUrl as url. The note must belong to the identified merge request; comments on its commits are not supported.",
+            "type": "integer"
+          },
+          "old_line": {
+            "description": "Line number in the old version of the file (create_diff_note). Use for deleted or unchanged lines. Provide old_line and/or new_line.",
+            "type": "integer"
+          },
+          "old_path": {
+            "description": "File path before the change (create_diff_note). Provide old_path and/or new_path; for a file that was not renamed, use the same path for both.",
+            "type": "string"
+          },
+          "project_id": {
+            "description": "ID or path of the project. Required if url is not provided.",
+            "type": "string"
+          },
+          "resolved": {
+            "description": "true resolves the discussion, false unresolves it (resolve_discussion).",
+            "type": "boolean"
+          },
+          "sha": {
+            "description": "Head SHA guard (approve). When given and it no longer matches the merge request head, the approval is refused. Pass the full 40-character diff_head_sha returned by get_merge_request.",
+            "type": "string"
+          },
+          "summary": {
+            "description": "Summary note posted after the diff comments (submit_review). Lines that begin with \"/\" are rejected. When both summary and verdict are omitted, only the diff comments are posted.",
+            "type": "string"
+          },
+          "summary_internal": {
+            "description": "Mark the summary note as internal (submit_review).",
+            "type": "boolean"
+          },
+          "url": {
+            "description": "GitLab URL of the merge request. Provide this, or project_id and merge_request_iid.",
+            "type": "string"
+          },
+          "verdict": {
+            "description": "Overall review verdict, prefixed to the summary note (submit_review). Lines that begin with \"/\" are rejected.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "method"
+        ],
+        "type": "object"
+      },
+      "name": "save_merge_request_review"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "core",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false,
+        "readOnlyHint": false,
+        "title": "Add comment"
+      },
+      "description": "Add a comment to a GitLab merge request or work item, reply to an existing discussion thread, or resolve or unresolve a discussion thread. Identify the target with url, or with merge_request_iid or work_item_iid plus its project_id or group_id",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "body": {
+            "description": "Content of the note/comment (create_note, reply_discussion; max 1048576 characters). Lines beginning with \"/\" are rejected to avoid triggering quick actions such as /merge",
+            "maxLength": 1048576,
+            "type": "string"
+          },
+          "discussion_id": {
+            "description": "Discussion to reply to (reply_discussion) or to resolve or unresolve (resolve_discussion). Accepts the global ID (gid://gitlab/Discussion/<id>) or the bare <id>. If omitted, creates a new top-level note",
+            "type": "string"
+          },
+          "group_id": {
+            "description": "ID or path of the group. Required with work_item_iid for group-level work items",
+            "type": "string"
+          },
+          "internal": {
+            "description": "Mark note as internal (visible only to members with at least the Reporter role)",
+            "type": "boolean"
+          },
+          "merge_request_iid": {
+            "description": "Internal ID of the merge request. Provide with project_id. Mutually exclusive with work_item_iid",
+            "type": "integer"
+          },
+          "method": {
+            "description": "The write operation to perform. Omit to create a note, or to reply when discussion_id is given. Fill only the parameters listed for the chosen method; other parameters are rejected.",
+            "enum": [
+              "create_note",
+              "reply_discussion",
+              "resolve_discussion"
+            ],
+            "type": "string"
+          },
+          "project_id": {
+            "description": "ID or path of the project. Required with merge_request_iid, and with work_item_iid for project-level work items",
+            "type": "string"
+          },
+          "resolved": {
+            "description": "true resolves the discussion, false unresolves it (resolve_discussion)",
+            "type": "boolean"
+          },
+          "url": {
+            "description": "GitLab URL of a merge request or work item, including issues and epics (.../-/merge_requests/<iid>, .../-/work_items/<iid>, .../-/issues/<iid>, or .../groups/<full_path>/-/epics/<iid>). Issue URLs are project-scoped; epic URLs are group-scoped and must include the groups/ prefix. The URL determines the target type, so no other identifier is needed",
+            "type": "string"
+          },
+          "work_item_iid": {
+            "description": "Internal ID of the work item. Provide with project_id or group_id. Mutually exclusive with merge_request_iid",
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "name": "save_note"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "ci",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true,
+        "readOnlyHint": false,
+        "title": "Run or update pipeline"
+      },
+      "description": "Run, retry, cancel, or rename a CI/CD pipeline in a GitLab project. Omit pipeline_id and pass ref to run a new pipeline, or pass merge_request_iid to create a pipeline linked to a merge request. Identify the project with exactly one of url or project_id. Pass pipeline_id with action to retry, cancel, or update an existing pipeline; update renames it and requires name.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "description": "Lifecycle action to perform on pipeline_id. Required when pipeline_id is set.",
+            "enum": [
+              "retry",
+              "cancel",
+              "update"
+            ],
+            "type": "string"
+          },
+          "inputs": {
+            "description": "Pipeline input parameters as key-value pairs.",
+            "type": "object"
+          },
+          "merge_request_iid": {
+            "description": "Internal ID of a merge request in the project to create a pipeline for. When set, creates a pipeline linked to the merge request.",
+            "type": "integer"
+          },
+          "name": {
+            "description": "New pipeline name. Required for action: \"update\".",
+            "type": "string"
+          },
+          "pipeline_id": {
+            "description": "ID of an existing pipeline to target. When set, requires action. Omit to create a new pipeline.",
+            "type": "integer"
+          },
+          "project_id": {
+            "description": "ID or full path of the project. Used only when creating a pipeline.",
+            "type": "string"
+          },
+          "ref": {
+            "description": "Branch or tag name. Required to create a pipeline on a branch or tag (when pipeline_id and merge_request_iid are absent).",
+            "type": "string"
+          },
+          "url": {
+            "description": "GitLab URL of the project. Used only when creating a pipeline.",
+            "type": "string"
+          },
+          "variables": {
+            "description": "Pipeline variables to create the pipeline with.",
+            "items": {
+              "properties": {
+                "key": {
+                  "description": "Name of the variable.",
+                  "type": "string"
+                },
+                "value": {
+                  "description": "Value of the variable.",
+                  "type": "string"
+                },
+                "variable_type": {
+                  "description": "Type of the variable.",
+                  "enum": [
+                    "env_var",
+                    "file"
+                  ],
+                  "type": "string"
+                }
+              },
+              "required": [
+                "key",
+                "value"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          }
+        },
+        "required": [],
+        "type": "object"
+      },
+      "name": "save_pipeline"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "ci",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true,
+        "readOnlyHint": false,
+        "title": "Play job"
+      },
+      "description": "Play a manual CI/CD job in a GitLab project, optionally with variables. Provide url, or project_id and job_id. If both are provided, they must identify the same job. This can trigger deployments. Check the job with get_job before playing it.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "job_id": {
+            "description": "ID of the manual job to play",
+            "type": "integer"
+          },
+          "project_id": {
+            "description": "ID or full path of the project, for example gitlab-org/gitlab",
+            "type": "string"
+          },
+          "url": {
+            "description": "Full URL of the manual job to play",
+            "type": "string"
+          },
+          "variables": {
+            "description": "CI/CD variables to pass to the manual job.",
+            "items": {
+              "properties": {
+                "key": {
+                  "description": "Name of the variable.",
+                  "type": "string"
+                },
+                "value": {
+                  "description": "Value of the variable",
+                  "type": "string"
+                },
+                "variable_type": {
+                  "description": "Type of the variable.",
+                  "enum": [
+                    "env_var",
+                    "file"
+                  ],
+                  "type": "string"
+                }
+              },
+              "required": [
+                "key",
+                "value"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          }
+        },
+        "required": [],
+        "type": "object"
+      },
+      "name": "save_pipeline_job"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "work_items",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false,
+        "readOnlyHint": false,
+        "title": "Create or update work item"
+      },
+      "description": "Create or update a GitLab work item, such as an issue, task, or epic.\nOmit work_item_iid to create a new work item; provide work_item_iid or a\nwork item URL to update an existing one. Send only the fields you intend\nto set, and omit the rest.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "add_label_ids": {
+            "description": "Update only. Label IDs or global IDs to add.",
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 100,
+            "type": "array"
+          },
+          "add_labels": {
+            "description": "Update only. Names of the labels to add.",
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 100,
+            "type": "array"
+          },
+          "assignee_ids": {
+            "description": "User IDs to assign to the work item.",
+            "items": {
+              "type": "integer"
+            },
+            "maxItems": 100,
+            "type": "array"
+          },
+          "confidential": {
+            "description": "Sets the work item confidentiality.",
+            "type": "boolean"
+          },
+          "description": {
+            "description": "Description in GitLab Flavored Markdown (max 1048576 characters). Lines beginning with \"/\" are rejected to avoid triggering quick actions. Use add_labels, assignee_ids, and the other fields instead.",
+            "maxLength": 1048576,
+            "type": "string"
+          },
+          "description_edits": {
+            "description": "Update only. Targeted replacements applied to the current description in sequence. Mutually exclusive with description. Each old_str must match exactly once.",
+            "items": {
+              "additionalProperties": false,
+              "properties": {
+                "new_str": {
+                  "description": "Replacement text for old_str.",
+                  "type": "string"
+                },
+                "old_str": {
+                  "description": "Existing text to replace in the description. Must match exactly once.",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "old_str",
+                "new_str"
+              ],
+              "type": "object"
+            },
+            "maxItems": 100,
+            "minItems": 1,
+            "type": "array"
+          },
+          "due_date": {
+            "description": "Due date, YYYY-MM-DD.",
+            "type": "string"
+          },
+          "group_id": {
+            "description": "ID or path of the group. Required if URL and project_id are not provided.",
+            "type": "string"
+          },
+          "label_ids": {
+            "description": "Label IDs or global IDs. Create only; on update use add_label_ids/remove_label_ids.",
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 100,
+            "type": "array"
+          },
+          "labels": {
+            "description": "Names of the labels to set, resolved in the project or group and its ancestor groups. Create only; on update use add_labels/remove_labels.",
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 100,
+            "type": "array"
+          },
+          "milestone": {
+            "description": "Title of the milestone to assign, resolved among the milestones of the project or group and its ancestor groups.",
+            "type": "string"
+          },
+          "milestone_id": {
+            "description": "ID or global ID of the milestone to assign, validated against the project or group and its ancestor groups. Wins over milestone when both are given.",
+            "type": "string"
+          },
+          "parent_id": {
+            "description": "Global ID or numeric ID of the parent work item (hierarchy).",
+            "type": "string"
+          },
+          "project_id": {
+            "description": "ID or path of the project. Required if URL and group_id are not provided.",
+            "type": "string"
+          },
+          "remove_label_ids": {
+            "description": "Update only. Label IDs or global IDs to remove.",
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 100,
+            "type": "array"
+          },
+          "remove_labels": {
+            "description": "Update only. Names of the labels to remove.",
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 100,
+            "type": "array"
+          },
+          "start_date": {
+            "description": "Start date, YYYY-MM-DD.",
+            "type": "string"
+          },
+          "state": {
+            "description": "Update only. closed closes the work item, opened reopens it.",
+            "enum": [
+              "opened",
+              "closed"
+            ],
+            "type": "string"
+          },
+          "title": {
+            "description": "Title. Required on create.",
+            "type": "string"
+          },
+          "todo_action": {
+            "description": "Update only. add adds a to-do for the current user, mark_as_done marks to-dos as done.",
+            "enum": [
+              "add",
+              "mark_as_done"
+            ],
+            "type": "string"
+          },
+          "todo_id": {
+            "description": "Update only. Global ID or numeric ID of the to-do; omit to update all to-dos on the work item.",
+            "type": "string"
+          },
+          "type_name": {
+            "description": "Work item type name, for example \"Issue\", \"Task\", \"Epic\". Required on create. Valid types depend on the namespace and license; invalid values return the list of valid ones.",
+            "type": "string"
+          },
+          "url": {
+            "description": "GitLab URL for the project, group, or work item. Provide exactly one of url, project_id, or group_id.",
+            "type": "string"
+          },
+          "work_item_iid": {
+            "description": "Positive internal ID of the work item to update. Omit to create a new work item.",
+            "type": "integer"
+          }
+        },
+        "required": [],
+        "type": "object"
+      },
+      "name": "save_work_item"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "core",
+        "com.gitlab/version": "0.2.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "Search labels"
+      },
+      "description": "Search labels in a GitLab project or group by multiple terms",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "full_path": {
+            "description": "Full path of the project or group. Alternative to project_id or group_id. Requires is_project.",
+            "type": "string"
+          },
+          "group_id": {
+            "description": "ID or path of the group to search labels in. Alternative to project_id or full_path.",
+            "type": "string"
+          },
+          "is_project": {
+            "description": "Whether full_path is a project (true) or group (false). Required with full_path.",
+            "type": "boolean"
+          },
+          "project_id": {
+            "description": "ID or path of the project to search labels in. Alternative to group_id or full_path.",
+            "type": "string"
+          },
+          "search": {
+            "description": "Search term, or up to 10 terms, to filter labels by title. Omit to list labels.",
+            "oneOf": [
+              {
+                "type": "string"
+              },
+              {
+                "items": {
+                  "type": "string"
+                },
+                "maxItems": 10,
+                "minItems": 1,
+                "type": "array"
+              }
+            ]
+          }
+        },
+        "type": "object"
+      },
+      "name": "search_labels"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "repository",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false,
+        "readOnlyHint": false,
+        "title": "Fork project"
+      },
+      "description": "Create a fork of a project",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "description": {
+            "description": "Description assigned to the new project after forking.",
+            "type": "string"
+          },
+          "id": {
+            "description": "ID or URL-encoded path of the project.",
+            "type": "string"
+          },
+          "name": {
+            "description": "Name assigned to the new project after forking.",
+            "type": "string"
+          },
+          "namespace_id": {
+            "description": "ID of the namespace to fork the new project into.",
+            "type": "integer"
+          },
+          "namespace_path": {
+            "description": "Path of the namespace to fork the new project into.",
+            "type": "string"
+          },
+          "path": {
+            "description": "Path assigned to the new project after forking.",
+            "type": "string"
+          },
+          "visibility": {
+            "description": "[Visibility level](https://docs.gitlab.com/api/projects/#project-visibility-level) assigned to the new project after forking. The resulting visibility is never less restrictive than the upstream project or the target namespace. A less restrictive value is replaced with a more restrictive one.",
+            "enum": [
+              "private",
+              "internal",
+              "public"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "type": "object"
+      },
+      "name": "fork_repository"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "core",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "List user events"
+      },
+      "description": "Retrieve contribution events for a user",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "description": "Filter events by the specified [action type](https://docs.gitlab.com/user/profile/contributions_calendar/#user-contribution-events).",
+            "type": "string"
+          },
+          "after": {
+            "description": "Return events created after the specified date.",
+            "type": "string"
+          },
+          "before": {
+            "description": "Return events created before the specified date.",
+            "type": "string"
+          },
+          "id": {
+            "description": "ID or username of the user.",
+            "type": "string"
+          },
+          "page": {
+            "description": "Page number of results to retrieve.",
+            "type": "integer"
+          },
+          "per_page": {
+            "description": "Number of items to list per page.",
+            "type": "integer"
+          },
+          "sort": {
+            "description": "Sort results in ascending or descending order by creation date.",
+            "enum": [
+              "asc",
+              "desc"
+            ],
+            "type": "string"
+          },
+          "target_type": {
+            "description": "Filter events by target type.",
+            "enum": [
+              "issue",
+              "milestone",
+              "merge_request",
+              "note",
+              "project",
+              "snippet",
+              "user",
+              "wiki",
+              "design"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "type": "object"
+      },
+      "name": "list_user_events"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "ci",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "List pipeline schedules"
+      },
+      "description": "List all pipeline schedules",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "description": "ID or URL-encoded path of the project.",
+            "type": "string"
+          },
+          "page": {
+            "description": "Page number of results to retrieve.",
+            "type": "integer"
+          },
+          "per_page": {
+            "description": "Number of items to list per page.",
+            "type": "integer"
+          },
+          "scope": {
+            "description": "Scope of pipeline schedules.",
+            "enum": [
+              "active",
+              "inactive"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "type": "object"
+      },
+      "name": "list_pipeline_schedules"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "ci",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "List pipelines"
+      },
+      "description": "List all project pipelines",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "created_after": {
+            "description": "Return pipelines created after the specified time.",
+            "type": "string"
+          },
+          "created_before": {
+            "description": "Return pipelines created before the specified time.",
+            "type": "string"
+          },
+          "id": {
+            "description": "ID or URL-encoded path of the project.",
+            "type": "string"
+          },
+          "order_by": {
+            "description": "Sort results by the specified field.",
+            "enum": [
+              "id",
+              "status",
+              "ref",
+              "updated_at",
+              "user_id"
+            ],
+            "type": "string"
+          },
+          "page": {
+            "description": "Page number of results to retrieve.",
+            "type": "integer"
+          },
+          "per_page": {
+            "description": "Number of items to list per page.",
+            "type": "integer"
+          },
+          "ref": {
+            "description": "Return pipelines for the specified branch or tag.",
+            "type": "string"
+          },
+          "sort": {
+            "description": "Sort results in ascending or descending order.",
+            "enum": [
+              "asc",
+              "desc"
+            ],
+            "type": "string"
+          },
+          "source": {
+            "description": "The source of pipelines",
+            "enum": [
+              "unknown",
+              "push",
+              "web",
+              "trigger",
+              "schedule",
+              "api",
+              "external",
+              "pipeline",
+              "chat",
+              "webide",
+              "merge_request_event",
+              "external_pull_request_event",
+              "parent_pipeline",
+              "ondemand_dast_scan",
+              "ondemand_dast_validation",
+              "security_orchestration_policy",
+              "container_registry_push",
+              "duo_workflow",
+              "pipeline_execution_policy_schedule",
+              "dependency_management_security_update"
+            ],
+            "type": "string"
+          },
+          "status": {
+            "description": "Return pipelines with the specified status.",
+            "enum": [
+              "created",
+              "waiting_for_resource",
+              "preparing",
+              "waiting_for_callback",
+              "pending",
+              "running",
+              "success",
+              "failed",
+              "canceling",
+              "canceled",
+              "skipped",
+              "manual",
+              "scheduled"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "type": "object"
+      },
+      "name": "list_pipelines"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "repository",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "List branches"
+      },
+      "description": "List all repository branches",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "description": "ID or URL-encoded path of the project.",
+            "type": "string"
+          },
+          "page": {
+            "description": "Page number of results to retrieve.",
+            "type": "integer"
+          },
+          "per_page": {
+            "description": "Number of items to list per page.",
+            "type": "integer"
+          },
+          "search": {
+            "description": "Return branches containing the search string. Use `^term` to find branches that begin with `term`, and `term$` to find branches that end with `term`.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "type": "object"
+      },
+      "name": "list_branches"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "core",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "Search GitLab"
+      },
+      "description": "Search across GitLab with automatic selection of the best available search method.\nRequires `scope` and `search` (for example, `{\"scope\": \"work_items\", \"search\": \"rate limit\"}`).\n\n**Capabilities:** basic (keywords, file filters)\n\n**Syntax Examples:**\n- Basic: \"bug fix\", \"filename:*.rb\", \"extension:js\"",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "confidential": {
+            "description": "Filter results by confidentiality. Available for work_items scope; other scopes are ignored.",
+            "type": "boolean"
+          },
+          "group_id": {
+            "description": "Provide to search within a group. The ID or full path of the group",
+            "type": "string"
+          },
+          "order_by": {
+            "description": "Specify how to order search results.\n- Allowed values: created_at only\n- When omitted:\n  * Basic search: sorted by created_at descending\n  * Advanced search: sorted by relevance",
+            "type": "string"
+          },
+          "page": {
+            "description": "Page number to retrieve.",
+            "minimum": 1,
+            "type": "integer"
+          },
+          "per_page": {
+            "description": "Number of items to list per page.",
+            "minimum": 1,
+            "type": "integer"
+          },
+          "project_id": {
+            "description": "Provide to search within a project. The ID or full path of the project",
+            "type": "string"
+          },
+          "scope": {
+            "description": "Specify the type of content to search for. Available content types vary by search context:\n\n- GitLab instance: projects, groups, work_items, merge_requests, milestones, users, snippet_titles\n- Group: projects, groups, work_items, merge_requests, milestones, users\n- Project: blobs, work_items, merge_requests, wiki_blobs, commits, notes, milestones, users\n\nExamples:\n- Use \"work_items\" to search for issues, tasks, epics, and other work items\n- Use \"merge_requests\" to search for merge requests\n- Use \"blobs\" to search code files\n- Use \"notes\" to search comments across different content\n- Use \"commits\" to search commit messages",
+            "enum": [
+              "projects",
+              "groups",
+              "work_items",
+              "merge_requests",
+              "milestones",
+              "users",
+              "snippet_titles",
+              "blobs",
+              "wiki_blobs",
+              "commits",
+              "notes"
+            ],
+            "type": "string"
+          },
+          "search": {
+            "description": "The term to search for",
+            "type": "string"
+          },
+          "sort": {
+            "description": "Specify the sort direction for results. Works with order_by parameter\n- Allowed values: asc, desc",
+            "type": "string"
+          },
+          "state": {
+            "description": "Filter results by state. Available states:\n- Work items: opened, closed\n- Merge requests: opened, closed, merged, locked\n\nOnly applies to work_items and merge_requests scopes.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "scope",
+          "search"
+        ],
+        "type": "object"
+      },
+      "name": "search"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "core",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true,
+        "readOnlyHint": false,
+        "title": "Create project"
+      },
+      "description": "Create a new GitLab project.\n\nCreates a project in the specified namespace (group or user). If no namespace is\nprovided, the project is created in the authenticated user's personal namespace.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "default_branch": {
+            "description": "Default branch name.",
+            "type": "string"
+          },
+          "description": {
+            "description": "Description of the project.",
+            "type": "string"
+          },
+          "initialize_with_readme": {
+            "description": "Create an initial README.md file.",
+            "type": "boolean"
+          },
+          "name": {
+            "description": "Name of the project. Required.",
+            "type": "string"
+          },
+          "namespace_id": {
+            "description": "ID of the namespace (group or user) to create the project in.",
+            "type": "integer"
+          },
+          "namespace_path": {
+            "description": "Full path of the namespace. Alternative to namespace_id; provide one.",
+            "type": "string"
+          },
+          "path": {
+            "description": "URL slug for the project.",
+            "type": "string"
+          },
+          "template_name": {
+            "description": "Name of a built-in project template, for example \"rails\", \"spring\", or \"express\".",
+            "type": "string"
+          },
+          "topics": {
+            "description": "List of topics (tags) for the project.",
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "visibility": {
+            "description": "Visibility level.",
+            "enum": [
+              "private",
+              "internal",
+              "public"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "name"
+        ],
+        "type": "object"
+      },
+      "name": "save_project"
+    },
+    {
+      "_meta": {
+        "com.gitlab/toolset": "merge_requests",
+        "com.gitlab/version": "0.1.0"
+      },
+      "annotations": {
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true,
+        "readOnlyHint": false,
+        "title": "Create or update merge request"
+      },
+      "description": "Create or update a merge request in a GitLab project.\n\nmerge_request_iid alone decides the operation. Omitting it always creates a new\nmerge request; provide it to update an existing one.\n- Create: omit merge_request_iid. title, source_branch, and target_branch are required.\n- Update: provide merge_request_iid.\n\nUse state_event (close or reopen) to change an existing merge request's state.",
+      "icons": [
+        {
+          "mimeType": "image/png",
+          "src": "http://gitlab/assets/gitlab_logo-2957169c8ef64c58616a1ac3f4fc626e8a35ce4eb3ed31bb0d873712f2a041a0.png",
+          "theme": "dark"
+        }
+      ],
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "add_labels": {
+            "description": "Label names to add. Applies when updating.",
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "allow_collaboration": {
+            "description": "Allow commits from members who can merge to the target branch. Applies when updating.",
+            "type": "boolean"
+          },
+          "assignee_ids": {
+            "description": "User IDs to assign. Alternative to assignees; provide one.",
+            "items": {
+              "type": "integer"
+            },
+            "type": "array"
+          },
+          "assignees": {
+            "description": "Usernames to assign. Alternative to assignee_ids; provide one. Pass an empty array to remove all assignees.",
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "description": {
+            "description": "Description of the merge request.",
+            "type": "string"
+          },
+          "discussion_locked": {
+            "description": "Lock the merge request discussion. Applies when updating.",
+            "type": "boolean"
+          },
+          "labels": {
+            "description": "Label names. Replaces all existing labels.",
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "merge_request_iid": {
+            "description": "Internal ID of the merge request. Provide to update an existing merge request; omit to create a new one.",
+            "type": "integer"
+          },
+          "milestone": {
+            "description": "Title of a project or ancestor-group milestone to assign. Mutually exclusive with milestone_id.",
+            "type": "string"
+          },
+          "milestone_id": {
+            "description": "Milestone ID to assign. On update, 0 removes the milestone.",
+            "type": "integer"
+          },
+          "project_id": {
+            "description": "ID or full path of the project.",
+            "type": "string"
+          },
+          "remove_labels": {
+            "description": "Label names to remove. Applies when updating.",
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "remove_source_branch": {
+            "description": "Remove the source branch when the merge request is merged.",
+            "type": "boolean"
+          },
+          "reviewer_ids": {
+            "description": "User IDs to request review from. Alternative to reviewers; provide one.",
+            "items": {
+              "type": "integer"
+            },
+            "type": "array"
+          },
+          "reviewers": {
+            "description": "Usernames to request review from. Alternative to reviewer_ids; provide one. Pass an empty array to remove all reviewers.",
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "source_branch": {
+            "description": "Source branch. Required when creating.",
+            "type": "string"
+          },
+          "squash": {
+            "description": "Squash commits into a single commit when merging.",
+            "type": "boolean"
+          },
+          "state_event": {
+            "description": "State transition to perform. Applies when updating.",
+            "enum": [
+              "close",
+              "reopen"
+            ],
+            "type": "string"
+          },
+          "target_branch": {
+            "description": "Target branch. Required when creating.",
+            "type": "string"
+          },
+          "target_project_id": {
+            "description": "Target project ID for cross-project merge requests. Applies when creating.",
+            "type": "integer"
+          },
+          "title": {
+            "description": "Title of the merge request. Required when creating.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "project_id"
+        ],
+        "type": "object"
+      },
+      "name": "save_merge_request"
+    }
+  ]
+}

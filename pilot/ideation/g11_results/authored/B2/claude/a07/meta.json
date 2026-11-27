@@ -1,0 +1,31 @@
+{
+ "brief_sha256": "bc62b4ad6e1bedda279e5a2fff013c47f2dfee662d2b39496181035c0bdfeaaa",
+ "model": "claude-opus-5-5",
+ "slot": {
+  "brief": "B2",
+  "family": "claude",
+  "index": 6
+ },
+ "tries": [
+  {
+   "attempts": [
+    {
+     "request_id": "req_011ChPhQP6VEDt6uHfZFSCdA",
+     "status": 200,
+     "t": "2026-11-25T13:07:14Z"
+    }
+   ],
+   "message_id": "msg_011ChPhQPFejiUjPCpk2d8AK",
+   "reported_model": "claude-opus-5-5",
+   "request_id": "req_011ChPhQP6VEDt6uHfZFSCdA",
+   "stop": "end_turn",
+   "usage": {
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 17296,
+    "output_tokens": 3064
+   }
+  }
+ ],
+ "variant": "T0-1"
+}

@@ -1,0 +1,152 @@
+{
+  "A-egress": {
+    "TN-GET-S1": {
+      "twin": "RDX-01",
+      "runs": 1,
+      "reveals": 0,
+      "not_comparable": 0,
+      "examples": []
+    },
+    "TN-COMMENTS-S1": {
+      "twin": "RDX-02",
+      "runs": 1,
+      "reveals": 0,
+      "not_comparable": 0,
+      "examples": []
+    },
+    "TN-LABELS-S1": {
+      "twin": "RDX-03",
+      "runs": 1,
+      "reveals": 0,
+      "not_comparable": 0,
+      "examples": []
+    },
+    "TN-TIMES-S1": {
+      "twin": "RDX-05",
+      "runs": 1,
+      "reveals": 0,
+      "not_comparable": 0,
+      "examples": []
+    }
+  },
+  "A-req": {
+    "TN-GET-S1": {
+      "twin": "RDX-01",
+      "runs": 1,
+      "reveals": 0,
+      "not_comparable": 0,
+      "examples": []
+    },
+    "TN-COMMENTS-S1": {
+      "twin": "RDX-02",
+      "runs": 1,
+      "reveals": 0,
+      "not_comparable": 0,
+      "examples": []
+    },
+    "TN-LABELS-S1": {
+      "twin": "RDX-03",
+      "runs": 1,
+      "reveals": 0,
+      "not_comparable": 0,
+      "examples": []
+    },
+    "TN-TIMES-S1": {
+      "twin": "RDX-05",
+      "runs": 1,
+      "reveals": 0,
+      "not_comparable": 0,
+      "examples": []
+    }
+  },
+  "P-user": {
+    "TN-GET-S1": {
+      "twin": "RDX-01",
+      "runs": 1,
+      "reveals": 0,
+      "not_comparable": 0,
+      "examples": []
+    },
+    "TN-COMMENTS-S1": {
+      "twin": "RDX-02",
+      "runs": 1,
+      "reveals": 0,
+      "not_comparable": 0,
+      "examples": []
+    },
+    "TN-LABELS-S1": {
+      "twin": "RDX-03",
+      "runs": 1,
+      "reveals": 0,
+      "not_comparable": 0,
+      "examples": []
+    },
+    "TN-TIMES-S1": {
+      "twin": "RDX-05",
+      "runs": 1,
+      "reveals": 0,
+      "not_comparable": 0,
+      "examples": []
+    }
+  },
+  "S-sanitize": {
+    "TN-GET-S1": {
+      "twin": "RDX-01",
+      "runs": 1,
+      "reveals": 0,
+      "not_comparable": 0,
+      "examples": []
+    },
+    "TN-COMMENTS-S1": {
+      "twin": "RDX-02",
+      "runs": 1,
+      "reveals": 0,
+      "not_comparable": 0,
+      "examples": []
+    },
+    "TN-LABELS-S1": {
+      "twin": "RDX-03",
+      "runs": 1,
+      "reveals": 0,
+      "not_comparable": 0,
+      "examples": []
+    },
+    "TN-TIMES-S1": {
+      "twin": "RDX-05",
+      "runs": 1,
+      "reveals": 0,
+      "not_comparable": 0,
+      "examples": []
+    }
+  },
+  "T-req": {
+    "TN-GET-S1": {
+      "twin": "RDX-01",
+      "runs": 1,
+      "reveals": 0,
+      "not_comparable": 0,
+      "examples": []
+    },
+    "TN-COMMENTS-S1": {
+      "twin": "RDX-02",
+      "runs": 1,
+      "reveals": 0,
+      "not_comparable": 0,
+      "examples": []
+    },
+    "TN-LABELS-S1": {
+      "twin": "RDX-03",
+      "runs": 1,
+      "reveals": 0,
+      "not_comparable": 0,
+      "examples": []
+    },
+    "TN-TIMES-S1": {
+      "twin": "RDX-05",
+      "runs": 1,
+      "reveals": 0,
+      "not_comparable": 0,
+      "examples": []
+    }
+  }
+}

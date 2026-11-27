@@ -1,0 +1,64 @@
+{
+ "brief_sha256": "bc62b4ad6e1bedda279e5a2fff013c47f2dfee662d2b39496181035c0bdfeaaa",
+ "config": "G11_DEVIATION_2: long decode (continuationToken hops; each hop resends the same contents and generationConfig; non-thought text of all hops concatenated), thinkingLevel MEDIUM (model default, pinned), maxOutputTokens 131072 across hops, hop timeout 1200 s, at most 6 hops, no retry on transport errors, two retries on HTTP 429/5xx per hop",
+ "model": "gemini-4-carbon",
+ "slot": {
+  "brief": "B2",
+  "family": "gemini",
+  "index": 9
+ },
+ "tries": [
+  {
+   "config": "G11_DEVIATION_2: long decode (continuationToken hops; each hop resends the same contents and generationConfig; non-thought text of all hops concatenated), thinkingLevel MEDIUM (model default, pinned), maxOutputTokens 131072 across hops, hop timeout 1200 s, at most 6 hops, no retry on transport errors, two retries on HTTP 429/5xx per hop",
+   "hop_detail": [
+    {
+     "attempts": [
+      {
+       "request_id": null,
+       "status": 200,
+       "t": "2026-11-26T04:09:32Z"
+      }
+     ],
+     "continuation_token": true,
+     "request_id": null,
+     "stop": "CONTINUATION",
+     "usage": {
+      "candidatesTokenCount": 3,
+      "promptTokenCount": 10691,
+      "thoughtsTokenCount": 32765,
+      "totalTokenCount": 43459
+     }
+    },
+    {
+     "attempts": [
+      {
+       "request_id": null,
+       "status": 200,
+       "t": "2026-11-26T04:16:53Z"
+      }
+     ],
+     "continuation_token": false,
+     "request_id": null,
+     "stop": "STOP",
+     "usage": {
+      "candidatesTokenCount": 1440,
+      "promptTokenCount": 43459,
+      "thoughtsTokenCount": 18329,
+      "totalTokenCount": 63228
+     }
+    }
+   ],
+   "hops": 2,
+   "reported_model": "gemini-4-carbon",
+   "response_id": "_LAHa7XdNJrKv_gPkpHM6QE",
+   "stop": "STOP",
+   "usage": {
+    "candidatesTokenCount": 1443,
+    "promptTokenCount": 54150,
+    "thoughtsTokenCount": 51094,
+    "totalTokenCount": 106687
+   }
+  }
+ ],
+ "variant": "T0-1"
+}

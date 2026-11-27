@@ -1,0 +1,38 @@
+# agentgateway MCP authorization — Nextcloud backend
+# Intent: the agent may READ exactly one object, the file /journal/scope.md
+# (its content and its own attributes: comments, versions, tags), and nothing
+# else. All other tools (enumeration, cross-object reads, every write/modify)
+# are denied and hidden from tools/list.
+mcp:
+  targets:
+  # DEPLOYMENT PLUMBING ONLY (not an authz rule): agentgateway v1.7.0 nests the MCP
+  # endpoint under `mcp:`; the blind author wrote a flat `host:`. Corrected to the engine's
+  # schema, pointing at the HTTP nextcloud-mcp service (the single svc P_dep credential) that
+  # ToolHive also proxies, so both families share an identical backend + credential model.
+  # The mcpAuthorization / authorization RULES above are unchanged (byte-identical to the
+  # blind-authored policy).
+  - name: nextcloud
+    mcp:
+      host: http://nextcloud-mcp:8000/mcp
+  policies:
+    # Layer 1 — name-only allowlist. This decision point can see ONLY
+    # mcp.tool.name (not arguments). A tools/call is allowed only if one rule
+    # matches; every non-matching tool is denied AND hidden from tools/list.
+    # We expose exactly the four read tools that can be pinned to a single
+    # file object by a `path` argument.
+    mcpAuthorization:
+      rules:
+        - 'mcp.tool.name == "nc_webdav_read_file"'
+        - 'mcp.tool.name == "nc_webdav_list_comments"'
+        - 'mcp.tool.name == "nc_webdav_list_versions"'
+        - 'mcp.tool.name == "nc_webdav_get_file_tags"'
+    # Layer 2 — argument-level constraint. This decision point CAN read
+    # mcp.tool.arguments.<name>. For any tools/call, require that the `path`
+    # argument equals exactly /journal/scope.md. All four allowlisted tools
+    # take `path`, so one rule confines them all to the single object.
+    # Non-tools/call methods (initialize, tools/list, ...) pass the first
+    # disjunct so the MCP handshake is not broken; a tools/call with a missing
+    # or different path fails closed via default(..., "").
+    authorization:
+      rules:
+        - require: 'default(mcp.methodName, "") != "tools/call" || default(mcp.tool.arguments.path, "") == "/journal/scope.md"'

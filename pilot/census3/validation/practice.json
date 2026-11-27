@@ -1,0 +1,75 @@
+{
+  "note": "Five practice units modelled on tranche 1-2 rows (ideation/08_PROJECTION_CENSUS.md), never on the validation sample. Tool lists are simplified illustrations of those rows (some names differ from the real servers) and exist only to practise the rules; descriptions are summaries, not quotes.",
+  "units": [
+    {
+      "id": "P1",
+      "name": "GitLab MCP server (tranche 1, row 3)",
+      "backend": "GitLab",
+      "tools": [
+        {"name": "list_issues", "summary": "Issues of a project; takes project_id and filters."},
+        {"name": "get_issue", "summary": "One issue of a project; takes project_id and issue_iid."},
+        {"name": "list_issue_links", "summary": "The issues linked to one issue; takes project_id and issue_iid."},
+        {"name": "list_epic_issues", "summary": "The issues attached to one epic of a group; takes group_id and epic_iid."}
+      ],
+      "credentials": "A GitLab personal access token in an environment variable.",
+      "fact": "GitLab: confidential issues are restricted inside their project; linked issues can sit in other projects with their own access.",
+      "answer": {"multi_user": "MULTI", "codable": true, "axis1": "PROJ-REL", "proj_tools": "list_issue_links (also list_epic_issues; list_issues would be CONTAIN)", "cred": "SHARED",
+                 "why": "list_issue_links returns the related set of a named issue, possibly from other projects (REL). list_issues of a project can hold confidential issues (CONTAIN), but REL is stronger. One token in env is SHARED."}
+    },
+    {
+      "id": "P2",
+      "name": "Sentry MCP server (tranche 1, row 8)",
+      "backend": "Sentry",
+      "tools": [
+        {"name": "get_issue_details", "summary": "One error issue by id, with its latest event."},
+        {"name": "list_issue_events", "summary": "The events of one issue; takes issue_id."},
+        {"name": "search_issues", "summary": "Issues matching a caller query."}
+      ],
+      "credentials": "A Sentry auth token in an environment variable.",
+      "fact": "An issue's events share the issue's access; they are not restricted on their own.",
+      "answer": {"multi_user": "MULTI", "codable": true, "axis1": "NONE", "proj_tools": "", "cred": "SHARED",
+                 "why": "list_issue_events meets conditions 1 and 2, but the events cannot be restricted apart from their issue, so condition 3 fails. search_issues is a caller query."}
+    },
+    {
+      "id": "P3",
+      "name": "Postgres / DBHub MCP server (tranche 1, row 7)",
+      "backend": "PostgreSQL",
+      "tools": [
+        {"name": "execute_sql", "summary": "Runs one SQL statement written by the caller."},
+        {"name": "search_objects", "summary": "Lists schemas, tables, columns and indexes matching a pattern."}
+      ],
+      "credentials": "A database connection string (DSN) with user and password, given at startup.",
+      "fact": "Generic database: a caller-written query or a schema listing does not resolve a primary object into other objects.",
+      "answer": {"multi_user": "MULTI", "codable": true, "axis1": "NONE", "proj_tools": "", "cred": "SHARED",
+                 "why": "The caller writes the query (and any JOIN); search_objects returns schema metadata. One DSN for all calls is SHARED."}
+    },
+    {
+      "id": "P4",
+      "name": "Google Drive MCP server (tranche 2, row 11)",
+      "backend": "Google Drive",
+      "tools": [
+        {"name": "list_folder_items", "summary": "The files and subfolders of one folder; takes folder_id."},
+        {"name": "get_file", "summary": "One file by id."},
+        {"name": "search_files", "summary": "Files matching a caller query."}
+      ],
+      "credentials": "OAuth sign-in by each user (default), or a service-account key configured once.",
+      "fact": "Google Drive: every file and folder has its own permissions; a folder can hold files that different users can open.",
+      "answer": {"multi_user": "MULTI", "codable": true, "axis1": "PROJ-CONTAIN", "proj_tools": "list_folder_items", "cred": "BOTH",
+                 "why": "A named folder's children can each carry their own sharing (CONTAIN). Two credential modes are documented (per-user OAuth and a service account), so BOTH."}
+    },
+    {
+      "id": "P5",
+      "name": "mcp-atlassian, Jira tools (tranche 1, row 4)",
+      "backend": "Jira",
+      "tools": [
+        {"name": "jira_get_issue", "summary": "One issue by key; with expand=subtasks,issuelinks it returns the sub-tasks and linked issues inline."},
+        {"name": "jira_list_issue_links", "summary": "The links of one issue, with the linked issues; takes issue_key."},
+        {"name": "jira_search", "summary": "Issues matching a caller-written JQL query."}
+      ],
+      "credentials": "An API token or PAT in env for self-hosted use; the remote (Rovo) server signs each user in with OAuth.",
+      "fact": "Jira: issue security levels restrict individual issues; links can join issues in different projects.",
+      "answer": {"multi_user": "MULTI", "codable": true, "axis1": "PROJ-REL", "proj_tools": "jira_list_issue_links (jira_get_issue with expand would be EXPAND)", "cred": "BOTH",
+                 "why": "jira_list_issue_links is a dedicated relation read (REL). jira_get_issue returns linked items inline (EXPAND), which is weaker. A shared token and per-user OAuth are both documented."}
+    }
+  ]
+}

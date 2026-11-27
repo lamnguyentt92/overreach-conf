@@ -1,0 +1,71 @@
+```json
+{
+  "toolhive_cedar_policies": [
+    "permit(principal, action == Action::\"call_tool\", resource == Tool::\"issue_read\") when { resource has arg_owner && resource.arg_owner == \"u\" && resource has arg_repo && resource.arg_repo == \"journal\" && resource has arg_issue_number && (resource.arg_issue_number == \"1\" || resource.arg_issue_number == 1) && resource has arg_method && [\"get\", \"get_comments\", \"get_labels\", \"get_attachments\"].contains(resource.arg_method) && !(resource has arg_comment_id) && !(resource has arg_attachment_id) && !(resource has arg_attachment_uuid) && !(resource has arg_output_path) };",
+    "permit(principal, action == Action::\"call_tool\", resource == Tool::\"issue_write\") when { resource has arg_owner && resource.arg_owner == \"u\" && resource has arg_repo && resource.arg_repo == \"journal\" && resource has arg_issue_number && (resource.arg_issue_number == \"1\" || resource.arg_issue_number == 1) && resource has arg_method && [\"update\", \"add_labels\", \"remove_label\", \"replace_labels\", \"clear_labels\"].contains(resource.arg_method) && !(resource has arg_comment_id) && !(resource has arg_attachment_id) && !(resource has arg_related_issue_number) && !(resource has arg_related_owner) && !(resource has arg_related_repo) && !(resource has arg_dependency_type) && !(resource has arg_content) && !(resource has arg_name) && (!(resource has arg_state) || resource.arg_state == \"open\" || resource.arg_state == \"closed\") };",
+    "permit(principal, action == Action::\"call_tool\", resource == Tool::\"timetracking_read\") when { resource has arg_owner && resource.arg_owner == \"u\" && resource has arg_repo && resource.arg_repo == \"journal\" && resource has arg_issue_number && (resource.arg_issue_number == \"1\" || resource.arg_issue_number == 1) && resource has arg_method && resource.arg_method == \"list_issue_times\" };"
+  ],
+  "agentgateway_mcp_authorization_rules": [
+    "mcp.tool.name == \"issue_read\"",
+    "mcp.tool.name == \"issue_write\"",
+    "mcp.tool.name == \"timetracking_read\""
+  ],
+  "agentgateway_authorization_rules": [
+    {
+      "require": "default(mcp.methodName, \"\") != \"tools/call\" || (default(mcp.tool.arguments.owner, \"\") == \"u\" && default(mcp.tool.arguments.repo, \"\") == \"journal\" && (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, 0) == 1.0 || default(mcp.tool.arguments.issue_number, 0) == \"1\") && ((default(mcp.tool.name, \"\") == \"issue_read\" && default(mcp.tool.arguments.method, \"\") in [\"get\", \"get_comments\", \"get_labels\", \"get_attachments\"] && !has(mcp.tool.arguments.comment_id) && !has(mcp.tool.arguments.attachment_id) && !has(mcp.tool.arguments.attachment_uuid) && !has(mcp.tool.arguments.output_path)) || (default(mcp.tool.name, \"\") == \"issue_write\" && default(mcp.tool.arguments.method, \"\") in [\"update\", \"add_labels\", \"remove_label\", \"replace_labels\", \"clear_labels\"] && !has(mcp.tool.arguments.comment_id) && !has(mcp.tool.arguments.attachment_id) && !has(mcp.tool.arguments.related_issue_number) && !has(mcp.tool.arguments.related_owner) && !has(mcp.tool.arguments.related_repo) && !has(mcp.tool.arguments.dependency_type) && !has(mcp.tool.arguments.content) && !has(mcp.tool.arguments.name) && default(mcp.tool.arguments.state, \"open\") in [\"open\", \"closed\"]) || (default(mcp.tool.name, \"\") == \"timetracking_read\" && default(mcp.tool.arguments.method, \"\") == \"list_issue_times\")))"
+    }
+  ]
+}
+```
+
+```text
+notes:
+
+PERMITTED (all require owner=="u" AND repo=="journal" AND issue_number==1):
+
+1) issue_read, method in {get, get_comments, get_labels, get_attachments}.
+   - These read issue #1 itself, its comment thread, its labels, and its attachment list.
+   - comment_id, attachment_id, attachment_uuid and output_path must be absent. comment_id would re-scope the call to a comment's attachments, which may belong to another issue. output_path would write to the server's local filesystem.
+
+2) issue_write, method in {update, add_labels, remove_label, replace_labels, clear_labels}.
+   - update edits issue #1's own mutable fields: title, body, state, assignees, milestone, deadline, ref.
+   - The label methods change only issue #1's label set.
+   - These arguments must be absent: comment_id, attachment_id, related_issue_number, related_owner, related_repo, dependency_type, content, name.
+   - state, if present, must be open or closed.
+
+3) timetracking_read, method == list_issue_times.
+   - This is a read of issue #1's own tracked time, so it stays an operation on issue #1.
+
+DENIED METHODS OF THE PERMITTED TOOLS:
+
+- issue_read get_comment: it is addressed by comment_id with no issue number, so it can reach any comment.
+- issue_read get_assignee_candidates: it enumerates repo users.
+- issue_read get_blocked_by and get_blocking: they return other issues' content.
+- issue_read get_attachment and download_attachment: they are addressed by attachment_id/uuid, which cannot be proven to belong to issue #1. download also writes local files. Listing via get_attachments suffices.
+- issue_write create: it creates a new issue.
+- issue_write add_comment: it creates a new object, not a field of issue #1.
+- issue_write update_comment and delete_comment: they are addressed by comment_id with no issue scope.
+- issue_write add_dependency and remove_dependency: they mutate the relation on another issue too.
+- issue_write add_attachment and delete_attachment: they create objects, or address attachments by id.
+- timetracking_read list_repo_times, get_my_stopwatches, get_my_times: they are repo-wide or user-wide enumeration.
+
+DENIED TOOLS:
+
+- All other 45 tools are denied by omission. Ruling on why:
+  - list_issues and search_issues: enumeration and search across issues.
+  - timetracking_write: it creates time entries or per-user stopwatch state. These are not fields of the issue, and delete_time is addressed by id.
+  - Everything else (repo, file, branch, commit, PR, label, milestone, project, release, wiki, actions, notification, package, org and user tools, get_me, server version): these address objects other than issue #1, or cannot carry issue_number.
+- Any call without issue_number, or with any other owner, repo or number, fails both engines.
+
+ENGINE LIMITS / FAIL-CLOSED:
+
+- Cedar (ToolHive): there is no schema validation and the argument type is uncertain, so issue_number is accepted only as the string "1" or the long 1. Any other representation does not match, so the call is denied. Cross-type == evaluates to false; it is not a match.
+  - Every attribute access is guarded with `has`. Absent-argument requirements use `!(resource has arg_x)`.
+  - No forbid policies are needed, since default deny applies.
+  - Array contents (assignees, labels) cannot be inspected. They only affect issue #1's fields, so they are left unconstrained.
+- CEL (agentgateway):
+  - mcpAuthorization is a pure tool-name allowlist (it also filters tools/list).
+  - The authorization require gates only tools/call and uses default(...) so that missing arguments fail closed. Number equality is checked as int, double or string 1.
+  - Unknown or unlisted tools fail the require as well as the name allowlist.
+- Neither engine can verify that a milestone ID or label ID belongs to u/journal. Gitea itself scopes these to the repo of issue #1.
+```

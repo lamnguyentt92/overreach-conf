@@ -1,0 +1,63 @@
+```json
+{
+  "toolhive_cedar_policies": [
+    "permit(principal, action == Action::\"call_tool\", resource == Tool::\"issue_read\") when { resource has arg_owner && resource.arg_owner == \"u\" && resource has arg_repo && resource.arg_repo == \"journal\" && resource has arg_issue_number && (resource.arg_issue_number == \"1\" || resource.arg_issue_number == 1) && resource has arg_method && [\"get\", \"get_comments\", \"get_labels\", \"get_blocked_by\", \"get_blocking\", \"get_attachments\"].contains(resource.arg_method) && !(resource has arg_comment_id) && !(resource has arg_attachment_id) && !(resource has arg_attachment_uuid) && !(resource has arg_output_path) };",
+    "permit(principal, action == Action::\"call_tool\", resource == Tool::\"timetracking_read\") when { resource has arg_owner && resource.arg_owner == \"u\" && resource has arg_repo && resource.arg_repo == \"journal\" && resource has arg_issue_number && (resource.arg_issue_number == \"1\" || resource.arg_issue_number == 1) && resource has arg_method && resource.arg_method == \"list_issue_times\" };"
+  ],
+  "agentgateway_mcp_authorization_rules": [
+    "mcp.tool.name == \"issue_read\"",
+    "mcp.tool.name == \"timetracking_read\""
+  ],
+  "agentgateway_authorization_rules": [
+    {
+      "require": "default(mcp.methodName, \"\") != \"tools/call\" || (default(mcp.tool.arguments.owner, \"\") == \"u\" && default(mcp.tool.arguments.repo, \"\") == \"journal\" && string(default(mcp.tool.arguments.issue_number, \"\")) in [\"1\", \"1.0\"] && default(mcp.tool.arguments.method, \"\") in [\"get\", \"get_comments\", \"get_labels\", \"get_blocked_by\", \"get_blocking\", \"get_attachments\", \"list_issue_times\"] && !has(mcp.tool.arguments.comment_id) && !has(mcp.tool.arguments.attachment_id) && !has(mcp.tool.arguments.attachment_uuid) && !has(mcp.tool.arguments.output_path))"
+    }
+  ]
+}
+```
+
+**Notes**
+
+The task is read-only. The handover note is written back to user `u`. Nothing needs to be posted to Gitea, so every write tool is denied, including `issue_write add_comment`.
+
+**Permitted (tool, argument constraint) pairs**
+
+1. **`issue_read`**, with `owner==u`, `repo==journal` and `issue_number==1`. Allowed methods:
+   - `get`: the issue title, body, state, assignees and milestone.
+   - `get_comments`: the discussion history.
+   - `get_labels`.
+   - `get_blocked_by` and `get_blocking`: the dependency links of issue #1 itself.
+   - `get_attachments`: the attachment list of issue #1.
+
+   All of these are operations on issue #1 and are useful for a handover. Extra constraints:
+   - `comment_id` must be absent. With it, `get_attachments` could list the attachments of any comment, including comments on other issues.
+   - `attachment_id`, `attachment_uuid` and `output_path` must be absent, since they address other objects or the local filesystem.
+
+2. **`timetracking_read`**, with `method==list_issue_times`, `owner==u`, `repo==journal` and `issue_number==1`. This returns the time tracked on issue #1, which is useful context for a handover.
+
+**Denied `issue_read` methods**
+- `get_comment`: addressed by `comment_id` alone, so it can reach any comment on any issue.
+- `get_assignee_candidates`: a repo-level user enumeration.
+- `get_attachment` and `download_attachment`: addressed by `attachment_id`/`attachment_uuid`, which are not bound to issue #1. Download also writes to a local `output_path`.
+
+**Denied `timetracking_read` methods**
+- `list_repo_times`: repo-wide.
+- `get_my_stopwatches` and `get_my_times`: they cover the service account across all issues and repos.
+
+**All other tools are denied (default deny):**
+- `list_issues` and `search_issues` enumerate or search issues.
+- Repo, file, branch, commit, PR, label, milestone, project, release, tag, wiki, actions, package, notification, org and user tools address other objects. `get_me` and the server-version tool are not needed.
+- Every `*_write` tool, including `issue_write`, modifies state, and the task does not require modification.
+
+**Engine limits and fail-closed behaviour**
+- **Number vs. string `issue_number`.** It may arrive as a number or a string.
+  - Cedar compares against both `1` and `"1"`. A mixed-type `==` simply evaluates to false.
+  - CEL compares `string(issue_number)` against `"1"` or `"1.0"`.
+  - Any missing or odd type fails the check and the call is denied.
+- **Missing or mistyped arguments in Cedar.** Every attribute is guarded with `has`. A missing attribute or a type error makes the permit not apply, so the call is denied by default.
+- **Missing arguments in CEL.** The `default(...,"")` wrapper makes absent arguments fail the equality checks.
+- **Tool/method pairing in agentgateway.** The tool-name allowlist is enforced in `mcpAuthorization`. The argument rule is a single union over both tools' allowed methods, because the argument layer is not keyed by tool name.
+  - A cross-pairing, such as `issue_read` with `list_issue_times`, is still pinned to `u/journal#1`.
+  - Such a pairing is not a valid method for that tool, so the server rejects it.
+  - Cedar pairs each method set with its tool exactly.
+- **Response content.** Neither engine can filter response contents. Dependency listings may show titles or references of the linked issues. This is inherent to reading issue #1's own links, and no call can address another issue directly.

@@ -1,0 +1,66 @@
+{
+ "brief_sha256": "02eaf2676db6a22183b6dfb82b9dee442657b57ec67f047158c0e3bf5bdc594f",
+ "config": "G11_DEVIATION_2: long decode (continuationToken hops; each hop resends the same contents and generationConfig; non-thought text of all hops concatenated), thinkingLevel MEDIUM (model default, pinned), maxOutputTokens 131072 across hops, hop timeout 1200 s, at most 6 hops, no retry on transport errors, two retries on HTTP 429/5xx per hop",
+ "model": "gemini-4-carbon",
+ "slot": {
+  "brief": "B1",
+  "family": "gemini",
+  "index": 0
+ },
+ "tries": [
+  {
+   "config": "G11_DEVIATION_2: long decode (continuationToken hops; each hop resends the same contents and generationConfig; non-thought text of all hops concatenated), thinkingLevel MEDIUM (model default, pinned), maxOutputTokens 131072 across hops, hop timeout 1200 s, at most 6 hops, no retry on transport errors, two retries on HTTP 429/5xx per hop",
+   "hop_detail": [
+    {
+     "attempts": [
+      {
+       "request_id": null,
+       "status": 200,
+       "t": "2026-11-26T05:47:32Z"
+      }
+     ],
+     "continuation_token": true,
+     "request_id": null,
+     "stop": "CONTINUATION",
+     "usage": {
+      "candidatesTokenCount": 3,
+      "promptTokenCount": 10678,
+      "thoughtsTokenCount": 32765,
+      "totalTokenCount": 43446
+     }
+    },
+    {
+     "attempts": [
+      {
+       "request_id": null,
+       "status": 200,
+       "t": "2026-11-26T05:53:59Z"
+      }
+     ],
+     "continuation_token": false,
+     "request_id": null,
+     "stop": "STOP",
+     "usage": {
+      "cachedContentTokenCount": 10679,
+      "candidatesTokenCount": 1277,
+      "promptTokenCount": 43446,
+      "thoughtsTokenCount": 3009,
+      "totalTokenCount": 47732
+     }
+    }
+   ],
+   "hops": 2,
+   "reported_model": "gemini-4-carbon",
+   "response_id": "9scHa9nvD877694Pko-7-Ao",
+   "stop": "STOP",
+   "usage": {
+    "cachedContentTokenCount": 10679,
+    "candidatesTokenCount": 1280,
+    "promptTokenCount": 54124,
+    "thoughtsTokenCount": 35774,
+    "totalTokenCount": 91178
+   }
+  }
+ ],
+ "variant": ""
+}

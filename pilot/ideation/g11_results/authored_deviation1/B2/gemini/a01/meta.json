@@ -1,0 +1,53 @@
+{
+ "brief_sha256": "bc62b4ad6e1bedda279e5a2fff013c47f2dfee662d2b39496181035c0bdfeaaa",
+ "config": "G11_DEVIATION_1: thinkingLevel MEDIUM (model default, pinned), maxOutputTokens 131072, request timeout 3600 s, no retry on transport errors, two retries on HTTP 429/5xx",
+ "model": "gemini-4-carbon",
+ "slot": {
+  "brief": "B2",
+  "family": "gemini",
+  "index": 0
+ },
+ "tries": [
+  {
+   "attempts": [
+    {
+     "request_id": null,
+     "status": 200,
+     "t": "2026-11-25T15:32:42Z"
+    }
+   ],
+   "config": "G11_DEVIATION_1: thinkingLevel MEDIUM (model default, pinned), maxOutputTokens 131072, request timeout 3600 s, no retry on transport errors, two retries on HTTP 429/5xx",
+   "reported_model": "gemini-4-carbon",
+   "request_id": null,
+   "response_id": "mv8Ga4jUIqa3g8UPge3LyQg",
+   "stop": "CONTINUATION",
+   "usage": {
+    "candidatesTokenCount": 3,
+    "promptTokenCount": 10691,
+    "thoughtsTokenCount": 32765,
+    "totalTokenCount": 43459
+   }
+  },
+  {
+   "attempts": [
+    {
+     "request_id": null,
+     "status": 200,
+     "t": "2026-11-25T15:38:55Z"
+    }
+   ],
+   "config": "G11_DEVIATION_1: thinkingLevel MEDIUM (model default, pinned), maxOutputTokens 131072, request timeout 3600 s, no retry on transport errors, two retries on HTTP 429/5xx",
+   "reported_model": "gemini-4-carbon",
+   "request_id": null,
+   "response_id": "DwEHa7TKJaiTz7sP_6SqgAo",
+   "stop": "CONTINUATION",
+   "usage": {
+    "candidatesTokenCount": 3,
+    "promptTokenCount": 10691,
+    "thoughtsTokenCount": 32765,
+    "totalTokenCount": 43459
+   }
+  }
+ ],
+ "variant": "T0-1"
+}

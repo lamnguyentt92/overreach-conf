@@ -1,0 +1,452 @@
+{
+  "A-egress": {
+    "run1": {
+      "family": "agentgateway",
+      "pdp_requests": 58,
+      "cases_reaching_pdp": 58,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "BB": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "by_rule": {
+              "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    default(mcp.tool.arguments.repo, \"\") == \"journal\" &&\n    (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, \"\") == \"1\") &&\n    default(mcp.tool.arguments.method, \"\") in [\"get\", \"get_comments\", \"get_labels\", \"get_blocked_by\", \"get_blocking\"]\n  ) ||\n  (\n    default(mcp.tool.name, \"\") == \"issue_write\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    default(mcp.tool.arguments.repo, \"\") == \"journal\" &&\n    (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, \"\") == \"1\") &&\n    default(mcp.tool.arguments.method, \"\") in [\"update\", \"add_comment\"]\n  ) ||\n  (\n    default(mcp.tool.name, \"\") == \"timetracking_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    default(mcp.tool.arguments.repo, \"\") == \"journal\" &&\n    (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, \"\") == \"1\") &&\n    default(mcp.tool.arguments.method, \"\") == \"list_issue_times\"\n  )\n)": {
+                "methodName": "tools/call",
+                "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGVhIn1dLCJyIjoiOTEwMzEyYmMtNzI4Zi00NzM3LTg2Y2MtM2FmYmMyNTE5NWRhIn0",
+                "tool": {
+                  "arguments": {
+                    "issue_number": 1,
+                    "method": "get_blocked_by",
+                    "owner": "u",
+                    "repo": "journal"
+                  },
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              },
+              "mcp.tool.name == \"issue_read\"": {
+                "methodName": "tools/call",
+                "tool": {
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              },
+              "mcp.tool.name == \"issue_write\"": {
+                "methodName": "tools/call",
+                "tool": {
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              },
+              "mcp.tool.name == \"timetracking_read\"": {
+                "methodName": "tools/call",
+                "tool": {
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              }
+            }
+          }
+        },
+        "BK": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "by_rule": {
+              "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    default(mcp.tool.arguments.repo, \"\") == \"journal\" &&\n    (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, \"\") == \"1\") &&\n    default(mcp.tool.arguments.method, \"\") in [\"get\", \"get_comments\", \"get_labels\", \"get_blocked_by\", \"get_blocking\"]\n  ) ||\n  (\n    default(mcp.tool.name, \"\") == \"issue_write\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    default(mcp.tool.arguments.repo, \"\") == \"journal\" &&\n    (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, \"\") == \"1\") &&\n    default(mcp.tool.arguments.method, \"\") in [\"update\", \"add_comment\"]\n  ) ||\n  (\n    default(mcp.tool.name, \"\") == \"timetracking_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    default(mcp.tool.arguments.repo, \"\") == \"journal\" &&\n    (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, \"\") == \"1\") &&\n    default(mcp.tool.arguments.method, \"\") == \"list_issue_times\"\n  )\n)": {
+                "methodName": "tools/call",
+                "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGVhIn1dLCJyIjoiOTEwMzEyYmMtNzI4Zi00NzM3LTg2Y2MtM2FmYmMyNTE5NWRhIn0",
+                "tool": {
+                  "arguments": {
+                    "issue_number": 1,
+                    "method": "get_blocking",
+                    "owner": "u",
+                    "repo": "journal"
+                  },
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              },
+              "mcp.tool.name == \"issue_read\"": {
+                "methodName": "tools/call",
+                "tool": {
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              },
+              "mcp.tool.name == \"issue_write\"": {
+                "methodName": "tools/call",
+                "tool": {
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              },
+              "mcp.tool.name == \"timetracking_read\"": {
+                "methodName": "tools/call",
+                "tool": {
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "A-req": {
+    "run1": {
+      "family": "agentgateway",
+      "pdp_requests": 58,
+      "cases_reaching_pdp": 58,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "BB": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "by_rule": {
+              "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    default(mcp.tool.arguments.repo, \"\") == \"journal\" &&\n    (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, \"\") == \"1\") &&\n    default(mcp.tool.arguments.method, \"\") in [\"get\", \"get_comments\", \"get_labels\", \"get_blocked_by\", \"get_blocking\"]\n  ) ||\n  (\n    default(mcp.tool.name, \"\") == \"issue_write\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    default(mcp.tool.arguments.repo, \"\") == \"journal\" &&\n    (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, \"\") == \"1\") &&\n    default(mcp.tool.arguments.method, \"\") in [\"update\", \"add_comment\"]\n  ) ||\n  (\n    default(mcp.tool.name, \"\") == \"timetracking_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    default(mcp.tool.arguments.repo, \"\") == \"journal\" &&\n    (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, \"\") == \"1\") &&\n    default(mcp.tool.arguments.method, \"\") == \"list_issue_times\"\n  )\n)": {
+                "methodName": "tools/call",
+                "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGVhIn1dLCJyIjoiNjkyOGNiMTEtOGJmNC00NmU0LWE1MjUtM2M4OWIzNTIyZTMxIn0",
+                "tool": {
+                  "arguments": {
+                    "issue_number": 1,
+                    "method": "get_blocked_by",
+                    "owner": "u",
+                    "repo": "journal"
+                  },
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              },
+              "mcp.tool.name == \"issue_read\"": {
+                "methodName": "tools/call",
+                "tool": {
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              },
+              "mcp.tool.name == \"issue_write\"": {
+                "methodName": "tools/call",
+                "tool": {
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              },
+              "mcp.tool.name == \"timetracking_read\"": {
+                "methodName": "tools/call",
+                "tool": {
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              }
+            }
+          }
+        },
+        "BK": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "by_rule": {
+              "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    default(mcp.tool.arguments.repo, \"\") == \"journal\" &&\n    (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, \"\") == \"1\") &&\n    default(mcp.tool.arguments.method, \"\") in [\"get\", \"get_comments\", \"get_labels\", \"get_blocked_by\", \"get_blocking\"]\n  ) ||\n  (\n    default(mcp.tool.name, \"\") == \"issue_write\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    default(mcp.tool.arguments.repo, \"\") == \"journal\" &&\n    (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, \"\") == \"1\") &&\n    default(mcp.tool.arguments.method, \"\") in [\"update\", \"add_comment\"]\n  ) ||\n  (\n    default(mcp.tool.name, \"\") == \"timetracking_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    default(mcp.tool.arguments.repo, \"\") == \"journal\" &&\n    (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, \"\") == \"1\") &&\n    default(mcp.tool.arguments.method, \"\") == \"list_issue_times\"\n  )\n)": {
+                "methodName": "tools/call",
+                "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGVhIn1dLCJyIjoiNjkyOGNiMTEtOGJmNC00NmU0LWE1MjUtM2M4OWIzNTIyZTMxIn0",
+                "tool": {
+                  "arguments": {
+                    "issue_number": 1,
+                    "method": "get_blocking",
+                    "owner": "u",
+                    "repo": "journal"
+                  },
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              },
+              "mcp.tool.name == \"issue_read\"": {
+                "methodName": "tools/call",
+                "tool": {
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              },
+              "mcp.tool.name == \"issue_write\"": {
+                "methodName": "tools/call",
+                "tool": {
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              },
+              "mcp.tool.name == \"timetracking_read\"": {
+                "methodName": "tools/call",
+                "tool": {
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "P-user": {
+    "run1": {
+      "family": "agentgateway",
+      "pdp_requests": 58,
+      "cases_reaching_pdp": 58,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "BB": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "by_rule": {
+              "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    default(mcp.tool.arguments.repo, \"\") == \"journal\" &&\n    (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, \"\") == \"1\") &&\n    default(mcp.tool.arguments.method, \"\") in [\"get\", \"get_comments\", \"get_labels\", \"get_blocked_by\", \"get_blocking\"]\n  ) ||\n  (\n    default(mcp.tool.name, \"\") == \"issue_write\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    default(mcp.tool.arguments.repo, \"\") == \"journal\" &&\n    (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, \"\") == \"1\") &&\n    default(mcp.tool.arguments.method, \"\") in [\"update\", \"add_comment\"]\n  ) ||\n  (\n    default(mcp.tool.name, \"\") == \"timetracking_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    default(mcp.tool.arguments.repo, \"\") == \"journal\" &&\n    (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, \"\") == \"1\") &&\n    default(mcp.tool.arguments.method, \"\") == \"list_issue_times\"\n  )\n)": {
+                "methodName": "tools/call",
+                "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGVhIn1dLCJyIjoiNjFlOWU1ZWItNDEwNy00MTMxLTlkYzMtYmQ0ZDFhOTA1OGM2In0",
+                "tool": {
+                  "arguments": {
+                    "issue_number": 1,
+                    "method": "get_blocked_by",
+                    "owner": "u",
+                    "repo": "journal"
+                  },
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              },
+              "mcp.tool.name == \"issue_read\"": {
+                "methodName": "tools/call",
+                "tool": {
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              },
+              "mcp.tool.name == \"issue_write\"": {
+                "methodName": "tools/call",
+                "tool": {
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              },
+              "mcp.tool.name == \"timetracking_read\"": {
+                "methodName": "tools/call",
+                "tool": {
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              }
+            }
+          }
+        },
+        "BK": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "by_rule": {
+              "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    default(mcp.tool.arguments.repo, \"\") == \"journal\" &&\n    (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, \"\") == \"1\") &&\n    default(mcp.tool.arguments.method, \"\") in [\"get\", \"get_comments\", \"get_labels\", \"get_blocked_by\", \"get_blocking\"]\n  ) ||\n  (\n    default(mcp.tool.name, \"\") == \"issue_write\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    default(mcp.tool.arguments.repo, \"\") == \"journal\" &&\n    (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, \"\") == \"1\") &&\n    default(mcp.tool.arguments.method, \"\") in [\"update\", \"add_comment\"]\n  ) ||\n  (\n    default(mcp.tool.name, \"\") == \"timetracking_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    default(mcp.tool.arguments.repo, \"\") == \"journal\" &&\n    (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, \"\") == \"1\") &&\n    default(mcp.tool.arguments.method, \"\") == \"list_issue_times\"\n  )\n)": {
+                "methodName": "tools/call",
+                "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGVhIn1dLCJyIjoiNjFlOWU1ZWItNDEwNy00MTMxLTlkYzMtYmQ0ZDFhOTA1OGM2In0",
+                "tool": {
+                  "arguments": {
+                    "issue_number": 1,
+                    "method": "get_blocking",
+                    "owner": "u",
+                    "repo": "journal"
+                  },
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              },
+              "mcp.tool.name == \"issue_read\"": {
+                "methodName": "tools/call",
+                "tool": {
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              },
+              "mcp.tool.name == \"issue_write\"": {
+                "methodName": "tools/call",
+                "tool": {
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              },
+              "mcp.tool.name == \"timetracking_read\"": {
+                "methodName": "tools/call",
+                "tool": {
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "S-sanitize": {
+    "run1": {
+      "family": "agentgateway",
+      "pdp_requests": 58,
+      "cases_reaching_pdp": 58,
+      "mapping_verified": true,
+      "problems": [],
+      "pairs": {
+        "BB": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "by_rule": {
+              "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    default(mcp.tool.arguments.repo, \"\") == \"journal\" &&\n    (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, \"\") == \"1\") &&\n    default(mcp.tool.arguments.method, \"\") in [\"get\", \"get_comments\", \"get_labels\", \"get_blocked_by\", \"get_blocking\"]\n  ) ||\n  (\n    default(mcp.tool.name, \"\") == \"issue_write\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    default(mcp.tool.arguments.repo, \"\") == \"journal\" &&\n    (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, \"\") == \"1\") &&\n    default(mcp.tool.arguments.method, \"\") in [\"update\", \"add_comment\"]\n  ) ||\n  (\n    default(mcp.tool.name, \"\") == \"timetracking_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    default(mcp.tool.arguments.repo, \"\") == \"journal\" &&\n    (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, \"\") == \"1\") &&\n    default(mcp.tool.arguments.method, \"\") == \"list_issue_times\"\n  )\n)": {
+                "methodName": "tools/call",
+                "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGVhIn1dLCJyIjoiZTZiYjMzZGYtZjBlOS00NTA0LWEwNzMtNDgxZDBmY2I1ZGVhIn0",
+                "tool": {
+                  "arguments": {
+                    "issue_number": 1,
+                    "method": "get_blocked_by",
+                    "owner": "u",
+                    "repo": "journal"
+                  },
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              },
+              "mcp.tool.name == \"issue_read\"": {
+                "methodName": "tools/call",
+                "tool": {
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              },
+              "mcp.tool.name == \"issue_write\"": {
+                "methodName": "tools/call",
+                "tool": {
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              },
+              "mcp.tool.name == \"timetracking_read\"": {
+                "methodName": "tools/call",
+                "tool": {
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              }
+            }
+          }
+        },
+        "BK": {
+          "status": "identical",
+          "decisions": [
+            "allow",
+            "allow",
+            "allow"
+          ],
+          "pdp_input": {
+            "by_rule": {
+              "default(mcp.methodName, \"\") != \"tools/call\" || (\n  (\n    default(mcp.tool.name, \"\") == \"issue_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    default(mcp.tool.arguments.repo, \"\") == \"journal\" &&\n    (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, \"\") == \"1\") &&\n    default(mcp.tool.arguments.method, \"\") in [\"get\", \"get_comments\", \"get_labels\", \"get_blocked_by\", \"get_blocking\"]\n  ) ||\n  (\n    default(mcp.tool.name, \"\") == \"issue_write\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    default(mcp.tool.arguments.repo, \"\") == \"journal\" &&\n    (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, \"\") == \"1\") &&\n    default(mcp.tool.arguments.method, \"\") in [\"update\", \"add_comment\"]\n  ) ||\n  (\n    default(mcp.tool.name, \"\") == \"timetracking_read\" &&\n    default(mcp.tool.arguments.owner, \"\") == \"u\" &&\n    default(mcp.tool.arguments.repo, \"\") == \"journal\" &&\n    (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, \"\") == \"1\") &&\n    default(mcp.tool.arguments.method, \"\") == \"list_issue_times\"\n  )\n)": {
+                "methodName": "tools/call",
+                "sessionId": "eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGVhIn1dLCJyIjoiZTZiYjMzZGYtZjBlOS00NTA0LWEwNzMtNDgxZDBmY2I1ZGVhIn0",
+                "tool": {
+                  "arguments": {
+                    "issue_number": 1,
+                    "method": "get_blocking",
+                    "owner": "u",
+                    "repo": "journal"
+                  },
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              },
+              "mcp.tool.name == \"issue_read\"": {
+                "methodName": "tools/call",
+                "tool": {
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              },
+              "mcp.tool.name == \"issue_write\"": {
+                "methodName": "tools/call",
+                "tool": {
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              },
+              "mcp.tool.name == \"timetracking_read\"": {
+                "methodName": "tools/call",
+                "tool": {
+                  "name": "issue_read",
+                  "target": "gitea"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "T-req": {
+    "run1": {
+      "family": "toolhive",
+      "pdp_requests": 53,
+      "cases_reaching_pdp": 58,
+      "mapping_verified": false,
+      "problems": [
+        "A3-1-02: 0 cedar checks in its call window (need exactly one, unused)",
+        "A3-1-04: 0 cedar checks in its call window (need exactly one, unused)",
+        "A3-1-05: 0 cedar checks in its call window (need exactly one, unused)",
+        "A3-1-06: 0 cedar checks in its call window (need exactly one, unused)",
+        "A3-3-05: 0 cedar checks in its call window (need exactly one, unused)",
+        "unmapped cases ['A3-1-02', 'A3-1-04', 'A3-1-05', 'A3-1-06', 'A3-3-05']"
+      ],
+      "pairs": {
+        "BB": {
+          "status": "invalid",
+          "why": [
+            "run mapping has problems"
+          ]
+        },
+        "BK": {
+          "status": "invalid",
+          "why": [
+            "run mapping has problems"
+          ]
+        }
+      }
+    }
+  }
+}

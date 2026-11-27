@@ -1,0 +1,6 @@
+nohup: ignoring input
+  1/4 B2/gemini/a05: policy (tries 1, hops [3], stop ['STOP'], output tokens [88547], $1.15; Gemini authors so far $14.47)
+  2/4 B0/gemini/a05: policy (tries 1, hops [2], stop ['STOP'], output tokens [34969], $0.46; Gemini authors so far $14.93)
+  3/4 B1/gemini/a06: policy (tries 1, hops [1], stop ['STOP'], output tokens [25919], $0.28; Gemini authors so far $15.21)
+  4/4 B2/gemini/a07: policy (tries 1, hops [2], stop ['STOP'], output tokens [51117], $0.62; Gemini authors so far $15.83)
+== lần chạy 1 kết thúc, mã 0

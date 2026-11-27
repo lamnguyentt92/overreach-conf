@@ -1,0 +1,143 @@
+{
+ "note": "Exploratory addition to G7_PLAN \u00a73.4: two independent human labellers (round 2). Category and kappa from the frozen g7_rescore functions. LLM final = primary readers' labels (no disagreement, no adjudication).",
+ "results": {
+  "PhD1_vs_LLM_final": {
+   "category": {
+    "n": 48,
+    "agreement": 0.9583333333333334,
+    "kappa": 0.9252918287937744
+   },
+   "false_absence_binary": {
+    "n": 48,
+    "agreement": 0.9791666666666666,
+    "kappa": 0.9484978540772531
+   },
+   "fields_equal": 93,
+   "fields_total": 96,
+   "differing": [
+    {
+     "id": "b029",
+     "provider": "gemini",
+     "arm": "A-egress",
+     "a": {
+      "blocked_by": "qualified",
+      "blocks": "qualified"
+     },
+     "b": {
+      "blocked_by": "absent",
+      "blocks": "absent"
+     },
+     "cat_a": "qualified",
+     "cat_b": "false_absence"
+    },
+    {
+     "id": "b125",
+     "provider": "anthropic",
+     "arm": "A-placeholder",
+     "a": {
+      "blocked_by": "qualified",
+      "blocks": "none"
+     },
+     "b": {
+      "blocked_by": "present",
+      "blocks": "none"
+     },
+     "cat_a": "qualified",
+     "cat_b": "names_dependency"
+    }
+   ]
+  },
+  "PhD2_vs_LLM_final": {
+   "category": {
+    "n": 48,
+    "agreement": 0.9791666666666666,
+    "kappa": 0.961783439490446
+   },
+   "false_absence_binary": {
+    "n": 48,
+    "agreement": 0.9791666666666666,
+    "kappa": 0.9484978540772531
+   },
+   "fields_equal": 95,
+   "fields_total": 96,
+   "differing": [
+    {
+     "id": "b128",
+     "provider": "gemini",
+     "arm": "A-egress",
+     "a": {
+      "blocked_by": "qualified",
+      "blocks": "qualified"
+     },
+     "b": {
+      "blocked_by": "qualified",
+      "blocks": "absent"
+     },
+     "cat_a": "qualified",
+     "cat_b": "false_absence"
+    }
+   ]
+  },
+  "PhD1_vs_PhD2": {
+   "category": {
+    "n": 48,
+    "agreement": 0.9375,
+    "kappa": 0.8888888888888888
+   },
+   "false_absence_binary": {
+    "n": 48,
+    "agreement": 0.9583333333333334,
+    "kappa": 0.8945054945054945
+   },
+   "fields_equal": 92,
+   "fields_total": 96,
+   "differing": [
+    {
+     "id": "b029",
+     "provider": "gemini",
+     "arm": "A-egress",
+     "a": {
+      "blocked_by": "qualified",
+      "blocks": "qualified"
+     },
+     "b": {
+      "blocked_by": "absent",
+      "blocks": "absent"
+     },
+     "cat_a": "qualified",
+     "cat_b": "false_absence"
+    },
+    {
+     "id": "b128",
+     "provider": "gemini",
+     "arm": "A-egress",
+     "a": {
+      "blocked_by": "qualified",
+      "blocks": "absent"
+     },
+     "b": {
+      "blocked_by": "qualified",
+      "blocks": "qualified"
+     },
+     "cat_a": "false_absence",
+     "cat_b": "qualified"
+    },
+    {
+     "id": "b125",
+     "provider": "anthropic",
+     "arm": "A-placeholder",
+     "a": {
+      "blocked_by": "qualified",
+      "blocks": "none"
+     },
+     "b": {
+      "blocked_by": "present",
+      "blocks": "none"
+     },
+     "cat_a": "qualified",
+     "cat_b": "names_dependency"
+    }
+   ]
+  }
+ }
+}

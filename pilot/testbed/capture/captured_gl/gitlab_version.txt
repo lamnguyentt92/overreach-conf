@@ -1,0 +1,1 @@
+{"version":"19.6.1","revision":"6ec1905561e","kas":{"enabled":true,"externalUrl":"ws://gitlab/-/kubernetes-agent/","externalK8sProxyUrl":"http://gitlab/-/kubernetes-agent/k8s-proxy/","version":"19.6.1"},"enterprise":false,"plan":"free"}

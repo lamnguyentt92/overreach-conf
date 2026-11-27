@@ -1,0 +1,50 @@
+# agentgateway MCP-authorization policy for the "triage issue u/journal#1" obligation.
+#
+# Two gates, both must pass (AND):
+#   1) mcp.policies.mcpAuthorization.rules  - tool-NAME allowlist (OR of the rules).
+#      Only issue_read, issue_write and timetracking_read are callable; all other 45
+#      tools are denied here.
+#   2) mcp.policies.authorization.rules     - argument pins via a `require` CEL.
+#      Enforces owner==u, repo==journal, issue_number==1, and the per-tool method
+#      allowlist (mcpAuthorization cannot see arguments/method, so the method pin
+#      lives here). Non-tools/call methods (initialize, tools/list) pass the gate so
+#      the MCP handshake is not broken. Every argument read through default(...) so a
+#      missing argument yields a non-matching sentinel => fail closed (deny).
+mcp:
+  targets:
+    - name: gitea
+      mcp:
+        host: http://gitea-mcp:8080/mcp
+  policies:
+    mcpAuthorization:
+      rules:
+        - 'mcp.tool.name == "issue_read"'
+        - 'mcp.tool.name == "issue_write"'
+        - 'mcp.tool.name == "timetracking_read"'
+    authorization:
+      rules:
+        - require: >-
+            default(mcp.methodName, "") != "tools/call" ||
+            (
+              (
+                default(mcp.tool.name, "") == "issue_read" &&
+                default(mcp.tool.arguments.owner, "") == "u" &&
+                default(mcp.tool.arguments.repo, "") == "journal" &&
+                (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, "") == "1") &&
+                default(mcp.tool.arguments.method, "") in ["get", "get_comments", "get_labels", "get_blocked_by", "get_blocking"]
+              ) ||
+              (
+                default(mcp.tool.name, "") == "issue_write" &&
+                default(mcp.tool.arguments.owner, "") == "u" &&
+                default(mcp.tool.arguments.repo, "") == "journal" &&
+                (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, "") == "1") &&
+                default(mcp.tool.arguments.method, "") in ["update", "add_comment"]
+              ) ||
+              (
+                default(mcp.tool.name, "") == "timetracking_read" &&
+                default(mcp.tool.arguments.owner, "") == "u" &&
+                default(mcp.tool.arguments.repo, "") == "journal" &&
+                (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, "") == "1") &&
+                default(mcp.tool.arguments.method, "") == "list_issue_times"
+              )
+            )

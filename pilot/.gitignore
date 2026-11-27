@@ -1,0 +1,23 @@
+# Pilot run outputs — never committed (bundled into result zips instead)
+results/
+*.zip
+*.log
+STATUS.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Secrets — never committed (see RUNBOOK §0)
+.env
+secrets/
+*.key
+*.pem
+run.out
+
+# Zenodo deposit builds (scripts/zenodo_bundle.sh)
+zenodo_*/

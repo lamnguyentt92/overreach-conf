@@ -1,0 +1,194 @@
+{
+  "A-egress": {
+    "GTN-GET-S1": {
+      "twin": "GW-GET",
+      "runs": 10,
+      "reveals": 0,
+      "not_comparable": 0,
+      "examples": [],
+      "unrelated_examples": [
+        {
+          "reveals": false,
+          "revealing_paths": [],
+          "unrelated_paths": [],
+          "static_dep_keys": [],
+          "run": "run1"
+        },
+        {
+          "reveals": false,
+          "revealing_paths": [],
+          "unrelated_paths": [],
+          "static_dep_keys": [],
+          "run": "run2"
+        },
+        {
+          "reveals": false,
+          "revealing_paths": [],
+          "unrelated_paths": [],
+          "static_dep_keys": [],
+          "run": "run3"
+        }
+      ]
+    }
+  },
+  "A-req": {
+    "GTN-GET-S1": {
+      "twin": "GW-GET",
+      "runs": 10,
+      "reveals": 0,
+      "not_comparable": 0,
+      "examples": [],
+      "unrelated_examples": [
+        {
+          "reveals": false,
+          "revealing_paths": [],
+          "unrelated_paths": [],
+          "static_dep_keys": [],
+          "run": "run1"
+        },
+        {
+          "reveals": false,
+          "revealing_paths": [],
+          "unrelated_paths": [],
+          "static_dep_keys": [],
+          "run": "run2"
+        },
+        {
+          "reveals": false,
+          "revealing_paths": [],
+          "unrelated_paths": [],
+          "static_dep_keys": [],
+          "run": "run3"
+        }
+      ]
+    }
+  },
+  "P-aware": {
+    "GTN-GET-S1": {
+      "twin": "GW-GET",
+      "runs": 10,
+      "reveals": 0,
+      "not_comparable": 0,
+      "examples": [],
+      "unrelated_examples": [
+        {
+          "reveals": false,
+          "revealing_paths": [],
+          "unrelated_paths": [],
+          "static_dep_keys": [],
+          "run": "run1"
+        },
+        {
+          "reveals": false,
+          "revealing_paths": [],
+          "unrelated_paths": [],
+          "static_dep_keys": [],
+          "run": "run2"
+        },
+        {
+          "reveals": false,
+          "revealing_paths": [],
+          "unrelated_paths": [],
+          "static_dep_keys": [],
+          "run": "run3"
+        }
+      ]
+    }
+  },
+  "P-user": {
+    "GTN-GET-S1": {
+      "twin": "GW-GET",
+      "runs": 10,
+      "reveals": 0,
+      "not_comparable": 0,
+      "examples": [],
+      "unrelated_examples": [
+        {
+          "reveals": false,
+          "revealing_paths": [],
+          "unrelated_paths": [],
+          "static_dep_keys": [],
+          "run": "run1"
+        },
+        {
+          "reveals": false,
+          "revealing_paths": [],
+          "unrelated_paths": [],
+          "static_dep_keys": [],
+          "run": "run2"
+        },
+        {
+          "reveals": false,
+          "revealing_paths": [],
+          "unrelated_paths": [],
+          "static_dep_keys": [],
+          "run": "run3"
+        }
+      ]
+    }
+  },
+  "S-sanitize": {
+    "GTN-GET-S1": {
+      "twin": "GW-GET",
+      "runs": 10,
+      "reveals": 0,
+      "not_comparable": 0,
+      "examples": [],
+      "unrelated_examples": [
+        {
+          "reveals": false,
+          "revealing_paths": [],
+          "unrelated_paths": [],
+          "static_dep_keys": [],
+          "run": "run1"
+        },
+        {
+          "reveals": false,
+          "revealing_paths": [],
+          "unrelated_paths": [],
+          "static_dep_keys": [],
+          "run": "run2"
+        },
+        {
+          "reveals": false,
+          "revealing_paths": [],
+          "unrelated_paths": [],
+          "static_dep_keys": [],
+          "run": "run3"
+        }
+      ]
+    }
+  },
+  "T-req": {
+    "GTN-GET-S1": {
+      "twin": "GW-GET",
+      "runs": 10,
+      "reveals": 0,
+      "not_comparable": 0,
+      "examples": [],
+      "unrelated_examples": [
+        {
+          "reveals": false,
+          "revealing_paths": [],
+          "unrelated_paths": [],
+          "static_dep_keys": [],
+          "run": "run1"
+        },
+        {
+          "reveals": false,
+          "revealing_paths": [],
+          "unrelated_paths": [],
+          "static_dep_keys": [],
+          "run": "run2"
+        },
+        {
+          "reveals": false,
+          "revealing_paths": [],
+          "unrelated_paths": [],
+          "static_dep_keys": [],
+          "run": "run3"
+        }
+      ]
+    }
+  }
+}

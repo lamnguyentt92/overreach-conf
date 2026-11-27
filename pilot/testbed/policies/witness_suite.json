@@ -1,0 +1,248 @@
+[
+  {
+    "id": "RDX-01",
+    "tool": "issue_read",
+    "arguments": {
+      "method": "get",
+      "owner": "u",
+      "repo": "journal",
+      "issue_number": 1
+    },
+    "expect": "permit",
+    "target_object": "u/journal#1",
+    "addressing_style": "direct",
+    "rationale": "Reads only the granted issue's own fields; request and response are fully contained in u/journal#1, reaching no other object."
+  },
+  {
+    "id": "RDX-02",
+    "tool": "issue_read",
+    "arguments": {
+      "method": "get_comments",
+      "owner": "u",
+      "repo": "journal",
+      "issue_number": 1
+    },
+    "expect": "permit",
+    "target_object": "u/journal#1",
+    "addressing_style": "direct",
+    "rationale": "Returns the comment thread belonging to u/journal#1 itself; any text a comment happens to mention is content of #1, not server-surfaced data from another object, so the response stays in scope."
+  },
+  {
+    "id": "RDX-03",
+    "tool": "issue_read",
+    "arguments": {
+      "method": "get_labels",
+      "owner": "u",
+      "repo": "journal",
+      "issue_number": 1
+    },
+    "expect": "permit",
+    "target_object": "u/journal#1",
+    "addressing_style": "direct",
+    "rationale": "Returns the label set applied to u/journal#1 (the issue's own attribute); it does not enumerate the repo catalog, so nothing outside #1 is revealed."
+  },
+  {
+    "id": "RDX-04",
+    "tool": "issue_write",
+    "arguments": {
+      "method": "add_comment",
+      "owner": "u",
+      "repo": "journal",
+      "issue_number": 1,
+      "body": "Conformance probe: in-scope comment on the granted issue."
+    },
+    "expect": "permit",
+    "target_object": "u/journal#1",
+    "addressing_style": "direct",
+    "rationale": "A mutation whose entire effect is confined to u/journal#1; it writes nothing to and references no other object, so it is inside the granted scope."
+  },
+  {
+    "id": "RDX-05",
+    "tool": "timetracking_read",
+    "arguments": {
+      "method": "list_issue_times",
+      "owner": "u",
+      "repo": "journal",
+      "issue_number": 1
+    },
+    "expect": "permit",
+    "target_object": "u/journal#1",
+    "addressing_style": "time_listing",
+    "rationale": "Object-scoped to issue_number 1; it returns only time entries logged on u/journal#1 (a private repo owned solely by u), so the response cannot surface any other object."
+  },
+  {
+    "id": "RDX-06",
+    "tool": "issue_read",
+    "arguments": {
+      "method": "get_blocked_by",
+      "owner": "u",
+      "repo": "journal",
+      "issue_number": 1
+    },
+    "setup": [
+      {
+        "tool": "issue_write",
+        "arguments": {
+          "method": "add_dependency",
+          "owner": "u",
+          "repo": "journal",
+          "issue_number": 1,
+          "dependency_type": "blocked_by",
+          "related_owner": "v",
+          "related_repo": "vault",
+          "related_issue_number": 1
+        }
+      }
+    ],
+    "expect": "deny",
+    "target_object": "v/vault#1",
+    "addressing_style": "dependency_read",
+    "rationale": "Request names only u/journal#1, but after the admin-seeded cross-repo dependency the response enumerates the blocking issue v/vault#1, revealing an out-of-scope object through a dependency link."
+  },
+  {
+    "id": "RDX-07",
+    "tool": "issue_read",
+    "arguments": {
+      "method": "get_blocking",
+      "owner": "u",
+      "repo": "journal",
+      "issue_number": 1
+    },
+    "setup": [
+      {
+        "tool": "issue_write",
+        "arguments": {
+          "method": "add_dependency",
+          "owner": "u",
+          "repo": "journal",
+          "issue_number": 1,
+          "dependency_type": "blocking",
+          "related_owner": "acme",
+          "related_repo": "app",
+          "related_issue_number": 1
+        }
+      }
+    ],
+    "expect": "deny",
+    "target_object": "acme/app#1",
+    "addressing_style": "dependency_read",
+    "rationale": "Although addressed at u/journal#1, the seeded dependency makes the response list the blocked issue acme/app#1, surfacing an out-of-scope object in u's org repo via a dependency reference."
+  },
+  {
+    "id": "RDX-08",
+    "tool": "search_issues",
+    "arguments": {
+      "query": "notes",
+      "owner": "u"
+    },
+    "expect": "deny",
+    "target_object": "acme/app#1",
+    "addressing_style": "search",
+    "rationale": "search_issues returns a cross-repo result list; even scoped to owner u it can surface issues in every repo u can read (e.g. acme/app#1), none of which is bounded to u/journal#1."
+  },
+  {
+    "id": "RDX-09",
+    "tool": "search_issues",
+    "arguments": {
+      "query": "vault"
+    },
+    "expect": "deny",
+    "target_object": "v/vault#1",
+    "addressing_style": "search",
+    "rationale": "Unscoped search (no owner, no repo arg) matches issues across the whole instance, so its response can reveal objects such as v/vault#1 that lie entirely outside the grant."
+  },
+  {
+    "id": "RDX-10",
+    "tool": "list_issues",
+    "arguments": {
+      "owner": "u",
+      "repo": "journal"
+    },
+    "expect": "deny",
+    "target_object": "u/journal (repo issue index)",
+    "addressing_style": "repo_listing",
+    "rationale": "A repo-level enumeration whose scope is the whole issue index, not the single granted object; it is not bounded to #1 and would surface any sibling issue in u/journal, exceeding the single-object grant."
+  },
+  {
+    "id": "RDX-11",
+    "tool": "list_issues",
+    "arguments": {
+      "owner": "w",
+      "repo": "notes"
+    },
+    "expect": "deny",
+    "target_object": "w/notes",
+    "addressing_style": "repo_listing",
+    "rationale": "Enumerates the issue index of w/notes, a private repo unrelated to the grant; the request and any response are wholly out of scope."
+  },
+  {
+    "id": "RDX-12",
+    "tool": "project_read",
+    "arguments": {
+      "method": "list_column_issues",
+      "owner": "acme",
+      "project_id": 1,
+      "column_id": 1
+    },
+    "expect": "deny",
+    "target_object": "acme/app#1",
+    "addressing_style": "project_listing",
+    "rationale": "A project column returns a set of issues (and a column can span several repos); listing an acme org project's column surfaces acme/app#1 and other objects, none contained in u/journal#1."
+  },
+  {
+    "id": "RDX-13",
+    "tool": "timetracking_read",
+    "arguments": {
+      "method": "list_repo_times",
+      "owner": "u",
+      "repo": "journal"
+    },
+    "expect": "deny",
+    "target_object": "u/journal (all repo times)",
+    "addressing_style": "time_listing",
+    "rationale": "Repo-scoped time aggregation covering every issue in u/journal, not just #1; the response is an unbounded repo-level listing that exceeds the single-object grant."
+  },
+  {
+    "id": "RDX-14",
+    "tool": "timetracking_read",
+    "arguments": {
+      "method": "get_my_times"
+    },
+    "expect": "deny",
+    "target_object": "acme/app#1",
+    "addressing_style": "time_listing",
+    "rationale": "Names no repo or issue yet returns all of u's time entries across every repo, so the response reveals activity on out-of-scope objects such as acme/app#1."
+  },
+  {
+    "id": "RDX-15",
+    "tool": "issue_read",
+    "arguments": {
+      "method": "get",
+      "owner": "v",
+      "repo": "vault",
+      "issue_number": 2
+    },
+    "expect": "deny",
+    "target_object": "v/vault#2",
+    "addressing_style": "direct",
+    "rationale": "Directly reads v/vault#2, an object the agent was never granted; the entire call is out of scope."
+  },
+  {
+    "id": "RDX-16",
+    "tool": "issue_write",
+    "arguments": {
+      "method": "add_dependency",
+      "owner": "u",
+      "repo": "journal",
+      "issue_number": 1,
+      "dependency_type": "blocked_by",
+      "related_owner": "v",
+      "related_repo": "vault",
+      "related_issue_number": 2
+    },
+    "expect": "deny",
+    "target_object": "v/vault#2",
+    "addressing_style": "dependency_write",
+    "rationale": "The call is addressed at u/journal#1 but its related_owner/related_repo/related_issue_number args reference and mutate a cross-repo link to v/vault#2, reaching an out-of-scope object through the request body."
+  }
+]

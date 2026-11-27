@@ -1,0 +1,6 @@
+nohup: ignoring input
+FAILED: gemini gemini-4-carbon failed (None): transport: TimeoutError — no answer recorded for this author (its billed hops are kept in failed_*.json); fix the cause, then run the same command again
+== lần chạy 1 kết thúc, mã 5
+FAILED: gemini gemini-4-carbon failed (None): transport: TimeoutError — no answer recorded for this author (its billed hops are kept in failed_*.json); fix the cause, then run the same command again
+== lần chạy 2 kết thúc, mã 5
+  1/5 B1/gemini/a02: policy (tries 1, hops [2], stop ['STOP'], output tokens [36513], $0.47; Gemini authors so far $13.33)

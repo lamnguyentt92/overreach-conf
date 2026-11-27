@@ -1,0 +1,1202 @@
+[
+ {
+  "order": 1,
+  "unit": "repo:github.com/voidnullable/lific",
+  "name": "io.github.VoidNullable/lific",
+  "category": "issue_work"
+ },
+ {
+  "order": 3,
+  "unit": "repo:github.com/aartiq/servicenow-mcp",
+  "name": "io.github.aartiq/nowaikit",
+  "category": "crm_helpdesk"
+ },
+ {
+  "order": 4,
+  "unit": "repo:github.com/lumman-lab/multi-books",
+  "name": "co.lumman/books",
+  "category": "crm_helpdesk"
+ },
+ {
+  "order": 6,
+  "unit": "repo:github.com/beever-ai/beever-atlas",
+  "name": "io.github.Beever-AI/beever-atlas",
+  "category": "docs_knowledge"
+ },
+ {
+  "order": 9,
+  "unit": "pkg:npm:@renzo.johnson/google-calendar-mcp",
+  "name": "com.renzojohnson/google-calendar-mcp",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 15,
+  "unit": "repo:github.com/wirecatlabs/gcal-cli",
+  "name": "dev.wirecat/gcal-cli",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 16,
+  "unit": "repo:github.com/pipeworx-io/mcp-gitlab",
+  "name": "io.github.pipeworx-io/gitlab",
+  "category": "code_hosting"
+ },
+ {
+  "order": 17,
+  "unit": "repo:github.com/delorenj/mcp-server-trello",
+  "name": "io.github.delorenj/mcp-server-trello",
+  "category": "issue_work"
+ },
+ {
+  "order": 18,
+  "unit": "repo:github.com/shibbirweb/mcp-db-read-only",
+  "name": "io.github.shibbirweb/mcp-db-read-only",
+  "category": "database"
+ },
+ {
+  "order": 21,
+  "unit": "repo:github.com/maxim-mazurok/teams-api",
+  "name": "io.github.Maxim-Mazurok/teams-api",
+  "category": "chat"
+ },
+ {
+  "order": 23,
+  "unit": "repo:github.com/bluwork/postgres-scout-mcp",
+  "name": "io.github.bluwork/postgres-scout-mcp",
+  "category": "database"
+ },
+ {
+  "order": 27,
+  "unit": "repo:github.com/midagedev/gadak",
+  "name": "io.github.midagedev/gadak",
+  "category": "issue_work"
+ },
+ {
+  "order": 28,
+  "unit": "repo:github.com/markswendsen-code/mcp-gmail",
+  "name": "io.github.markswendsen-code/gmail",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 29,
+  "unit": "repo:github.com/elekto-com-br/elekto-mcp-sql",
+  "name": "io.github.elekto-com-br/elekto-mcp-sql",
+  "category": "database"
+ },
+ {
+  "order": 32,
+  "unit": "repo:github.com/enthouan/trello-mcp",
+  "name": "io.github.enthouan/trello-mcp",
+  "category": "issue_work"
+ },
+ {
+  "order": 34,
+  "unit": "repo:github.com/akalsoftware/supaforge",
+  "name": "io.github.akalsoftware/supaforge",
+  "category": "database"
+ },
+ {
+  "order": 35,
+  "unit": "repo:github.com/jackalope-dev/moxie-docs-mcp",
+  "name": "io.github.Jackalope-Dev/moxie-docs",
+  "category": "code_hosting"
+ },
+ {
+  "order": 36,
+  "unit": "repo:github.com/sprintra-io/sprintra-mcp",
+  "name": "io.github.Sprintra-io/sprintra",
+  "category": "docs_knowledge"
+ },
+ {
+  "order": 38,
+  "unit": "repo:github.com/0xka13b/microsoft-mcps",
+  "name": "io.github.0xka13b/ms-sharepoint-mcp",
+  "category": "docs_knowledge"
+ },
+ {
+  "order": 41,
+  "unit": "repo:github.com/wjddidi-1/ci-triage",
+  "name": "io.github.WJDdidi-1/ci-triage",
+  "category": "code_hosting"
+ },
+ {
+  "order": 42,
+  "unit": "repo:github.com/manra399/patchlabs",
+  "name": "dev.patchlabs/patchlabs",
+  "category": "database"
+ },
+ {
+  "order": 44,
+  "unit": "repo:github.com/chris221/ftp-ssh-mcp",
+  "name": "io.github.Chris221/ftp-ssh-mcp",
+  "category": "database"
+ },
+ {
+  "order": 45,
+  "unit": "repo:github.com/risingwavelabs/risingwave-mcp",
+  "name": "io.github.risingwavelabs/risingwave-mcp",
+  "category": "database"
+ },
+ {
+  "order": 47,
+  "unit": "repo:github.com/bitfloo/mailoo",
+  "name": "io.github.Bitfloo/mailoo",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 52,
+  "unit": "repo:github.com/khuisman/mcp-gee-sweet",
+  "name": "io.github.khuisman/mcp-gee-sweet",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 53,
+  "unit": "repo:github.com/ver-1000000/discord-rpc-mcp",
+  "name": "io.github.ver-1000000/discord-rpc-mcp",
+  "category": "chat"
+ },
+ {
+  "order": 55,
+  "unit": "repo:github.com/aguantar/clickhouse-mcp-server",
+  "name": "io.github.Aguantar/clickhouse-dataops-mcp",
+  "category": "database"
+ },
+ {
+  "order": 58,
+  "unit": "pkg:npm:@perceptdot/github",
+  "name": "io.github.perceptdot/github",
+  "category": "code_hosting"
+ },
+ {
+  "order": 60,
+  "unit": "repo:github.com/akshayyswami/postgres-schema-mcp",
+  "name": "io.github.akshayyswami/postgres-schema-mcp",
+  "category": "database"
+ },
+ {
+  "order": 61,
+  "unit": "repo:github.com/full-vibe/calendarmcp-public",
+  "name": "ai.calendarmcp/server",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 65,
+  "unit": "repo:github.com/seuros/skipper",
+  "name": "io.github.seuros/skipper",
+  "category": "code_hosting"
+ },
+ {
+  "order": 68,
+  "unit": "repo:github.com/cloudcorprecords/codehost-port",
+  "name": "io.github.CloudCorpRecords/codehost-port",
+  "category": "code_hosting"
+ },
+ {
+  "order": 69,
+  "unit": "repo:github.com/daedalus/mcp-server-mssql",
+  "name": "io.github.daedalus/mcp-server-mssql",
+  "category": "database"
+ },
+ {
+  "order": 71,
+  "unit": "pkg:npm:@becklabs/beck-mcp-server",
+  "name": "bot.beck/beck",
+  "category": "issue_work"
+ },
+ {
+  "order": 72,
+  "unit": "repo:github.com/vishnumuthyalu/relay-extension",
+  "name": "io.github.vishnumuthyalu/relay",
+  "category": "code_hosting"
+ },
+ {
+  "order": 73,
+  "unit": "repo:github.com/toffguy77/mattermost-mcp",
+  "name": "io.github.toffguy77/mattermost-mcp",
+  "category": "chat"
+ },
+ {
+  "order": 74,
+  "unit": "repo:github.com/mistersandfr/supabase-mcp-selfhosted",
+  "name": "ai.smithery/MisterSandFR-supabase-mcp-selfhosted",
+  "category": "database"
+ },
+ {
+  "order": 75,
+  "unit": "repo:github.com/kifopl/rawsqlmcp",
+  "name": "io.github.KifoPL/RawSqlMcp",
+  "category": "database"
+ },
+ {
+  "order": 79,
+  "unit": "pkg:npm:@renzo.johnson/google-workspace-mcp",
+  "name": "com.renzojohnson/google-workspace-mcp",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 80,
+  "unit": "repo:github.com/pipeworx-io/mcp-onedrive",
+  "name": "io.github.pipeworx-io/onedrive",
+  "category": "files"
+ },
+ {
+  "order": 83,
+  "unit": "repo:github.com/mag-cie/mcp-microsoft-todo",
+  "name": "io.github.MAG-Cie/mcp-microsoft-todo",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 84,
+  "unit": "repo:github.com/detailobsessed/codereviewbuddy",
+  "name": "io.github.detailobsessed/codereviewbuddy",
+  "category": "code_hosting"
+ },
+ {
+  "order": 85,
+  "unit": "repo:github.com/faablecloud/faable",
+  "name": "com.faable/mcp",
+  "category": "code_hosting"
+ },
+ {
+  "order": 86,
+  "unit": "repo:github.com/kirchlive/github-inside-claude-code",
+  "name": "io.github.Kirchlive/github-inside-claude-code",
+  "category": "code_hosting"
+ },
+ {
+  "order": 87,
+  "unit": "repo:github.com/pipeworx-io/mcp-pipedrive",
+  "name": "io.github.pipeworx-io/pipedrive",
+  "category": "crm_helpdesk"
+ },
+ {
+  "order": 89,
+  "unit": "pkg:npm:@attrove/mcp",
+  "name": "com.attrove/mcp",
+  "category": "chat"
+ },
+ {
+  "order": 90,
+  "unit": "repo:github.com/crunchtools/mcp-slack",
+  "name": "io.github.crunchtools/slack",
+  "category": "chat"
+ },
+ {
+  "order": 92,
+  "unit": "repo:github.com/cloudcorprecords/codehost-remote",
+  "name": "io.github.CloudCorpRecords/codehost-remote",
+  "category": "code_hosting"
+ },
+ {
+  "order": 93,
+  "unit": "repo:github.com/ckalima/pipedrive-mcp-server",
+  "name": "io.github.ckalima/pipedrive-mcp-server",
+  "category": "crm_helpdesk"
+ },
+ {
+  "order": 95,
+  "unit": "repo:github.com/pipeworx-io/mcp-zendesk",
+  "name": "io.github.pipeworx-io/zendesk",
+  "category": "crm_helpdesk"
+ },
+ {
+  "order": 97,
+  "unit": "repo:github.com/atmark-ai/atmark-mcp",
+  "name": "ai.atmark/atmark",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 98,
+  "unit": "repo:github.com/cloudcorprecords/greenlight",
+  "name": "io.github.CloudCorpRecords/greenlight",
+  "category": "code_hosting"
+ },
+ {
+  "order": 99,
+  "unit": "repo:github.com/littlebearapps/outlook-assistant",
+  "name": "io.github.littlebearapps/outlook-assistant",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 101,
+  "unit": "repo:github.com/hughhan1/database",
+  "name": "io.github.hughhan1/database",
+  "category": "database"
+ },
+ {
+  "order": 102,
+  "unit": "repo:github.com/pr5ias/discord-server-mcp",
+  "name": "io.github.pr5ias/discord-server-mcp",
+  "category": "chat"
+ },
+ {
+  "order": 103,
+  "unit": "repo:github.com/ekwo-ai/ekwo-os",
+  "name": "ai.ekwo/mcp",
+  "category": "database"
+ },
+ {
+  "order": 105,
+  "unit": "repo:github.com/renanlido/custom-mcp-database",
+  "name": "io.github.renanlido/custom-mcp-database",
+  "category": "database"
+ },
+ {
+  "order": 106,
+  "unit": "repo:github.com/billg118/mcp-server-azure-devops",
+  "name": "io.github.billg118/mcp-server-azure-devops",
+  "category": "code_hosting"
+ },
+ {
+  "order": 107,
+  "unit": "repo:github.com/backengine-ai/backengine-mcp",
+  "name": "ai.backengine/backengine-mcp",
+  "category": "chat"
+ },
+ {
+  "order": 108,
+  "unit": "repo:github.com/notinferred/halfnine",
+  "name": "io.github.notinferred/halfnine",
+  "category": "database"
+ },
+ {
+  "order": 109,
+  "unit": "repo:github.com/cvrt-jh/clickup-mcp",
+  "name": "io.github.cvrt-jh/clickup-mcp",
+  "category": "issue_work"
+ },
+ {
+  "order": 110,
+  "unit": "repo:github.com/rheopyrin/db-access-mcp",
+  "name": "io.github.Rheopyrin/db-access-mcp",
+  "category": "database"
+ },
+ {
+  "order": 112,
+  "unit": "pkg:npm:@renzo.johnson/gmail-mcp",
+  "name": "com.renzojohnson/gmail-mcp",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 113,
+  "unit": "repo:github.com/fabianschurig/bitbucket-cli",
+  "name": "io.github.FabianSchurig/bitbucket-mcp",
+  "category": "code_hosting"
+ },
+ {
+  "order": 114,
+  "unit": "repo:github.com/supabase/mcp",
+  "name": "com.supabase/mcp",
+  "category": "database"
+ },
+ {
+  "order": 115,
+  "unit": "repo:github.com/littlebearapps/outlook-mcp",
+  "name": "io.github.littlebearapps/outlook-mcp",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 116,
+  "unit": "repo:github.com/a1-x-tech/mcp-google-gmail",
+  "name": "io.github.A1-x-Tech/mcp-google-gmail",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 118,
+  "unit": "repo:github.com/helbertparanhos/clickup-mcp-pro",
+  "name": "io.github.helbertparanhos/clickup-mcp-pro",
+  "category": "issue_work"
+ },
+ {
+  "order": 119,
+  "unit": "repo:github.com/getsentry/toolkit",
+  "name": "io.github.getsentry/sentry-mcp",
+  "category": "issue_work"
+ },
+ {
+  "order": 120,
+  "unit": "pkg:npm:nodejsmcp",
+  "name": "icu.steeped.registry/nodejsmcp",
+  "category": "code_hosting"
+ },
+ {
+  "order": 121,
+  "unit": "repo:github.com/mtdt-io/mcp",
+  "name": "io.mtdt/salesforce-devops",
+  "category": "crm_helpdesk"
+ },
+ {
+  "order": 122,
+  "unit": "repo:github.com/jaimenbell/github-mcp",
+  "name": "io.github.jaimenbell/github-mcp",
+  "category": "code_hosting"
+ },
+ {
+  "order": 124,
+  "unit": "repo:github.com/edelciomolina/postgres-mcp",
+  "name": "io.github.edelciomolina/postgres-mcp",
+  "category": "database"
+ },
+ {
+  "order": 125,
+  "unit": "repo:github.com/karljsamuel/mcp-ecc",
+  "name": "io.github.karljsamuel/mcp-ecc",
+  "category": "crm_helpdesk"
+ },
+ {
+  "order": 126,
+  "unit": "repo:github.com/alyiox/mcp-clickhousex",
+  "name": "io.github.alyiox/mcp-clickhousex",
+  "category": "database"
+ },
+ {
+  "order": 127,
+  "unit": "repo:github.com/thegoodguysla/myco-brain",
+  "name": "io.github.thegoodguysla/myco-brain",
+  "category": "database"
+ },
+ {
+  "order": 128,
+  "unit": "repo:github.com/lumman-lab/multi-calendar",
+  "name": "co.lumman/calendar",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 129,
+  "unit": "repo:github.com/nikulk2992-jpg/prismhr-mcp",
+  "name": "io.github.nikulk2992-jpg/prismhr-mcp",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 130,
+  "unit": "repo:github.com/mbentham/sqlaugur",
+  "name": "io.github.mbentham/sqlaugur",
+  "category": "database"
+ },
+ {
+  "order": 131,
+  "unit": "repo:github.com/wyre-ai/freshdesk-mcp",
+  "name": "io.github.WYRE-AI/freshdesk-mcp",
+  "category": "docs_knowledge"
+ },
+ {
+  "order": 133,
+  "unit": "repo:github.com/pascalallen/pgmcp",
+  "name": "io.github.pascalallen/pgmcp",
+  "category": "database"
+ },
+ {
+  "order": 134,
+  "unit": "repo:github.com/insightful-pipe/postgresql-mcp-server",
+  "name": "com.insightfulpipe/postgresql",
+  "category": "database"
+ },
+ {
+  "order": 135,
+  "unit": "repo:github.com/ofershap/mcp-server-github-actions",
+  "name": "io.github.ofershap/github-actions",
+  "category": "code_hosting"
+ },
+ {
+  "order": 136,
+  "unit": "repo:github.com/musaddiq-dev/postgresql-mcp-server",
+  "name": "io.github.musaddiq-dev/postgresql-mcp-server",
+  "category": "database"
+ },
+ {
+  "order": 137,
+  "unit": "repo:github.com/chrischall/office-outlook-mcp",
+  "name": "io.github.chrischall/office-outlook-mcp",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 138,
+  "unit": "repo:github.com/crunchtools/mcp-gitlab",
+  "name": "io.github.crunchtools/gitlab",
+  "category": "code_hosting"
+ },
+ {
+  "order": 139,
+  "unit": "repo:github.com/stayce/streamshortcut-cloudflare",
+  "name": "io.github.stayce/shortcut-mcp",
+  "category": "issue_work"
+ },
+ {
+  "order": 140,
+  "unit": "repo:github.com/stuga-dev/stuga",
+  "name": "dev.stuga/stuga",
+  "category": "docs_knowledge"
+ },
+ {
+  "order": 142,
+  "unit": "repo:github.com/ai-aviate/better-mcp-notion",
+  "name": "io.github.ai-aviate/better-notion",
+  "category": "docs_knowledge"
+ },
+ {
+  "order": 143,
+  "unit": "repo:github.com/inefavel/sfmc-mcp-server",
+  "name": "io.github.Inefavel/sfmc-mcp-server",
+  "category": "crm_helpdesk"
+ },
+ {
+  "order": 144,
+  "unit": "repo:github.com/timfurlong/msgraph-mcp",
+  "name": "io.github.timfurlong/msgraph-mcp",
+  "category": "chat"
+ },
+ {
+  "order": 146,
+  "unit": "repo:github.com/billnobill/trello-mcp-server",
+  "name": "io.github.BillNobill/trello-mcp-server",
+  "category": "issue_work"
+ },
+ {
+  "order": 152,
+  "unit": "pkg:npm:@mcp-z/mcp-gmail",
+  "name": "io.github.mcp-z/mcp-gmail",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 154,
+  "unit": "repo:github.com/ivanbbaev/servicenow-mcp-ai",
+  "name": "io.github.IvanBBaev/servicenow-mcp-ai",
+  "category": "crm_helpdesk"
+ },
+ {
+  "order": 156,
+  "unit": "repo:github.com/devart-ai-connectivity/devart-mcp-server-zoho-crm",
+  "name": "com.devart/mcp-zohocrm",
+  "category": "crm_helpdesk"
+ },
+ {
+  "order": 157,
+  "unit": "repo:github.com/gouranshul/pg-perf-mcp",
+  "name": "io.github.gouranshul/pg-perf-mcp",
+  "category": "database"
+ },
+ {
+  "order": 159,
+  "unit": "repo:github.com/sijunkim/db-gateway",
+  "name": "io.github.sijunkim/db-gateway",
+  "category": "database"
+ },
+ {
+  "order": 160,
+  "unit": "repo:github.com/dominik-lenhart/dove",
+  "name": "io.github.dominik-lenhart/dove",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 162,
+  "unit": "repo:github.com/vfa-khuongdv/mcp_readmine",
+  "name": "io.github.vfa-khuongdv/redmine",
+  "category": "issue_work"
+ },
+ {
+  "order": 163,
+  "unit": "repo:github.com/alfredoizdev/contextforge-mcp",
+  "name": "io.github.alfredoizdev/contextforge-mcp",
+  "category": "code_hosting"
+ },
+ {
+  "order": 164,
+  "unit": "repo:github.com/professionalwiki/mediawiki-mcp-server",
+  "name": "io.github.ProfessionalWiki/mediawiki-mcp-server",
+  "category": "docs_knowledge"
+ },
+ {
+  "order": 165,
+  "unit": "repo:github.com/linnea-bakshi/gha-doctor",
+  "name": "io.github.linnea-bakshi/gha-doctor",
+  "category": "code_hosting"
+ },
+ {
+  "order": 169,
+  "unit": "repo:github.com/jtauschl/openproject-ce-mcp",
+  "name": "io.github.jtauschl/openproject-ce-mcp",
+  "category": "issue_work"
+ },
+ {
+  "order": 173,
+  "unit": "repo:github.com/dbsectrainer/mcp-data-pipeline-connector",
+  "name": "io.github.dbsectrainer/mcp-data-pipeline-connector",
+  "category": "database"
+ },
+ {
+  "order": 175,
+  "unit": "repo:github.com/kiet0807/taiga-mcp",
+  "name": "io.github.kiet0807/taiga-mcp",
+  "category": "issue_work"
+ },
+ {
+  "order": 177,
+  "unit": "repo:github.com/barissozudogru/gha-intel-mcp",
+  "name": "io.github.barissozudogru/gha-intel",
+  "category": "code_hosting"
+ },
+ {
+  "order": 179,
+  "unit": "repo:github.com/kar-thik/openproject-mcp",
+  "name": "io.github.kar-thik/openproject-mcp-server",
+  "category": "issue_work"
+ },
+ {
+  "order": 180,
+  "unit": "repo:github.com/rrvrs/jira-alerts-mcp",
+  "name": "io.github.rrvrs/jira-alerts-mcp",
+  "category": "issue_work"
+ },
+ {
+  "order": 181,
+  "unit": "repo:github.com/faithk7/gmail-mcp",
+  "name": "ai.smithery/faithk7-gmail-mcp",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 185,
+  "unit": "repo:github.com/alex13slem/openproject-codex-plugin",
+  "name": "io.github.alex13slem/openproject",
+  "category": "issue_work"
+ },
+ {
+  "order": 186,
+  "unit": "repo:github.com/two-steps-studio/guidon",
+  "name": "com.useguidon/guidon",
+  "category": "issue_work"
+ },
+ {
+  "order": 188,
+  "unit": "repo:github.com/s-curvelabs/sqlglass",
+  "name": "io.github.S-CurveLabs/sqlglass",
+  "category": "database"
+ },
+ {
+  "order": 189,
+  "unit": "repo:github.com/vilaabo/zephyr-scale-mcp",
+  "name": "io.github.vilaabo/zephyr-scale-mcp",
+  "category": "issue_work"
+ },
+ {
+  "order": 191,
+  "unit": "repo:github.com/rzlco666/strut-stack-sql",
+  "name": "io.github.rzlco666/strut-stack-sql",
+  "category": "database"
+ },
+ {
+  "order": 192,
+  "unit": "repo:github.com/meridian4pm/meridian-mcp",
+  "name": "com.meridian4pm/meridian",
+  "category": "issue_work"
+ },
+ {
+  "order": 193,
+  "unit": "repo:github.com/callobuzz/cob-rag-mcp",
+  "name": "io.github.callobuzz/cob-rag-mcp",
+  "category": "docs_knowledge"
+ },
+ {
+  "order": 195,
+  "unit": "repo:github.com/okapi-ca/ms-365-admin-mcp-server",
+  "name": "io.github.okapi-ca/ms-365-admin",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 196,
+  "unit": "repo:github.com/openly-useful/linear-project-skills",
+  "name": "org.openlyuseful/linear-project",
+  "category": "code_hosting"
+ },
+ {
+  "order": 197,
+  "unit": "repo:github.com/quberi/quberi",
+  "name": "com.quberi/mcp",
+  "category": "docs_knowledge"
+ },
+ {
+  "order": 198,
+  "unit": "repo:github.com/ofershap/mcp-server-github-gist",
+  "name": "io.github.ofershap/github-gist",
+  "category": "code_hosting"
+ },
+ {
+  "order": 199,
+  "unit": "repo:github.com/kartegagithub/laviya-agent-skills",
+  "name": "io.github.kartegagithub/laviya",
+  "category": "issue_work"
+ },
+ {
+  "order": 201,
+  "unit": "repo:github.com/liplus-project/github-webhook-mcp",
+  "name": "io.github.Liplus-Project/github-webhook-mcp",
+  "category": "code_hosting"
+ },
+ {
+  "order": 205,
+  "unit": "repo:github.com/andrelaptenok/redmine-mcp-stdio",
+  "name": "io.github.andrelaptenok/redmine-mcp-stdio",
+  "category": "issue_work"
+ },
+ {
+  "order": 207,
+  "unit": "repo:github.com/cloudcorprecords/taskboard-port",
+  "name": "io.github.CloudCorpRecords/taskboard-port",
+  "category": "issue_work"
+ },
+ {
+  "order": 208,
+  "unit": "repo:github.com/chase-roohms/legendkeeper-mcp",
+  "name": "io.github.chase-roohms/legendkeeper-mcp",
+  "category": "docs_knowledge"
+ },
+ {
+  "order": 209,
+  "unit": "repo:github.com/jgalea/mailbox-mcp",
+  "name": "io.github.jgalea/mailbox-mcp",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 210,
+  "unit": "repo:github.com/norrietaylor/distillery",
+  "name": "io.github.norrietaylor/distillery-mcp",
+  "category": "docs_knowledge"
+ },
+ {
+  "order": 211,
+  "unit": "repo:github.com/vando-sketch/nextcloud-organizer-mcp",
+  "name": "io.github.Vando-sketch/nextcloud-organizer-mcp",
+  "category": "files"
+ },
+ {
+  "order": 212,
+  "unit": "repo:github.com/memokar/brainy",
+  "name": "io.github.memokar/brainy",
+  "category": "docs_knowledge"
+ },
+ {
+  "order": 214,
+  "unit": "pkg:npm:@mcp-z/mcp-drive",
+  "name": "io.github.mcp-z/mcp-drive",
+  "category": "files"
+ },
+ {
+  "order": 215,
+  "unit": "repo:github.com/mspstack/mcp-planner",
+  "name": "io.github.mspstack/mcp-planner",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 216,
+  "unit": "repo:github.com/kojott/mailmcp-dist",
+  "name": "ai.mailmcp/mailmcp",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 217,
+  "unit": "repo:github.com/unsoldgroup/mail-index",
+  "name": "io.github.unsoldgroup/mail-index",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 221,
+  "unit": "repo:github.com/ap311036/ews-meeting-mcp",
+  "name": "io.github.ap311036/ews-meeting-mcp",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 226,
+  "unit": "repo:github.com/deepeshd87/mcp-sql-querystore",
+  "name": "io.github.deepeshd87/mcp-sql-querystore",
+  "category": "database"
+ },
+ {
+  "order": 227,
+  "unit": "repo:github.com/elie222/inbox-zero",
+  "name": "io.github.elie222/inbox-zero",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 231,
+  "unit": "repo:github.com/aiops-tools/postgres-aiops",
+  "name": "io.github.AIops-tools/postgres-aiops",
+  "category": "database"
+ },
+ {
+  "order": 232,
+  "unit": "repo:github.com/cloudcorprecords/pgport",
+  "name": "io.github.CloudCorpRecords/pgport",
+  "category": "database"
+ },
+ {
+  "order": 233,
+  "unit": "repo:github.com/olgasafonova/mediawiki-mcp-server",
+  "name": "io.github.olgasafonova/mediawiki-mcp-server",
+  "category": "docs_knowledge"
+ },
+ {
+  "order": 234,
+  "unit": "repo:github.com/mergesafe-ai/mergesafe-mcp",
+  "name": "ai.mergesafe/mergesafe",
+  "category": "code_hosting"
+ },
+ {
+  "order": 236,
+  "unit": "repo:github.com/gammell53/clawwork-mcp",
+  "name": "io.github.Gammell53/clawwork",
+  "category": "issue_work"
+ },
+ {
+  "order": 237,
+  "unit": "repo:github.com/github/github-mcp-server",
+  "name": "io.github.github/github-mcp-server",
+  "category": "code_hosting"
+ },
+ {
+  "order": 238,
+  "unit": "repo:github.com/jli-software/outlook-classic-mcp",
+  "name": "io.github.jli-software/outlook-classic-mcp",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 240,
+  "unit": "repo:github.com/domdomegg/google-documents-mcp",
+  "name": "io.github.domdomegg/google-documents-mcp",
+  "category": "docs_knowledge"
+ },
+ {
+  "order": 241,
+  "unit": "repo:github.com/justadityaraj/slack-lists-mcp",
+  "name": "io.github.justadityaraj/slack-lists-mcp",
+  "category": "chat"
+ },
+ {
+  "order": 246,
+  "unit": "repo:github.com/pilat/mcp-datalink",
+  "name": "io.github.pilat/mcp-datalink",
+  "category": "database"
+ },
+ {
+  "order": 247,
+  "unit": "repo:github.com/bitofacoder/omni-mcp-server",
+  "name": "io.github.bitofacoder/omni-mcp-server",
+  "category": "code_hosting"
+ },
+ {
+  "order": 248,
+  "unit": "repo:github.com/dockndevai/mcp-azure-devops",
+  "name": "io.github.dockndevai/mcp-azure-devops",
+  "category": "code_hosting"
+ },
+ {
+  "order": 249,
+  "unit": "repo:github.com/craigjmidwinter/mail-muncher",
+  "name": "io.github.craigjmidwinter/mail-muncher",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 252,
+  "unit": "repo:github.com/craft-agent/github-tools",
+  "name": "io.github.craft-agent/github-tools",
+  "category": "code_hosting"
+ },
+ {
+  "order": 254,
+  "unit": "repo:github.com/enessari/metabase-ai-assistant",
+  "name": "io.github.enessari/metabase-ai-assistant",
+  "category": "database"
+ },
+ {
+  "order": 255,
+  "unit": "repo:github.com/alghanim/universal-db-mcp",
+  "name": "io.github.alghanim/universal-db-mcp",
+  "category": "database"
+ },
+ {
+  "order": 256,
+  "unit": "repo:github.com/cocaxcode/database-mcp",
+  "name": "io.github.cocaxcode/database-mcp",
+  "category": "database"
+ },
+ {
+  "order": 259,
+  "unit": "repo:github.com/usejunior/email-agent-mcp",
+  "name": "io.github.UseJunior/email-agent-mcp",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 260,
+  "unit": "repo:github.com/everr-labs/everr",
+  "name": "dev.everr/everr",
+  "category": "code_hosting"
+ },
+ {
+  "order": 261,
+  "unit": "repo:github.com/pipeworx-io/mcp-clickup",
+  "name": "io.github.pipeworx-io/clickup",
+  "category": "issue_work"
+ },
+ {
+  "order": 262,
+  "unit": "repo:github.com/zereight/gitlab-mcp",
+  "name": "io.github.zereight/gitlab-mcp",
+  "category": "code_hosting"
+ },
+ {
+  "order": 263,
+  "unit": "repo:github.com/optipub/outlook-snds-mcp",
+  "name": "io.github.optipub/outlook-snds",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 264,
+  "unit": "repo:github.com/zayansalman/google-drive-files-mcp",
+  "name": "io.github.zayansalman/google-drive-files-mcp",
+  "category": "files"
+ },
+ {
+  "order": 266,
+  "unit": "repo:github.com/mcparmory/registry",
+  "name": "com.mcparmory/slack",
+  "category": "chat"
+ },
+ {
+  "order": 268,
+  "unit": "repo:github.com/craft-agent/discord-tools",
+  "name": "io.github.craft-agent/discord-tools",
+  "category": "chat"
+ },
+ {
+  "order": 270,
+  "unit": "repo:github.com/slotix/dbconvert-streams-public",
+  "name": "com.dbconvert/streams",
+  "category": "database"
+ },
+ {
+  "order": 271,
+  "unit": "repo:github.com/anderson-0/qh",
+  "name": "io.github.anderson-0/qh",
+  "category": "database"
+ },
+ {
+  "order": 273,
+  "unit": "repo:github.com/proprock/jira-mini-mcp",
+  "name": "io.github.proprock/jira-mini-mcp",
+  "category": "issue_work"
+ },
+ {
+  "order": 275,
+  "unit": "repo:github.com/toolwright-adk/toolwright-monorepo",
+  "name": "io.github.toolwright-adk/linear-bootstrap",
+  "category": "issue_work"
+ },
+ {
+  "order": 276,
+  "unit": "repo:github.com/shahbazhk/nusk-mcp",
+  "name": "io.github.Shahbazhk/nusk-mcp",
+  "category": "issue_work"
+ },
+ {
+  "order": 277,
+  "unit": "repo:github.com/tracetoon/tracetoon",
+  "name": "io.github.Tracetoon/tracetoon",
+  "category": "code_hosting"
+ },
+ {
+  "order": 278,
+  "unit": "repo:github.com/hypark5540/discord-mcp",
+  "name": "io.github.hypark5540/discord-mcp",
+  "category": "chat"
+ },
+ {
+  "order": 279,
+  "unit": "repo:github.com/mshegolev/gitlab-ci-mcp",
+  "name": "io.github.mshegolev/gitlab-ci-mcp",
+  "category": "code_hosting"
+ },
+ {
+  "order": 281,
+  "unit": "repo:github.com/cloudcorprecords/pageworkspace",
+  "name": "io.github.CloudCorpRecords/pageworkspace",
+  "category": "docs_knowledge"
+ },
+ {
+  "order": 283,
+  "unit": "repo:github.com/cvelasquez/mcp-sqlserver",
+  "name": "io.github.cvelasquez/mcp-sqlserver",
+  "category": "database"
+ },
+ {
+  "order": 284,
+  "unit": "repo:github.com/houssemmak/minerva-mcp",
+  "name": "io.github.HoussemMak/minerva-mcp",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 288,
+  "unit": "repo:github.com/fr4nz82/mwe-mcp",
+  "name": "io.github.Fr4nZ82/mwe-mcp",
+  "category": "docs_knowledge"
+ },
+ {
+  "order": 290,
+  "unit": "repo:github.com/simplepush/simplepush-mcp",
+  "name": "sh.simplepu/mcp",
+  "category": "docs_knowledge"
+ },
+ {
+  "order": 291,
+  "unit": "repo:github.com/sincekmori/asana-gate",
+  "name": "io.github.sincekmori/asana-gate",
+  "category": "issue_work"
+ },
+ {
+  "order": 292,
+  "unit": "repo:github.com/optisol-business/db-metadata-extractor-mcp",
+  "name": "io.github.Optisol-Business/db-metadata-extractor-mcp",
+  "category": "database"
+ },
+ {
+  "order": 294,
+  "unit": "repo:github.com/cloudcorprecords/worktrack-port",
+  "name": "io.github.CloudCorpRecords/worktrack-port",
+  "category": "issue_work"
+ },
+ {
+  "order": 295,
+  "unit": "repo:github.com/anyproto/anytype-mcp",
+  "name": "io.github.anyproto/anytype-mcp",
+  "category": "docs_knowledge"
+ },
+ {
+  "order": 296,
+  "unit": "repo:github.com/aifity/omnigit-mcp",
+  "name": "io.github.aifity/omnigit-mcp",
+  "category": "code_hosting"
+ },
+ {
+  "order": 297,
+  "unit": "repo:github.com/oguzhanpisgin/mssql-readonly-mcp",
+  "name": "io.github.oguzhanpisgin/mssql-readonly-mcp",
+  "category": "database"
+ },
+ {
+  "order": 298,
+  "unit": "repo:github.com/xlsft/ymcp",
+  "name": "io.github.xlsft/ymcp",
+  "category": "issue_work"
+ },
+ {
+  "order": 301,
+  "unit": "repo:github.com/firstcrack-studio/strunk-plugin",
+  "name": "io.strunk/google-docs-comments",
+  "category": "docs_knowledge"
+ },
+ {
+  "order": 303,
+  "unit": "repo:github.com/tombaldwin/pgman",
+  "name": "io.github.tombaldwin/pgman",
+  "category": "database"
+ },
+ {
+  "order": 304,
+  "unit": "repo:github.com/jimdrews/fastmcp-trello",
+  "name": "io.github.Jimdrews/fastmcp-trello",
+  "category": "issue_work"
+ },
+ {
+  "order": 306,
+  "unit": "repo:github.com/neturely/okffs",
+  "name": "io.github.neturely/okffs",
+  "category": "code_hosting"
+ },
+ {
+  "order": 307,
+  "unit": "repo:github.com/mittalpk/mcp-server-pgvector",
+  "name": "io.github.mittalpk/pgvector",
+  "category": "database"
+ },
+ {
+  "order": 312,
+  "unit": "repo:github.com/cuipengdba/agentsql",
+  "name": "io.github.cuipengdba/agentsql",
+  "category": "database"
+ },
+ {
+  "order": 314,
+  "unit": "repo:github.com/ralfhuesing/sqltoai",
+  "name": "io.github.RalfHuesing/SqlToAi",
+  "category": "database"
+ },
+ {
+  "order": 317,
+  "unit": "repo:github.com/rixtayz/mail-mcp",
+  "name": "io.github.Rixtayz/mail-mcp",
+  "category": "mail_calendar"
+ },
+ {
+  "order": 318,
+  "unit": "repo:github.com/phatngoit/mcp-db",
+  "name": "io.github.phatngoit/mcp-db-connect",
+  "category": "database"
+ },
+ {
+  "order": 323,
+  "unit": "repo:github.com/amansingh63/dbhub-analytics",
+  "name": "io.github.amansingh63/dbhub-analytics",
+  "category": "database"
+ },
+ {
+  "order": 324,
+  "unit": "repo:github.com/wirecatlabs/drive-cli",
+  "name": "dev.wirecat/drive-cli",
+  "category": "files"
+ },
+ {
+  "order": 325,
+  "unit": "repo:github.com/aaronsb/jira-cloud",
+  "name": "io.github.aaronsb/jira-cloud",
+  "category": "issue_work"
+ },
+ {
+  "order": 329,
+  "unit": "repo:github.com/markusvankempen/slack-wxo-mcp-gateway",
+  "name": "io.github.markusvankempen/slack-wxo-mcp-gateway",
+  "category": "code_hosting"
+ },
+ {
+  "order": 330,
+  "unit": "repo:github.com/codechap/mcp-server-mysql",
+  "name": "io.github.codeChap/mysql",
+  "category": "database"
+ },
+ {
+  "order": 332,
+  "unit": "repo:github.com/pipeworx-io/mcp-intercom",
+  "name": "io.github.pipeworx-io/intercom",
+  "category": "crm_helpdesk"
+ },
+ {
+  "order": 334,
+  "unit": "repo:github.com/dockndevai/mcp-teams",
+  "name": "io.github.dockndevai/mcp-teams",
+  "category": "chat"
+ },
+ {
+  "order": 336,
+  "unit": "repo:github.com/snowleopard-ai/bigquery-mcp",
+  "name": "io.github.SnowLeopard-AI/bigquery-mcp",
+  "category": "database"
+ },
+ {
+  "order": 337,
+  "unit": "repo:github.com/jztan/redmine-mcp-server",
+  "name": "io.github.jztan/redmine-mcp-server",
+  "category": "issue_work"
+ },
+ {
+  "order": 339,
+  "unit": "repo:github.com/adelaidasofia/linear-mcp",
+  "name": "io.github.adelaidasofia/linear-mcp",
+  "category": "issue_work"
+ }
+]

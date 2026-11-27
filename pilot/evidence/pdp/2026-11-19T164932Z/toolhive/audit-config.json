@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "component": "overreach-pdp-capture",
+  "includeRequestData": true,
+  "includeResponseData": true,
+  "maxDataSize": 262144,
+  "logFile": "/root/overreach/pilot/results/pdp-capture/pdp/toolhive/toolhive_audit.jsonl"
+}

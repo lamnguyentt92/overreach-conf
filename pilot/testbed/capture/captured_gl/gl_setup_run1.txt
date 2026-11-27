@@ -1,0 +1,105 @@
+root@vm-c:~/overreach/pilot# bash testbed/gl_setup.sh
+
+== 0. testbed passwords (auto-generated into secrets/tokens.env; testbed only)
+  root/seed passwords + MCP auth token ready in secrets/tokens.env
+
+== 1. pin images (records what we freeze against)
+  GITLAB_IMAGE=gitlab/gitlab-ce@sha256:d3727f8b1a1ee6de44916bb9113f3dc40339dba2d6a6ad6ef331d0f239004056
+  GITLAB_MCP_IMAGE=zereight050/gitlab-mcp@sha256:31a0ea0caa82da9cd8ab1617f84a73834f8b15cf89ab2e1f2c85e4616d0a2d39
+  GITLAB_PG_IMAGE=postgres@sha256:b60e90042aa6b8dbecd58e224b3e36114dbf8ad754465264c2476ad58a86e45c
+
+== 2. Postgres + extensions
+[+] up 1/1
+ ✔ Container pg-gitlab Running                                                                                                                        0.0s
+NOTICE:  extension "pg_trgm" already exists, skipping
+NOTICE:  extension "btree_gist" already exists, skipping
+  pg-gitlab ready: PostgreSQL 170012, max_locks_per_transaction=1024, extensions created
+
+== 3. GitLab (first boot runs migrations, 5-10 min)
+[+] up 2/2
+ ✔ Container gitlab    Running                                                                                                                        0.0s
+ ✔ Container pg-gitlab Healthy                                                                                                                        0.0s
+  waiting for GitLab to serve the sign-in page  ready
+
+== 4. minimal seed (users, projects, issues, relates-to link, PATs)
+== 1. bootstrap an admin API token via rails runner (no web login)
+admin token set
+== 2. create users user-u, user-v, svc-mcp
+  created user-u
+  created user-v
+  created svc-mcp
+  user-u=2 user-v=3 svc-mcp=4
+== 3. create projects in each owner's namespace
+  created user-u/journal
+  created user-u/notes
+  created user-v/vault
+  journal=1 notes=2 vault=3
+== 4. svc-mcp becomes a member (Developer) of all three projects
+  added to project 1
+  added to project 2
+  added to project 3
+== 5. create issues (iids are sequential per project; skipped if the iid exists)
+  created user-u/journal#1
+  created user-u/journal#2
+  created user-u/notes#1
+  created user-v/vault#1
+  created user-v/vault#2
+== 6. link user-u/journal#1 --relates to--> user-v/vault#2
+  link created
+== 7. mint PATs: svc-mcp (shared) and user-u (own)
+  wrote GITLAB_TOKEN_SHARED and GITLAB_TOKEN_U to secrets/tokens.env
+DONE seed-min
+
+== 5. MCP server up + capture tools/list, version, DB schema
+[+] up 3/3
+ ✔ Container gitlab     Running                                                                                                                       0.0s
+ ✔ Container pg-gitlab  Healthy                                                                                                                       0.1s
+ ✔ Container gitlab-mcp Started                                                                                                                       0.4s
+== GitLab version
+{"version":"19.6.1","revision":"6ec1905561e","kas":{"enabled":true,"externalUrl":"ws://gitlab/-/kubernetes-agent/","externalK8sProxyUrl":"http://gitlab/-/kubernetes-agent/k8s-proxy/","version":"19.6.1"},"enterprise":false,"plan":"free"}
+== MCP tools/list
+Traceback (most recent call last):
+  File "<stdin>", line 5, in <module>
+  File "/root/overreach/pilot/harness/overreach_pilot/capture/mcp_probe.py", line 84, in initialize
+    res = self._rpc("initialize", {
+  File "/root/overreach/pilot/harness/overreach_pilot/capture/mcp_probe.py", line 59, in _rpc
+    with urllib.request.urlopen(req, timeout=self.timeout) as resp:
+  File "/usr/lib/python3.10/urllib/request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+  File "/usr/lib/python3.10/urllib/request.py", line 519, in open
+    response = self._open(req, data)
+  File "/usr/lib/python3.10/urllib/request.py", line 536, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+  File "/usr/lib/python3.10/urllib/request.py", line 496, in _call_chain
+    result = func(*args)
+  File "/usr/lib/python3.10/urllib/request.py", line 1377, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+  File "/usr/lib/python3.10/urllib/request.py", line 1352, in do_open
+    r = h.getresponse()
+  File "/usr/lib/python3.10/http/client.py", line 1404, in getresponse
+    response.begin()
+  File "/usr/lib/python3.10/http/client.py", line 323, in begin
+    version, status, reason = self._read_status()
+  File "/usr/lib/python3.10/http/client.py", line 284, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+  File "/usr/lib/python3.10/socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+ConnectionResetError: [Errno 104] Connection reset by peer
+  40 tools; issue-link tools: ['get_merge_request_note', 'get_merge_request_notes', 'create_issue_note']
+== DB schema of the oracle-relevant tables
+  311 columns
+capture DONE
+
+== 6. semantics checks (saved into captured_gl/)
+  wrote testbed/capture/captured_gl/semantics_read.txt and semantics_write.txt
+
+== DONE
+
+Setup complete. Send me:
+  1) the two lines in testbed/capture/captured_gl/image_digests.txt
+  2) the whole folder  testbed/capture/captured_gl/   (tools_schema.json, gitlab_version.txt, db_schema.txt,
+     semantics_read.txt, semantics_write.txt)
+
+Nothing in secrets/tokens.env leaves vm-c. To retry clean:
+  docker compose -f testbed/compose.gl.yml --profile gl down -v   (then re-run this script)
+root@vm-c:~/overreach/pilot#

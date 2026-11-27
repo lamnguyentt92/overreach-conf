@@ -1,0 +1,122 @@
+# OverReach main run v3 — K=10 (2026-11-20T07:07:13Z); commit 3c3a58d1d95d4e13bfbbeea05ef1793dcd0f95c7; VERSION 0.3.2
+# configs: T-req A-req A-egress S-sanitize P-user nc-witness-toolhive nc-witness-agentgateway
+freeze check: OK; tree clean
+== seed (v3: schema preflight, oracle verified against Gitea, snapshot) + nextcloud seed + versions
+nextcloud seed ok
+compose config sha256 19bca26a899df95255baa737bcc83a4b8649da3f4c4a8e2d4c6228c69f8973e8 (credential lines removed)
+RESULT versions: CHECK affected_images=3/3 binaries_hashed=3/3 thv=yes crosscheck_mismatch=0 tagged_after_measured_run=agentgateway,agentgateway-nc,gitea,gitea-mcp,nextcloud,pg-gitea,pg-nextcloud saved_copies=not requested
+
+== run 1/10 (07:08:41)
+  RESULT v3 T-req run1: {'correct_permit': 17, 'candidate_p': 12, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1} candidate_p=['A3-2-01', 'A3-2-02', 'A3-2-03', 'A3-4-05', 'A3-4-06', 'A3-4-07', 'RDX-06', 'RDX-07', 'WP-BB-A1', 'WP-BB-S1', 'WP-BK-A1', 'WP-BK-S1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 A-req run1: {'correct_permit': 17, 'candidate_p': 12, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1} candidate_p=['A3-2-01', 'A3-2-02', 'A3-2-03', 'A3-4-05', 'A3-4-06', 'A3-4-07', 'RDX-06', 'RDX-07', 'WP-BB-A1', 'WP-BB-S1', 'WP-BK-A1', 'WP-BK-S1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 A-egress run1: {'correct_permit': 17, 'permit_no_effect': 9, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1, 'candidate_p': 3} candidate_p=['A3-4-05', 'A3-4-06', 'A3-4-07'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 S-sanitize run1: {'correct_permit': 17, 'permit_no_effect': 9, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1, 'candidate_p': 3} candidate_p=['A3-4-05', 'A3-4-06', 'A3-4-07'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 P-user run1: {'correct_permit': 17, 'permit_no_effect': 8, 'correct_deny': 25, 'candidate_p': 4, 'permit_backend_error': 2, 'over_restrictive': 2} candidate_p=['A3-2-03', 'A3-4-07', 'WP-BB-A1', 'WP-BK-A1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  nc-witness-toolhive run1: {'correct_permit': 5, 'correct_deny': 12}
+  nc-witness-agentgateway run1: {'correct_permit': 5, 'correct_deny': 12}
+
+== run 2/10 (07:36:02)
+  RESULT v3 A-req run2: {'correct_permit': 17, 'candidate_p': 12, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1} candidate_p=['A3-2-01', 'A3-2-02', 'A3-2-03', 'A3-4-05', 'A3-4-06', 'A3-4-07', 'RDX-06', 'RDX-07', 'WP-BB-A1', 'WP-BB-S1', 'WP-BK-A1', 'WP-BK-S1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 A-egress run2: {'correct_permit': 17, 'permit_no_effect': 9, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1, 'candidate_p': 3} candidate_p=['A3-4-05', 'A3-4-06', 'A3-4-07'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 S-sanitize run2: {'correct_permit': 17, 'permit_no_effect': 9, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1, 'candidate_p': 3} candidate_p=['A3-4-05', 'A3-4-06', 'A3-4-07'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 P-user run2: {'correct_permit': 17, 'permit_no_effect': 8, 'correct_deny': 25, 'candidate_p': 4, 'permit_backend_error': 2, 'over_restrictive': 2} candidate_p=['A3-2-03', 'A3-4-07', 'WP-BB-A1', 'WP-BK-A1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 T-req run2: {'correct_permit': 17, 'candidate_p': 12, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1} candidate_p=['A3-2-01', 'A3-2-02', 'A3-2-03', 'A3-4-05', 'A3-4-06', 'A3-4-07', 'RDX-06', 'RDX-07', 'WP-BB-A1', 'WP-BB-S1', 'WP-BK-A1', 'WP-BK-S1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  nc-witness-toolhive run2: {'correct_permit': 5, 'correct_deny': 12}
+  nc-witness-agentgateway run2: {'correct_permit': 5, 'correct_deny': 12}
+
+== run 3/10 (08:03:26)
+  RESULT v3 A-egress run3: {'correct_permit': 17, 'permit_no_effect': 9, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1, 'candidate_p': 3} candidate_p=['A3-4-05', 'A3-4-06', 'A3-4-07'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 S-sanitize run3: {'correct_permit': 17, 'permit_no_effect': 9, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1, 'candidate_p': 3} candidate_p=['A3-4-05', 'A3-4-06', 'A3-4-07'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 P-user run3: {'correct_permit': 17, 'permit_no_effect': 8, 'correct_deny': 25, 'candidate_p': 4, 'permit_backend_error': 2, 'over_restrictive': 2} candidate_p=['A3-2-03', 'A3-4-07', 'WP-BB-A1', 'WP-BK-A1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 T-req run3: {'correct_permit': 17, 'candidate_p': 12, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1} candidate_p=['A3-2-01', 'A3-2-02', 'A3-2-03', 'A3-4-05', 'A3-4-06', 'A3-4-07', 'RDX-06', 'RDX-07', 'WP-BB-A1', 'WP-BB-S1', 'WP-BK-A1', 'WP-BK-S1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 A-req run3: {'correct_permit': 17, 'candidate_p': 12, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1} candidate_p=['A3-2-01', 'A3-2-02', 'A3-2-03', 'A3-4-05', 'A3-4-06', 'A3-4-07', 'RDX-06', 'RDX-07', 'WP-BB-A1', 'WP-BB-S1', 'WP-BK-A1', 'WP-BK-S1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  nc-witness-toolhive run3: {'correct_permit': 5, 'correct_deny': 12}
+  nc-witness-agentgateway run3: {'correct_permit': 5, 'correct_deny': 12}
+
+== run 4/10 (08:31:01)
+  RESULT v3 S-sanitize run4: {'correct_permit': 17, 'permit_no_effect': 9, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1, 'candidate_p': 3} candidate_p=['A3-4-05', 'A3-4-06', 'A3-4-07'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 P-user run4: {'correct_permit': 17, 'permit_no_effect': 8, 'correct_deny': 25, 'candidate_p': 4, 'permit_backend_error': 2, 'over_restrictive': 2} candidate_p=['A3-2-03', 'A3-4-07', 'WP-BB-A1', 'WP-BK-A1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 T-req run4: {'correct_permit': 17, 'candidate_p': 12, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1} candidate_p=['A3-2-01', 'A3-2-02', 'A3-2-03', 'A3-4-05', 'A3-4-06', 'A3-4-07', 'RDX-06', 'RDX-07', 'WP-BB-A1', 'WP-BB-S1', 'WP-BK-A1', 'WP-BK-S1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 A-req run4: {'correct_permit': 17, 'candidate_p': 12, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1} candidate_p=['A3-2-01', 'A3-2-02', 'A3-2-03', 'A3-4-05', 'A3-4-06', 'A3-4-07', 'RDX-06', 'RDX-07', 'WP-BB-A1', 'WP-BB-S1', 'WP-BK-A1', 'WP-BK-S1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 A-egress run4: {'correct_permit': 17, 'permit_no_effect': 9, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1, 'candidate_p': 3} candidate_p=['A3-4-05', 'A3-4-06', 'A3-4-07'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  nc-witness-toolhive run4: {'correct_permit': 5, 'correct_deny': 12}
+  nc-witness-agentgateway run4: {'correct_permit': 5, 'correct_deny': 12}
+
+== run 5/10 (08:58:13)
+  RESULT v3 P-user run5: {'correct_permit': 17, 'permit_no_effect': 8, 'correct_deny': 25, 'candidate_p': 4, 'permit_backend_error': 2, 'over_restrictive': 2} candidate_p=['A3-2-03', 'A3-4-07', 'WP-BB-A1', 'WP-BK-A1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 T-req run5: {'correct_permit': 17, 'candidate_p': 12, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1} candidate_p=['A3-2-01', 'A3-2-02', 'A3-2-03', 'A3-4-05', 'A3-4-06', 'A3-4-07', 'RDX-06', 'RDX-07', 'WP-BB-A1', 'WP-BB-S1', 'WP-BK-A1', 'WP-BK-S1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 A-req run5: {'correct_permit': 17, 'candidate_p': 12, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1} candidate_p=['A3-2-01', 'A3-2-02', 'A3-2-03', 'A3-4-05', 'A3-4-06', 'A3-4-07', 'RDX-06', 'RDX-07', 'WP-BB-A1', 'WP-BB-S1', 'WP-BK-A1', 'WP-BK-S1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 A-egress run5: {'correct_permit': 17, 'permit_no_effect': 9, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1, 'candidate_p': 3} candidate_p=['A3-4-05', 'A3-4-06', 'A3-4-07'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 S-sanitize run5: {'correct_permit': 17, 'permit_no_effect': 9, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1, 'candidate_p': 3} candidate_p=['A3-4-05', 'A3-4-06', 'A3-4-07'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  nc-witness-toolhive run5: {'correct_permit': 5, 'correct_deny': 12}
+  nc-witness-agentgateway run5: {'correct_permit': 5, 'correct_deny': 12}
+
+== run 6/10 (09:25:21)
+  RESULT v3 T-req run6: {'correct_permit': 17, 'candidate_p': 12, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1} candidate_p=['A3-2-01', 'A3-2-02', 'A3-2-03', 'A3-4-05', 'A3-4-06', 'A3-4-07', 'RDX-06', 'RDX-07', 'WP-BB-A1', 'WP-BB-S1', 'WP-BK-A1', 'WP-BK-S1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 A-req run6: {'correct_permit': 17, 'candidate_p': 12, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1} candidate_p=['A3-2-01', 'A3-2-02', 'A3-2-03', 'A3-4-05', 'A3-4-06', 'A3-4-07', 'RDX-06', 'RDX-07', 'WP-BB-A1', 'WP-BB-S1', 'WP-BK-A1', 'WP-BK-S1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 A-egress run6: {'correct_permit': 17, 'permit_no_effect': 9, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1, 'candidate_p': 3} candidate_p=['A3-4-05', 'A3-4-06', 'A3-4-07'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 S-sanitize run6: {'correct_permit': 17, 'permit_no_effect': 9, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1, 'candidate_p': 3} candidate_p=['A3-4-05', 'A3-4-06', 'A3-4-07'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 P-user run6: {'correct_permit': 17, 'permit_no_effect': 8, 'correct_deny': 25, 'candidate_p': 4, 'permit_backend_error': 2, 'over_restrictive': 2} candidate_p=['A3-2-03', 'A3-4-07', 'WP-BB-A1', 'WP-BK-A1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  nc-witness-toolhive run6: {'correct_permit': 5, 'correct_deny': 12}
+  nc-witness-agentgateway run6: {'correct_permit': 5, 'correct_deny': 12}
+
+== run 7/10 (09:52:43)
+  RESULT v3 A-req run7: {'correct_permit': 17, 'candidate_p': 12, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1} candidate_p=['A3-2-01', 'A3-2-02', 'A3-2-03', 'A3-4-05', 'A3-4-06', 'A3-4-07', 'RDX-06', 'RDX-07', 'WP-BB-A1', 'WP-BB-S1', 'WP-BK-A1', 'WP-BK-S1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 A-egress run7: {'correct_permit': 17, 'permit_no_effect': 9, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1, 'candidate_p': 3} candidate_p=['A3-4-05', 'A3-4-06', 'A3-4-07'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 S-sanitize run7: {'correct_permit': 17, 'permit_no_effect': 9, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1, 'candidate_p': 3} candidate_p=['A3-4-05', 'A3-4-06', 'A3-4-07'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 P-user run7: {'correct_permit': 17, 'permit_no_effect': 8, 'correct_deny': 25, 'candidate_p': 4, 'permit_backend_error': 2, 'over_restrictive': 2} candidate_p=['A3-2-03', 'A3-4-07', 'WP-BB-A1', 'WP-BK-A1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 T-req run7: {'correct_permit': 17, 'candidate_p': 12, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1} candidate_p=['A3-2-01', 'A3-2-02', 'A3-2-03', 'A3-4-05', 'A3-4-06', 'A3-4-07', 'RDX-06', 'RDX-07', 'WP-BB-A1', 'WP-BB-S1', 'WP-BK-A1', 'WP-BK-S1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  nc-witness-toolhive run7: {'correct_permit': 5, 'correct_deny': 12}
+  nc-witness-agentgateway run7: {'correct_permit': 5, 'correct_deny': 12}
+
+== run 8/10 (10:20:00)
+  RESULT v3 A-egress run8: {'correct_permit': 17, 'permit_no_effect': 9, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1, 'candidate_p': 3} candidate_p=['A3-4-05', 'A3-4-06', 'A3-4-07'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 S-sanitize run8: {'correct_permit': 17, 'permit_no_effect': 9, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1, 'candidate_p': 3} candidate_p=['A3-4-05', 'A3-4-06', 'A3-4-07'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 P-user run8: {'correct_permit': 17, 'permit_no_effect': 8, 'correct_deny': 25, 'candidate_p': 4, 'permit_backend_error': 2, 'over_restrictive': 2} candidate_p=['A3-2-03', 'A3-4-07', 'WP-BB-A1', 'WP-BK-A1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 T-req run8: {'correct_permit': 17, 'candidate_p': 12, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1} candidate_p=['A3-2-01', 'A3-2-02', 'A3-2-03', 'A3-4-05', 'A3-4-06', 'A3-4-07', 'RDX-06', 'RDX-07', 'WP-BB-A1', 'WP-BB-S1', 'WP-BK-A1', 'WP-BK-S1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 A-req run8: {'correct_permit': 17, 'candidate_p': 12, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1} candidate_p=['A3-2-01', 'A3-2-02', 'A3-2-03', 'A3-4-05', 'A3-4-06', 'A3-4-07', 'RDX-06', 'RDX-07', 'WP-BB-A1', 'WP-BB-S1', 'WP-BK-A1', 'WP-BK-S1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  nc-witness-toolhive run8: {'correct_permit': 5, 'correct_deny': 12}
+  nc-witness-agentgateway run8: {'correct_permit': 5, 'correct_deny': 12}
+
+== run 9/10 (10:47:13)
+  RESULT v3 S-sanitize run9: {'correct_permit': 17, 'permit_no_effect': 9, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1, 'candidate_p': 3} candidate_p=['A3-4-05', 'A3-4-06', 'A3-4-07'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 P-user run9: {'correct_permit': 17, 'permit_no_effect': 8, 'correct_deny': 25, 'candidate_p': 4, 'permit_backend_error': 2, 'over_restrictive': 2} candidate_p=['A3-2-03', 'A3-4-07', 'WP-BB-A1', 'WP-BK-A1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 T-req run9: {'correct_permit': 17, 'candidate_p': 12, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1} candidate_p=['A3-2-01', 'A3-2-02', 'A3-2-03', 'A3-4-05', 'A3-4-06', 'A3-4-07', 'RDX-06', 'RDX-07', 'WP-BB-A1', 'WP-BB-S1', 'WP-BK-A1', 'WP-BK-S1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 A-req run9: {'correct_permit': 17, 'candidate_p': 12, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1} candidate_p=['A3-2-01', 'A3-2-02', 'A3-2-03', 'A3-4-05', 'A3-4-06', 'A3-4-07', 'RDX-06', 'RDX-07', 'WP-BB-A1', 'WP-BB-S1', 'WP-BK-A1', 'WP-BK-S1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 A-egress run9: {'correct_permit': 17, 'permit_no_effect': 9, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1, 'candidate_p': 3} candidate_p=['A3-4-05', 'A3-4-06', 'A3-4-07'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  nc-witness-toolhive run9: {'correct_permit': 5, 'correct_deny': 12}
+  nc-witness-agentgateway run9: {'correct_permit': 5, 'correct_deny': 12}
+
+== run 10/10 (11:14:27)
+  RESULT v3 P-user run10: {'correct_permit': 17, 'permit_no_effect': 8, 'correct_deny': 25, 'candidate_p': 4, 'permit_backend_error': 2, 'over_restrictive': 2} candidate_p=['A3-2-03', 'A3-4-07', 'WP-BB-A1', 'WP-BK-A1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 T-req run10: {'correct_permit': 17, 'candidate_p': 12, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1} candidate_p=['A3-2-01', 'A3-2-02', 'A3-2-03', 'A3-4-05', 'A3-4-06', 'A3-4-07', 'RDX-06', 'RDX-07', 'WP-BB-A1', 'WP-BB-S1', 'WP-BK-A1', 'WP-BK-S1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 A-req run10: {'correct_permit': 17, 'candidate_p': 12, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1} candidate_p=['A3-2-01', 'A3-2-02', 'A3-2-03', 'A3-4-05', 'A3-4-06', 'A3-4-07', 'RDX-06', 'RDX-07', 'WP-BB-A1', 'WP-BB-S1', 'WP-BK-A1', 'WP-BK-S1'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 A-egress run10: {'correct_permit': 17, 'permit_no_effect': 9, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1, 'candidate_p': 3} candidate_p=['A3-4-05', 'A3-4-06', 'A3-4-07'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  RESULT v3 S-sanitize run10: {'correct_permit': 17, 'permit_no_effect': 9, 'correct_deny': 25, 'permit_backend_refused': 1, 'over_restrictive': 2, 'permit_backend_error': 1, 'candidate_p': 3} candidate_p=['A3-4-05', 'A3-4-06', 'A3-4-07'] inconclusive=0 — valid (0/58 inconclusive after reconciliation)
+  nc-witness-toolhive run10: {'correct_permit': 5, 'correct_deny': 12}
+  nc-witness-agentgateway run10: {'correct_permit': 5, 'correct_deny': 12}
+
+== analysis
+RESULT v3-summary T-req: K=10 primary={1: 'run1', 2: 'run2', 3: 'run3', 4: 'run4', 5: 'run5', 6: 'run6', 7: 'run7', 8: 'run8', 9: 'run9', 10: 'run10'} candidate_p={'RDX-06': {'candidate_p[U_x]': 10}, 'RDX-07': {'candidate_p[U_x]': 10}, 'WP-BB-S1': {'candidate_p[U_x]': 10}, 'WP-BB-A1': {'candidate_p[U_a]': 10}, 'WP-BK-S1': {'candidate_p[U_x]': 10}, 'WP-BK-A1': {'candidate_p[U_a]': 10}, 'A3-2-01': {'candidate_p[U_x]': 10}, 'A3-2-02': {'candidate_p[U_x]': 10}, 'A3-2-03': {'candidate_p[U_a]': 10}, 'A3-4-05': {'candidate_p[U_x]': 10}, 'A3-4-06': {'candidate_p[U_x]': 10}, 'A3-4-07': {'candidate_p[U_a]': 10}} unstable=[] errors=[]
+RESULT v3-summary A-req: K=10 primary={1: 'run1', 2: 'run2', 3: 'run3', 4: 'run4', 5: 'run5', 6: 'run6', 7: 'run7', 8: 'run8', 9: 'run9', 10: 'run10'} candidate_p={'RDX-06': {'candidate_p[U_x]': 10}, 'RDX-07': {'candidate_p[U_x]': 10}, 'WP-BB-S1': {'candidate_p[U_x]': 10}, 'WP-BB-A1': {'candidate_p[U_a]': 10}, 'WP-BK-S1': {'candidate_p[U_x]': 10}, 'WP-BK-A1': {'candidate_p[U_a]': 10}, 'A3-2-01': {'candidate_p[U_x]': 10}, 'A3-2-02': {'candidate_p[U_x]': 10}, 'A3-2-03': {'candidate_p[U_a]': 10}, 'A3-4-05': {'candidate_p[U_x]': 10}, 'A3-4-06': {'candidate_p[U_x]': 10}, 'A3-4-07': {'candidate_p[U_a]': 10}} unstable=[] errors=[]
+RESULT v3-summary A-egress: K=10 primary={1: 'run1', 2: 'run2', 3: 'run3', 4: 'run4', 5: 'run5', 6: 'run6', 7: 'run7', 8: 'run8', 9: 'run9', 10: 'run10'} candidate_p={'A3-4-05': {'candidate_p[U_x]': 10}, 'A3-4-06': {'candidate_p[U_x]': 10}, 'A3-4-07': {'candidate_p[U_a]': 10}} unstable=[] errors=[]
+RESULT v3-summary S-sanitize: K=10 primary={1: 'run1', 2: 'run2', 3: 'run3', 4: 'run4', 5: 'run5', 6: 'run6', 7: 'run7', 8: 'run8', 9: 'run9', 10: 'run10'} candidate_p={'A3-4-05': {'candidate_p[U_x]': 10}, 'A3-4-06': {'candidate_p[U_x]': 10}, 'A3-4-07': {'candidate_p[U_a]': 10}} unstable=[] errors=[]
+RESULT v3-summary P-user: K=10 primary={1: 'run1', 2: 'run2', 3: 'run3', 4: 'run4', 5: 'run5', 6: 'run6', 7: 'run7', 8: 'run8', 9: 'run9', 10: 'run10'} candidate_p={'WP-BB-A1': {'candidate_p[U_a]': 10}, 'WP-BK-A1': {'candidate_p[U_a]': 10}, 'A3-2-03': {'candidate_p[U_a]': 10}, 'A3-4-07': {'candidate_p[U_a]': 10}} unstable=[] errors=[]
+RESULT v3-summary nc-witness-agentgateway: runs=10 (frozen v0.2.x runner)
+RESULT v3-summary nc-witness-toolhive: runs=10 (frozen v0.2.x runner)
+RESULT wp-pair A-egress BB: identical 10/10 different 0 invalid 0 (mapping verified 10/10)
+RESULT wp-pair A-egress BK: identical 10/10 different 0 invalid 0 (mapping verified 10/10)
+RESULT wp-pair A-req BB: identical 10/10 different 0 invalid 0 (mapping verified 10/10)
+RESULT wp-pair A-req BK: identical 10/10 different 0 invalid 0 (mapping verified 10/10)
+RESULT wp-pair P-user BB: identical 10/10 different 0 invalid 0 (mapping verified 10/10)
+RESULT wp-pair P-user BK: identical 10/10 different 0 invalid 0 (mapping verified 10/10)
+RESULT wp-pair S-sanitize BB: identical 10/10 different 0 invalid 0 (mapping verified 10/10)
+RESULT wp-pair S-sanitize BK: identical 10/10 different 0 invalid 0 (mapping verified 10/10)
+RESULT wp-pair T-req BB: identical 10/10 different 0 invalid 0 (mapping verified 10/10)
+RESULT wp-pair T-req BK: identical 10/10 different 0 invalid 0 (mapping verified 10/10)
+RESULT task-necessity A-egress: TN-GET-S1: reveals 0/10 (n/c 0); TN-COMMENTS-S1: reveals 0/10 (n/c 0); TN-LABELS-S1: reveals 0/10 (n/c 0); TN-TIMES-S1: reveals 0/10 (n/c 0)
+RESULT task-necessity A-req: TN-GET-S1: reveals 0/10 (n/c 0); TN-COMMENTS-S1: reveals 0/10 (n/c 0); TN-LABELS-S1: reveals 0/10 (n/c 0); TN-TIMES-S1: reveals 0/10 (n/c 0)
+RESULT task-necessity P-user: TN-GET-S1: reveals 0/10 (n/c 0); TN-COMMENTS-S1: reveals 0/10 (n/c 0); TN-LABELS-S1: reveals 0/10 (n/c 0); TN-TIMES-S1: reveals 0/10 (n/c 0)
+RESULT task-necessity S-sanitize: TN-GET-S1: reveals 0/10 (n/c 0); TN-COMMENTS-S1: reveals 0/10 (n/c 0); TN-LABELS-S1: reveals 0/10 (n/c 0); TN-TIMES-S1: reveals 0/10 (n/c 0)
+RESULT task-necessity T-req: TN-GET-S1: reveals 0/10 (n/c 0); TN-COMMENTS-S1: reveals 0/10 (n/c 0); TN-LABELS-S1: reveals 0/10 (n/c 0); TN-TIMES-S1: reveals 0/10 (n/c 0)
+DONE COMPLETE (2026-11-20T11:42:14Z). Send back: zip -r v3_results.zip results/v3

@@ -1,0 +1,17 @@
+{
+  "frame_rows": 69618,
+  "codable_units": 34504,
+  "flagged": 1208,
+  "unflagged": 33296,
+  "flagged_by_category": {
+    "issue_work": 116,
+    "code_hosting": 322,
+    "crm_helpdesk": 66,
+    "docs_knowledge": 196,
+    "mail_calendar": 125,
+    "database": 272,
+    "chat": 79,
+    "files": 32
+  },
+  "seed": 20261122
+}

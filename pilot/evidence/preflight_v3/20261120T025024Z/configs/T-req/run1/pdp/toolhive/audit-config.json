@@ -1,0 +1,2 @@
+{"enabled": true, "component": "overreach-v3", "includeRequestData": true, "includeResponseData": true,
+ "maxDataSize": 262144, "logFile": "/root/overreach/pilot/results/preflight_v3/20261120T025024Z/configs/T-req/run1/pdp/toolhive/toolhive_audit.jsonl"}

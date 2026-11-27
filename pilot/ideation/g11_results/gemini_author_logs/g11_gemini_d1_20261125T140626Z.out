@@ -1,0 +1,2 @@
+nohup: ignoring input
+  1/1 B0/gemini/a07: policy (tries 2, stop ['CONTINUATION', 'STOP'], output tokens [32768, 29700], $0.67; Gemini authors so far $0.67)

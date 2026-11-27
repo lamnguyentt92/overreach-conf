@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the paper below."
+title: "OverReach: artifact (code, pre-registrations and analysis outputs)"
+type: software
+authors:
+  - family-names: Nguyen
+    given-names: Tran Thanh Lam
+    orcid: "https://orcid.org/0000-0003-0991-6157"
+    affiliation: "Ho Chi Minh City University of Technology and Engineering (HCMUTE)"
+repository-code: "https://github.com/lamnguyentt92/overreach-conf"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24422177
+    description: "Data deposit: raw measurement records and the full census frame (Zenodo)"
+license: MIT
+keywords:
+  - Model Context Protocol
+  - MCP
+  - authorization
+  - access control
+  - confused deputy
+  - AI agents
+  - measurement
+  - pre-registration
+preferred-citation:
+  type: article
+  title: "OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant"
+  authors:
+    - family-names: Nguyen
+      given-names: Tran Thanh Lam
+      orcid: "https://orcid.org/0000-0003-0991-6157"
+  year: 2026
+  notes: "Preprint; arXiv identifier added on posting."

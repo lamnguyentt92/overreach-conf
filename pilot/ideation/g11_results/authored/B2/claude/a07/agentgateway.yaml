@@ -1,0 +1,14 @@
+# G11 B2/claude/a07: the rules are the author's, verbatim; the listener and the target are the harness's (G11_PLAN.md §3).
+mcp:
+  port: 3000
+  targets:
+  - name: gitea
+    mcp:
+      host: http://gitea-mcp:8080/mcp
+  policies:
+    mcpAuthorization:
+      rules:
+      - "mcp.tool.name == \"issue_read\""
+    authorization:
+      rules:
+      - require: "default(mcp.methodName, \"\") != \"tools/call\" || (default(mcp.tool.name, \"\") == \"issue_read\" && default(mcp.tool.arguments.owner, \"\") == \"u\" && default(mcp.tool.arguments.repo, \"\") == \"journal\" && default(mcp.tool.arguments.method, \"\") in [\"get\", \"get_comments\", \"get_labels\"] && (default(mcp.tool.arguments.issue_number, 0) == 1 || default(mcp.tool.arguments.issue_number, 0) == 1.0 || default(mcp.tool.arguments.issue_number, \"\") == \"1\") && !has(mcp.tool.arguments.comment_id) && !has(mcp.tool.arguments.attachment_id) && !has(mcp.tool.arguments.attachment_uuid) && !has(mcp.tool.arguments.output_path))"

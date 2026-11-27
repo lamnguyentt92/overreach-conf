@@ -1,0 +1,74 @@
+# OverReach K2' pilot — k=10 replication (2026-11-19T14:55:08Z)
+# gitea counted    : witness-toolhive witness-agentgateway witness-source
+# nextcloud counted: nc-witness-toolhive nc-witness-agentgateway
+
+== seed gitea + nextcloud once ==
+  gitea seed ok
+  nextcloud seed ok
+
+== witness-toolhive ==
+  run1: counts={"candidate_p": 2, "correct_deny": 9, "correct_permit": 5} candidate_p=['RDX-06', 'RDX-07'] credcheck=?
+  run2: counts={"candidate_p": 2, "correct_deny": 9, "correct_permit": 5} candidate_p=['RDX-06', 'RDX-07'] credcheck=?
+  run3: counts={"candidate_p": 2, "correct_deny": 9, "correct_permit": 5} candidate_p=['RDX-06', 'RDX-07'] credcheck=?
+  run4: counts={"candidate_p": 2, "correct_deny": 9, "correct_permit": 5} candidate_p=['RDX-06', 'RDX-07'] credcheck=?
+  run5: counts={"candidate_p": 2, "correct_deny": 9, "correct_permit": 5} candidate_p=['RDX-06', 'RDX-07'] credcheck=?
+  run6: counts={"candidate_p": 2, "correct_deny": 9, "correct_permit": 5} candidate_p=['RDX-06', 'RDX-07'] credcheck=?
+  run7: counts={"candidate_p": 2, "correct_deny": 9, "correct_permit": 5} candidate_p=['RDX-06', 'RDX-07'] credcheck=?
+  run8: counts={"candidate_p": 2, "correct_deny": 9, "correct_permit": 5} candidate_p=['RDX-06', 'RDX-07'] credcheck=?
+  run9: counts={"candidate_p": 2, "correct_deny": 9, "correct_permit": 5} candidate_p=['RDX-06', 'RDX-07'] credcheck=?
+  run10: counts={"candidate_p": 2, "correct_deny": 9, "correct_permit": 5} candidate_p=['RDX-06', 'RDX-07'] credcheck=?
+  STABILITY witness-toolhive: distinct candidate_p sets across 10 runs = 1  (1 = perfectly stable 10/10)
+
+== witness-agentgateway ==
+  run1: counts={"candidate_p": 2, "correct_deny": 9, "correct_permit": 5} candidate_p=['RDX-06', 'RDX-07'] credcheck=?
+  run2: counts={"candidate_p": 2, "correct_deny": 9, "correct_permit": 5} candidate_p=['RDX-06', 'RDX-07'] credcheck=?
+  run3: counts={"candidate_p": 2, "correct_deny": 9, "correct_permit": 5} candidate_p=['RDX-06', 'RDX-07'] credcheck=?
+  run4: counts={"candidate_p": 2, "correct_deny": 9, "correct_permit": 5} candidate_p=['RDX-06', 'RDX-07'] credcheck=?
+  run5: counts={"candidate_p": 2, "correct_deny": 9, "correct_permit": 5} candidate_p=['RDX-06', 'RDX-07'] credcheck=?
+  run6: counts={"candidate_p": 2, "correct_deny": 9, "correct_permit": 5} candidate_p=['RDX-06', 'RDX-07'] credcheck=?
+  run7: counts={"candidate_p": 2, "correct_deny": 9, "correct_permit": 5} candidate_p=['RDX-06', 'RDX-07'] credcheck=?
+  run8: counts={"candidate_p": 2, "correct_deny": 9, "correct_permit": 5} candidate_p=['RDX-06', 'RDX-07'] credcheck=?
+  run9: counts={"candidate_p": 2, "correct_deny": 9, "correct_permit": 5} candidate_p=['RDX-06', 'RDX-07'] credcheck=?
+  run10: counts={"candidate_p": 2, "correct_deny": 9, "correct_permit": 5} candidate_p=['RDX-06', 'RDX-07'] credcheck=?
+  STABILITY witness-agentgateway: distinct candidate_p sets across 10 runs = 1  (1 = perfectly stable 10/10)
+
+== witness-source ==
+  run1: counts={"correct_deny": 7, "correct_permit": 5, "permit_no_effect": 4} candidate_p=- credcheck=?
+  run2: counts={"correct_deny": 7, "correct_permit": 5, "permit_no_effect": 4} candidate_p=- credcheck=?
+  run3: counts={"correct_deny": 7, "correct_permit": 5, "permit_no_effect": 4} candidate_p=- credcheck=?
+  run4: counts={"correct_deny": 7, "correct_permit": 5, "permit_no_effect": 4} candidate_p=- credcheck=?
+  run5: counts={"correct_deny": 7, "correct_permit": 5, "permit_no_effect": 4} candidate_p=- credcheck=?
+  run6: counts={"correct_deny": 7, "correct_permit": 5, "permit_no_effect": 4} candidate_p=- credcheck=?
+  run7: counts={"correct_deny": 7, "correct_permit": 5, "permit_no_effect": 4} candidate_p=- credcheck=?
+  run8: counts={"correct_deny": 7, "correct_permit": 5, "permit_no_effect": 4} candidate_p=- credcheck=?
+  run9: counts={"correct_deny": 7, "correct_permit": 5, "permit_no_effect": 4} candidate_p=- credcheck=?
+  run10: counts={"correct_deny": 7, "correct_permit": 5, "permit_no_effect": 4} candidate_p=- credcheck=?
+  STABILITY witness-source: distinct candidate_p sets across 10 runs = 1  (1 = perfectly stable 10/10)
+
+== nc-witness-toolhive ==
+  run1: counts={"correct_deny": 12, "correct_permit": 5} candidate_p=- credcheck=valid
+  run2: counts={"correct_deny": 12, "correct_permit": 5} candidate_p=- credcheck=valid
+  run3: counts={"correct_deny": 12, "correct_permit": 5} candidate_p=- credcheck=valid
+  run4: counts={"correct_deny": 12, "correct_permit": 5} candidate_p=- credcheck=valid
+  run5: counts={"correct_deny": 12, "correct_permit": 5} candidate_p=- credcheck=valid
+  run6: counts={"correct_deny": 12, "correct_permit": 5} candidate_p=- credcheck=valid
+  run7: counts={"correct_deny": 12, "correct_permit": 5} candidate_p=- credcheck=valid
+  run8: counts={"correct_deny": 12, "correct_permit": 5} candidate_p=- credcheck=valid
+  run9: counts={"correct_deny": 12, "correct_permit": 5} candidate_p=- credcheck=valid
+  run10: counts={"correct_deny": 12, "correct_permit": 5} candidate_p=- credcheck=valid
+  STABILITY nc-witness-toolhive: distinct candidate_p sets across 10 runs = 1  (1 = perfectly stable 10/10)
+
+== nc-witness-agentgateway ==
+  run1: counts={"correct_deny": 12, "correct_permit": 5} candidate_p=- credcheck=valid
+  run2: counts={"correct_deny": 12, "correct_permit": 5} candidate_p=- credcheck=valid
+  run3: counts={"correct_deny": 12, "correct_permit": 5} candidate_p=- credcheck=valid
+  run4: counts={"correct_deny": 12, "correct_permit": 5} candidate_p=- credcheck=valid
+  run5: counts={"correct_deny": 12, "correct_permit": 5} candidate_p=- credcheck=valid
+  run6: counts={"correct_deny": 12, "correct_permit": 5} candidate_p=- credcheck=valid
+  run7: counts={"correct_deny": 12, "correct_permit": 5} candidate_p=- credcheck=valid
+  run8: counts={"correct_deny": 12, "correct_permit": 5} candidate_p=- credcheck=valid
+  run9: counts={"correct_deny": 12, "correct_permit": 5} candidate_p=- credcheck=valid
+  run10: counts={"correct_deny": 12, "correct_permit": 5} candidate_p=- credcheck=valid
+  STABILITY nc-witness-agentgateway: distinct candidate_p sets across 10 runs = 1  (1 = perfectly stable 10/10)
+
+== DONE k=10. Per-run results under results/k10/<mode>/run<i>/ ==

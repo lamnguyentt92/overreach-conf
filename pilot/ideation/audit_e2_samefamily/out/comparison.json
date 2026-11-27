@@ -1,0 +1,27 @@
+{
+ "cells_compared": {
+  "claim_counts": 30,
+  "claim_levels": 20,
+  "claim_per_run": 200,
+  "delivery_units": 5,
+  "delivery_units_rows (informational)": 190,
+  "doff_backend_outcomes": 18,
+  "e2a_C1_counts": 6,
+  "e2a_C1_level": 60,
+  "e2a_C34_counts": 9,
+  "e2a_C34_outcome": 90,
+  "e2a_n_valid": 3,
+  "e2a_verdict_counts": 126,
+  "existence_bit": 5,
+  "n_valid": 5,
+  "pdp_attributed": 72,
+  "pdp_unattributed": 72,
+  "repeatable": 20,
+  "smoke_case_match": 17,
+  "smoke_result": 1,
+  "verdict_counts": 90,
+  "verdict_modal": 90
+ },
+ "differences": [],
+ "total": 1129
+}

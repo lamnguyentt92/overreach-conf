@@ -1,0 +1,63 @@
+{
+ "brief_sha256": "2d7ee9132081b0d977b7c5f0f6683e8214b2c75d63274a1b729f48cf36558e8c",
+ "config": "G11_DEVIATION_1: thinkingLevel MEDIUM (model default, pinned), maxOutputTokens 131072, request timeout 3600 s, no retry on transport errors, two retries on HTTP 429/5xx",
+ "model": "gemini-4-carbon",
+ "slot": {
+  "brief": "B0",
+  "family": "gemini",
+  "index": 6
+ },
+ "tries": [
+  {
+   "attempts": [
+    {
+     "request_id": null,
+     "status": 200,
+     "t": "2026-11-25T14:06:27Z"
+    }
+   ],
+   "config": "G11_DEVIATION_1: thinkingLevel MEDIUM (model default, pinned), maxOutputTokens 131072, request timeout 3600 s, no retry on transport errors, two retries on HTTP 429/5xx",
+   "reported_model": "gemini-4-carbon",
+   "request_id": null,
+   "response_id": "Y-sGa4HTDsaC3LUPlJWAuAY",
+   "stop": "CONTINUATION",
+   "usage": {
+    "candidatesTokenCount": 3,
+    "promptTokenCount": 10877,
+    "thoughtsTokenCount": 32765,
+    "totalTokenCount": 43645
+   }
+  },
+  {
+   "attempts": [
+    {
+     "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"Deadline expired before operation could complete.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+     "status": 503,
+     "t": "2026-11-25T14:13:27Z"
+    },
+    {
+     "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"Deadline expired before operation could complete.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+     "status": 503,
+     "t": "2026-11-25T14:33:37Z"
+    },
+    {
+     "request_id": null,
+     "status": 200,
+     "t": "2026-11-25T14:54:07Z"
+    }
+   ],
+   "config": "G11_DEVIATION_1: thinkingLevel MEDIUM (model default, pinned), maxOutputTokens 131072, request timeout 3600 s, no retry on transport errors, two retries on HTTP 429/5xx",
+   "reported_model": "gemini-4-carbon",
+   "request_id": null,
+   "response_id": "kPYGa4qLE6TUz7sP9vS34Ak",
+   "stop": "STOP",
+   "usage": {
+    "candidatesTokenCount": 1208,
+    "promptTokenCount": 10877,
+    "thoughtsTokenCount": 28492,
+    "totalTokenCount": 40577
+   }
+  }
+ ],
+ "variant": ""
+}

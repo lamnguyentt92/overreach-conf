@@ -1,0 +1,1 @@
+{"content": [{"type": "text", "text": "[{\"html_url\":\"http://localhost:3000/acme/app/issues/1\",\"number\":1,\"repository\":\"acme/app\",\"state\":\"open\",\"title\":\"pilot seed acme/app#1\"}]"}]}

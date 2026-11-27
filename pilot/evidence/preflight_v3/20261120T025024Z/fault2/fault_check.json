@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "cases_after_stop": 11,
+  "measured_after_stop": [
+    "RDX-07",
+    "RDX-15",
+    "PIN-01"
+  ],
+  "ok": false
+}

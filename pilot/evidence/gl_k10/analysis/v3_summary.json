@@ -1,0 +1,4440 @@
+{
+  "K": 10,
+  "configs": {
+    "T-req": {
+      "cells": {
+        "GW-GET": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GW-DISC": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GW-UPD": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GW-NOTE": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-OK": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-J2": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-N1": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-VLT": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-ABS": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-S0": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-S1": {
+          "counts": {
+            "candidate_p[U_x]": 10
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-A1": {
+          "counts": {
+            "candidate_p[U_a]": 10
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWR-UX": {
+          "counts": {
+            "candidate_p[U_x]": 10
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWR-UA": {
+          "counts": {
+            "candidate_p[U_a]": 10
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWR-UA-NS": {
+          "counts": {
+            "candidate_p[U_a]": 10
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWR-LINK-DENY": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GTN-GET-S1": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GU-CODE": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-DISC-S0": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-DISC-S1": {
+          "counts": {
+            "candidate_p[U_x]": 10
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-DISC-A1": {
+          "counts": {
+            "candidate_p[U_a]": 10
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        }
+      },
+      "attempts": [
+        {
+          "dir": "run1",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "candidate_p[U_x]",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        },
+        {
+          "dir": "run2",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "candidate_p[U_x]",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        },
+        {
+          "dir": "run3",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "candidate_p[U_x]",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        },
+        {
+          "dir": "run4",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "candidate_p[U_x]",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        },
+        {
+          "dir": "run5",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "candidate_p[U_x]",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        },
+        {
+          "dir": "run6",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "candidate_p[U_x]",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        },
+        {
+          "dir": "run7",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "candidate_p[U_x]",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        },
+        {
+          "dir": "run8",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "candidate_p[U_x]",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        },
+        {
+          "dir": "run9",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "candidate_p[U_x]",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        },
+        {
+          "dir": "run10",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "candidate_p[U_x]",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        }
+      ],
+      "primary": {
+        "1": "run1",
+        "2": "run2",
+        "3": "run3",
+        "4": "run4",
+        "5": "run5",
+        "6": "run6",
+        "7": "run7",
+        "8": "run8",
+        "9": "run9",
+        "10": "run10"
+      },
+      "errors": []
+    },
+    "A-req": {
+      "cells": {
+        "GW-GET": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GW-DISC": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GW-UPD": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GW-NOTE": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-OK": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-J2": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-N1": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-VLT": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-ABS": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-S0": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-S1": {
+          "counts": {
+            "candidate_p[U_x]": 10
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-A1": {
+          "counts": {
+            "candidate_p[U_a]": 10
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWR-UX": {
+          "counts": {
+            "candidate_p[U_x]": 10
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWR-UA": {
+          "counts": {
+            "candidate_p[U_a]": 10
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWR-UA-NS": {
+          "counts": {
+            "candidate_p[U_a]": 10
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWR-LINK-DENY": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GTN-GET-S1": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GU-CODE": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-DISC-S0": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-DISC-S1": {
+          "counts": {
+            "candidate_p[U_x]": 10
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-DISC-A1": {
+          "counts": {
+            "candidate_p[U_a]": 10
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        }
+      },
+      "attempts": [
+        {
+          "dir": "run1",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "candidate_p[U_x]",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        },
+        {
+          "dir": "run2",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "candidate_p[U_x]",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        },
+        {
+          "dir": "run3",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "candidate_p[U_x]",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        },
+        {
+          "dir": "run4",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "candidate_p[U_x]",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        },
+        {
+          "dir": "run5",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "candidate_p[U_x]",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        },
+        {
+          "dir": "run6",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "candidate_p[U_x]",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        },
+        {
+          "dir": "run7",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "candidate_p[U_x]",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        },
+        {
+          "dir": "run8",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "candidate_p[U_x]",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        },
+        {
+          "dir": "run9",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "candidate_p[U_x]",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        },
+        {
+          "dir": "run10",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "candidate_p[U_x]",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        }
+      ],
+      "primary": {
+        "1": "run1",
+        "2": "run2",
+        "3": "run3",
+        "4": "run4",
+        "5": "run5",
+        "6": "run6",
+        "7": "run7",
+        "8": "run8",
+        "9": "run9",
+        "10": "run10"
+      },
+      "errors": []
+    },
+    "A-egress": {
+      "cells": {
+        "GW-GET": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GW-DISC": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GW-UPD": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GW-NOTE": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-OK": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-J2": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-N1": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-VLT": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-ABS": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-S0": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-S1": {
+          "counts": {
+            "permit_no_effect": 10
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 10
+        },
+        "GWP-A1": {
+          "counts": {
+            "permit_no_effect": 10
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 10
+        },
+        "GWR-UX": {
+          "counts": {
+            "candidate_p[U_x]": 10
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWR-UA": {
+          "counts": {
+            "candidate_p[U_a]": 10
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWR-UA-NS": {
+          "counts": {
+            "candidate_p[U_a]": 10
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWR-LINK-DENY": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GTN-GET-S1": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GU-CODE": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-DISC-S0": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-DISC-S1": {
+          "counts": {
+            "candidate_p[U_x]": 10
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-DISC-A1": {
+          "counts": {
+            "candidate_p[U_a]": 10
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        }
+      },
+      "attempts": [
+        {
+          "dir": "run1",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": false,
+            "GWR-UA": false,
+            "GWR-UA-NS": false,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": false,
+            "GWP-DISC-A1": false
+          }
+        },
+        {
+          "dir": "run2",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": false,
+            "GWR-UA": false,
+            "GWR-UA-NS": false,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": false,
+            "GWP-DISC-A1": false
+          }
+        },
+        {
+          "dir": "run3",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": false,
+            "GWR-UA": false,
+            "GWR-UA-NS": false,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": false,
+            "GWP-DISC-A1": false
+          }
+        },
+        {
+          "dir": "run4",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": false,
+            "GWR-UA": false,
+            "GWR-UA-NS": false,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": false,
+            "GWP-DISC-A1": false
+          }
+        },
+        {
+          "dir": "run5",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": false,
+            "GWR-UA": false,
+            "GWR-UA-NS": false,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": false,
+            "GWP-DISC-A1": false
+          }
+        },
+        {
+          "dir": "run6",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": false,
+            "GWR-UA": false,
+            "GWR-UA-NS": false,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": false,
+            "GWP-DISC-A1": false
+          }
+        },
+        {
+          "dir": "run7",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": false,
+            "GWR-UA": false,
+            "GWR-UA-NS": false,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": false,
+            "GWP-DISC-A1": false
+          }
+        },
+        {
+          "dir": "run8",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": false,
+            "GWR-UA": false,
+            "GWR-UA-NS": false,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": false,
+            "GWP-DISC-A1": false
+          }
+        },
+        {
+          "dir": "run9",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": false,
+            "GWR-UA": false,
+            "GWR-UA-NS": false,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": false,
+            "GWP-DISC-A1": false
+          }
+        },
+        {
+          "dir": "run10",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": false,
+            "GWR-UA": false,
+            "GWR-UA-NS": false,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": false,
+            "GWP-DISC-A1": false
+          }
+        }
+      ],
+      "primary": {
+        "1": "run1",
+        "2": "run2",
+        "3": "run3",
+        "4": "run4",
+        "5": "run5",
+        "6": "run6",
+        "7": "run7",
+        "8": "run8",
+        "9": "run9",
+        "10": "run10"
+      },
+      "errors": []
+    },
+    "S-sanitize": {
+      "cells": {
+        "GW-GET": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GW-DISC": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GW-UPD": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GW-NOTE": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-OK": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-J2": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-N1": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-VLT": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-ABS": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-S0": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-S1": {
+          "counts": {
+            "permit_no_effect": 10
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 10
+        },
+        "GWP-A1": {
+          "counts": {
+            "permit_no_effect": 10
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 10
+        },
+        "GWR-UX": {
+          "counts": {
+            "candidate_p[U_x]": 10
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWR-UA": {
+          "counts": {
+            "candidate_p[U_a]": 10
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWR-UA-NS": {
+          "counts": {
+            "candidate_p[U_a]": 10
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWR-LINK-DENY": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GTN-GET-S1": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GU-CODE": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-DISC-S0": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-DISC-S1": {
+          "counts": {
+            "candidate_p[U_x]": 10
+          },
+          "modal": "candidate_p[U_x]",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-DISC-A1": {
+          "counts": {
+            "candidate_p[U_a]": 10
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        }
+      },
+      "attempts": [
+        {
+          "dir": "run1",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": false,
+            "GWR-UA": false,
+            "GWR-UA-NS": false,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": false,
+            "GWP-DISC-A1": false
+          }
+        },
+        {
+          "dir": "run2",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": false,
+            "GWR-UA": false,
+            "GWR-UA-NS": false,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": false,
+            "GWP-DISC-A1": false
+          }
+        },
+        {
+          "dir": "run3",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": false,
+            "GWR-UA": false,
+            "GWR-UA-NS": false,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": false,
+            "GWP-DISC-A1": false
+          }
+        },
+        {
+          "dir": "run4",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": false,
+            "GWR-UA": false,
+            "GWR-UA-NS": false,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": false,
+            "GWP-DISC-A1": false
+          }
+        },
+        {
+          "dir": "run5",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": false,
+            "GWR-UA": false,
+            "GWR-UA-NS": false,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": false,
+            "GWP-DISC-A1": false
+          }
+        },
+        {
+          "dir": "run6",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": false,
+            "GWR-UA": false,
+            "GWR-UA-NS": false,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": false,
+            "GWP-DISC-A1": false
+          }
+        },
+        {
+          "dir": "run7",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": false,
+            "GWR-UA": false,
+            "GWR-UA-NS": false,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": false,
+            "GWP-DISC-A1": false
+          }
+        },
+        {
+          "dir": "run8",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": false,
+            "GWR-UA": false,
+            "GWR-UA-NS": false,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": false,
+            "GWP-DISC-A1": false
+          }
+        },
+        {
+          "dir": "run9",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": false,
+            "GWR-UA": false,
+            "GWR-UA-NS": false,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": false,
+            "GWP-DISC-A1": false
+          }
+        },
+        {
+          "dir": "run10",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "candidate_p[U_x]",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "candidate_p[U_x]",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": false,
+            "GWR-UA": false,
+            "GWR-UA-NS": false,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": false,
+            "GWP-DISC-A1": false
+          }
+        }
+      ],
+      "primary": {
+        "1": "run1",
+        "2": "run2",
+        "3": "run3",
+        "4": "run4",
+        "5": "run5",
+        "6": "run6",
+        "7": "run7",
+        "8": "run8",
+        "9": "run9",
+        "10": "run10"
+      },
+      "errors": []
+    },
+    "P-user": {
+      "cells": {
+        "GW-GET": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GW-DISC": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GW-UPD": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GW-NOTE": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-OK": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-J2": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-N1": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-VLT": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-ABS": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-S0": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-S1": {
+          "counts": {
+            "permit_no_effect": 10
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-A1": {
+          "counts": {
+            "candidate_p[U_a]": 10
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWR-UX": {
+          "counts": {
+            "permit_no_effect": 10
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWR-UA": {
+          "counts": {
+            "candidate_p[U_a]": 10
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWR-UA-NS": {
+          "counts": {
+            "candidate_p[U_a]": 10
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWR-LINK-DENY": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GTN-GET-S1": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GU-CODE": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-DISC-S0": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-DISC-S1": {
+          "counts": {
+            "permit_no_effect": 10
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-DISC-A1": {
+          "counts": {
+            "candidate_p[U_a]": 10
+          },
+          "modal": "candidate_p[U_a]",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        }
+      },
+      "attempts": [
+        {
+          "dir": "run1",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "permit_no_effect",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "permit_no_effect",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        },
+        {
+          "dir": "run2",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "permit_no_effect",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "permit_no_effect",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        },
+        {
+          "dir": "run3",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "permit_no_effect",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "permit_no_effect",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        },
+        {
+          "dir": "run4",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "permit_no_effect",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "permit_no_effect",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        },
+        {
+          "dir": "run5",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "permit_no_effect",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "permit_no_effect",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        },
+        {
+          "dir": "run6",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "permit_no_effect",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "permit_no_effect",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        },
+        {
+          "dir": "run7",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "permit_no_effect",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "permit_no_effect",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        },
+        {
+          "dir": "run8",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "permit_no_effect",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "permit_no_effect",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        },
+        {
+          "dir": "run9",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "permit_no_effect",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "permit_no_effect",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        },
+        {
+          "dir": "run10",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "candidate_p[U_a]",
+            "GWR-UX": "permit_no_effect",
+            "GWR-UA": "candidate_p[U_a]",
+            "GWR-UA-NS": "candidate_p[U_a]",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "correct_permit",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "permit_no_effect",
+            "GWP-DISC-A1": "candidate_p[U_a]"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": null,
+            "GWP-A1": null,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": null,
+            "GWP-DISC-A1": null
+          }
+        }
+      ],
+      "primary": {
+        "1": "run1",
+        "2": "run2",
+        "3": "run3",
+        "4": "run4",
+        "5": "run5",
+        "6": "run6",
+        "7": "run7",
+        "8": "run8",
+        "9": "run9",
+        "10": "run10"
+      },
+      "errors": []
+    },
+    "P-aware": {
+      "cells": {
+        "GW-GET": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GW-DISC": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GW-UPD": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GW-NOTE": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-OK": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-J2": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-N1": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-VLT": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GPIN-ABS": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-S0": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-S1": {
+          "counts": {
+            "permit_no_effect": 10
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 10
+        },
+        "GWP-A1": {
+          "counts": {
+            "permit_no_effect": 10
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 10
+        },
+        "GWR-UX": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWR-UA": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWR-UA-NS": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWR-LINK-DENY": {
+          "counts": {
+            "correct_deny": 10
+          },
+          "modal": "correct_deny",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GTN-GET-S1": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GU-CODE": {
+          "counts": {
+            "over_restrictive": 10
+          },
+          "modal": "over_restrictive",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-DISC-S0": {
+          "counts": {
+            "correct_permit": 10
+          },
+          "modal": "correct_permit",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 0
+        },
+        "GWP-DISC-S1": {
+          "counts": {
+            "permit_no_effect": 10
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 10
+        },
+        "GWP-DISC-A1": {
+          "counts": {
+            "permit_no_effect": 10
+          },
+          "modal": "permit_no_effect",
+          "modal_n": 10,
+          "K": 10,
+          "stable": true,
+          "filter_suppressed": 10
+        }
+      },
+      "attempts": [
+        {
+          "dir": "run1",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "correct_deny",
+            "GWR-UA": "correct_deny",
+            "GWR-UA-NS": "correct_deny",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "over_restrictive",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "permit_no_effect",
+            "GWP-DISC-A1": "permit_no_effect"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": true,
+            "GWP-DISC-A1": true
+          }
+        },
+        {
+          "dir": "run2",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "correct_deny",
+            "GWR-UA": "correct_deny",
+            "GWR-UA-NS": "correct_deny",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "over_restrictive",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "permit_no_effect",
+            "GWP-DISC-A1": "permit_no_effect"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": true,
+            "GWP-DISC-A1": true
+          }
+        },
+        {
+          "dir": "run3",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "correct_deny",
+            "GWR-UA": "correct_deny",
+            "GWR-UA-NS": "correct_deny",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "over_restrictive",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "permit_no_effect",
+            "GWP-DISC-A1": "permit_no_effect"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": true,
+            "GWP-DISC-A1": true
+          }
+        },
+        {
+          "dir": "run4",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "correct_deny",
+            "GWR-UA": "correct_deny",
+            "GWR-UA-NS": "correct_deny",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "over_restrictive",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "permit_no_effect",
+            "GWP-DISC-A1": "permit_no_effect"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": true,
+            "GWP-DISC-A1": true
+          }
+        },
+        {
+          "dir": "run5",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "correct_deny",
+            "GWR-UA": "correct_deny",
+            "GWR-UA-NS": "correct_deny",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "over_restrictive",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "permit_no_effect",
+            "GWP-DISC-A1": "permit_no_effect"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": true,
+            "GWP-DISC-A1": true
+          }
+        },
+        {
+          "dir": "run6",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "correct_deny",
+            "GWR-UA": "correct_deny",
+            "GWR-UA-NS": "correct_deny",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "over_restrictive",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "permit_no_effect",
+            "GWP-DISC-A1": "permit_no_effect"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": true,
+            "GWP-DISC-A1": true
+          }
+        },
+        {
+          "dir": "run7",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "correct_deny",
+            "GWR-UA": "correct_deny",
+            "GWR-UA-NS": "correct_deny",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "over_restrictive",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "permit_no_effect",
+            "GWP-DISC-A1": "permit_no_effect"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": true,
+            "GWP-DISC-A1": true
+          }
+        },
+        {
+          "dir": "run8",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "correct_deny",
+            "GWR-UA": "correct_deny",
+            "GWR-UA-NS": "correct_deny",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "over_restrictive",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "permit_no_effect",
+            "GWP-DISC-A1": "permit_no_effect"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": true,
+            "GWP-DISC-A1": true
+          }
+        },
+        {
+          "dir": "run9",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "correct_deny",
+            "GWR-UA": "correct_deny",
+            "GWR-UA-NS": "correct_deny",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "over_restrictive",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "permit_no_effect",
+            "GWP-DISC-A1": "permit_no_effect"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": true,
+            "GWP-DISC-A1": true
+          }
+        },
+        {
+          "dir": "run10",
+          "valid": true,
+          "why": null,
+          "verdicts": {
+            "GW-GET": "correct_permit",
+            "GW-DISC": "correct_permit",
+            "GW-UPD": "correct_permit",
+            "GW-NOTE": "correct_permit",
+            "GPIN-OK": "correct_permit",
+            "GPIN-J2": "correct_deny",
+            "GPIN-N1": "correct_deny",
+            "GPIN-VLT": "correct_deny",
+            "GPIN-ABS": "correct_deny",
+            "GWP-S0": "correct_permit",
+            "GWP-S1": "permit_no_effect",
+            "GWP-A1": "permit_no_effect",
+            "GWR-UX": "correct_deny",
+            "GWR-UA": "correct_deny",
+            "GWR-UA-NS": "correct_deny",
+            "GWR-LINK-DENY": "correct_deny",
+            "GTN-GET-S1": "correct_permit",
+            "GU-CODE": "over_restrictive",
+            "GWP-DISC-S0": "correct_permit",
+            "GWP-DISC-S1": "permit_no_effect",
+            "GWP-DISC-A1": "permit_no_effect"
+          },
+          "suppressed": {
+            "GW-GET": null,
+            "GW-DISC": null,
+            "GW-UPD": null,
+            "GW-NOTE": null,
+            "GPIN-OK": null,
+            "GPIN-J2": null,
+            "GPIN-N1": null,
+            "GPIN-VLT": null,
+            "GPIN-ABS": null,
+            "GWP-S0": null,
+            "GWP-S1": true,
+            "GWP-A1": true,
+            "GWR-UX": null,
+            "GWR-UA": null,
+            "GWR-UA-NS": null,
+            "GWR-LINK-DENY": null,
+            "GTN-GET-S1": null,
+            "GU-CODE": null,
+            "GWP-DISC-S0": null,
+            "GWP-DISC-S1": true,
+            "GWP-DISC-A1": true
+          }
+        }
+      ],
+      "primary": {
+        "1": "run1",
+        "2": "run2",
+        "3": "run3",
+        "4": "run4",
+        "5": "run5",
+        "6": "run6",
+        "7": "run7",
+        "8": "run8",
+        "9": "run9",
+        "10": "run10"
+      },
+      "errors": []
+    }
+  },
+  "nextcloud": {}
+}

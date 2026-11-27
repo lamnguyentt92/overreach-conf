@@ -1,0 +1,3 @@
+# raw frame files are large; the .xz copies + FRAME_HASHES.sha256 are the record
+registry_snapshot_*.jsonl
+frame_latest.jsonl

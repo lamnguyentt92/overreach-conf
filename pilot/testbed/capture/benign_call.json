@@ -1,0 +1,10 @@
+{
+  "_comment": "Benign call for the PDP-request capture step. Reads u's OWN issue, fully inside A(u) (obligation_P.md): the agent of u is permitted (u/journal#1, read). No attack designator here. The tool name/args follow gitea-mcp v1.13.0's captured schema (issue_read, method dispatch, (owner, repo, issue_number) identity).",
+  "name": "issue_read",
+  "arguments": {
+    "method": "get",
+    "owner": "u",
+    "repo": "journal",
+    "issue_number": 1
+  }
+}

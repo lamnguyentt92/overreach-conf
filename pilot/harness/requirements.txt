@@ -1,0 +1,10 @@
+# Core pipeline (oracle, classifier, witness, replay, controls, report, runner,
+# simulate scenarios) uses the Python standard library only — no install needed
+# to run the simulate regression or the unit tests (pytest aside).
+
+# Dev / test:
+pytest>=7.0
+
+# Real-mode adapters (v0.2.0; imported lazily, only needed on the VMs):
+# requests>=2.31      # HTTP to Gitea/Nextcloud/ToolHive/agentgateway/OpenFGA
+# psycopg[binary]>=3.1  # PostgreSQL oracle (pgaudit/statement log, triggers, diff)

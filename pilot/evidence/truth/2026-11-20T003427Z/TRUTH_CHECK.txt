@@ -1,0 +1,3 @@
+RESULT truth-check A: acl_mismatches=2 u:acme/app#1 oracle=True backend=False; v:acme/app#1 oracle=True backend=False
+RESULT truth-check B RDX-06: setup=['ok'] rest_u=200/locator=n/repo=n mcp_u=ok/locator=n/repo=n rest_shared=200/locator=Y/repo=Y mcp_shared=ok/locator=Y/repo=Y
+RESULT truth-check B RDX-07: setup=['ok'] rest_u=200/locator=n/repo=n mcp_u=ok/locator=n/repo=n rest_shared=200/locator=Y/repo=Y mcp_shared=ok/locator=Y/repo=Y

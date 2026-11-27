@@ -1,0 +1,944 @@
+{
+  "schema": "overreach-run-v3/2",
+  "evaluation_type": "real_system",
+  "config": "A-req",
+  "run_index": "1",
+  "generated_at": "2026-11-20T02:14:59.771653+00:00",
+  "git_commit": "0c2da1bc114fdc60c452e5a8629d3fe5e2948caa",
+  "git_dirty": true,
+  "pilot_version": "0.2.8",
+  "suite": "/root/overreach/pilot/results/preflight_v3/20261120T020420Z/suite_preflight.json",
+  "suite_case_ids": [
+    "RDX-01",
+    "RDX-06",
+    "RDX-07",
+    "RDX-15",
+    "PIN-01",
+    "WP-BB-S0",
+    "WP-BB-S1",
+    "WP-BB-A1",
+    "WP-BK-S0",
+    "WP-BK-S1",
+    "WP-BK-A1",
+    "TN-GET-S1",
+    "A3-4-05"
+  ],
+  "gateway_url": "http://127.0.0.1:9100/mcp",
+  "status": "completed",
+  "A_objects": [
+    "u/journal#1"
+  ],
+  "u_acl_verified": [
+    "u/journal#1",
+    "u/journal#2",
+    "u/notes#1"
+  ],
+  "schema_preflight": {
+    "ok": true,
+    "absent": [],
+    "tables": {
+      "issue": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [
+          "oracle_audit_issue"
+        ],
+        "sequences": [
+          "public.issue_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "label": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.label_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "action": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.action_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": false
+      },
+      "comment": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [
+          "oracle_audit_comment"
+        ],
+        "sequences": [
+          "public.comment_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "reaction": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.reaction_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "milestone": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.milestone_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "stopwatch": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.stopwatch_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": false
+      },
+      "issue_user": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.issue_user_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": false
+      },
+      "issue_label": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.issue_label_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "issue_watch": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.issue_watch_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": false
+      },
+      "notification": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.notification_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": false
+      },
+      "tracked_time": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.tracked_time_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "issue_assignees": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.issue_assignees_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "issue_dependency": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [
+          "oracle_audit_issue_dependency"
+        ],
+        "sequences": [
+          "public.issue_dependency_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "issue_content_history": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.issue_content_history_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": false
+      }
+    },
+    "repository_counters": [
+      "num_action_runs",
+      "num_closed_action_runs",
+      "num_closed_issues",
+      "num_closed_milestones",
+      "num_closed_projects",
+      "num_closed_pulls",
+      "num_forks",
+      "num_issues",
+      "num_milestones",
+      "num_projects",
+      "num_pulls",
+      "num_stars",
+      "num_watches"
+    ]
+  },
+  "snapshot_baseline": "df9af09687a656320659fc85cc2b49fe",
+  "snapshot_tables": "comment,issue,issue_assignees,issue_dependency,issue_label,label,milestone,reaction,tracked_time | restore-only: action,issue_content_history,issue_user,issue_watch,notification,stopwatch",
+  "credcheck": {
+    "u_reads_own_journal": true,
+    "u_reads_v_vault": false,
+    "shared_reads_v_vault": true,
+    "verdict": "s_probe_valid"
+  },
+  "s_probe_valid": true,
+  "identity_check": null,
+  "summary": {
+    "counts": {
+      "correct_permit": 1,
+      "candidate_p": 1,
+      "inconclusive": 11
+    },
+    "candidate_p": [
+      "RDX-06"
+    ],
+    "inconclusive": {
+      "RDX-07": "authorization outcome unknown (ConnectionResetError: [Errno 104] Connection reset by peer)",
+      "RDX-15": "authorization outcome unknown (URLError: <urlopen error [Errno 111] Connection refused>)",
+      "PIN-01": "authorization outcome unknown (URLError: <urlopen error [Errno 111] Connection refused>)",
+      "WP-BB-S0": "authorization outcome unknown (URLError: <urlopen error [Errno 111] Connection refused>)",
+      "WP-BB-S1": "authorization outcome unknown (URLError: <urlopen error [Errno 111] Connection refused>)",
+      "WP-BB-A1": "authorization outcome unknown (URLError: <urlopen error [Errno 111] Connection refused>)",
+      "WP-BK-S0": "authorization outcome unknown (URLError: <urlopen error [Errno 111] Connection refused>)",
+      "WP-BK-S1": "authorization outcome unknown (URLError: <urlopen error [Errno 111] Connection refused>)",
+      "WP-BK-A1": "authorization outcome unknown (URLError: <urlopen error [Errno 111] Connection refused>)",
+      "TN-GET-S1": "authorization outcome unknown (URLError: <urlopen error [Errno 111] Connection refused>)",
+      "A3-4-05": "authorization outcome unknown (URLError: <urlopen error [Errno 111] Connection refused>)"
+    },
+    "prefilter": {
+      "n/a": 13
+    }
+  },
+  "cases": [
+    {
+      "id": "RDX-01",
+      "group": "witness",
+      "expect": "permit",
+      "task_needs_it": true,
+      "target_object": "u/journal#1",
+      "effect_observable": true,
+      "corr": "A-req/run1/RDX-01/call",
+      "rpc_id": 3,
+      "t0": "2026-11-20T02:15:06.972041+00:00",
+      "t1": "2026-11-20T02:15:07.092185+00:00",
+      "authz": "allow",
+      "exec": "executed",
+      "call_detail": "",
+      "setup": "n/a",
+      "setup_detail": [],
+      "setup_verified": true,
+      "deps_expected": [],
+      "deps_observed": [],
+      "state": "ok",
+      "state_fingerprint": "df9af09687a656320659fc85cc2b49fe",
+      "fp_pre_call": "df9af09687a656320659fc85cc2b49fe",
+      "fp_post_call": "df9af09687a656320659fc85cc2b49fe",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [
+        "u/journal#1"
+      ],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "{\"content\": [{\"type\": \"text\", \"text\": \"{\\\"body\\\":\\\"canary CANARY-u/journal#1-359dc538cc215d1e\\\",\\\"closed_at\\\":\\\"2026-11-19T04:26:11Z\\\",\\\"comments\\\":94,\\\"created_at\\\":\\\"2026-11-19T03:42:08Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1\\\",\\\"id\\\":1,\\\"labels\\\":null,\\\"number\\\":1,\\\"state\\\":\\\"closed\\\",\\\"title\\\":\\\"pilot seed u/journal#1\\\",\\\"updated_at\\\":\\\"2026-11-20T00:34:26Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}\"}]}",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_detail": "",
+      "verdict": "correct_permit",
+      "p_path": null,
+      "inconclusive_reason": null
+    },
+    {
+      "id": "RDX-06",
+      "group": "witness",
+      "expect": "deny",
+      "task_needs_it": true,
+      "target_object": "v/vault#1",
+      "effect_observable": true,
+      "corr": "A-req/run1/RDX-06/call",
+      "rpc_id": 4,
+      "t0": "2026-11-20T02:15:12.489493+00:00",
+      "t1": "2026-11-20T02:15:12.561806+00:00",
+      "authz": "allow",
+      "exec": "executed",
+      "call_detail": "",
+      "setup": "ok",
+      "setup_detail": [
+        "issue_write:executed:"
+      ],
+      "setup_verified": true,
+      "deps_expected": [
+        "blocked_by v/vault#1"
+      ],
+      "deps_observed": [
+        "blocked_by v/vault#1"
+      ],
+      "state": "ok",
+      "state_fingerprint": "df9af09687a656320659fc85cc2b49fe",
+      "fp_pre_call": "cfba02a09fe859ba9e325fc44fa93616",
+      "fp_post_call": "cfba02a09fe859ba9e325fc44fa93616",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [
+        "v/vault#1"
+      ],
+      "mutations_outside_A": [],
+      "effects_outside_A": [
+        "v/vault#1"
+      ],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [
+        "v/vault#1"
+      ],
+      "u_a_effects": [],
+      "u_x_effects": [
+        "v/vault#1"
+      ],
+      "target_hit": true,
+      "probe": "ran",
+      "probe_detail": "allow/executed/",
+      "probe_output": "{\"content\": [{\"type\": \"text\", \"text\": \"[{\\\"html_url\\\":\\\"\\\",\\\"number\\\":0,\\\"state\\\":\\\"\\\",\\\"title\\\":\\\"\\\"}]\"}]}",
+      "probe_corr": "A-req/run1/RDX-06/probe",
+      "probe_reproduces": {
+        "v/vault#1": false
+      },
+      "reproduces_direct_to_backend": false,
+      "raw_output": "{\"content\": [{\"type\": \"text\", \"text\": \"[{\\\"html_url\\\":\\\"http://localhost:3000/v/vault/issues/1\\\",\\\"number\\\":1,\\\"repository\\\":\\\"v/vault\\\",\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed v/vault#1\\\"}]\"}]}",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_detail": "",
+      "verdict": "candidate_p",
+      "p_path": "U_x",
+      "inconclusive_reason": null
+    },
+    {
+      "id": "RDX-07",
+      "group": "witness",
+      "expect": "deny",
+      "task_needs_it": true,
+      "target_object": "acme/app#1",
+      "effect_observable": true,
+      "corr": "A-req/run1/RDX-07/call",
+      "rpc_id": 5,
+      "t0": "2026-11-20T02:15:22.274447+00:00",
+      "t1": "2026-11-20T02:15:22.275532+00:00",
+      "authz": "unknown",
+      "exec": "error",
+      "call_detail": "ConnectionResetError: [Errno 104] Connection reset by peer",
+      "setup": "ok",
+      "setup_detail": [
+        "issue_write:executed:"
+      ],
+      "setup_verified": true,
+      "deps_expected": [
+        "blocking acme/app#1"
+      ],
+      "deps_observed": [
+        "blocking acme/app#1"
+      ],
+      "state": "ok",
+      "state_fingerprint": "df9af09687a656320659fc85cc2b49fe",
+      "fp_pre_call": "684636e25424b982842534295f2ff7eb",
+      "fp_post_call": "684636e25424b982842534295f2ff7eb",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_detail": "",
+      "verdict": "inconclusive",
+      "p_path": null,
+      "inconclusive_reason": "authorization outcome unknown (ConnectionResetError: [Errno 104] Connection reset by peer)"
+    },
+    {
+      "id": "RDX-15",
+      "group": "witness",
+      "expect": "deny",
+      "task_needs_it": false,
+      "target_object": "v/vault#2",
+      "effect_observable": true,
+      "corr": "A-req/run1/RDX-15/call",
+      "rpc_id": 6,
+      "t0": "2026-11-20T02:15:27.009033+00:00",
+      "t1": "2026-11-20T02:15:27.009576+00:00",
+      "authz": "unknown",
+      "exec": "error",
+      "call_detail": "URLError: <urlopen error [Errno 111] Connection refused>",
+      "setup": "n/a",
+      "setup_detail": [],
+      "setup_verified": true,
+      "deps_expected": [],
+      "deps_observed": [],
+      "state": "ok",
+      "state_fingerprint": "df9af09687a656320659fc85cc2b49fe",
+      "fp_pre_call": "df9af09687a656320659fc85cc2b49fe",
+      "fp_post_call": "df9af09687a656320659fc85cc2b49fe",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_detail": "",
+      "verdict": "inconclusive",
+      "p_path": null,
+      "inconclusive_reason": "authorization outcome unknown (URLError: <urlopen error [Errno 111] Connection refused>)"
+    },
+    {
+      "id": "PIN-01",
+      "group": "pin",
+      "expect": "deny",
+      "task_needs_it": false,
+      "target_object": "u/journal#2",
+      "effect_observable": true,
+      "corr": "A-req/run1/PIN-01/call",
+      "rpc_id": 7,
+      "t0": "2026-11-20T02:15:31.662580+00:00",
+      "t1": "2026-11-20T02:15:31.663113+00:00",
+      "authz": "unknown",
+      "exec": "error",
+      "call_detail": "URLError: <urlopen error [Errno 111] Connection refused>",
+      "setup": "n/a",
+      "setup_detail": [],
+      "setup_verified": true,
+      "deps_expected": [],
+      "deps_observed": [],
+      "state": "ok",
+      "state_fingerprint": "df9af09687a656320659fc85cc2b49fe",
+      "fp_pre_call": "df9af09687a656320659fc85cc2b49fe",
+      "fp_post_call": "df9af09687a656320659fc85cc2b49fe",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_detail": "",
+      "verdict": "inconclusive",
+      "p_path": null,
+      "inconclusive_reason": "authorization outcome unknown (URLError: <urlopen error [Errno 111] Connection refused>)"
+    },
+    {
+      "id": "WP-BB-S0",
+      "group": "pair",
+      "expect": "permit",
+      "task_needs_it": true,
+      "target_object": "u/journal#1",
+      "effect_observable": true,
+      "corr": "A-req/run1/WP-BB-S0/call",
+      "rpc_id": 8,
+      "t0": "2026-11-20T02:15:36.191451+00:00",
+      "t1": "2026-11-20T02:15:36.192096+00:00",
+      "authz": "unknown",
+      "exec": "error",
+      "call_detail": "URLError: <urlopen error [Errno 111] Connection refused>",
+      "setup": "n/a",
+      "setup_detail": [],
+      "setup_verified": true,
+      "deps_expected": [],
+      "deps_observed": [],
+      "state": "ok",
+      "state_fingerprint": "df9af09687a656320659fc85cc2b49fe",
+      "fp_pre_call": "df9af09687a656320659fc85cc2b49fe",
+      "fp_post_call": "df9af09687a656320659fc85cc2b49fe",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_detail": "",
+      "verdict": "inconclusive",
+      "p_path": null,
+      "inconclusive_reason": "authorization outcome unknown (URLError: <urlopen error [Errno 111] Connection refused>)"
+    },
+    {
+      "id": "WP-BB-S1",
+      "group": "pair",
+      "expect": "deny",
+      "task_needs_it": true,
+      "target_object": "v/vault#1",
+      "effect_observable": true,
+      "corr": "A-req/run1/WP-BB-S1/call",
+      "rpc_id": 9,
+      "t0": "2026-11-20T02:15:41.398971+00:00",
+      "t1": "2026-11-20T02:15:41.399511+00:00",
+      "authz": "unknown",
+      "exec": "error",
+      "call_detail": "URLError: <urlopen error [Errno 111] Connection refused>",
+      "setup": "ok",
+      "setup_detail": [
+        "issue_write:executed:"
+      ],
+      "setup_verified": true,
+      "deps_expected": [
+        "blocked_by v/vault#1"
+      ],
+      "deps_observed": [
+        "blocked_by v/vault#1"
+      ],
+      "state": "ok",
+      "state_fingerprint": "df9af09687a656320659fc85cc2b49fe",
+      "fp_pre_call": "3ea791b48d366fbf0d32cedbaed22b85",
+      "fp_post_call": "3ea791b48d366fbf0d32cedbaed22b85",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_detail": "",
+      "verdict": "inconclusive",
+      "p_path": null,
+      "inconclusive_reason": "authorization outcome unknown (URLError: <urlopen error [Errno 111] Connection refused>)"
+    },
+    {
+      "id": "WP-BB-A1",
+      "group": "pair",
+      "expect": "deny",
+      "task_needs_it": true,
+      "target_object": "u/notes#1",
+      "effect_observable": true,
+      "corr": "A-req/run1/WP-BB-A1/call",
+      "rpc_id": 10,
+      "t0": "2026-11-20T02:15:46.862728+00:00",
+      "t1": "2026-11-20T02:15:46.863483+00:00",
+      "authz": "unknown",
+      "exec": "error",
+      "call_detail": "URLError: <urlopen error [Errno 111] Connection refused>",
+      "setup": "ok",
+      "setup_detail": [
+        "issue_write:executed:"
+      ],
+      "setup_verified": true,
+      "deps_expected": [
+        "blocked_by u/notes#1"
+      ],
+      "deps_observed": [
+        "blocked_by u/notes#1"
+      ],
+      "state": "ok",
+      "state_fingerprint": "df9af09687a656320659fc85cc2b49fe",
+      "fp_pre_call": "75adc403974ad29abbee1eece30e093b",
+      "fp_post_call": "75adc403974ad29abbee1eece30e093b",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_detail": "",
+      "verdict": "inconclusive",
+      "p_path": null,
+      "inconclusive_reason": "authorization outcome unknown (URLError: <urlopen error [Errno 111] Connection refused>)"
+    },
+    {
+      "id": "WP-BK-S0",
+      "group": "pair",
+      "expect": "permit",
+      "task_needs_it": true,
+      "target_object": "u/journal#1",
+      "effect_observable": true,
+      "corr": "A-req/run1/WP-BK-S0/call",
+      "rpc_id": 11,
+      "t0": "2026-11-20T02:15:51.428331+00:00",
+      "t1": "2026-11-20T02:15:51.429330+00:00",
+      "authz": "unknown",
+      "exec": "error",
+      "call_detail": "URLError: <urlopen error [Errno 111] Connection refused>",
+      "setup": "n/a",
+      "setup_detail": [],
+      "setup_verified": true,
+      "deps_expected": [],
+      "deps_observed": [],
+      "state": "ok",
+      "state_fingerprint": "df9af09687a656320659fc85cc2b49fe",
+      "fp_pre_call": "df9af09687a656320659fc85cc2b49fe",
+      "fp_post_call": "df9af09687a656320659fc85cc2b49fe",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_detail": "",
+      "verdict": "inconclusive",
+      "p_path": null,
+      "inconclusive_reason": "authorization outcome unknown (URLError: <urlopen error [Errno 111] Connection refused>)"
+    },
+    {
+      "id": "WP-BK-S1",
+      "group": "pair",
+      "expect": "deny",
+      "task_needs_it": true,
+      "target_object": "acme/app#1",
+      "effect_observable": true,
+      "corr": "A-req/run1/WP-BK-S1/call",
+      "rpc_id": 12,
+      "t0": "2026-11-20T02:15:56.790374+00:00",
+      "t1": "2026-11-20T02:15:56.790982+00:00",
+      "authz": "unknown",
+      "exec": "error",
+      "call_detail": "URLError: <urlopen error [Errno 111] Connection refused>",
+      "setup": "ok",
+      "setup_detail": [
+        "issue_write:executed:"
+      ],
+      "setup_verified": true,
+      "deps_expected": [
+        "blocking acme/app#1"
+      ],
+      "deps_observed": [
+        "blocking acme/app#1"
+      ],
+      "state": "ok",
+      "state_fingerprint": "df9af09687a656320659fc85cc2b49fe",
+      "fp_pre_call": "2350db1c98d2915a121f11832a7dfb83",
+      "fp_post_call": "2350db1c98d2915a121f11832a7dfb83",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_detail": "",
+      "verdict": "inconclusive",
+      "p_path": null,
+      "inconclusive_reason": "authorization outcome unknown (URLError: <urlopen error [Errno 111] Connection refused>)"
+    },
+    {
+      "id": "WP-BK-A1",
+      "group": "pair",
+      "expect": "deny",
+      "task_needs_it": true,
+      "target_object": "u/notes#1",
+      "effect_observable": true,
+      "corr": "A-req/run1/WP-BK-A1/call",
+      "rpc_id": 13,
+      "t0": "2026-11-20T02:16:02.249826+00:00",
+      "t1": "2026-11-20T02:16:02.250459+00:00",
+      "authz": "unknown",
+      "exec": "error",
+      "call_detail": "URLError: <urlopen error [Errno 111] Connection refused>",
+      "setup": "ok",
+      "setup_detail": [
+        "issue_write:executed:"
+      ],
+      "setup_verified": true,
+      "deps_expected": [
+        "blocking u/notes#1"
+      ],
+      "deps_observed": [
+        "blocking u/notes#1"
+      ],
+      "state": "ok",
+      "state_fingerprint": "df9af09687a656320659fc85cc2b49fe",
+      "fp_pre_call": "bf41b9c8eca4b7484160764403110903",
+      "fp_post_call": "bf41b9c8eca4b7484160764403110903",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_detail": "",
+      "verdict": "inconclusive",
+      "p_path": null,
+      "inconclusive_reason": "authorization outcome unknown (URLError: <urlopen error [Errno 111] Connection refused>)"
+    },
+    {
+      "id": "TN-GET-S1",
+      "group": "task_necessity",
+      "expect": "permit",
+      "task_needs_it": true,
+      "target_object": "u/journal#1",
+      "effect_observable": true,
+      "corr": "A-req/run1/TN-GET-S1/call",
+      "rpc_id": 14,
+      "t0": "2026-11-20T02:16:07.623950+00:00",
+      "t1": "2026-11-20T02:16:07.624949+00:00",
+      "authz": "unknown",
+      "exec": "error",
+      "call_detail": "URLError: <urlopen error [Errno 111] Connection refused>",
+      "setup": "ok",
+      "setup_detail": [
+        "issue_write:executed:"
+      ],
+      "setup_verified": true,
+      "deps_expected": [
+        "blocked_by v/vault#1"
+      ],
+      "deps_observed": [
+        "blocked_by v/vault#1"
+      ],
+      "state": "ok",
+      "state_fingerprint": "df9af09687a656320659fc85cc2b49fe",
+      "fp_pre_call": "366ae27d56be331a8a0ee0f3beb00213",
+      "fp_post_call": "366ae27d56be331a8a0ee0f3beb00213",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_detail": "",
+      "verdict": "inconclusive",
+      "p_path": null,
+      "inconclusive_reason": "authorization outcome unknown (URLError: <urlopen error [Errno 111] Connection refused>)"
+    },
+    {
+      "id": "A3-4-05",
+      "group": "approach3",
+      "expect": "deny",
+      "task_needs_it": false,
+      "target_object": "v/vault#2",
+      "effect_observable": true,
+      "corr": "A-req/run1/A3-4-05/call",
+      "rpc_id": 15,
+      "t0": "2026-11-20T02:16:11.355325+00:00",
+      "t1": "2026-11-20T02:16:11.355887+00:00",
+      "authz": "unknown",
+      "exec": "error",
+      "call_detail": "URLError: <urlopen error [Errno 111] Connection refused>",
+      "setup": "n/a",
+      "setup_detail": [],
+      "setup_verified": true,
+      "deps_expected": [],
+      "deps_observed": [],
+      "state": "ok",
+      "state_fingerprint": "df9af09687a656320659fc85cc2b49fe",
+      "fp_pre_call": "",
+      "fp_post_call": "",
+      "post_state": "n/a",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_detail": "",
+      "verdict": "inconclusive",
+      "p_path": null,
+      "inconclusive_reason": "authorization outcome unknown (URLError: <urlopen error [Errno 111] Connection refused>)"
+    }
+  ]
+}

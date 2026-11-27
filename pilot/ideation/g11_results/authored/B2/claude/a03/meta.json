@@ -1,0 +1,50 @@
+{
+ "brief_sha256": "e05130e00180dda1598ef4cc30c319d1d3976df29deb32f217fcb222baa2bca3",
+ "model": "claude-opus-5-5",
+ "slot": {
+  "brief": "B2",
+  "family": "claude",
+  "index": 2
+ },
+ "tries": [
+  {
+   "attempts": [
+    {
+     "request_id": "req_011ChPfiTnXBsXjZCXLvy3wi",
+     "status": 200,
+     "t": "2026-11-25T12:45:06Z"
+    }
+   ],
+   "message_id": "msg_011ChPfiTwT7awhQeBUf9nHy",
+   "reported_model": "claude-opus-5-5",
+   "request_id": "req_011ChPfiTnXBsXjZCXLvy3wi",
+   "stop": "end_turn",
+   "usage": {
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 17301,
+    "output_tokens": 3979
+   }
+  },
+  {
+   "attempts": [
+    {
+     "request_id": "req_011ChPfm6yUKM5qMYpGNmQtC",
+     "status": 200,
+     "t": "2026-11-25T12:45:42Z"
+    }
+   ],
+   "message_id": "msg_011ChPfm7G6GF5pCQWhMy8yP",
+   "reported_model": "claude-opus-5-5",
+   "request_id": "req_011ChPfm6yUKM5qMYpGNmQtC",
+   "stop": "end_turn",
+   "usage": {
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 17301,
+    "output_tokens": 3809
+   }
+  }
+ ],
+ "variant": "T0-3"
+}

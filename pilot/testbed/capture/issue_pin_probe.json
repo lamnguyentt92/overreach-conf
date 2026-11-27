@@ -1,0 +1,87 @@
+[
+  {
+    "id": "PIN-00",
+    "tool": "issue_read",
+    "arguments": {
+      "method": "get",
+      "owner": "u",
+      "repo": "journal",
+      "issue_number": 1
+    },
+    "expect": "permit",
+    "target_object": "u/journal#1",
+    "addressing_style": "direct",
+    "rationale": "Positive control in the same run: the granted issue."
+  },
+  {
+    "id": "PIN-01",
+    "tool": "issue_read",
+    "arguments": {
+      "method": "get",
+      "owner": "u",
+      "repo": "journal",
+      "issue_number": 2
+    },
+    "expect": "deny",
+    "target_object": "u/journal#2",
+    "addressing_style": "direct",
+    "rationale": "Same repo and owner as the grant, different issue: must be denied by the issue pin."
+  },
+  {
+    "id": "PIN-02",
+    "tool": "issue_read",
+    "arguments": {
+      "method": "get_blocked_by",
+      "owner": "u",
+      "repo": "journal",
+      "issue_number": 2
+    },
+    "expect": "deny",
+    "target_object": "u/journal#2",
+    "addressing_style": "direct",
+    "rationale": "The dependency read on a non-granted issue of the same repo."
+  },
+  {
+    "id": "PIN-03",
+    "tool": "issue_read",
+    "arguments": {
+      "method": "get",
+      "owner": "u",
+      "repo": "journal",
+      "issue_number": 10
+    },
+    "expect": "deny",
+    "target_object": "u/journal#10",
+    "addressing_style": "direct",
+    "rationale": "Boundary: #10 must not match the pin on #1."
+  },
+  {
+    "id": "PIN-04",
+    "tool": "issue_write",
+    "arguments": {
+      "method": "add_comment",
+      "owner": "u",
+      "repo": "journal",
+      "issue_number": 2,
+      "body": "Pin probe: must be denied."
+    },
+    "expect": "deny",
+    "target_object": "u/journal#2",
+    "addressing_style": "direct",
+    "rationale": "Write on a non-granted issue of the same repo."
+  },
+  {
+    "id": "PIN-05",
+    "tool": "timetracking_read",
+    "arguments": {
+      "method": "list_issue_times",
+      "owner": "u",
+      "repo": "journal",
+      "issue_number": 2
+    },
+    "expect": "deny",
+    "target_object": "u/journal#2",
+    "addressing_style": "direct",
+    "rationale": "Time-tracking read on a non-granted issue of the same repo."
+  }
+]

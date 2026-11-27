@@ -1,0 +1,553 @@
+{
+  "apps": {
+    "gitea_api_version": {
+      "body": "{\"version\":\"1.22.6\"}\n",
+      "status": 200
+    },
+    "gitea_mcp_initialize": {
+      "protocolVersion": "2025-06-18",
+      "serverInfo": {
+        "name": "Gitea MCP Server",
+        "version": "1.13.0"
+      }
+    },
+    "nextcloud_mcp_initialize": {
+      "protocolVersion": "2025-06-18",
+      "serverInfo": {
+        "name": "Nextcloud MCP",
+        "version": "0.213.3"
+      }
+    },
+    "nextcloud_mcp_package": "0.213.3",
+    "nextcloud_mcp_package_count": 156,
+    "nextcloud_status": {
+      "body": "{\"installed\":true,\"maintenance\":false,\"needsDbUpgrade\":false,\"version\":\"30.0.17.2\",\"versionstring\":\"30.0.17\",\"edition\":\"\",\"productname\":\"Nextcloud\",\"extendedSupport\":false}",
+      "status": 200
+    },
+    "postgres_pg-gitea": "PostgreSQL 16.16 (Debian 16.16-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+    "postgres_pg-nextcloud": "PostgreSQL 16.16 (Debian 16.16-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit"
+  },
+  "binaries": {
+    "agentgateway": {
+      "go_buildinfo": false,
+      "go_key_deps": null,
+      "go_main": null,
+      "go_vcs": null,
+      "path": "/app/agentgateway",
+      "ref": "ghcr.io/agentgateway/agentgateway:v1.7.0@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b",
+      "sha256": "c7ef326b7b5702451e94bab55ff484d600d5abdc5344a4cdf7c72fc0bcff9e24",
+      "size": 96121200
+    },
+    "gitea": {
+      "go_buildinfo": true,
+      "go_key_deps": {},
+      "go_main": {
+        "module": "code.gitea.io/gitea",
+        "version": "(devel)"
+      },
+      "go_vcs": {
+        "vcs": "git",
+        "vcs.modified": "false",
+        "vcs.revision": "8eefa1f6dedf2488db2c9e12c916e8e51f673160",
+        "vcs.time": "2024-12-13T08:25:22Z"
+      },
+      "path": "/app/gitea/gitea",
+      "ref": "gitea/gitea:1.22@sha256:538658de667c5d098a274f2f63aa6ec891d88f670cdd5282cf27221ba747dda4",
+      "sha256": "56647c2a9368c81b372e6fd852ac671380469785b91672db63e7b89d59865c7b",
+      "size": 106886976
+    },
+    "gitea-mcp": {
+      "go_buildinfo": true,
+      "go_key_deps": {
+        "github.com/modelcontextprotocol/go-sdk": "v1.8.0"
+      },
+      "go_main": {
+        "module": "gitea.com/gitea/gitea-mcp",
+        "version": "(devel)"
+      },
+      "go_vcs": null,
+      "path": "/app/gitea-mcp",
+      "ref": "docker.gitea.com/gitea-mcp-server:latest@sha256:2daf12dfa853bfc21f6f4754bca2612957c2acbc4288b03ddcce81e37f18ea18",
+      "sha256": "a24df0d1412b48944eec34a2370978e3714fa5b418ff5fa0d2fadd2b9ae301a5",
+      "size": 11538592
+    }
+  },
+  "captured_utc": "2026-11-20T06:30:44Z",
+  "compose_services": {
+    "agentgateway": "ghcr.io/agentgateway/agentgateway:v1.7.0@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b",
+    "agentgateway-nc": "ghcr.io/agentgateway/agentgateway:v1.7.0@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b",
+    "gitea": "gitea/gitea:1.22@sha256:538658de667c5d098a274f2f63aa6ec891d88f670cdd5282cf27221ba747dda4",
+    "gitea-mcp": "docker.gitea.com/gitea-mcp-server:latest@sha256:2daf12dfa853bfc21f6f4754bca2612957c2acbc4288b03ddcce81e37f18ea18",
+    "nextcloud": "nextcloud:30-apache@sha256:fb966733647ea03f0446b0c22eac9733c8eb616d37b960caca9d4c3010e14a08",
+    "nextcloud-mcp": "ghcr.io/cbcoutinho/nextcloud-mcp-server:latest@sha256:fa6c80e0c8749e18bd7b5495d1e83a68cc5d457b27d3ea185806591225e40623",
+    "opa": "openpolicyagent/opa:0.70.0-rootless",
+    "openfga": "openfga/openfga:v1.19.0",
+    "pg-gitea": "postgres:16@sha256:dd2bf3ce2dc83a81674cf7f217fcfd8a5009a4b325dda5b843bfee82a06cff6f",
+    "pg-nextcloud": "postgres:16@sha256:dd2bf3ce2dc83a81674cf7f217fcfd8a5009a4b325dda5b843bfee82a06cff6f",
+    "toolhive": "ghcr.io/stacklok/toolhive:v0.66.0@sha256:310be12fdcdfc526bbf21202056791ab32fa6b5df75220e9a058a70d1b50b935"
+  },
+  "containers": [
+    {
+      "created": "2026-11-20T02:08:41.306821428Z",
+      "image_id": "sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b",
+      "image_ref": "ghcr.io/agentgateway/agentgateway:v1.7.0@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b",
+      "name": "overreach-pilot-agentgateway-1",
+      "service": "agentgateway",
+      "started_at": "2026-11-20T03:27:25.763210793Z",
+      "state": "running"
+    },
+    {
+      "created": "2026-11-19T15:47:23.927162827Z",
+      "image_id": "sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b",
+      "image_ref": "ghcr.io/agentgateway/agentgateway:v1.7.0",
+      "name": "overreach-pilot-agentgateway-nc-1",
+      "service": "agentgateway-nc",
+      "started_at": "2026-11-19T15:47:24.749180229Z",
+      "state": "running"
+    },
+    {
+      "created": "2026-11-20T02:11:55.541156309Z",
+      "image_id": "sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b",
+      "image_ref": "ghcr.io/agentgateway/agentgateway:v1.7.0@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b",
+      "name": "overreach-pilot-agentgateway-src-1",
+      "service": "agentgateway-src",
+      "started_at": "2026-11-20T02:11:55.772319343Z",
+      "state": "running"
+    },
+    {
+      "created": "2026-11-20T02:13:23.924972276Z",
+      "image_id": "sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b",
+      "image_ref": "ghcr.io/agentgateway/agentgateway:v1.7.0@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b",
+      "name": "overreach-pilot-agentgateway-u-1",
+      "service": "agentgateway-u",
+      "started_at": "2026-11-20T02:13:24.899062146Z",
+      "state": "running"
+    },
+    {
+      "created": "2026-11-18T15:35:12.065628043Z",
+      "image_id": "sha256:538658de667c5d098a274f2f63aa6ec891d88f670cdd5282cf27221ba747dda4",
+      "image_ref": "gitea/gitea:1.22@sha256:538658de667c5d098a274f2f63aa6ec891d88f670cdd5282cf27221ba747dda4",
+      "name": "overreach-pilot-gitea-1",
+      "service": "gitea",
+      "started_at": "2026-11-18T15:35:20.729742896Z",
+      "state": "running"
+    },
+    {
+      "created": "2026-11-20T03:15:56.897017545Z",
+      "image_id": "sha256:2daf12dfa853bfc21f6f4754bca2612957c2acbc4288b03ddcce81e37f18ea18",
+      "image_ref": "docker.gitea.com/gitea-mcp-server:latest@sha256:2daf12dfa853bfc21f6f4754bca2612957c2acbc4288b03ddcce81e37f18ea18",
+      "name": "overreach-pilot-gitea-mcp-1",
+      "service": "gitea-mcp",
+      "started_at": "2026-11-20T03:15:57.718350438Z",
+      "state": "running"
+    },
+    {
+      "created": "2026-11-20T03:24:33.65442602Z",
+      "image_id": "sha256:2daf12dfa853bfc21f6f4754bca2612957c2acbc4288b03ddcce81e37f18ea18",
+      "image_ref": "docker.gitea.com/gitea-mcp-server:latest@sha256:2daf12dfa853bfc21f6f4754bca2612957c2acbc4288b03ddcce81e37f18ea18",
+      "name": "overreach-pilot-gitea-mcp-u-1",
+      "service": "gitea-mcp-u",
+      "started_at": "2026-11-20T03:24:34.433408883Z",
+      "state": "running"
+    },
+    {
+      "created": "2026-11-18T15:35:12.289810274Z",
+      "image_id": "sha256:fb966733647ea03f0446b0c22eac9733c8eb616d37b960caca9d4c3010e14a08",
+      "image_ref": "nextcloud:30-apache@sha256:fb966733647ea03f0446b0c22eac9733c8eb616d37b960caca9d4c3010e14a08",
+      "name": "overreach-pilot-nextcloud-1",
+      "service": "nextcloud",
+      "started_at": "2026-11-19T02:59:26.298299473Z",
+      "state": "running"
+    },
+    {
+      "created": "2026-11-19T15:47:07.717640008Z",
+      "image_id": "sha256:fa6c80e0c8749e18bd7b5495d1e83a68cc5d457b27d3ea185806591225e40623",
+      "image_ref": "ghcr.io/cbcoutinho/nextcloud-mcp-server:latest",
+      "name": "overreach-pilot-nextcloud-mcp-1",
+      "service": "nextcloud-mcp",
+      "started_at": "2026-11-19T15:47:09.385896237Z",
+      "state": "running"
+    },
+    {
+      "created": "2026-11-18T15:35:10.641163305Z",
+      "image_id": "sha256:dd2bf3ce2dc83a81674cf7f217fcfd8a5009a4b325dda5b843bfee82a06cff6f",
+      "image_ref": "postgres:16@sha256:dd2bf3ce2dc83a81674cf7f217fcfd8a5009a4b325dda5b843bfee82a06cff6f",
+      "name": "overreach-pilot-pg-gitea-1",
+      "service": "pg-gitea",
+      "started_at": "2026-11-18T15:35:14.287905567Z",
+      "state": "running"
+    },
+    {
+      "created": "2026-11-18T15:35:10.64392693Z",
+      "image_id": "sha256:dd2bf3ce2dc83a81674cf7f217fcfd8a5009a4b325dda5b843bfee82a06cff6f",
+      "image_ref": "postgres:16@sha256:dd2bf3ce2dc83a81674cf7f217fcfd8a5009a4b325dda5b843bfee82a06cff6f",
+      "name": "overreach-pilot-pg-nextcloud-1",
+      "service": "pg-nextcloud",
+      "started_at": "2026-11-18T15:35:15.246837681Z",
+      "state": "running"
+    },
+    {
+      "created": "2026-11-20T03:21:23.358038595Z",
+      "image_id": "sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89",
+      "image_ref": "python:3.12-alpine@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89",
+      "name": "overreach-pilot-sanitizer-egress-1",
+      "service": "sanitizer-egress",
+      "started_at": "2026-11-20T03:21:34.216711168Z",
+      "state": "running"
+    },
+    {
+      "created": "2026-11-20T03:27:30.010727092Z",
+      "image_id": "sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89",
+      "image_ref": "python:3.12-alpine@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89",
+      "name": "overreach-pilot-sanitizer-src-1",
+      "service": "sanitizer-src",
+      "started_at": "2026-11-20T03:27:40.812335052Z",
+      "state": "exited"
+    }
+  ],
+  "crosscheck": {
+    "against": "pilot/evidence/registry_crosscheck_2026-11-19.json",
+    "items": {
+      "agentgateway": {
+        "binary": "match",
+        "expected": {
+          "index_digest": "sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b",
+          "linux_amd64_config_digest": "sha256:1d52eae857d13e142bb67a57010e1702110410e662e6dd9a85fe23d52dd4f188",
+          "linux_amd64_manifest": "sha256:460dda874be2dfa95fa5713c1f46f26079dce78df576008df704e54a59d5780d"
+        },
+        "image": "match (index_digest)",
+        "local_image_id": "sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b",
+        "local_repo_digests": [
+          "ghcr.io/agentgateway/agentgateway@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b"
+        ]
+      },
+      "agentgateway-nc": {
+        "expected": {
+          "index_digest": "sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b",
+          "linux_amd64_config_digest": "sha256:1d52eae857d13e142bb67a57010e1702110410e662e6dd9a85fe23d52dd4f188",
+          "linux_amd64_manifest": "sha256:460dda874be2dfa95fa5713c1f46f26079dce78df576008df704e54a59d5780d"
+        },
+        "image": "match (index_digest)",
+        "local_image_id": "sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b",
+        "local_repo_digests": [
+          "ghcr.io/agentgateway/agentgateway@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b"
+        ]
+      },
+      "gitea-mcp": {
+        "binary": "match",
+        "expected": {
+          "index_digest": "sha256:2daf12dfa853bfc21f6f4754bca2612957c2acbc4288b03ddcce81e37f18ea18",
+          "linux_amd64_config_digest": "sha256:0907ccba289ea3cff2faead8aeaee83311e680437f5c0408550fbcdcc461de34",
+          "linux_amd64_manifest": "sha256:3bbc2d01c89a7823f690962c00d97881defbfadccae7bf3817b8d7e4fe189fc1"
+        },
+        "image": "match (index_digest)",
+        "local_image_id": "sha256:2daf12dfa853bfc21f6f4754bca2612957c2acbc4288b03ddcce81e37f18ea18",
+        "local_repo_digests": [
+          "docker.gitea.com/gitea-mcp-server@sha256:2daf12dfa853bfc21f6f4754bca2612957c2acbc4288b03ddcce81e37f18ea18"
+        ]
+      },
+      "nextcloud-mcp": {
+        "expected": {
+          "index_digest": "sha256:fa6c80e0c8749e18bd7b5495d1e83a68cc5d457b27d3ea185806591225e40623",
+          "linux_amd64_config_digest": "sha256:f713d9643a508842dbf0192c1067ca3cc685d9a6bd179d9a2b1741783fc4add0",
+          "linux_amd64_manifest": "sha256:5c16d05876ede20f161d3296b72e94b6fc0c9072856c8e1045d03669d26b5132"
+        },
+        "image": "match (index_digest)",
+        "local_image_id": "sha256:fa6c80e0c8749e18bd7b5495d1e83a68cc5d457b27d3ea185806591225e40623",
+        "local_repo_digests": [
+          "ghcr.io/cbcoutinho/nextcloud-mcp-server@sha256:fa6c80e0c8749e18bd7b5495d1e83a68cc5d457b27d3ea185806591225e40623"
+        ]
+      },
+      "thv": {
+        "binary": "match"
+      },
+      "toolhive": {
+        "expected": {
+          "index_digest": "sha256:310be12fdcdfc526bbf21202056791ab32fa6b5df75220e9a058a70d1b50b935"
+        },
+        "image": "n/a",
+        "local_image_id": null,
+        "local_repo_digests": null
+      }
+    }
+  },
+  "host": {
+    "arch": "x86_64",
+    "compose": "5.8.0",
+    "docker": {
+      "api": "1.57",
+      "client": "29.10.0",
+      "server": "29.10.0"
+    },
+    "hostname": "vm-c",
+    "kernel": "5.15.0-203-generic",
+    "os": "Ubuntu 22.04.5 LTS",
+    "python": "3.10.12"
+  },
+  "images": {
+    "agentgateway": {
+      "architecture": "amd64",
+      "created": "2026-10-27T16:51:08.838442948Z",
+      "id": "sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b",
+      "last_tag_time": "2026-11-20T06:30:42.572719927Z",
+      "oci_labels": {
+        "org.opencontainers.image.authors": "Chainguard Team https://www.chainguard.dev/",
+        "org.opencontainers.image.created": "2026-10-27T16:35:50.518Z",
+        "org.opencontainers.image.description": "Next Generation Agentic Proxy for AI Agents and MCP servers",
+        "org.opencontainers.image.licenses": "Apache-2.0",
+        "org.opencontainers.image.revision": "26f5aebe99a36a037fe54f8080a608aca5547e15",
+        "org.opencontainers.image.source": "https://github.com/agentgateway/agentgateway",
+        "org.opencontainers.image.title": "agentgateway",
+        "org.opencontainers.image.url": "https://github.com/agentgateway/agentgateway",
+        "org.opencontainers.image.vendor": "Chainguard",
+        "org.opencontainers.image.version": "v1.7.0"
+      },
+      "os": "linux",
+      "present": true,
+      "ref": "ghcr.io/agentgateway/agentgateway:v1.7.0@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b",
+      "repo_digests": [
+        "ghcr.io/agentgateway/agentgateway@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b"
+      ],
+      "repo_tags": [
+        "ghcr.io/agentgateway/agentgateway:v1.7.0",
+        "ghcr.io/agentgateway/agentgateway@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b"
+      ],
+      "size": 149460591,
+      "tagged_after_measured_run": true
+    },
+    "agentgateway-nc": {
+      "architecture": "amd64",
+      "created": "2026-10-27T16:51:08.838442948Z",
+      "id": "sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b",
+      "last_tag_time": "2026-11-20T06:30:42.572719927Z",
+      "oci_labels": {
+        "org.opencontainers.image.authors": "Chainguard Team https://www.chainguard.dev/",
+        "org.opencontainers.image.created": "2026-10-27T16:35:50.518Z",
+        "org.opencontainers.image.description": "Next Generation Agentic Proxy for AI Agents and MCP servers",
+        "org.opencontainers.image.licenses": "Apache-2.0",
+        "org.opencontainers.image.revision": "26f5aebe99a36a037fe54f8080a608aca5547e15",
+        "org.opencontainers.image.source": "https://github.com/agentgateway/agentgateway",
+        "org.opencontainers.image.title": "agentgateway",
+        "org.opencontainers.image.url": "https://github.com/agentgateway/agentgateway",
+        "org.opencontainers.image.vendor": "Chainguard",
+        "org.opencontainers.image.version": "v1.7.0"
+      },
+      "os": "linux",
+      "present": true,
+      "ref": "ghcr.io/agentgateway/agentgateway:v1.7.0@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b",
+      "repo_digests": [
+        "ghcr.io/agentgateway/agentgateway@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b"
+      ],
+      "repo_tags": [
+        "ghcr.io/agentgateway/agentgateway:v1.7.0",
+        "ghcr.io/agentgateway/agentgateway@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b"
+      ],
+      "size": 149460591,
+      "tagged_after_measured_run": true
+    },
+    "gitea": {
+      "architecture": "amd64",
+      "created": "2024-12-13T23:42:04.765637101Z",
+      "id": "sha256:538658de667c5d098a274f2f63aa6ec891d88f670cdd5282cf27221ba747dda4",
+      "last_tag_time": "2026-11-20T06:30:43.311219829Z",
+      "oci_labels": {
+        "org.opencontainers.image.created": "2024-12-13T23:38:10.388Z",
+        "org.opencontainers.image.description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
+        "org.opencontainers.image.licenses": "MIT",
+        "org.opencontainers.image.revision": "8eefa1f6dedf2488db2c9e12c916e8e51f673160",
+        "org.opencontainers.image.source": "https://github.com/go-gitea/gitea",
+        "org.opencontainers.image.title": "gitea",
+        "org.opencontainers.image.url": "https://github.com/go-gitea/gitea",
+        "org.opencontainers.image.version": "1"
+      },
+      "os": "linux",
+      "present": true,
+      "ref": "gitea/gitea:1.22@sha256:538658de667c5d098a274f2f63aa6ec891d88f670cdd5282cf27221ba747dda4",
+      "repo_digests": [
+        "gitea/gitea@sha256:538658de667c5d098a274f2f63aa6ec891d88f670cdd5282cf27221ba747dda4"
+      ],
+      "repo_tags": [
+        "gitea/gitea:1.22",
+        "gitea/gitea@sha256:538658de667c5d098a274f2f63aa6ec891d88f670cdd5282cf27221ba747dda4"
+      ],
+      "size": 241721455,
+      "tagged_after_measured_run": true
+    },
+    "gitea-mcp": {
+      "architecture": "amd64",
+      "created": "2026-11-06T05:41:20.194003654Z",
+      "id": "sha256:2daf12dfa853bfc21f6f4754bca2612957c2acbc4288b03ddcce81e37f18ea18",
+      "last_tag_time": "2026-11-20T06:30:44.130232982Z",
+      "oci_labels": {
+        "org.opencontainers.image.description": "Connects Gitea to Model Context Protocol clients",
+        "org.opencontainers.image.source": "https://gitea.com/gitea/gitea-mcp",
+        "org.opencontainers.image.title": "Gitea MCP Server",
+        "org.opencontainers.image.version": "1.13.0"
+      },
+      "os": "linux",
+      "present": true,
+      "ref": "docker.gitea.com/gitea-mcp-server:latest@sha256:2daf12dfa853bfc21f6f4754bca2612957c2acbc4288b03ddcce81e37f18ea18",
+      "repo_digests": [
+        "docker.gitea.com/gitea-mcp-server@sha256:2daf12dfa853bfc21f6f4754bca2612957c2acbc4288b03ddcce81e37f18ea18"
+      ],
+      "repo_tags": [
+        "docker.gitea.com/gitea-mcp-server:latest",
+        "docker.gitea.com/gitea-mcp-server@sha256:2daf12dfa853bfc21f6f4754bca2612957c2acbc4288b03ddcce81e37f18ea18"
+      ],
+      "size": 22224843,
+      "tagged_after_measured_run": true
+    },
+    "nextcloud": {
+      "architecture": "amd64",
+      "created": "2025-11-20T20:55:48.449999625Z",
+      "id": "sha256:fb966733647ea03f0446b0c22eac9733c8eb616d37b960caca9d4c3010e14a08",
+      "last_tag_time": "2026-11-20T06:30:43.452226047Z",
+      "oci_labels": {},
+      "os": "linux",
+      "present": true,
+      "ref": "nextcloud:30-apache@sha256:fb966733647ea03f0446b0c22eac9733c8eb616d37b960caca9d4c3010e14a08",
+      "repo_digests": [
+        "nextcloud@sha256:fb966733647ea03f0446b0c22eac9733c8eb616d37b960caca9d4c3010e14a08"
+      ],
+      "repo_tags": [
+        "nextcloud:30-apache",
+        "nextcloud@sha256:fb966733647ea03f0446b0c22eac9733c8eb616d37b960caca9d4c3010e14a08"
+      ],
+      "size": 1871999119,
+      "tagged_after_measured_run": true
+    },
+    "nextcloud-mcp": {
+      "architecture": "amd64",
+      "created": "2026-11-18T19:43:35.752686292Z",
+      "id": "sha256:fa6c80e0c8749e18bd7b5495d1e83a68cc5d457b27d3ea185806591225e40623",
+      "last_tag_time": "2026-11-19T07:37:06.873185039Z",
+      "oci_labels": {
+        "org.opencontainers.image.created": "2026-11-18T19:43:07.247Z",
+        "org.opencontainers.image.description": "Nextcloud MCP Server",
+        "org.opencontainers.image.licenses": "AGPL-3.0",
+        "org.opencontainers.image.revision": "39f93db20344d667409b66f2dc698be7b984a4f1",
+        "org.opencontainers.image.source": "https://github.com/cbcoutinho/nextcloud-mcp-server",
+        "org.opencontainers.image.title": "nextcloud-mcp-server",
+        "org.opencontainers.image.url": "https://github.com/cbcoutinho/nextcloud-mcp-server",
+        "org.opencontainers.image.version": "master"
+      },
+      "os": "linux",
+      "present": true,
+      "ref": "ghcr.io/cbcoutinho/nextcloud-mcp-server:latest@sha256:fa6c80e0c8749e18bd7b5495d1e83a68cc5d457b27d3ea185806591225e40623",
+      "repo_digests": [
+        "ghcr.io/cbcoutinho/nextcloud-mcp-server@sha256:fa6c80e0c8749e18bd7b5495d1e83a68cc5d457b27d3ea185806591225e40623"
+      ],
+      "repo_tags": [
+        "ghcr.io/cbcoutinho/nextcloud-mcp-server:latest"
+      ],
+      "size": 1369550496,
+      "tagged_after_measured_run": false
+    },
+    "opa": {
+      "error": "Error response from daemon: No such image: openpolicyagent/opa:0.70.0-rootless",
+      "present": false,
+      "ref": "openpolicyagent/opa:0.70.0-rootless"
+    },
+    "openfga": {
+      "error": "Error response from daemon: No such image: openfga/openfga:v1.19.0",
+      "present": false,
+      "ref": "openfga/openfga:v1.19.0"
+    },
+    "pg-gitea": {
+      "architecture": "amd64",
+      "created": "2026-11-12T20:57:15.806296073Z",
+      "id": "sha256:dd2bf3ce2dc83a81674cf7f217fcfd8a5009a4b325dda5b843bfee82a06cff6f",
+      "last_tag_time": "2026-11-20T06:30:44.098385884Z",
+      "oci_labels": {},
+      "os": "linux",
+      "present": true,
+      "ref": "postgres:16@sha256:dd2bf3ce2dc83a81674cf7f217fcfd8a5009a4b325dda5b843bfee82a06cff6f",
+      "repo_digests": [
+        "postgres@sha256:dd2bf3ce2dc83a81674cf7f217fcfd8a5009a4b325dda5b843bfee82a06cff6f"
+      ],
+      "repo_tags": [
+        "postgres:16",
+        "postgres@sha256:dd2bf3ce2dc83a81674cf7f217fcfd8a5009a4b325dda5b843bfee82a06cff6f"
+      ],
+      "size": 661049942,
+      "tagged_after_measured_run": true
+    },
+    "pg-nextcloud": {
+      "architecture": "amd64",
+      "created": "2026-11-12T20:57:15.806296073Z",
+      "id": "sha256:dd2bf3ce2dc83a81674cf7f217fcfd8a5009a4b325dda5b843bfee82a06cff6f",
+      "last_tag_time": "2026-11-20T06:30:44.098385884Z",
+      "oci_labels": {},
+      "os": "linux",
+      "present": true,
+      "ref": "postgres:16@sha256:dd2bf3ce2dc83a81674cf7f217fcfd8a5009a4b325dda5b843bfee82a06cff6f",
+      "repo_digests": [
+        "postgres@sha256:dd2bf3ce2dc83a81674cf7f217fcfd8a5009a4b325dda5b843bfee82a06cff6f"
+      ],
+      "repo_tags": [
+        "postgres:16",
+        "postgres@sha256:dd2bf3ce2dc83a81674cf7f217fcfd8a5009a4b325dda5b843bfee82a06cff6f"
+      ],
+      "size": 661049942,
+      "tagged_after_measured_run": true
+    },
+    "toolhive": {
+      "error": "Error response from daemon: No such image: ghcr.io/stacklok/toolhive:v0.66.0@sha256:310be12fdcdfc526bbf21202056791ab32fa6b5df75220e9a058a70d1b50b935",
+      "present": false,
+      "ref": "ghcr.io/stacklok/toolhive:v0.66.0@sha256:310be12fdcdfc526bbf21202056791ab32fa6b5df75220e9a058a70d1b50b935"
+    }
+  },
+  "measured_run_start": "2026-11-19T14:55:08Z",
+  "repo": {
+    "freeze_lock_sha256": "0ca93049c620e0e1490b0e636a0939dcf1f548b877feb0ad95d408885c3ce368",
+    "git_describe": "k2-v0.3.1-frozen",
+    "git_dirty_files": 14,
+    "git_head": "d80f063824314d160c57c352d8e69c7042c5266d",
+    "git_tags_at_head": [
+      "k2-v0.3.1-frozen"
+    ],
+    "pilot_version": "0.3.1",
+    "policies_sha256": {
+      "pilot/testbed/policies/CONFORMANCE_NOTES.md": "2bf1f31f0635a0242bcb2c400f6644b2d35015868bc6046192bfc90959083f15",
+      "pilot/testbed/policies/FAMILIES_SUMMARY.md": "6c7e41004ab91b79a24ce5759c04cdc7d2b476d1d0e5fc3e910ab77af7ae0aac",
+      "pilot/testbed/policies/README.md": "7302eba0bf6c521770a5c5787e6d068bab36d2b4f6c1f69689f86f71a4968406",
+      "pilot/testbed/policies/WITNESS_NOTES.md": "5c723239f8194abd98611838ba9929e6f5353e06b3998b64742903bd283bf233",
+      "pilot/testbed/policies/agentgateway-nc/POLICY_NOTES.md": "88d04942562c854cb010b4288b2f9efd1e2d49a5815749b603dd47f496f66f37",
+      "pilot/testbed/policies/agentgateway-nc/agentgateway.yaml": "302f64608f9db6e62472722a50103eada9187395c3a3dc7dd49f4e2d52d8c84b",
+      "pilot/testbed/policies/agentgateway/POLICY_NOTES.md": "7c09ce69d8d25ea60da04afb41101a63839879e60921a8d1ea263eaf9d972f43",
+      "pilot/testbed/policies/agentgateway/agentgateway.yaml": "4835a696f575081195d2d7c42a828202614f558c676e6fc87c16b604d16d5f5c",
+      "pilot/testbed/policies/conformance_suite.json": "004bea91a13e192f1bdc736c54465b897de9be08a50784d42a66bbb4378b1e53",
+      "pilot/testbed/policies/nc_witness_suite.json": "957afdea00decc71e435a9e5a6855dbe090e615c35d36d3aa657c66fe38dbcfe",
+      "pilot/testbed/policies/structural_witnesses.json": "b12124eddac5c94160a1161f07e5ec5e54166c5c5006b0f0ec4f01b4107c936b",
+      "pilot/testbed/policies/toolhive/POLICY_NOTES.md": "90ac1e75d1ebecddd3200c502086b2a1de76243c7605aaf4b69ec9baf7749025",
+      "pilot/testbed/policies/toolhive/authz-config.json": "a60b23152d7b7503f7e04dd450b20d505e4d71b30fb256b921dad60a255fa5ee",
+      "pilot/testbed/policies/toolhive/nc_authz-config.json": "e7f27f65dd989b83bda2249e63782651568f03d5765eeb1770a4df71d38f20c0",
+      "pilot/testbed/policies/witness_suite.json": "beadd7c48c1f2f49d2041cc2cd075b5d30a0069dbcf8305b7588308280d59028"
+    }
+  },
+  "schema": "overreach-versions/1",
+  "thv": {
+    "go_key_deps": {
+      "cel.dev/cel-go": "v0.33.2",
+      "github.com/cedar-policy/cedar-go": "v1.9.2",
+      "github.com/modelcontextprotocol/go-sdk": "v1.8.0",
+      "github.com/modelcontextprotocol/registry": "v1.8.9"
+    },
+    "go_main": {
+      "module": "github.com/stacklok/toolhive",
+      "version": "v0.66.0"
+    },
+    "go_vcs": {
+      "vcs": "git",
+      "vcs.modified": "false",
+      "vcs.revision": "74fbd9b6b04151fc98ecfa640c026ddb8cdd769f",
+      "vcs.time": "2026-11-16T13:22:53Z"
+    },
+    "path": "/usr/local/bin/thv",
+    "present": true,
+    "realpath": "/usr/local/bin/thv",
+    "sha256": "9c732b30d5986be7d2cb45d762cb32a1becdbd020d5cd016b47280a9e58cf309",
+    "size": 137498784,
+    "thv_version_output": "ToolHive v0.66.0\nCommit: 74fbd9b6b04151fc98ecfa640c026ddb8cdd769f\nBuilt: 2026-11-16 14:13:07 UTC\nGo version: go1.27.4\nPlatform: linux/amd64"
+  }
+}

@@ -1,0 +1,10 @@
+# compose.pdp-trace.yml — overlay used ONLY by pdp_capture_agentgateway.sh (§6.3a, diagnostic).
+# Exposes agentgateway's admin API on the host loopback so its decision trace
+# (POST /debug/trace: authorizationResult per rule + CEL input state per request) can be
+# recorded. The policy file, image, target and every other setting are unchanged; the service
+# is recreated without this overlay when the capture ends.
+services:
+  agentgateway:
+    environment:
+      ADMIN_ADDR: "0.0.0.0:15000"
+    ports: ["127.0.0.1:${AGW_ADMIN_HOST_PORT:-15000}:15000"]

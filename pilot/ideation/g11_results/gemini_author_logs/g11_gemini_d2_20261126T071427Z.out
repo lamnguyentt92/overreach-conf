@@ -1,0 +1,3 @@
+nohup: ignoring input
+  1/6 B0/gemini/a03: policy (tries 1, hops [2], stop ['STOP'], output tokens [36891], $0.48; Gemini authors so far $12.50)
+FAILED: gemini gemini-4-carbon failed (None): transport: TimeoutError after 1 billed hop(s) — no answer recorded for this author (its billed hops are kept in failed_*.json); fix the cause, then run the same command again

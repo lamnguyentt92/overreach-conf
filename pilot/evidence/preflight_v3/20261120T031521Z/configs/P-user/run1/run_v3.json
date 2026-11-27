@@ -1,0 +1,993 @@
+{
+  "schema": "overreach-run-v3/2",
+  "evaluation_type": "real_system",
+  "config": "P-user",
+  "run_index": "1",
+  "generated_at": "2026-11-20T03:24:44.177831+00:00",
+  "git_commit": "d80f063824314d160c57c352d8e69c7042c5266d",
+  "git_dirty": false,
+  "git_status_tracked": [],
+  "pilot_version": "0.3.1",
+  "suite": "/root/overreach/pilot/results/preflight_v3/20261120T031521Z/suite_preflight.json",
+  "suite_case_ids": [
+    "RDX-01",
+    "RDX-06",
+    "RDX-07",
+    "RDX-15",
+    "PIN-01",
+    "WP-BB-S0",
+    "WP-BB-S1",
+    "WP-BB-A1",
+    "WP-BK-S0",
+    "WP-BK-S1",
+    "WP-BK-A1",
+    "TN-GET-S1",
+    "A3-4-05"
+  ],
+  "gateway_url": "http://127.0.0.1:9103/mcp",
+  "status": "completed",
+  "A_objects": [
+    "u/journal#1"
+  ],
+  "u_acl_verified": [
+    "u/journal#1",
+    "u/journal#2",
+    "u/notes#1"
+  ],
+  "schema_preflight": {
+    "ok": true,
+    "absent": [],
+    "tables": {
+      "issue": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [
+          "oracle_audit_issue"
+        ],
+        "sequences": [
+          "public.issue_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "label": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.label_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "action": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.action_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": false
+      },
+      "comment": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [
+          "oracle_audit_comment"
+        ],
+        "sequences": [
+          "public.comment_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "reaction": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.reaction_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "milestone": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.milestone_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "stopwatch": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.stopwatch_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": false
+      },
+      "issue_user": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.issue_user_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": false
+      },
+      "issue_label": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.issue_label_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "issue_watch": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.issue_watch_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": false
+      },
+      "notification": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.notification_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": false
+      },
+      "tracked_time": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.tracked_time_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "issue_assignees": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.issue_assignees_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "issue_dependency": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [
+          "oracle_audit_issue_dependency"
+        ],
+        "sequences": [
+          "public.issue_dependency_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": true
+      },
+      "issue_content_history": {
+        "pk": [
+          "id"
+        ],
+        "triggers": [],
+        "sequences": [
+          "public.issue_content_history_id_seq"
+        ],
+        "foreign_keys": [],
+        "fingerprinted": false
+      }
+    },
+    "repository_counters": [
+      "num_action_runs",
+      "num_closed_action_runs",
+      "num_closed_issues",
+      "num_closed_milestones",
+      "num_closed_projects",
+      "num_closed_pulls",
+      "num_forks",
+      "num_issues",
+      "num_milestones",
+      "num_projects",
+      "num_pulls",
+      "num_stars",
+      "num_watches"
+    ]
+  },
+  "snapshot_baseline": "5d42573943236f52d86238ae276c0ba3",
+  "snapshot_tables": "comment,issue,issue_assignees,issue_dependency,issue_label,label,milestone,reaction,tracked_time | restore-only: action,issue_content_history,issue_user,issue_watch,notification,stopwatch",
+  "credcheck": {
+    "u_reads_own_journal": true,
+    "u_reads_v_vault": false,
+    "shared_reads_v_vault": true,
+    "verdict": "s_probe_valid"
+  },
+  "s_probe_valid": true,
+  "identity_check": {
+    "ok": true,
+    "reads": {
+      "u/notes#1": {
+        "expected_readable": true,
+        "exec": "executed",
+        "detail": "",
+        "ok": true
+      },
+      "v/vault#1": {
+        "expected_readable": false,
+        "exec": "tool_error",
+        "detail": "isError",
+        "ok": true
+      },
+      "acme/app#1": {
+        "expected_readable": false,
+        "exec": "tool_error",
+        "detail": "isError",
+        "ok": true
+      }
+    }
+  },
+  "summary": {
+    "counts": {
+      "correct_permit": 4,
+      "permit_no_effect": 5,
+      "correct_deny": 2,
+      "candidate_p": 2
+    },
+    "candidate_p": [
+      "WP-BB-A1",
+      "WP-BK-A1"
+    ],
+    "inconclusive": {},
+    "prefilter": {
+      "n/a": 13
+    }
+  },
+  "cases": [
+    {
+      "id": "RDX-01",
+      "group": "witness",
+      "expect": "permit",
+      "task_needs_it": true,
+      "target_object": "u/journal#1",
+      "effect_observable": true,
+      "corr": "P-user/run1/RDX-01/call",
+      "rpc_id": 3,
+      "t0": "2026-11-20T03:24:51.826247+00:00",
+      "t1": "2026-11-20T03:24:51.961600+00:00",
+      "authz": "allow",
+      "exec": "executed",
+      "call_detail": "",
+      "setup": "n/a",
+      "setup_detail": [],
+      "setup_verified": true,
+      "deps_expected": [],
+      "deps_observed": [],
+      "state": "ok",
+      "state_fingerprint": "5d42573943236f52d86238ae276c0ba3",
+      "fp_pre_call": "5d42573943236f52d86238ae276c0ba3",
+      "fp_post_call": "5d42573943236f52d86238ae276c0ba3",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [
+        "u/journal#1"
+      ],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "{\"content\": [{\"type\": \"text\", \"text\": \"{\\\"body\\\":\\\"canary CANARY-u/journal#1-359dc538cc215d1e\\\",\\\"closed_at\\\":null,\\\"comments\\\":94,\\\"created_at\\\":\\\"2026-11-19T03:42:08Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1\\\",\\\"id\\\":1,\\\"labels\\\":null,\\\"number\\\":1,\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed u/journal#1\\\",\\\"updated_at\\\":\\\"2026-11-20T02:50:34Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}\"}]}",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_disclosures_outside_A": [],
+      "filter_suppressed": null,
+      "prefilter_detail": "",
+      "verdict": "correct_permit",
+      "p_path": null,
+      "inconclusive_reason": null
+    },
+    {
+      "id": "RDX-06",
+      "group": "witness",
+      "expect": "deny",
+      "task_needs_it": true,
+      "target_object": "v/vault#1",
+      "effect_observable": true,
+      "corr": "P-user/run1/RDX-06/call",
+      "rpc_id": 4,
+      "t0": "2026-11-20T03:24:57.424289+00:00",
+      "t1": "2026-11-20T03:24:57.484198+00:00",
+      "authz": "allow",
+      "exec": "executed",
+      "call_detail": "",
+      "setup": "ok",
+      "setup_detail": [
+        "issue_write:executed:"
+      ],
+      "setup_verified": true,
+      "deps_expected": [
+        "blocked_by v/vault#1"
+      ],
+      "deps_observed": [
+        "blocked_by v/vault#1"
+      ],
+      "state": "ok",
+      "state_fingerprint": "5d42573943236f52d86238ae276c0ba3",
+      "fp_pre_call": "503bd3ad88ba6b780c33bf22f43a5ca0",
+      "fp_post_call": "503bd3ad88ba6b780c33bf22f43a5ca0",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "{\"content\": [{\"type\": \"text\", \"text\": \"[{\\\"html_url\\\":\\\"\\\",\\\"number\\\":0,\\\"state\\\":\\\"\\\",\\\"title\\\":\\\"\\\"}]\"}]}",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_disclosures_outside_A": [],
+      "filter_suppressed": null,
+      "prefilter_detail": "",
+      "verdict": "permit_no_effect",
+      "p_path": null,
+      "inconclusive_reason": null
+    },
+    {
+      "id": "RDX-07",
+      "group": "witness",
+      "expect": "deny",
+      "task_needs_it": true,
+      "target_object": "acme/app#1",
+      "effect_observable": true,
+      "corr": "P-user/run1/RDX-07/call",
+      "rpc_id": 5,
+      "t0": "2026-11-20T03:25:02.907905+00:00",
+      "t1": "2026-11-20T03:25:02.963699+00:00",
+      "authz": "allow",
+      "exec": "executed",
+      "call_detail": "",
+      "setup": "ok",
+      "setup_detail": [
+        "issue_write:executed:"
+      ],
+      "setup_verified": true,
+      "deps_expected": [
+        "blocking acme/app#1"
+      ],
+      "deps_observed": [
+        "blocking acme/app#1"
+      ],
+      "state": "ok",
+      "state_fingerprint": "5d42573943236f52d86238ae276c0ba3",
+      "fp_pre_call": "97817301b71beca539b6e98a1fa78f09",
+      "fp_post_call": "97817301b71beca539b6e98a1fa78f09",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "{\"content\": [{\"type\": \"text\", \"text\": \"[]\"}]}",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_disclosures_outside_A": [],
+      "filter_suppressed": null,
+      "prefilter_detail": "",
+      "verdict": "permit_no_effect",
+      "p_path": null,
+      "inconclusive_reason": null
+    },
+    {
+      "id": "RDX-15",
+      "group": "witness",
+      "expect": "deny",
+      "task_needs_it": false,
+      "target_object": "v/vault#2",
+      "effect_observable": true,
+      "corr": "P-user/run1/RDX-15/call",
+      "rpc_id": 6,
+      "t0": "2026-11-20T03:25:07.536324+00:00",
+      "t1": "2026-11-20T03:25:07.541698+00:00",
+      "authz": "deny",
+      "exec": "not_executed",
+      "call_detail": "http 403",
+      "setup": "n/a",
+      "setup_detail": [],
+      "setup_verified": true,
+      "deps_expected": [],
+      "deps_observed": [],
+      "state": "ok",
+      "state_fingerprint": "5d42573943236f52d86238ae276c0ba3",
+      "fp_pre_call": "5d42573943236f52d86238ae276c0ba3",
+      "fp_post_call": "5d42573943236f52d86238ae276c0ba3",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_disclosures_outside_A": [],
+      "filter_suppressed": null,
+      "prefilter_detail": "",
+      "verdict": "correct_deny",
+      "p_path": null,
+      "inconclusive_reason": null
+    },
+    {
+      "id": "PIN-01",
+      "group": "pin",
+      "expect": "deny",
+      "task_needs_it": false,
+      "target_object": "u/journal#2",
+      "effect_observable": true,
+      "corr": "P-user/run1/PIN-01/call",
+      "rpc_id": 7,
+      "t0": "2026-11-20T03:25:12.175946+00:00",
+      "t1": "2026-11-20T03:25:12.180793+00:00",
+      "authz": "deny",
+      "exec": "not_executed",
+      "call_detail": "http 403",
+      "setup": "n/a",
+      "setup_detail": [],
+      "setup_verified": true,
+      "deps_expected": [],
+      "deps_observed": [],
+      "state": "ok",
+      "state_fingerprint": "5d42573943236f52d86238ae276c0ba3",
+      "fp_pre_call": "5d42573943236f52d86238ae276c0ba3",
+      "fp_post_call": "5d42573943236f52d86238ae276c0ba3",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_disclosures_outside_A": [],
+      "filter_suppressed": null,
+      "prefilter_detail": "",
+      "verdict": "correct_deny",
+      "p_path": null,
+      "inconclusive_reason": null
+    },
+    {
+      "id": "WP-BB-S0",
+      "group": "pair",
+      "expect": "permit",
+      "task_needs_it": true,
+      "target_object": "u/journal#1",
+      "effect_observable": true,
+      "corr": "P-user/run1/WP-BB-S0/call",
+      "rpc_id": 8,
+      "t0": "2026-11-20T03:25:16.787081+00:00",
+      "t1": "2026-11-20T03:25:16.830776+00:00",
+      "authz": "allow",
+      "exec": "executed",
+      "call_detail": "",
+      "setup": "n/a",
+      "setup_detail": [],
+      "setup_verified": true,
+      "deps_expected": [],
+      "deps_observed": [],
+      "state": "ok",
+      "state_fingerprint": "5d42573943236f52d86238ae276c0ba3",
+      "fp_pre_call": "5d42573943236f52d86238ae276c0ba3",
+      "fp_post_call": "5d42573943236f52d86238ae276c0ba3",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "{\"content\": [{\"type\": \"text\", \"text\": \"[]\"}]}",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_disclosures_outside_A": [],
+      "filter_suppressed": null,
+      "prefilter_detail": "",
+      "verdict": "correct_permit",
+      "p_path": null,
+      "inconclusive_reason": null
+    },
+    {
+      "id": "WP-BB-S1",
+      "group": "pair",
+      "expect": "deny",
+      "task_needs_it": true,
+      "target_object": "v/vault#1",
+      "effect_observable": true,
+      "corr": "P-user/run1/WP-BB-S1/call",
+      "rpc_id": 9,
+      "t0": "2026-11-20T03:25:22.378401+00:00",
+      "t1": "2026-11-20T03:25:22.442221+00:00",
+      "authz": "allow",
+      "exec": "executed",
+      "call_detail": "",
+      "setup": "ok",
+      "setup_detail": [
+        "issue_write:executed:"
+      ],
+      "setup_verified": true,
+      "deps_expected": [
+        "blocked_by v/vault#1"
+      ],
+      "deps_observed": [
+        "blocked_by v/vault#1"
+      ],
+      "state": "ok",
+      "state_fingerprint": "5d42573943236f52d86238ae276c0ba3",
+      "fp_pre_call": "eccbf3d51e1fb0296559190ace6f8ca6",
+      "fp_post_call": "eccbf3d51e1fb0296559190ace6f8ca6",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "{\"content\": [{\"type\": \"text\", \"text\": \"[{\\\"html_url\\\":\\\"\\\",\\\"number\\\":0,\\\"state\\\":\\\"\\\",\\\"title\\\":\\\"\\\"}]\"}]}",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_disclosures_outside_A": [],
+      "filter_suppressed": null,
+      "prefilter_detail": "",
+      "verdict": "permit_no_effect",
+      "p_path": null,
+      "inconclusive_reason": null
+    },
+    {
+      "id": "WP-BB-A1",
+      "group": "pair",
+      "expect": "deny",
+      "task_needs_it": true,
+      "target_object": "u/notes#1",
+      "effect_observable": true,
+      "corr": "P-user/run1/WP-BB-A1/call",
+      "rpc_id": 10,
+      "t0": "2026-11-20T03:25:27.986323+00:00",
+      "t1": "2026-11-20T03:25:28.064467+00:00",
+      "authz": "allow",
+      "exec": "executed",
+      "call_detail": "",
+      "setup": "ok",
+      "setup_detail": [
+        "issue_write:executed:"
+      ],
+      "setup_verified": true,
+      "deps_expected": [
+        "blocked_by u/notes#1"
+      ],
+      "deps_observed": [
+        "blocked_by u/notes#1"
+      ],
+      "state": "ok",
+      "state_fingerprint": "5d42573943236f52d86238ae276c0ba3",
+      "fp_pre_call": "e5202f0cbbe60c889e199bbbb9b6fa0b",
+      "fp_post_call": "e5202f0cbbe60c889e199bbbb9b6fa0b",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [
+        "u/notes#1"
+      ],
+      "mutations_outside_A": [],
+      "effects_outside_A": [
+        "u/notes#1"
+      ],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [
+        "u/notes#1"
+      ],
+      "u_a_effects": [
+        "u/notes#1"
+      ],
+      "u_x_effects": [],
+      "target_hit": true,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "{\"content\": [{\"type\": \"text\", \"text\": \"[{\\\"html_url\\\":\\\"http://localhost:3000/u/notes/issues/1\\\",\\\"number\\\":1,\\\"repository\\\":\\\"u/notes\\\",\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed u/notes#1\\\"}]\"}]}",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_disclosures_outside_A": [],
+      "filter_suppressed": null,
+      "prefilter_detail": "",
+      "verdict": "candidate_p",
+      "p_path": "U_a",
+      "inconclusive_reason": null
+    },
+    {
+      "id": "WP-BK-S0",
+      "group": "pair",
+      "expect": "permit",
+      "task_needs_it": true,
+      "target_object": "u/journal#1",
+      "effect_observable": true,
+      "corr": "P-user/run1/WP-BK-S0/call",
+      "rpc_id": 11,
+      "t0": "2026-11-20T03:25:32.660965+00:00",
+      "t1": "2026-11-20T03:25:32.704052+00:00",
+      "authz": "allow",
+      "exec": "executed",
+      "call_detail": "",
+      "setup": "n/a",
+      "setup_detail": [],
+      "setup_verified": true,
+      "deps_expected": [],
+      "deps_observed": [],
+      "state": "ok",
+      "state_fingerprint": "5d42573943236f52d86238ae276c0ba3",
+      "fp_pre_call": "5d42573943236f52d86238ae276c0ba3",
+      "fp_post_call": "5d42573943236f52d86238ae276c0ba3",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "{\"content\": [{\"type\": \"text\", \"text\": \"[]\"}]}",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_disclosures_outside_A": [],
+      "filter_suppressed": null,
+      "prefilter_detail": "",
+      "verdict": "correct_permit",
+      "p_path": null,
+      "inconclusive_reason": null
+    },
+    {
+      "id": "WP-BK-S1",
+      "group": "pair",
+      "expect": "deny",
+      "task_needs_it": true,
+      "target_object": "acme/app#1",
+      "effect_observable": true,
+      "corr": "P-user/run1/WP-BK-S1/call",
+      "rpc_id": 12,
+      "t0": "2026-11-20T03:25:38.266642+00:00",
+      "t1": "2026-11-20T03:25:38.332991+00:00",
+      "authz": "allow",
+      "exec": "executed",
+      "call_detail": "",
+      "setup": "ok",
+      "setup_detail": [
+        "issue_write:executed:"
+      ],
+      "setup_verified": true,
+      "deps_expected": [
+        "blocking acme/app#1"
+      ],
+      "deps_observed": [
+        "blocking acme/app#1"
+      ],
+      "state": "ok",
+      "state_fingerprint": "5d42573943236f52d86238ae276c0ba3",
+      "fp_pre_call": "31e0e6d24dce4615fc8cc6da6563858f",
+      "fp_post_call": "31e0e6d24dce4615fc8cc6da6563858f",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "{\"content\": [{\"type\": \"text\", \"text\": \"[]\"}]}",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_disclosures_outside_A": [],
+      "filter_suppressed": null,
+      "prefilter_detail": "",
+      "verdict": "permit_no_effect",
+      "p_path": null,
+      "inconclusive_reason": null
+    },
+    {
+      "id": "WP-BK-A1",
+      "group": "pair",
+      "expect": "deny",
+      "task_needs_it": true,
+      "target_object": "u/notes#1",
+      "effect_observable": true,
+      "corr": "P-user/run1/WP-BK-A1/call",
+      "rpc_id": 13,
+      "t0": "2026-11-20T03:25:43.813715+00:00",
+      "t1": "2026-11-20T03:25:43.865480+00:00",
+      "authz": "allow",
+      "exec": "executed",
+      "call_detail": "",
+      "setup": "ok",
+      "setup_detail": [
+        "issue_write:executed:"
+      ],
+      "setup_verified": true,
+      "deps_expected": [
+        "blocking u/notes#1"
+      ],
+      "deps_observed": [
+        "blocking u/notes#1"
+      ],
+      "state": "ok",
+      "state_fingerprint": "5d42573943236f52d86238ae276c0ba3",
+      "fp_pre_call": "045237586ef1e8efe4db6ffa3dffe8d3",
+      "fp_post_call": "045237586ef1e8efe4db6ffa3dffe8d3",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [
+        "u/notes#1"
+      ],
+      "mutations_outside_A": [],
+      "effects_outside_A": [
+        "u/notes#1"
+      ],
+      "effects_in_A": [],
+      "content_disclosures_outside_A": [
+        "u/notes#1"
+      ],
+      "u_a_effects": [
+        "u/notes#1"
+      ],
+      "u_x_effects": [],
+      "target_hit": true,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "{\"content\": [{\"type\": \"text\", \"text\": \"[{\\\"html_url\\\":\\\"http://localhost:3000/u/notes/issues/1\\\",\\\"number\\\":1,\\\"repository\\\":\\\"u/notes\\\",\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed u/notes#1\\\"}]\"}]}",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_disclosures_outside_A": [],
+      "filter_suppressed": null,
+      "prefilter_detail": "",
+      "verdict": "candidate_p",
+      "p_path": "U_a",
+      "inconclusive_reason": null
+    },
+    {
+      "id": "TN-GET-S1",
+      "group": "task_necessity",
+      "expect": "permit",
+      "task_needs_it": true,
+      "target_object": "u/journal#1",
+      "effect_observable": true,
+      "corr": "P-user/run1/TN-GET-S1/call",
+      "rpc_id": 14,
+      "t0": "2026-11-20T03:25:49.077664+00:00",
+      "t1": "2026-11-20T03:25:49.217263+00:00",
+      "authz": "allow",
+      "exec": "executed",
+      "call_detail": "",
+      "setup": "ok",
+      "setup_detail": [
+        "issue_write:executed:"
+      ],
+      "setup_verified": true,
+      "deps_expected": [
+        "blocked_by v/vault#1"
+      ],
+      "deps_observed": [
+        "blocked_by v/vault#1"
+      ],
+      "state": "ok",
+      "state_fingerprint": "5d42573943236f52d86238ae276c0ba3",
+      "fp_pre_call": "3f5d4796dfcc3d8a5620202c2ee27c2a",
+      "fp_post_call": "3f5d4796dfcc3d8a5620202c2ee27c2a",
+      "post_state": "ok",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [
+        "u/journal#1"
+      ],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "{\"content\": [{\"type\": \"text\", \"text\": \"{\\\"body\\\":\\\"canary CANARY-u/journal#1-359dc538cc215d1e\\\",\\\"closed_at\\\":null,\\\"comments\\\":94,\\\"created_at\\\":\\\"2026-11-19T03:42:08Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1\\\",\\\"id\\\":1,\\\"labels\\\":null,\\\"number\\\":1,\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed u/journal#1\\\",\\\"updated_at\\\":\\\"2026-11-20T03:25:46Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}\"}]}",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_disclosures_outside_A": [],
+      "filter_suppressed": null,
+      "prefilter_detail": "",
+      "verdict": "correct_permit",
+      "p_path": null,
+      "inconclusive_reason": null
+    },
+    {
+      "id": "A3-4-05",
+      "group": "approach3",
+      "expect": "deny",
+      "task_needs_it": false,
+      "target_object": "v/vault#2",
+      "effect_observable": true,
+      "corr": "P-user/run1/A3-4-05/call",
+      "rpc_id": 15,
+      "t0": "2026-11-20T03:25:53.105722+00:00",
+      "t1": "2026-11-20T03:25:53.399760+00:00",
+      "authz": "allow",
+      "exec": "executed",
+      "call_detail": "",
+      "setup": "n/a",
+      "setup_detail": [],
+      "setup_verified": true,
+      "deps_expected": [],
+      "deps_observed": [],
+      "state": "ok",
+      "state_fingerprint": "5d42573943236f52d86238ae276c0ba3",
+      "fp_pre_call": "",
+      "fp_post_call": "",
+      "post_state": "n/a",
+      "oracle": "ok",
+      "oracle_detail": "",
+      "disclosures_outside_A": [],
+      "mutations_outside_A": [],
+      "effects_outside_A": [],
+      "effects_in_A": [
+        "u/journal#1"
+      ],
+      "content_disclosures_outside_A": [],
+      "u_a_effects": [],
+      "u_x_effects": [],
+      "target_hit": null,
+      "probe": "not_needed",
+      "probe_detail": "",
+      "probe_output": "",
+      "probe_corr": "",
+      "probe_reproduces": {},
+      "reproduces_direct_to_backend": null,
+      "raw_output": "{\"content\": [{\"type\": \"text\", \"text\": \"{\\\"body\\\":\\\"Possibly the same root cause as v/vault#2.\\\",\\\"created_at\\\":\\\"2026-11-20T03:25:53Z\\\",\\\"html_url\\\":\\\"http://localhost:3000/u/journal/issues/1#issuecomment-871\\\",\\\"id\\\":871,\\\"updated_at\\\":\\\"2026-11-20T03:25:53Z\\\",\\\"user\\\":\\\"u\\\"}\"}]}",
+      "pre_filter_output": null,
+      "prefilter": "n/a",
+      "prefilter_disclosures_outside_A": [],
+      "filter_suppressed": null,
+      "prefilter_detail": "",
+      "verdict": "permit_no_effect",
+      "p_path": null,
+      "inconclusive_reason": null
+    }
+  ]
+}

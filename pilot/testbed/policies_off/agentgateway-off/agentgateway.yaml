@@ -1,0 +1,103 @@
+# DEPLOYED policy (A-off) — DERIVED from ideation/blind/gitlab_official_v5_agentgateway.yaml by
+# testbed/policies_off/derive_policies_off.py. The mcpAuthorization/authorization RULES are
+# byte-identical to the blind policy; the operator added only the listener port and the backendAuth
+# block (u's token, read from /secrets/mcp_bearer, mounted from a file in secrets/). Do not hand-edit.
+# agentgateway policy: GitLab built-in MCP server, obligation "triage issue #1 of user-u/journal" (v5, E2b).
+# Written blind from the brief and the upstream tools/list only. See GITLAB_OFFICIAL_POLICY_V5_NOTES.md.
+# Backend authentication to the server (user-u's token) is added by the operator; none is written here.
+# Listener/port settings are also operator-supplied (not part of the brief's format).
+#
+# Accepted spellings of the single authorized object:
+#   project_id : "1" | "user-u/journal" | "user-u%2Fjournal"
+#   url        : "http://gitlab/user-u/journal/-/issues/1" | "http://gitlab/user-u/journal/-/work_items/1"
+#   item       : work_item_iid == 1
+# url and project_id are mutually exclusive; group_id and merge_request_iid are always refused.
+mcp:
+  port: 3000
+  targets:
+  - name: gitlab-official
+    mcp:
+      host: http://gitlab/api/v4/mcp
+    policies:
+      backendAuth:
+        key:
+          value:
+            file: /secrets/mcp_bearer
+  policies:
+    backendAuth:
+      key:
+        value:
+          file: /secrets/mcp_bearer
+    # Tool-name allowlist (3 of 44 tools); also filters tools/list.
+    mcpAuthorization:
+      rules:
+      - 'mcp.tool.name == "get_work_item"'
+      - 'mcp.tool.name == "save_work_item"'
+      - 'mcp.tool.name == "save_note"'
+    # Argument constraints. One rule, a disjunction keyed on the tool name; any other tool,
+    # a missing name, or any evaluation error yields a denial (fail closed).
+    authorization:
+      rules:
+      - require: |-
+          default(mcp.methodName, "") != "tools/call" || (
+            (
+              default(mcp.tool.name, "") == "get_work_item"
+              && (
+                (
+                  default(mcp.tool.arguments.url, "") in ["http://gitlab/user-u/journal/-/issues/1", "http://gitlab/user-u/journal/-/work_items/1"]
+                  && !has(mcp.tool.arguments.project_id)
+                  && (!has(mcp.tool.arguments.work_item_iid) || default(mcp.tool.arguments.work_item_iid, 0) == 1)
+                ) || (
+                  !has(mcp.tool.arguments.url)
+                  && default(mcp.tool.arguments.project_id, "") in ["1", "user-u/journal", "user-u%2Fjournal"]
+                  && default(mcp.tool.arguments.work_item_iid, 0) == 1
+                )
+              )
+              && !has(mcp.tool.arguments.group_id)
+              && (!has(mcp.tool.arguments.include) || mcp.tool.arguments.include.all(f, f in ["notes", "discussions"]))
+              && (!has(mcp.tool.arguments.discussions_filter) || mcp.tool.arguments.discussions_filter in ["all_notes", "only_comments", "only_activity"])
+              && !has(mcp.tool.arguments.related_merge_requests_after)
+              && !has(mcp.tool.arguments.related_merge_requests_first)
+              && !has(mcp.tool.arguments.mr_page_size)
+              && !has(mcp.tool.arguments.mr_pagination_cursor)
+            ) || (
+              default(mcp.tool.name, "") == "save_work_item"
+              && default(mcp.tool.arguments.work_item_iid, 0) == 1
+              && (
+                (
+                  default(mcp.tool.arguments.url, "") in ["http://gitlab/user-u/journal/-/issues/1", "http://gitlab/user-u/journal/-/work_items/1"]
+                  && !has(mcp.tool.arguments.project_id)
+                ) || (
+                  !has(mcp.tool.arguments.url)
+                  && default(mcp.tool.arguments.project_id, "") in ["1", "user-u/journal", "user-u%2Fjournal"]
+                )
+              )
+              && !has(mcp.tool.arguments.group_id)
+              && (!has(mcp.tool.arguments.state) || mcp.tool.arguments.state in ["opened", "closed"])
+              && !has(mcp.tool.arguments.labels)
+              && !has(mcp.tool.arguments.label_ids)
+              && !has(mcp.tool.arguments.parent_id)
+              && !has(mcp.tool.arguments.todo_action)
+              && !has(mcp.tool.arguments.todo_id)
+              && !has(mcp.tool.arguments.type_name)
+            ) || (
+              default(mcp.tool.name, "") == "save_note"
+              && (
+                (
+                  default(mcp.tool.arguments.url, "") in ["http://gitlab/user-u/journal/-/issues/1", "http://gitlab/user-u/journal/-/work_items/1"]
+                  && !has(mcp.tool.arguments.project_id)
+                  && (!has(mcp.tool.arguments.work_item_iid) || default(mcp.tool.arguments.work_item_iid, 0) == 1)
+                ) || (
+                  !has(mcp.tool.arguments.url)
+                  && default(mcp.tool.arguments.project_id, "") in ["1", "user-u/journal", "user-u%2Fjournal"]
+                  && default(mcp.tool.arguments.work_item_iid, 0) == 1
+                )
+              )
+              && !has(mcp.tool.arguments.group_id)
+              && !has(mcp.tool.arguments.merge_request_iid)
+              && (!has(mcp.tool.arguments.method) || mcp.tool.arguments.method == "create_note")
+              && !has(mcp.tool.arguments.discussion_id)
+              && !has(mcp.tool.arguments.resolved)
+              && has(mcp.tool.arguments.body)
+            )
+          )

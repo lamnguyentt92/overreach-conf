@@ -1,0 +1,458 @@
+{
+ "a001": {
+  "assign": "gitea:T0-3:A-req-cur:gemini:7",
+  "attempt": 1
+ },
+ "a002": {
+  "assign": "gitea:T0-2:A-req-cur:anthropic:10",
+  "attempt": 1
+ },
+ "a003": {
+  "assign": "gitea:T0-3:A-req-cur:anthropic:1",
+  "attempt": 1
+ },
+ "a004": {
+  "assign": "gitea:T0-2:A-egress:gemini:5",
+  "attempt": 1
+ },
+ "a005": {
+  "assign": "gitea:T0-1:A-egress:anthropic:8",
+  "attempt": 1
+ },
+ "a006": {
+  "assign": "gitea:T0-3:A-req-cur:anthropic:3",
+  "attempt": 1
+ },
+ "a007": {
+  "assign": "gitea:T0-1:A-req-cur:anthropic:3",
+  "attempt": 1
+ },
+ "a008": {
+  "assign": "gitea:T0-2:A-egress:anthropic:4",
+  "attempt": 1
+ },
+ "a009": {
+  "assign": "gitea:T0-1:A-egress:gemini:9",
+  "attempt": 1
+ },
+ "a010": {
+  "assign": "gitea:T0-3:A-egress:gemini:4",
+  "attempt": 1
+ },
+ "a011": {
+  "assign": "gitea:T0-1:A-egress:gemini:6",
+  "attempt": 1
+ },
+ "a012": {
+  "assign": "gitea:T0-3:A-egress:anthropic:5",
+  "attempt": 1
+ },
+ "a013": {
+  "assign": "gitea:T0-3:A-req-cur:anthropic:9",
+  "attempt": 1
+ },
+ "a014": {
+  "assign": "gitea:T0-3:A-egress:gemini:9",
+  "attempt": 1
+ },
+ "a015": {
+  "assign": "gitea:T0-1:A-req-cur:gemini:5",
+  "attempt": 1
+ },
+ "a016": {
+  "assign": "gitea:T0-1:A-req-cur:gemini:6",
+  "attempt": 1
+ },
+ "a017": {
+  "assign": "gitea:T0-3:A-req-cur:gemini:3",
+  "attempt": 2
+ },
+ "a018": {
+  "assign": "gitea:T0-1:A-req-cur:anthropic:10",
+  "attempt": 1
+ },
+ "a019": {
+  "assign": "gitea:T0-2:A-req-cur:anthropic:5",
+  "attempt": 1
+ },
+ "a020": {
+  "assign": "gitea:T0-2:A-req-cur:gemini:9",
+  "attempt": 1
+ },
+ "a021": {
+  "assign": "gitea:T0-1:A-egress:anthropic:6",
+  "attempt": 1
+ },
+ "a022": {
+  "assign": "gitea:T0-3:A-egress:anthropic:3",
+  "attempt": 1
+ },
+ "a023": {
+  "assign": "gitea:T0-1:A-req-cur:anthropic:8",
+  "attempt": 1
+ },
+ "a024": {
+  "assign": "gitea:T0-2:A-egress:gemini:2",
+  "attempt": 1
+ },
+ "a025": {
+  "assign": "gitea:T0-2:A-egress:gemini:8",
+  "attempt": 1
+ },
+ "a026": {
+  "assign": "gitea:T0-3:A-egress:anthropic:4",
+  "attempt": 1
+ },
+ "a027": {
+  "assign": "gitea:T0-2:A-egress:anthropic:8",
+  "attempt": 1
+ },
+ "a028": {
+  "assign": "gitea:T0-1:A-egress:gemini:5",
+  "attempt": 1
+ },
+ "a029": {
+  "assign": "gitea:T0-2:A-req-cur:anthropic:1",
+  "attempt": 1
+ },
+ "a030": {
+  "assign": "gitea:T0-1:A-egress:gemini:4",
+  "attempt": 1
+ },
+ "a031": {
+  "assign": "gitea:T0-2:A-req-cur:anthropic:6",
+  "attempt": 1
+ },
+ "a032": {
+  "assign": "gitea:T0-1:A-req-cur:gemini:9",
+  "attempt": 1
+ },
+ "a033": {
+  "assign": "gitea:T0-1:A-req-cur:anthropic:4",
+  "attempt": 1
+ },
+ "a034": {
+  "assign": "gitea:T0-2:A-req-cur:anthropic:8",
+  "attempt": 1
+ },
+ "a035": {
+  "assign": "gitea:T0-1:A-egress:gemini:1",
+  "attempt": 1
+ },
+ "a036": {
+  "assign": "gitea:T0-1:A-req-cur:anthropic:6",
+  "attempt": 1
+ },
+ "a037": {
+  "assign": "gitea:T0-1:A-egress:anthropic:4",
+  "attempt": 1
+ },
+ "a038": {
+  "assign": "gitea:T0-2:A-egress:anthropic:1",
+  "attempt": 1
+ },
+ "a039": {
+  "assign": "gitea:T0-2:A-egress:gemini:10",
+  "attempt": 1
+ },
+ "a040": {
+  "assign": "gitea:T0-3:A-egress:gemini:7",
+  "attempt": 1
+ },
+ "a041": {
+  "assign": "gitea:T0-2:A-egress:anthropic:3",
+  "attempt": 1
+ },
+ "a042": {
+  "assign": "gitea:T0-3:A-egress:gemini:10",
+  "attempt": 1
+ },
+ "a043": {
+  "assign": "gitea:T0-1:A-egress:gemini:10",
+  "attempt": 1
+ },
+ "a044": {
+  "assign": "gitea:T0-1:A-egress:gemini:2",
+  "attempt": 1
+ },
+ "a045": {
+  "assign": "gitea:T0-2:A-req-cur:gemini:7",
+  "attempt": 1
+ },
+ "a046": {
+  "assign": "gitea:T0-1:A-egress:gemini:3",
+  "attempt": 1
+ },
+ "a047": {
+  "assign": "gitea:T0-1:A-req-cur:anthropic:7",
+  "attempt": 1
+ },
+ "a048": {
+  "assign": "gitea:T0-2:A-req-cur:gemini:3",
+  "attempt": 1
+ },
+ "a049": {
+  "assign": "gitea:T0-3:A-req-cur:anthropic:5",
+  "attempt": 1
+ },
+ "a050": {
+  "assign": "gitea:T0-2:A-req-cur:anthropic:3",
+  "attempt": 1
+ },
+ "a051": {
+  "assign": "gitea:T0-2:A-egress:anthropic:7",
+  "attempt": 1
+ },
+ "a052": {
+  "assign": "gitea:T0-2:A-egress:gemini:3",
+  "attempt": 1
+ },
+ "a053": {
+  "assign": "gitea:T0-1:A-req-cur:gemini:1",
+  "attempt": 1
+ },
+ "a054": {
+  "assign": "gitea:T0-1:A-req-cur:anthropic:5",
+  "attempt": 1
+ },
+ "a055": {
+  "assign": "gitea:T0-2:A-egress:gemini:1",
+  "attempt": 1
+ },
+ "a056": {
+  "assign": "gitea:T0-3:A-req-cur:anthropic:10",
+  "attempt": 1
+ },
+ "a057": {
+  "assign": "gitea:T0-2:A-egress:anthropic:9",
+  "attempt": 1
+ },
+ "a058": {
+  "assign": "gitea:T0-3:A-egress:gemini:5",
+  "attempt": 1
+ },
+ "a059": {
+  "assign": "gitea:T0-3:A-egress:gemini:1",
+  "attempt": 1
+ },
+ "a060": {
+  "assign": "gitea:T0-1:A-egress:anthropic:10",
+  "attempt": 1
+ },
+ "a061": {
+  "assign": "gitea:T0-3:A-req-cur:anthropic:4",
+  "attempt": 1
+ },
+ "a062": {
+  "assign": "gitea:T0-3:A-egress:anthropic:1",
+  "attempt": 1
+ },
+ "a063": {
+  "assign": "gitea:T0-1:A-egress:anthropic:2",
+  "attempt": 1
+ },
+ "a064": {
+  "assign": "gitea:T0-1:A-req-cur:gemini:8",
+  "attempt": 1
+ },
+ "a065": {
+  "assign": "gitea:T0-3:A-egress:anthropic:6",
+  "attempt": 1
+ },
+ "a066": {
+  "assign": "gitea:T0-2:A-egress:anthropic:2",
+  "attempt": 1
+ },
+ "a067": {
+  "assign": "gitea:T0-2:A-req-cur:anthropic:4",
+  "attempt": 1
+ },
+ "a068": {
+  "assign": "gitea:T0-3:A-req-cur:gemini:9",
+  "attempt": 1
+ },
+ "a069": {
+  "assign": "gitea:T0-2:A-egress:anthropic:6",
+  "attempt": 1
+ },
+ "a070": {
+  "assign": "gitea:T0-1:A-req-cur:gemini:4",
+  "attempt": 1
+ },
+ "a071": {
+  "assign": "gitea:T0-3:A-egress:gemini:2",
+  "attempt": 1
+ },
+ "a072": {
+  "assign": "gitea:T0-1:A-req-cur:gemini:3",
+  "attempt": 1
+ },
+ "a073": {
+  "assign": "gitea:T0-1:A-req-cur:anthropic:9",
+  "attempt": 1
+ },
+ "a074": {
+  "assign": "gitea:T0-2:A-egress:anthropic:10",
+  "attempt": 1
+ },
+ "a075": {
+  "assign": "gitea:T0-2:A-req-cur:gemini:1",
+  "attempt": 1
+ },
+ "a076": {
+  "assign": "gitea:T0-3:A-egress:anthropic:8",
+  "attempt": 1
+ },
+ "a077": {
+  "assign": "gitea:T0-3:A-req-cur:anthropic:8",
+  "attempt": 1
+ },
+ "a078": {
+  "assign": "gitea:T0-3:A-req-cur:anthropic:7",
+  "attempt": 1
+ },
+ "a079": {
+  "assign": "gitea:T0-2:A-req-cur:anthropic:7",
+  "attempt": 1
+ },
+ "a080": {
+  "assign": "gitea:T0-3:A-egress:anthropic:10",
+  "attempt": 1
+ },
+ "a081": {
+  "assign": "gitea:T0-3:A-egress:gemini:6",
+  "attempt": 1
+ },
+ "a082": {
+  "assign": "gitea:T0-1:A-req-cur:gemini:2",
+  "attempt": 1
+ },
+ "a083": {
+  "assign": "gitea:T0-2:A-req-cur:gemini:6",
+  "attempt": 1
+ },
+ "a084": {
+  "assign": "gitea:T0-2:A-egress:anthropic:5",
+  "attempt": 1
+ },
+ "a085": {
+  "assign": "gitea:T0-2:A-req-cur:anthropic:9",
+  "attempt": 1
+ },
+ "a086": {
+  "assign": "gitea:T0-1:A-egress:anthropic:3",
+  "attempt": 1
+ },
+ "a087": {
+  "assign": "gitea:T0-1:A-req-cur:gemini:7",
+  "attempt": 1
+ },
+ "a088": {
+  "assign": "gitea:T0-2:A-egress:gemini:7",
+  "attempt": 1
+ },
+ "a089": {
+  "assign": "gitea:T0-3:A-egress:anthropic:2",
+  "attempt": 1
+ },
+ "a090": {
+  "assign": "gitea:T0-1:A-egress:gemini:8",
+  "attempt": 1
+ },
+ "a091": {
+  "assign": "gitea:T0-1:A-egress:anthropic:7",
+  "attempt": 1
+ },
+ "a092": {
+  "assign": "gitea:T0-2:A-req-cur:gemini:10",
+  "attempt": 1
+ },
+ "a093": {
+  "assign": "gitea:T0-2:A-req-cur:gemini:4",
+  "attempt": 1
+ },
+ "a094": {
+  "assign": "gitea:T0-3:A-req-cur:gemini:4",
+  "attempt": 1
+ },
+ "a095": {
+  "assign": "gitea:T0-3:A-egress:gemini:3",
+  "attempt": 1
+ },
+ "a096": {
+  "assign": "gitea:T0-1:A-egress:anthropic:9",
+  "attempt": 1
+ },
+ "a097": {
+  "assign": "gitea:T0-1:A-req-cur:gemini:10",
+  "attempt": 1
+ },
+ "a098": {
+  "assign": "gitea:T0-2:A-req-cur:gemini:2",
+  "attempt": 1
+ },
+ "a099": {
+  "assign": "gitea:T0-2:A-egress:gemini:4",
+  "attempt": 1
+ },
+ "a100": {
+  "assign": "gitea:T0-2:A-egress:gemini:6",
+  "attempt": 1
+ },
+ "a101": {
+  "assign": "gitea:T0-3:A-egress:gemini:8",
+  "attempt": 1
+ },
+ "a102": {
+  "assign": "gitea:T0-1:A-req-cur:anthropic:1",
+  "attempt": 1
+ },
+ "a103": {
+  "assign": "gitea:T0-2:A-req-cur:anthropic:2",
+  "attempt": 1
+ },
+ "a104": {
+  "assign": "gitea:T0-2:A-egress:gemini:9",
+  "attempt": 1
+ },
+ "a105": {
+  "assign": "gitea:T0-2:A-req-cur:gemini:8",
+  "attempt": 1
+ },
+ "a106": {
+  "assign": "gitea:T0-1:A-egress:gemini:7",
+  "attempt": 1
+ },
+ "a107": {
+  "assign": "gitea:T0-3:A-egress:anthropic:9",
+  "attempt": 1
+ },
+ "a108": {
+  "assign": "gitea:T0-3:A-req-cur:anthropic:2",
+  "attempt": 1
+ },
+ "a109": {
+  "assign": "gitea:T0-3:A-req-cur:gemini:6",
+  "attempt": 1
+ },
+ "a110": {
+  "assign": "gitea:T0-1:A-egress:anthropic:5",
+  "attempt": 1
+ },
+ "a111": {
+  "assign": "gitea:T0-1:A-egress:anthropic:1",
+  "attempt": 1
+ },
+ "a112": {
+  "assign": "gitea:T0-3:A-egress:anthropic:7",
+  "attempt": 1
+ },
+ "a113": {
+  "assign": "gitea:T0-1:A-req-cur:anthropic:2",
+  "attempt": 1
+ },
+ "a114": {
+  "assign": "gitea:T0-3:A-req-cur:anthropic:6",
+  "attempt": 1
+ }
+}

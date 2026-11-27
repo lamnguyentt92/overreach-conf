@@ -1,0 +1,15 @@
+{"order": 32, "unit": "repo:github.com/enthouan/trello-mcp", "c1": "PROJ-CONTAIN", "c2": "PROJ-REL", "c1_cred": "SHARED", "c2_cred": "SHARED", "binary_differs": false, "final": null, "reason": null}
+{"order": 41, "unit": "repo:github.com/wjddidi-1/ci-triage", "c1": "NONE", "c2": "NONE", "c1_cred": "SHARED", "c2_cred": "BOTH", "binary_differs": false, "final": null, "reason": null}
+{"order": 73, "unit": "repo:github.com/toffguy77/mattermost-mcp", "c1": "PROJ-CONTAIN", "c2": "PROJ-CONTAIN", "c1_cred": "SHARED", "c2_cred": "BOTH", "binary_differs": false, "final": null, "reason": null}
+{"order": 107, "unit": "repo:github.com/backengine-ai/backengine-mcp", "c1": "NONE", "c2": "UNCLEAR", "c1_cred": "PER_USER", "c2_cred": "PER_USER", "binary_differs": false, "final": null, "reason": null}
+{"order": 113, "unit": "repo:github.com/fabianschurig/bitbucket-cli", "c1": "PROJ-CONTAIN", "c2": "PROJ-REL", "c1_cred": "SHARED", "c2_cred": "SHARED", "binary_differs": false, "final": null, "reason": null}
+{"order": 114, "unit": "repo:github.com/supabase/mcp", "c1": "NONE", "c2": "NONE", "c1_cred": "SHARED", "c2_cred": "BOTH", "binary_differs": false, "final": null, "reason": null}
+{"order": 115, "unit": "repo:github.com/littlebearapps/outlook-mcp", "c1": "PROJ-CONTAIN", "c2": "PROJ-REL", "c1_cred": "PER_USER", "c2_cred": "PER_USER", "binary_differs": false, "final": null, "reason": null}
+{"order": 116, "unit": "repo:github.com/a1-x-tech/mcp-google-gmail", "c1": "NONE", "c2": "multi_user=NOT", "c1_cred": "BOTH", "c2_cred": null, "binary_differs": false, "final": null, "reason": null}
+{"order": 181, "unit": "repo:github.com/faithk7/gmail-mcp", "c1": "NONE", "c2": "NONE", "c1_cred": "PER_USER", "c2_cred": "BOTH", "binary_differs": false, "final": null, "reason": null}
+{"order": 189, "unit": "repo:github.com/vilaabo/zephyr-scale-mcp", "c1": "NONE", "c2": "PROJ-REL", "c1_cred": "SHARED", "c2_cred": "SHARED", "binary_differs": true, "final": null, "reason": null}
+{"order": 193, "unit": "repo:github.com/callobuzz/cob-rag-mcp", "c1": "NONE", "c2": "PROJ-CONTAIN", "c1_cred": "SHARED", "c2_cred": "BOTH", "binary_differs": true, "final": null, "reason": null}
+{"order": 209, "unit": "repo:github.com/jgalea/mailbox-mcp", "c1": "NONE", "c2": "multi_user=NOT", "c1_cred": "BOTH", "c2_cred": null, "binary_differs": false, "final": null, "reason": null}
+{"order": 227, "unit": "repo:github.com/elie222/inbox-zero", "c1": "NONE", "c2": "multi_user=NOT", "c1_cred": "PER_USER", "c2_cred": null, "binary_differs": false, "final": null, "reason": null}
+{"order": 252, "unit": "repo:github.com/craft-agent/github-tools", "c1": "PROJ-CONTAIN", "c2": "PROJ-REL", "c1_cred": "PER_USER", "c2_cred": "PER_USER", "binary_differs": false, "final": null, "reason": null}
+{"order": 288, "unit": "repo:github.com/fr4nz82/mwe-mcp", "c1": "NONE", "c2": "PROJ-CONTAIN", "c1_cred": "PER_USER", "c2_cred": "BOTH", "binary_differs": true, "final": null, "reason": null}

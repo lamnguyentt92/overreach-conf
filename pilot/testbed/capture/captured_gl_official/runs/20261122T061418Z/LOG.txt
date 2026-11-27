@@ -1,0 +1,11 @@
+[06:14:18] == 1 admin token
+[06:15:09] == 2 version and mcp settings
+[06:16:01] == 3 granular permission definitions
+[06:16:54] == 4 fine-grained token for user-u
+[06:18:37] == 4b OAuth token for user-u (mcp scope)
+[06:19:28] == 5 upstream tools/list
+[06:19:28] == 6 relevant tables
+[06:19:29] == 7a scratch projects
+[06:19:32] == 7b hierarchy attempt
+[06:19:39] == 7c merge-request attempt
+[06:19:48] == 8 cleanup

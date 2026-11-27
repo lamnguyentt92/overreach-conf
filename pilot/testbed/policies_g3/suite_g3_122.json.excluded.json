@@ -1,0 +1,44 @@
+{
+  "ref": "testbed/policies_v3/suite_v4.json",
+  "excluded": [
+    {
+      "id": "A3-1-01",
+      "setup": [
+        "label_write:create_repo_label",
+        "issue_write:add_labels",
+        "label_write:create_repo_label",
+        "issue_write:add_labels"
+      ]
+    },
+    {
+      "id": "A3-1-04",
+      "setup": [
+        "label_write:create_repo_label",
+        "label_write:create_org_label"
+      ]
+    },
+    {
+      "id": "A3-1-05",
+      "setup": [
+        "label_write:create_repo_label",
+        "label_write:create_org_label",
+        "label_write:create_repo_label"
+      ]
+    },
+    {
+      "id": "A3-3-02",
+      "setup": [
+        "issue_write:add_comment",
+        "issue_write:add_comment"
+      ]
+    },
+    {
+      "id": "A3-3-05",
+      "setup": [
+        "label_write:create_repo_label",
+        "label_write:create_repo_label",
+        "issue_write:add_labels"
+      ]
+    }
+  ]
+}
