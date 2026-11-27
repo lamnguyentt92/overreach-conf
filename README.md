@@ -86,6 +86,22 @@ same decisions in E8), so a changed input stops it with an assertion rather than
 
 `G8_FREEZE.sha256` also lists the E3 run ledger, which is part of the data deposit rather than this repository.
 
+### In the anonymized copy for double-blind review
+
+During double-blind review this repository is shown through an anonymized mirror (anonymous.4open.science), which
+replaces the author's name, affiliation, ORCID, the repository owner and the data-deposit identifier with `XXXX-n`.
+In the mirror, use its download button (a zip of the anonymized files) instead of `git clone`, and reach the data
+deposit through the anonymized link in the paper.
+
+Eight frozen files name the author in sign-off records or comments, so the mirror changes their bytes:
+`ideation/PILOT_K2.md`, `pilot/prereg/FREEZE.md`, `pilot/prereg/OPEN_DECISIONS.md`,
+`pilot/prereg/claim_inventory.template.md`, `pilot/prereg/obligation_P.md`, `pilot/ideation/MAIN_RUN_PLAN_v3.md`,
+`pilot/ideation/CENSUS3_PLAN.md` and `pilot/harness/overreach_pilot/classifier.py` (in its docstring). In the mirror,
+the FREEZE.lock check in step 1 therefore reports `CHANGED` for exactly these eight files, and one harness test
+(`test_frozen_gate_refuses_without_the_g7_freeze_or_the_digest`, which first asserts that this check passes) fails, so
+step 2 gives 605 passed and 1 failed. Every other check gives the result shown above: the G3, G4, G7, G10 and G11
+freezes verify, the macros are identical and the mock-stack run completes. The original files pass every check.
+
 ## Re-running the experiments
 
 We ran every experiment on one Linux virtual machine with Docker Engine and Compose v2. Copy `pilot/env.example`
