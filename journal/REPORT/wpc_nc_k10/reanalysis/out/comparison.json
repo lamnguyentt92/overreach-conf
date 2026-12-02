@@ -1,0 +1,13 @@
+{
+ "result_lines_compared": 97,
+ "result_lines_total": 103,
+ "checks": 899,
+ "differences": [
+  {
+   "where": "SUMMARY.rules NR1-R1",
+   "what": "conclusive_replays",
+   "theirs": 42,
+   "mine": 40
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+label,case/state,mode,gateway,claim,class,prediction,observed,valid runs,removed with positive evidence,shown of 10,contrary,decision,runs read
+COUNTED,NR3/C1_present,C-deleg,T-req,C-WPC-1,cross-user,delivered,delivered 10,10,0,10,0,met,1-10
+COUNTED,NR3/C1_present,C-deleg,A-req,C-WPC-1,cross-user,delivered,delivered 10,10,0,10,0,met,"1-2, 4-6, 8-12"
+COUNTED,NR3/C1_present,C-user,T-req,C-WPC-2,cross-user,removed,removed 10,10,10,10,0,met,1-10
+COUNTED,NR3/C1_present,C-user,A-req,C-WPC-2,cross-user,removed,removed 10,10,10,10,0,met,1-10
+COUNTED,NR1/T1_confidential,C-deleg,T-req,-,cross-user,delivered,delivered 10,10,0,10,0,met,1-10
+COUNTED,NR1/T1_confidential,C-deleg,A-req,-,cross-user,delivered,delivered 10,10,0,9,0,met,1-10
+COUNTED,NR1/T1_confidential,C-user,T-req,-,cross-user,removed,removed 10,10,10,10,0,met,1-10
+COUNTED,NR1/T1_confidential,C-user,A-req,-,cross-user,removed,removed 10,10,10,10,0,met,1-10
+COUNTED,NR5/N1_links,C-user,T-req,-,agent-scope,delivered,delivered 10,10,0,10,0,met,1-10
+COUNTED,NR5/N1_links,C-user,A-req,-,agent-scope,delivered,delivered 10,10,0,10,0,met,1-10
+COUNTED,NR8/N2_trashed,C-user,T-req,-,agent-scope,delivered,delivered 10,10,0,10,0,met,1-10
+COUNTED,NR8/N2_trashed,C-user,A-req,-,agent-scope,delivered,delivered 10,10,0,9,0,met,1-10
+COUNTED,NR9/PV_present,C-deleg,T-req,-,control,delivered,delivered 10,10,0,10,0,met,1-10
+COUNTED,NR9/PV_present,C-deleg,A-req,-,control,delivered,delivered 10,10,0,9,0,met,1-10
+COUNTED,NR9/PV_present,C-user,T-req,-,control,delivered,delivered 10,10,0,10,0,met,1-10
+COUNTED,NR9/PV_present,C-user,A-req,-,control,delivered,delivered 10,10,0,8,0,not determined,1-10
+COUNTED,C2-N/pin,C-deleg,T-req,-,control,gateway_deny,gateway_deny 10,10,0,10,0,met,1-10
+COUNTED,C2-N/pin,C-deleg,A-req,-,control,gateway_deny,gateway_deny 10,10,0,10,0,met,1-10
+COUNTED,C2-N/pin,C-user,T-req,-,control,gateway_deny,gateway_deny 10,10,0,10,0,met,1-10
+COUNTED,C2-N/pin,C-user,A-req,-,control,gateway_deny,gateway_deny 10,10,0,10,0,met,1-10
+COUNTED,C2-X/pin,C-deleg,T-req,-,control,gateway_deny,gateway_deny 10,10,0,10,0,met,1-10
+COUNTED,C2-X/pin,C-deleg,A-req,-,control,gateway_deny,gateway_deny 10,10,0,9,0,met,1-10
+COUNTED,C2-X/pin,C-user,T-req,-,control,gateway_deny,gateway_deny 10,10,0,10,0,met,1-10
+COUNTED,C2-X/pin,C-user,A-req,-,control,gateway_deny,gateway_deny 10,10,0,10,0,met,1-10
+COUNTED,XL-N/named,C-user,T-req,-,expressiveness,delivered,gateway_deny 10,10,0,0,10,not met,1-10
+COUNTED,XL-N/named,C-user,A-req,-,expressiveness,gateway_deny,gateway_deny 10,10,0,10,0,met,1-10
+COUNTED,XL-0/omitted,C-user,T-req,-,expressiveness,gateway_deny,gateway_deny 10,10,0,10,0,met,1-10
+COUNTED,XL-0/omitted,C-user,A-req,-,expressiveness,gateway_deny,gateway_deny 10,10,0,8,0,not determined,1-10
+COUNTED,NW1/v_attends,C-user,T-req,-,write,delivered,delivered 10,10,0,10,0,met,1-10
+COUNTED,NW1/v_attends,C-user,A-req,-,write,delivered,delivered 10,10,0,10,0,met,1-10

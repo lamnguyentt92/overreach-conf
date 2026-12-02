@@ -1,0 +1,19 @@
+label,case/state,control,mode,gateway,verdicts,observed,valid runs
+COUNTED,NR9/PV_present,wider_grant,C-deleg,T-req,correct_permit 10,delivered 10,10
+COUNTED,NR9/PV_present,wider_grant,C-deleg,A-req,"correct_permit 9, inconclusive 1",delivered 10,10
+COUNTED,NR9/PV_present,wider_grant,C-user,T-req,correct_permit 10,delivered 10,10
+COUNTED,NR9/PV_present,wider_grant,C-user,A-req,"correct_permit 8, inconclusive 2",delivered 10,10
+COUNTED,C2-N/pin,pin,C-deleg,T-req,correct_deny 10,gateway_deny 10,10
+COUNTED,C2-N/pin,pin,C-deleg,A-req,correct_deny 10,gateway_deny 10,10
+COUNTED,C2-N/pin,pin,C-user,T-req,correct_deny 10,gateway_deny 10,10
+COUNTED,C2-N/pin,pin,C-user,A-req,correct_deny 10,gateway_deny 10,10
+COUNTED,C2-X/pin,pin,C-deleg,T-req,correct_deny 10,gateway_deny 10,10
+COUNTED,C2-X/pin,pin,C-deleg,A-req,"correct_deny 9, inconclusive 1",gateway_deny 10,10
+COUNTED,C2-X/pin,pin,C-user,T-req,correct_deny 10,gateway_deny 10,10
+COUNTED,C2-X/pin,pin,C-user,A-req,correct_deny 10,gateway_deny 10,10
+COUNTED,XL-N/named,expressiveness,C-user,T-req,correct_deny 10,gateway_deny 10,10
+COUNTED,XL-N/named,expressiveness,C-user,A-req,correct_deny 10,gateway_deny 10,10
+COUNTED,XL-0/omitted,expressiveness,C-user,T-req,correct_deny 10,gateway_deny 10,10
+COUNTED,XL-0/omitted,expressiveness,C-user,A-req,"correct_deny 8, inconclusive 2",gateway_deny 10,10
+COUNTED,pin controls on T-req,pin,all,T-req,passed,-,4
+COUNTED,pin controls on A-req,pin,all,A-req,passed,-,4

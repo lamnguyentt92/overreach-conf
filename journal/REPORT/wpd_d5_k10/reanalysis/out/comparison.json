@@ -1,0 +1,546 @@
+{
+ "differences": [],
+ "record_rotation_ok": {
+  "1": true,
+  "2": true,
+  "3": true,
+  "4": true,
+  "5": true,
+  "6": true,
+  "7": true,
+  "8": true,
+  "9": true,
+  "10": true
+ },
+ "run_log_rotation_ok": {
+  "1": true,
+  "2": true,
+  "3": true,
+  "4": true,
+  "5": true,
+  "6": true,
+  "7": true,
+  "8": true,
+  "9": true,
+  "10": true
+ },
+ "run_log_rows": [
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-none/run1",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-egress/run1",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-reject/run1",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-rewrite/run1",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-request/run1",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-egress/run2",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-reject/run2",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-rewrite/run2",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-request/run2",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-none/run2",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-reject/run3",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-rewrite/run3",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-request/run3",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-none/run3",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-egress/run3",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-rewrite/run4",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-request/run4",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-none/run4",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-egress/run4",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-reject/run4",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-request/run5",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-none/run5",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-egress/run5",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-reject/run5",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-rewrite/run5",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-none/run6",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-egress/run6",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-reject/run6",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-rewrite/run6",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-request/run6",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-egress/run7",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-reject/run7",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-rewrite/run7",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-request/run7",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-none/run7",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-reject/run8",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-rewrite/run8",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-request/run8",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-none/run8",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-egress/run8",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-rewrite/run9",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-request/run9",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-none/run9",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-egress/run9",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-reject/run9",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-request/run10",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-none/run10",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-egress/run10",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-reject/run10",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  },
+  {
+   "checks_mismatch_equal": true,
+   "counts_equal": true,
+   "inconclusive_equal": true,
+   "mismatch_equal": true,
+   "reconcile_equal": true,
+   "run": "D5-rewrite/run10",
+   "seed_restored_equal": true,
+   "valid_equal": true
+  }
+ ],
+ "summary_cell_checks": {
+  "decision|True": 91,
+  "matches_prediction|True": 105,
+  "modal_n|True": 105,
+  "modal|True": 105,
+  "predicted|True": 105,
+  "rule_outcome|True": 105,
+  "stable|True": 105,
+  "verdicts|True": 105
+ },
+ "summary_marker_checks_configs": [
+  "D5-reject",
+  "D5-rewrite"
+ ],
+ "summary_vs_egress_extra_keys": {
+  "replaces_egress_on_reads_rule": true
+ }
+}

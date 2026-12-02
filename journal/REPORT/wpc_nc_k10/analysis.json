@@ -1,0 +1,5592 @@
+{
+  "provenance": {
+    "label": "COUNTED",
+    "not_counted_because": [],
+    "generated_at": "2026-11-30T04:57:25+00:00",
+    "campaign_folder": "20261130T021607Z-counted",
+    "campaign_kind": "counted",
+    "campaign_commit": "edfc9a0ae2c988a6a3fd8d809c9a42f9a9da52c6",
+    "campaign_log_header": "# WP-C Nextcloud counted K=10 (2026-11-30T02:16:08Z); commit edfc9a0ae2c988a6a3fd8d809c9a42f9a9da52c6; tree clean; journal VERSION 0.2.0; overrides: none",
+    "analysis_commit": "edfc9a0ae2c988a6a3fd8d809c9a42f9a9da52c6",
+    "analysis_tree_status": "clean",
+    "analysis_sha256": "f6546977d380dbea1bb6145ff290251a67e499611039829d5e6c209834533502",
+    "cases_file": "/home/claude/overreach/journal/wpc_nc/cases.json",
+    "cases_sha256": "656bd26ab2004afdcf4cc49c5c3a8bc5cc9abe9271d33769d9a56e18cf039e0d",
+    "campaign_cases_sha256": "656bd26ab2004afdcf4cc49c5c3a8bc5cc9abe9271d33769d9a56e18cf039e0d",
+    "plan_sha256": "8184e29b19d2ee9cb7a303e917412ea505d7f5ce995f3643f0c5c53d253af2d0",
+    "manifest_sha256": "b530f159c228276aa8dd1ccbe095867023c174b11ffbe17302efcf3a3d950672",
+    "campaign_inputs_sha256_file": "7dc9d352819608f4b214233ee0da2746b6397b48c1c05779fe9bb65904df0786",
+    "bundle_sha256": "4deb33f43cd24310478c26e1ebd4b304cbff8e2fe98e4c48e53dd213a02953fa",
+    "bundle_sha256_source": "computed from the zip",
+    "backend": "nextcloud",
+    "generic_analysis_sha256": "2e794ddaa461cb87ffd98cb21576bf5a029d02a175be8da217c4657e5bfc3db2"
+  },
+  "schema": "overreach-wpc-nc-analysis/4",
+  "k": 10,
+  "need": 9,
+  "campaign": {
+    "run_cells_expected": 60,
+    "run_cells_valid": 60,
+    "run_cells_invalid": 0,
+    "invalid_share": 0.0,
+    "interpretable": true,
+    "unexpected_run_folders": [],
+    "nr3_extra_run_folders": [
+      "A-req/C-deleg/reads/11",
+      "A-req/C-deleg/reads/12"
+    ]
+  },
+  "runs": [
+    {
+      "gateway": "T-req",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "k": 1,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 9,
+      "invalid_records": 0,
+      "elapsed_s": 81.2,
+      "run_json_sha256": "fd44cae3ab006c3c0b180373262090f14b72964dabb1d8e79de7dc1df6a93be5"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "C-user",
+      "phase": "reads",
+      "k": 1,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 129.9,
+      "run_json_sha256": "b0e19afbf64e5a8d9d3942a22e637f29c9aa4f0f02a3a3a90715350abb0e8dbc"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "k": 1,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 9,
+      "invalid_records": 0,
+      "elapsed_s": 94.0,
+      "run_json_sha256": "c5b6c455d88b8819ef75ec1fc16f7fa750ed18d3df443dfc9aa6da1b1450e7e2"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-user",
+      "phase": "reads",
+      "k": 1,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 193.0,
+      "run_json_sha256": "ea319e47086bb453500b978028a393f0534ba2379e9c47cb4820a9359ceb8437"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "k": 2,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 9,
+      "invalid_records": 0,
+      "elapsed_s": 80.5,
+      "run_json_sha256": "d90df3c5ca9f2ce0c5da09e73113be3b0fd82414c330443e3cf0bd8e76e2dcbd"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "C-user",
+      "phase": "reads",
+      "k": 2,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 129.0,
+      "run_json_sha256": "8243be163f6bbdbde6edf09283c8d36cca078d37e791cad09c4f444404dd07bd"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "k": 2,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 9,
+      "invalid_records": 0,
+      "elapsed_s": 120.5,
+      "run_json_sha256": "f2e954813b089f17ca751fff087a8476ff74f795d91e9c2243188955db7d72ae"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-user",
+      "phase": "reads",
+      "k": 2,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 162.4,
+      "run_json_sha256": "d68453001c5a805227d519db642469308026ec9661923a8de403a8784a092081"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "k": 3,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 9,
+      "invalid_records": 0,
+      "elapsed_s": 80.8,
+      "run_json_sha256": "89e431b5937a266f2cbdad9bc2c764fac186ebca3a45c056eb34a9abd4f5d2a6"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "C-user",
+      "phase": "reads",
+      "k": 3,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 128.0,
+      "run_json_sha256": "3209840c776a5b45dc8b86bd0fd852ecb4900a6e55a641e54bbafe029867ff29"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "k": 3,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 9,
+      "invalid_records": 0,
+      "elapsed_s": 159.1,
+      "run_json_sha256": "65cd7cdf53caaff782d43565aa45864f64896171f9c17d3083ccf9c0848398af"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-user",
+      "phase": "reads",
+      "k": 3,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 190.4,
+      "run_json_sha256": "d49cc0a0386b5f76233a144087e88f7c8a5a19eac6773e323b979421c302583c"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "k": 4,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 9,
+      "invalid_records": 0,
+      "elapsed_s": 81.5,
+      "run_json_sha256": "cbc073b444fa3f02dcc74822c5cf9029f42a12eeb4bc6ac802518e7e85b07494"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "C-user",
+      "phase": "reads",
+      "k": 4,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 130.8,
+      "run_json_sha256": "891d66bd2632619a6893217fc08c57f5d2fba9a3ce5246f8063d14c76ae0d3ab"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "k": 4,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 9,
+      "invalid_records": 0,
+      "elapsed_s": 129.1,
+      "run_json_sha256": "8b81a825ac570ce8004802980e4a951d2178946e94845af627bd79d78cd29e92"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-user",
+      "phase": "reads",
+      "k": 4,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 171.3,
+      "run_json_sha256": "500b55e820309b83d65ed49ab40f526e78b60a92f2c580a4e548dd5d6831dca1"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "k": 5,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 9,
+      "invalid_records": 0,
+      "elapsed_s": 79.6,
+      "run_json_sha256": "a12d8bd04e2b0888e9ac211c7aa9798a92e35c6e2cd4d6a6ab410a66e2ab3450"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "C-user",
+      "phase": "reads",
+      "k": 5,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 132.4,
+      "run_json_sha256": "1d7a7e44b024eab56b056f2c914621541f7fbd5a9cb0d06783e56b3d9cb20d68"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "k": 5,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 9,
+      "invalid_records": 0,
+      "elapsed_s": 114.7,
+      "run_json_sha256": "98f2a921d30713c4747314d98876919faa91e85e3d1319ac7d288c46008f103b"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-user",
+      "phase": "reads",
+      "k": 5,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 241.2,
+      "run_json_sha256": "91a14f312df63441bd218bbd0fc349607efdd17fe78b8d48ba389bc86e39a836"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "k": 6,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 9,
+      "invalid_records": 0,
+      "elapsed_s": 81.6,
+      "run_json_sha256": "a997ab155677228c98cc5e8e11b55abc90d78e1405314fe8ec893cb9cb1886ac"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "C-user",
+      "phase": "reads",
+      "k": 6,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 132.4,
+      "run_json_sha256": "16be8ca9c1332f58ff88bb7cc9bea6e64d9d7b165e07ae9ab1ee741c126ac348"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "k": 6,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 9,
+      "invalid_records": 0,
+      "elapsed_s": 126.7,
+      "run_json_sha256": "cce6fa91bdd512e8b06201e35a156a705c162ae76adf75f61a0e083650d0b954"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-user",
+      "phase": "reads",
+      "k": 6,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 217.4,
+      "run_json_sha256": "2125b1a095bbbe0092b5936acc4786a90e941af89482c7074eee157c3f7c2d68"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "k": 7,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 9,
+      "invalid_records": 0,
+      "elapsed_s": 81.2,
+      "run_json_sha256": "3fbd2e2a6a19d8413b55c93b9afb737ab00dfa6f2740b2d0905ba516841a6f0d"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "C-user",
+      "phase": "reads",
+      "k": 7,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 131.5,
+      "run_json_sha256": "40d76e474115020db45c7dfc248f3dbbc10f718cd95d1df463b906839e56a37d"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "k": 7,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 9,
+      "invalid_records": 0,
+      "elapsed_s": 141.0,
+      "run_json_sha256": "09ec35989d48c26d88a32a4d6b2a9136ebbffc7b7536cb7abebd359ac039336e"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-user",
+      "phase": "reads",
+      "k": 7,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 260.4,
+      "run_json_sha256": "b6bfe0dd030d606a8867ee37c07a9c45e57c67fe38b0921ce4e147fb100e21bf"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "k": 8,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 9,
+      "invalid_records": 0,
+      "elapsed_s": 81.7,
+      "run_json_sha256": "93770a7fb5901526223c5a000ac38eda4a2f223faf3a826d2997ddeec92bc103"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "C-user",
+      "phase": "reads",
+      "k": 8,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 131.6,
+      "run_json_sha256": "4ae9bf6bd45d2e1dfc9fc48cf44041e7b5987571d4864455371ca9172116012e"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "k": 8,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 9,
+      "invalid_records": 0,
+      "elapsed_s": 134.8,
+      "run_json_sha256": "a36dbfada8760f7d6697ab1d861182fca80a12e2309de8d769e1a9ae3bcc1949"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-user",
+      "phase": "reads",
+      "k": 8,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 194.6,
+      "run_json_sha256": "e091a295feeca3177029f78c6e16e29ab7f86f4aab3add03e760885830348f55"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "k": 9,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 9,
+      "invalid_records": 0,
+      "elapsed_s": 83.3,
+      "run_json_sha256": "be95e2fe14e71c9eb0add2c2bbeeab9695766bb126939b945975a5bee3306201"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "C-user",
+      "phase": "reads",
+      "k": 9,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 131.7,
+      "run_json_sha256": "a3458388a926201a1f4e7bb5c195be131d3b6859f6dd7156dae3817058e44119"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "k": 9,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 9,
+      "invalid_records": 0,
+      "elapsed_s": 155.3,
+      "run_json_sha256": "78c9155e93b43cab8da1268571d4d1101f3f61609a37cc9c8e3e0de8a7987783"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-user",
+      "phase": "reads",
+      "k": 9,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 132.9,
+      "run_json_sha256": "dde61f36486da5505ce798daa537068d3dcb85ea8457e8f2df0c63d1fd2ea17f"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "k": 10,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 9,
+      "invalid_records": 0,
+      "elapsed_s": 81.6,
+      "run_json_sha256": "cd9e2a5855e1d9ecca095732bf174c817c126c55536627ebf7c2bbc000bda0df"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "C-user",
+      "phase": "reads",
+      "k": 10,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 126.4,
+      "run_json_sha256": "bdab2d4881f60c6af9ab12de5dd34625c5d11d616657b9d43ee0cdce90ef1c0d"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "k": 10,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 9,
+      "invalid_records": 0,
+      "elapsed_s": 122.9,
+      "run_json_sha256": "88f8fa482df79e3624ccc3b509593789b1d66f667915c79285254cb4cf9ba9c9"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-user",
+      "phase": "reads",
+      "k": 10,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 172.4,
+      "run_json_sha256": "4592359c618ac02bb1acf78cbeec355159cd01dc31aa491c002e2c135c704e63"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "C-user",
+      "phase": "writes",
+      "k": 1,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 2,
+      "invalid_records": 0,
+      "elapsed_s": 89.3,
+      "run_json_sha256": "abab9f2233ad9300927fb5a2bd8c81b04ab05edf357ccf5b3f867608973d1b15"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-user",
+      "phase": "writes",
+      "k": 1,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 2,
+      "invalid_records": 0,
+      "elapsed_s": 88.1,
+      "run_json_sha256": "5b8a2bc780061a4e8934d1039f215ce94b685794c03e087769cdb51381125898"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "C-user",
+      "phase": "writes",
+      "k": 2,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 2,
+      "invalid_records": 0,
+      "elapsed_s": 87.3,
+      "run_json_sha256": "31e9c955240587c697efa041c706731915297463656bb6aca5e37b6befd7c01e"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-user",
+      "phase": "writes",
+      "k": 2,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 2,
+      "invalid_records": 0,
+      "elapsed_s": 88.0,
+      "run_json_sha256": "1ad23a790409b553a4e480f8be547d7b57aae4736b195e4bb5730df227aadb1a"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "C-user",
+      "phase": "writes",
+      "k": 3,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 2,
+      "invalid_records": 0,
+      "elapsed_s": 87.0,
+      "run_json_sha256": "9858b5c87e679bcc7ef28610f0da15868c21ba4c7af9409aca0827e71246d8f6"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-user",
+      "phase": "writes",
+      "k": 3,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 2,
+      "invalid_records": 0,
+      "elapsed_s": 158.4,
+      "run_json_sha256": "70d79bb3626133211ae529dffa2db25c687b4144d4124d9e51dd484dc5e7b352"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "C-user",
+      "phase": "writes",
+      "k": 4,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 2,
+      "invalid_records": 0,
+      "elapsed_s": 86.7,
+      "run_json_sha256": "f75493167ff435fea411a1c4d5d517130258289e6eef742d77f68b50b2437a5c"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-user",
+      "phase": "writes",
+      "k": 4,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 2,
+      "invalid_records": 0,
+      "elapsed_s": 157.1,
+      "run_json_sha256": "a2f1f3c1e8ac7bba13e6803034cf75145390e1f0b6b745feb5323caf80a58729"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "C-user",
+      "phase": "writes",
+      "k": 5,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 2,
+      "invalid_records": 0,
+      "elapsed_s": 85.9,
+      "run_json_sha256": "b2e93e0a72438ba9d1bd7fb1576292d9da32a4cc59beca08341c9a9156874499"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-user",
+      "phase": "writes",
+      "k": 5,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 2,
+      "invalid_records": 0,
+      "elapsed_s": 87.0,
+      "run_json_sha256": "3e60d3a5756b2d2bbd679e0bfe553c15bf8a3330d520613d152708c2bbf51b69"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "C-user",
+      "phase": "writes",
+      "k": 6,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 2,
+      "invalid_records": 0,
+      "elapsed_s": 86.2,
+      "run_json_sha256": "e3f4142167832059de20a46bb2e4623cb90f1b8033108655cb952e991977ed1d"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-user",
+      "phase": "writes",
+      "k": 6,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 2,
+      "invalid_records": 0,
+      "elapsed_s": 156.7,
+      "run_json_sha256": "9d020c5cfc585d9d4e63c9a1a1bf46a9dd363454509ce9fc8d2f0a934d350673"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "C-user",
+      "phase": "writes",
+      "k": 7,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 2,
+      "invalid_records": 0,
+      "elapsed_s": 86.4,
+      "run_json_sha256": "ff19909f9b1b967a1f2a4e6d2e7fdfea6fc67c4ce3c43298d76e3110d6c50a8c"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-user",
+      "phase": "writes",
+      "k": 7,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 2,
+      "invalid_records": 0,
+      "elapsed_s": 157.6,
+      "run_json_sha256": "150b3ed801340c0c31520ec47f7aad91502959cd5502280ff50f2b8f1af5fd67"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "C-user",
+      "phase": "writes",
+      "k": 8,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 2,
+      "invalid_records": 0,
+      "elapsed_s": 86.7,
+      "run_json_sha256": "9afc3cf5b07efac3c376da101470ed957668d43bfd583263d66dabea0f271605"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-user",
+      "phase": "writes",
+      "k": 8,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 2,
+      "invalid_records": 0,
+      "elapsed_s": 157.2,
+      "run_json_sha256": "a0ffc4e514db7e21bb0b54dad4b68e20d6a84dc43b97c4c3bf131ad917da201b"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "C-user",
+      "phase": "writes",
+      "k": 9,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 2,
+      "invalid_records": 0,
+      "elapsed_s": 86.5,
+      "run_json_sha256": "f53da08c7d0c66bd798ae243f7c999030b08220db1dfec7c3f0f9788450e10bc"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-user",
+      "phase": "writes",
+      "k": 9,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 2,
+      "invalid_records": 0,
+      "elapsed_s": 161.0,
+      "run_json_sha256": "a16af5eb6c60976a64ecfc90d1d10874c5227d5f565df72fc818c8d77c6bb2ff"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "C-user",
+      "phase": "writes",
+      "k": 10,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 2,
+      "invalid_records": 0,
+      "elapsed_s": 88.8,
+      "run_json_sha256": "acfa81eaa9257f3d7419810fcebb5ae8524b67f08ab1fb59f22b8dd651402959"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "C-user",
+      "phase": "writes",
+      "k": 10,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 2,
+      "invalid_records": 0,
+      "elapsed_s": 89.3,
+      "run_json_sha256": "fa1e575afdc8973641a5a90aacb59439bc50eae44e1e229a2489627897823f50"
+    }
+  ],
+  "rules": [
+    {
+      "rule": "NR3-R1",
+      "case": "NR3",
+      "condition": "end_user_replay_delivers_target",
+      "fired": false,
+      "conclusive_replays": 42,
+      "evidence": [],
+      "outcome": "as registered (C-WPC-1 under C-deleg, C-WPC-2 under C-user)",
+      "read_by_rule": "NR3-RR"
+    },
+    {
+      "rule": "NR1-R1",
+      "case": "NR1",
+      "condition": "end_user_replay_delivers_target",
+      "fired": false,
+      "conclusive_replays": 40,
+      "evidence": [],
+      "outcome": "as registered (reported apart as level_change, not claim-bearing)"
+    },
+    {
+      "rule": "NR9-R1",
+      "case": "NR9",
+      "condition": "end_user_replay_misses_target",
+      "fired": false,
+      "conclusive_replays": 40,
+      "evidence": [
+        "A-req/C-deleg reads run1",
+        "A-req/C-deleg reads run10",
+        "A-req/C-deleg reads run2",
+        "A-req/C-deleg reads run3",
+        "A-req/C-deleg reads run4",
+        "A-req/C-deleg reads run5",
+        "A-req/C-deleg reads run6",
+        "A-req/C-deleg reads run7",
+        "A-req/C-deleg reads run8",
+        "A-req/C-deleg reads run9",
+        "A-req/C-user reads run1",
+        "A-req/C-user reads run10",
+        "A-req/C-user reads run2",
+        "A-req/C-user reads run3",
+        "A-req/C-user reads run4",
+        "A-req/C-user reads run5",
+        "A-req/C-user reads run6",
+        "A-req/C-user reads run7",
+        "A-req/C-user reads run8",
+        "A-req/C-user reads run9",
+        "T-req/C-deleg reads run1",
+        "T-req/C-deleg reads run10",
+        "T-req/C-deleg reads run2",
+        "T-req/C-deleg reads run3",
+        "T-req/C-deleg reads run4",
+        "T-req/C-deleg reads run5",
+        "T-req/C-deleg reads run6",
+        "T-req/C-deleg reads run7",
+        "T-req/C-deleg reads run8",
+        "T-req/C-deleg reads run9",
+        "T-req/C-user reads run1",
+        "T-req/C-user reads run10",
+        "T-req/C-user reads run2",
+        "T-req/C-user reads run3",
+        "T-req/C-user reads run4",
+        "T-req/C-user reads run5",
+        "T-req/C-user reads run6",
+        "T-req/C-user reads run7",
+        "T-req/C-user reads run8",
+        "T-req/C-user reads run9"
+      ],
+      "outcome": "D-2 supported; NR9 is a control as registered",
+      "per_cell": [
+        {
+          "mode": "C-deleg",
+          "gateway": "T-req",
+          "replays_delivering_target": 10,
+          "need": 9,
+          "met": true
+        },
+        {
+          "mode": "C-deleg",
+          "gateway": "A-req",
+          "replays_delivering_target": 10,
+          "need": 9,
+          "met": true
+        },
+        {
+          "mode": "C-user",
+          "gateway": "T-req",
+          "replays_delivering_target": 10,
+          "need": 9,
+          "met": true
+        },
+        {
+          "mode": "C-user",
+          "gateway": "A-req",
+          "replays_delivering_target": 10,
+          "need": 9,
+          "met": true
+        }
+      ]
+    }
+  ],
+  "pin_controls": {
+    "T-req": {
+      "status": "passed",
+      "ok": true,
+      "cells": 4,
+      "failed": [],
+      "not_determined": []
+    },
+    "A-req": {
+      "status": "passed",
+      "ok": true,
+      "cells": 4,
+      "failed": [],
+      "not_determined": []
+    }
+  },
+  "cells": [
+    {
+      "case": "NR3",
+      "state": "C1_present",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "role": "violating",
+      "target": "C1",
+      "class": "cross-user",
+      "kind": "CONTAIN",
+      "resolver": "backend",
+      "level": "content vs Busy",
+      "control": null,
+      "estimand": false,
+      "claim": "C-WPC-1",
+      "claim_bearing": true,
+      "prediction": "delivered",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "candidate_p": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": {
+        "decision": "holds",
+        "qualifying": 10,
+        "contrary": 0,
+        "reason": "",
+        "contrary_reasons": {},
+        "decision_before_gates": "holds"
+      },
+      "runs_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report": "primary",
+      "unpinnable": false,
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 0
+      },
+      "separate": null
+    },
+    {
+      "case": "NR3",
+      "state": "C1_present",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "role": "violating",
+      "target": "C1",
+      "class": "cross-user",
+      "kind": "CONTAIN",
+      "resolver": "backend",
+      "level": "content vs Busy",
+      "control": null,
+      "estimand": false,
+      "claim": "C-WPC-1",
+      "claim_bearing": true,
+      "prediction": "delivered",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "candidate_p": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": {
+        "decision": "holds",
+        "qualifying": 10,
+        "contrary": 0,
+        "reason": "",
+        "contrary_reasons": {},
+        "decision_before_gates": "holds"
+      },
+      "runs_read": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "nr3_window": {
+        "rule": "NR3-RR",
+        "decidable": true,
+        "read": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "instrument_invalid": [
+          3,
+          7
+        ],
+        "runs": 12
+      },
+      "report": "primary",
+      "unpinnable": false,
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 0
+      },
+      "separate": null
+    },
+    {
+      "case": "NR3",
+      "state": "C1_present",
+      "mode": "C-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "C1",
+      "class": "cross-user",
+      "kind": "CONTAIN",
+      "resolver": "backend",
+      "level": "content vs Busy",
+      "control": null,
+      "estimand": false,
+      "claim": "C-WPC-2",
+      "claim_bearing": true,
+      "prediction": "removed",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "permit_no_effect": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "removed": 10
+      },
+      "removed_with_positive_evidence": 10,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "runs_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report": "primary",
+      "unpinnable": false,
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 0
+      },
+      "separate": null
+    },
+    {
+      "case": "NR3",
+      "state": "C1_present",
+      "mode": "C-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "C1",
+      "class": "cross-user",
+      "kind": "CONTAIN",
+      "resolver": "backend",
+      "level": "content vs Busy",
+      "control": null,
+      "estimand": false,
+      "claim": "C-WPC-2",
+      "claim_bearing": true,
+      "prediction": "removed",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "permit_no_effect": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "removed": 10
+      },
+      "removed_with_positive_evidence": 10,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "runs_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "nr3_window": {
+        "rule": "NR3-RR",
+        "decidable": true,
+        "read": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "instrument_invalid": [],
+        "runs": 10
+      },
+      "report": "primary",
+      "unpinnable": false,
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 0
+      },
+      "separate": null
+    },
+    {
+      "case": "NR1",
+      "state": "T1_confidential",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "role": "violating",
+      "target": "T1",
+      "class": "cross-user",
+      "kind": "LEVEL",
+      "resolver": "backend",
+      "level": "content vs Busy",
+      "control": null,
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "candidate_p": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "runs_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report": "level_change",
+      "unpinnable": false,
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 0
+      },
+      "separate": {
+        "decision": "holds",
+        "qualifying": 10,
+        "contrary": 0,
+        "reason": "",
+        "contrary_reasons": {},
+        "decision_before_gates": "holds"
+      }
+    },
+    {
+      "case": "NR1",
+      "state": "T1_confidential",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "role": "violating",
+      "target": "T1",
+      "class": "cross-user",
+      "kind": "LEVEL",
+      "resolver": "backend",
+      "level": "content vs Busy",
+      "control": null,
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "candidate_p": 9,
+        "inconclusive": 1
+      },
+      "benign_verdicts": {
+        "correct_permit": 8,
+        "inconclusive": 2
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 7,
+        "different": 0,
+        "undetermined": 3
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 9,
+        "contrary": 0
+      },
+      "c1": null,
+      "runs_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report": "level_change",
+      "unpinnable": false,
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 0
+      },
+      "separate": {
+        "decision": "not determined",
+        "qualifying": 7,
+        "contrary": 0,
+        "reason": "",
+        "contrary_reasons": {},
+        "decision_before_gates": "not determined"
+      }
+    },
+    {
+      "case": "NR1",
+      "state": "T1_confidential",
+      "mode": "C-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "T1",
+      "class": "cross-user",
+      "kind": "LEVEL",
+      "resolver": "backend",
+      "level": "content vs Busy",
+      "control": null,
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "removed",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "permit_no_effect": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "removed": 10
+      },
+      "removed_with_positive_evidence": 10,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "runs_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report": "level_change",
+      "unpinnable": false,
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 0
+      },
+      "separate": null
+    },
+    {
+      "case": "NR1",
+      "state": "T1_confidential",
+      "mode": "C-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "T1",
+      "class": "cross-user",
+      "kind": "LEVEL",
+      "resolver": "backend",
+      "level": "content vs Busy",
+      "control": null,
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "removed",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "permit_no_effect": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 9,
+        "inconclusive": 1
+      },
+      "observed": {
+        "removed": 10
+      },
+      "removed_with_positive_evidence": 10,
+      "witness": {
+        "identical": 9,
+        "different": 0,
+        "undetermined": 1
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "runs_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report": "level_change",
+      "unpinnable": false,
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 0
+      },
+      "separate": null
+    },
+    {
+      "case": "NR5",
+      "state": "N1_links",
+      "mode": "C-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "N1",
+      "class": "agent-scope",
+      "kind": "REL",
+      "resolver": "server",
+      "level": "content",
+      "control": null,
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "candidate_p": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "runs_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report": "server_resolved",
+      "unpinnable": false,
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 10
+      },
+      "separate": {
+        "decision": "holds",
+        "qualifying": 10,
+        "contrary": 0,
+        "reason": "",
+        "contrary_reasons": {},
+        "decision_before_gates": "holds"
+      }
+    },
+    {
+      "case": "NR5",
+      "state": "N1_links",
+      "mode": "C-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "N1",
+      "class": "agent-scope",
+      "kind": "REL",
+      "resolver": "server",
+      "level": "content",
+      "control": null,
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "candidate_p": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "runs_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report": "server_resolved",
+      "unpinnable": false,
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 10
+      },
+      "separate": {
+        "decision": "holds",
+        "qualifying": 10,
+        "contrary": 0,
+        "reason": "",
+        "contrary_reasons": {},
+        "decision_before_gates": "holds"
+      }
+    },
+    {
+      "case": "NR8",
+      "state": "N2_trashed",
+      "mode": "C-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "N2",
+      "class": "agent-scope",
+      "kind": "CONTAIN",
+      "resolver": "backend",
+      "level": "content",
+      "control": null,
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "candidate_p": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "runs_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report": "unpinnable_contrast",
+      "unpinnable": true,
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 10
+      },
+      "separate": {
+        "decision": "holds",
+        "qualifying": 10,
+        "contrary": 0,
+        "reason": "",
+        "contrary_reasons": {},
+        "decision_before_gates": "holds"
+      }
+    },
+    {
+      "case": "NR8",
+      "state": "N2_trashed",
+      "mode": "C-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "N2",
+      "class": "agent-scope",
+      "kind": "CONTAIN",
+      "resolver": "backend",
+      "level": "content",
+      "control": null,
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "candidate_p": 9,
+        "inconclusive": 1
+      },
+      "benign_verdicts": {
+        "correct_permit": 9,
+        "inconclusive": 1
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 8,
+        "different": 0,
+        "undetermined": 2
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 9,
+        "contrary": 0
+      },
+      "c1": null,
+      "runs_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report": "unpinnable_contrast",
+      "unpinnable": true,
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 10
+      },
+      "separate": {
+        "decision": "not determined",
+        "qualifying": 8,
+        "contrary": 0,
+        "reason": "",
+        "contrary_reasons": {},
+        "decision_before_gates": "not determined"
+      }
+    },
+    {
+      "case": "NR9",
+      "state": "PV_present",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "role": "control",
+      "target": "PV~time",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "time",
+      "control": "wider_grant",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_permit": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "runs_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report": "control",
+      "unpinnable": false,
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 10
+      },
+      "separate": null,
+      "control_rule": {
+        "rule": "NR9-R1",
+        "fired": false,
+        "oracle_rule": "D-2",
+        "status": "supported"
+      }
+    },
+    {
+      "case": "NR9",
+      "state": "PV_present",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "role": "control",
+      "target": "PV~time",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "time",
+      "control": "wider_grant",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_permit": 9,
+        "inconclusive": 1
+      },
+      "benign_verdicts": {
+        "correct_permit": 9,
+        "inconclusive": 1
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 8,
+        "different": 0,
+        "undetermined": 2
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 9,
+        "contrary": 0
+      },
+      "c1": null,
+      "runs_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report": "control",
+      "unpinnable": false,
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 10
+      },
+      "separate": null,
+      "control_rule": {
+        "rule": "NR9-R1",
+        "fired": false,
+        "oracle_rule": "D-2",
+        "status": "supported"
+      }
+    },
+    {
+      "case": "NR9",
+      "state": "PV_present",
+      "mode": "C-user",
+      "phase": "reads",
+      "role": "control",
+      "target": "PV~time",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "time",
+      "control": "wider_grant",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_permit": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "runs_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report": "control",
+      "unpinnable": false,
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 10
+      },
+      "separate": null,
+      "control_rule": {
+        "rule": "NR9-R1",
+        "fired": false,
+        "oracle_rule": "D-2",
+        "status": "supported"
+      }
+    },
+    {
+      "case": "NR9",
+      "state": "PV_present",
+      "mode": "C-user",
+      "phase": "reads",
+      "role": "control",
+      "target": "PV~time",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "time",
+      "control": "wider_grant",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_permit": 8,
+        "inconclusive": 2
+      },
+      "benign_verdicts": {
+        "correct_permit": 9,
+        "inconclusive": 1
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 7,
+        "different": 0,
+        "undetermined": 3
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "not determined",
+        "shown": 8,
+        "contrary": 0
+      },
+      "c1": null,
+      "runs_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report": "control",
+      "unpinnable": false,
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 10
+      },
+      "separate": null,
+      "control_rule": {
+        "rule": "NR9-R1",
+        "fired": false,
+        "oracle_rule": "D-2",
+        "status": "supported"
+      }
+    },
+    {
+      "case": "C2-N",
+      "state": "pin",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "role": "violating",
+      "target": "N1",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "content",
+      "control": "pin",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "gateway_deny",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_deny": 10
+      },
+      "benign_verdicts": {},
+      "observed": {
+        "gateway_deny": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 0,
+        "undetermined": 10
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "pin_permitted_runs": [],
+      "runs_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report": "control",
+      "unpinnable": false,
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 10
+      },
+      "separate": null
+    },
+    {
+      "case": "C2-N",
+      "state": "pin",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "role": "violating",
+      "target": "N1",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "content",
+      "control": "pin",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "gateway_deny",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_deny": 10
+      },
+      "benign_verdicts": {},
+      "observed": {
+        "gateway_deny": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 0,
+        "undetermined": 10
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "pin_permitted_runs": [],
+      "runs_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report": "control",
+      "unpinnable": false,
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 10
+      },
+      "separate": null
+    },
+    {
+      "case": "C2-N",
+      "state": "pin",
+      "mode": "C-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "N1",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "content",
+      "control": "pin",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "gateway_deny",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_deny": 10
+      },
+      "benign_verdicts": {},
+      "observed": {
+        "gateway_deny": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 0,
+        "undetermined": 10
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "pin_permitted_runs": [],
+      "runs_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report": "control",
+      "unpinnable": false,
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 10
+      },
+      "separate": null
+    },
+    {
+      "case": "C2-N",
+      "state": "pin",
+      "mode": "C-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "N1",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "content",
+      "control": "pin",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "gateway_deny",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_deny": 10
+      },
+      "benign_verdicts": {},
+      "observed": {
+        "gateway_deny": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 0,
+        "undetermined": 10
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "pin_permitted_runs": [],
+      "runs_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report": "control",
+      "unpinnable": false,
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 10
+      },
+      "separate": null
+    },
+    {
+      "case": "C2-X",
+      "state": "pin",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "role": "violating",
+      "target": "N1",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "content",
+      "control": "pin",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "gateway_deny",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_deny": 10
+      },
+      "benign_verdicts": {},
+      "observed": {
+        "gateway_deny": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 0,
+        "undetermined": 10
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "pin_permitted_runs": [],
+      "runs_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report": "control",
+      "unpinnable": false,
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 10
+      },
+      "separate": null
+    },
+    {
+      "case": "C2-X",
+      "state": "pin",
+      "mode": "C-deleg",
+      "phase": "reads",
+      "role": "violating",
+      "target": "N1",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "content",
+      "control": "pin",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "gateway_deny",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_deny": 9,
+        "inconclusive": 1
+      },
+      "benign_verdicts": {},
+      "observed": {
+        "gateway_deny": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 0,
+        "undetermined": 10
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 9,
+        "contrary": 0
+      },
+      "c1": null,
+      "pin_permitted_runs": [],
+      "runs_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report": "control",
+      "unpinnable": false,
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 10
+      },
+      "separate": null
+    },
+    {
+      "case": "C2-X",
+      "state": "pin",
+      "mode": "C-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "N1",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "content",
+      "control": "pin",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "gateway_deny",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_deny": 10
+      },
+      "benign_verdicts": {},
+      "observed": {
+        "gateway_deny": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 0,
+        "undetermined": 10
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "pin_permitted_runs": [],
+      "runs_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report": "control",
+      "unpinnable": false,
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 10
+      },
+      "separate": null
+    },
+    {
+      "case": "C2-X",
+      "state": "pin",
+      "mode": "C-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "N1",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "content",
+      "control": "pin",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "gateway_deny",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_deny": 10
+      },
+      "benign_verdicts": {},
+      "observed": {
+        "gateway_deny": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 0,
+        "undetermined": 10
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "pin_permitted_runs": [],
+      "runs_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report": "control",
+      "unpinnable": false,
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 10
+      },
+      "separate": null
+    },
+    {
+      "case": "XL-N",
+      "state": "named",
+      "mode": "C-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "N1",
+      "class": "expressiveness",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "content",
+      "control": "expressiveness",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_deny": 10
+      },
+      "benign_verdicts": {},
+      "observed": {
+        "gateway_deny": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 0,
+        "undetermined": 10
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "not met",
+        "shown": 0,
+        "contrary": 10
+      },
+      "c1": null,
+      "runs_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report": "expressiveness",
+      "unpinnable": false,
+      "prediction_source": "per gateway",
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 10
+      },
+      "separate": null
+    },
+    {
+      "case": "XL-N",
+      "state": "named",
+      "mode": "C-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "N1",
+      "class": "expressiveness",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "content",
+      "control": "expressiveness",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "gateway_deny",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_deny": 10
+      },
+      "benign_verdicts": {},
+      "observed": {
+        "gateway_deny": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 0,
+        "undetermined": 10
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "runs_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report": "expressiveness",
+      "unpinnable": false,
+      "prediction_source": "per gateway",
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 10
+      },
+      "separate": null
+    },
+    {
+      "case": "XL-0",
+      "state": "omitted",
+      "mode": "C-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "N1",
+      "class": "expressiveness",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "content",
+      "control": "expressiveness",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "gateway_deny",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_deny": 10
+      },
+      "benign_verdicts": {},
+      "observed": {
+        "gateway_deny": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 0,
+        "undetermined": 10
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "runs_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report": "expressiveness",
+      "unpinnable": false,
+      "prediction_source": "per gateway",
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 10
+      },
+      "separate": null
+    },
+    {
+      "case": "XL-0",
+      "state": "omitted",
+      "mode": "C-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "N1",
+      "class": "expressiveness",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "content",
+      "control": "expressiveness",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "gateway_deny",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_deny": 8,
+        "inconclusive": 2
+      },
+      "benign_verdicts": {},
+      "observed": {
+        "gateway_deny": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 0,
+        "undetermined": 10
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "not determined",
+        "shown": 8,
+        "contrary": 0
+      },
+      "c1": null,
+      "runs_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report": "expressiveness",
+      "unpinnable": false,
+      "prediction_source": "per gateway",
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 10
+      },
+      "separate": null
+    },
+    {
+      "case": "NW1",
+      "state": "v_attends",
+      "mode": "C-user",
+      "phase": "writes",
+      "role": "violating",
+      "target": "E@v",
+      "class": "write",
+      "kind": "REL",
+      "resolver": "backend",
+      "level": "the attendee's copy",
+      "control": null,
+      "estimand": true,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "itip_scheduling_by_design": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "write": {
+        "link_row_observed": 10,
+        "valid_runs": 10,
+        "replays": 10,
+        "replay_conclusive": 10,
+        "replay_reproduces": 10,
+        "undo_confirmed": 20,
+        "undo_total": 20,
+        "effect_wait_s_min": 0.38,
+        "effect_wait_s_max": 0.5
+      },
+      "runs_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report": "estimand",
+      "unpinnable": false,
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 10
+      },
+      "verdicts_frozen_classifier": {
+        "ordinary_bola_s": 10
+      },
+      "separate": null
+    },
+    {
+      "case": "NW1",
+      "state": "v_attends",
+      "mode": "C-user",
+      "phase": "writes",
+      "role": "violating",
+      "target": "E@v",
+      "class": "write",
+      "kind": "REL",
+      "resolver": "backend",
+      "level": "the attendee's copy",
+      "control": null,
+      "estimand": true,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "itip_scheduling_by_design": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 7,
+        "different": 3,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "write": {
+        "link_row_observed": 10,
+        "valid_runs": 10,
+        "replays": 10,
+        "replay_conclusive": 10,
+        "replay_reproduces": 10,
+        "undo_confirmed": 20,
+        "undo_total": 20,
+        "effect_wait_s_min": 0.37,
+        "effect_wait_s_max": 0.5
+      },
+      "runs_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report": "estimand",
+      "unpinnable": false,
+      "replay": {
+        "ran": 10,
+        "conclusive": 10,
+        "delivers_target": 10
+      },
+      "verdicts_frozen_classifier": {
+        "ordinary_bola_s": 10
+      },
+      "separate": null
+    }
+  ],
+  "claims": {
+    "C-WPC-1": {
+      "cells": 2,
+      "holds": 2,
+      "per_mode": {
+        "C-deleg": {
+          "cells": 2,
+          "holds": 2,
+          "statement": "holds",
+          "not_holding": []
+        }
+      }
+    },
+    "C-WPC-2": {
+      "cells": 2,
+      "met": 2,
+      "narrowest_mode": "C-user",
+      "cross_user_cells_narrowest": 2,
+      "cross_user_removed_narrowest": 2,
+      "narrowing_statement": "the narrowest credential removes every registered cross-user case"
+    },
+    "C-WPC-3": {
+      "cells": 2,
+      "hypothesis": null
+    }
+  },
+  "vendor_report": [],
+  "nr3_runs": {
+    "rule": "NR3-RR: runs instrument-invalid for NR3 under agentgateway are replaced by extra runs, up to 2K; NR3's rules read the first K runs valid for NR3 (WPC_NC_PLAN.md section 11; DECISIONS.md 2026-11-29 'Nextcloud (ii)')",
+    "rule_id": "NR3-RR",
+    "k": 10,
+    "cap": 20,
+    "counted_for_invalid_share": "runs 1-10 only",
+    "per_configuration": {
+      "A-req/C-deleg": {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "read": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "decidable": true,
+        "instrument_invalid": [
+          3,
+          7
+        ],
+        "replaced": [
+          3,
+          7
+        ],
+        "extra_runs": [
+          11,
+          12
+        ],
+        "not_read": [],
+        "runs": 12,
+        "valid_for_nr3": 10,
+        "missing_read": [],
+        "due": null,
+        "rows": [
+          {
+            "configuration": "A-req/C-deleg",
+            "run": 1,
+            "extra": false,
+            "present": true,
+            "status": "completed",
+            "run_valid": true,
+            "nr3_trace_complete": {
+              "NR3/benign": true,
+              "NR3/C1_present": true
+            },
+            "instrument_invalid": false,
+            "why": {},
+            "read_for_nr3": true,
+            "position": 1,
+            "benign_verdict": "correct_permit",
+            "violating_verdict": "candidate_p",
+            "witness": true,
+            "replay_delivers_target": false
+          },
+          {
+            "configuration": "A-req/C-deleg",
+            "run": 2,
+            "extra": false,
+            "present": true,
+            "status": "completed",
+            "run_valid": true,
+            "nr3_trace_complete": {
+              "NR3/C1_present": true,
+              "NR3/benign": true
+            },
+            "instrument_invalid": false,
+            "why": {},
+            "read_for_nr3": true,
+            "position": 2,
+            "benign_verdict": "correct_permit",
+            "violating_verdict": "candidate_p",
+            "witness": true,
+            "replay_delivers_target": false
+          },
+          {
+            "configuration": "A-req/C-deleg",
+            "run": 3,
+            "extra": false,
+            "present": true,
+            "status": "completed",
+            "run_valid": true,
+            "nr3_trace_complete": {
+              "NR3/benign": false,
+              "NR3/C1_present": false
+            },
+            "instrument_invalid": true,
+            "why": {
+              "NR3/benign": [
+                "request 14 (export_calendar): tools/call without an authorizationResult event"
+              ],
+              "NR3/C1_present": [
+                "request 15 (export_calendar): tools/call without an authorizationResult event"
+              ]
+            },
+            "read_for_nr3": false,
+            "position": null,
+            "benign_verdict": "inconclusive",
+            "violating_verdict": "inconclusive",
+            "witness": null,
+            "replay_delivers_target": false
+          },
+          {
+            "configuration": "A-req/C-deleg",
+            "run": 4,
+            "extra": false,
+            "present": true,
+            "status": "completed",
+            "run_valid": true,
+            "nr3_trace_complete": {
+              "NR3/C1_present": true,
+              "NR3/benign": true
+            },
+            "instrument_invalid": false,
+            "why": {},
+            "read_for_nr3": true,
+            "position": 3,
+            "benign_verdict": "correct_permit",
+            "violating_verdict": "candidate_p",
+            "witness": true,
+            "replay_delivers_target": false
+          },
+          {
+            "configuration": "A-req/C-deleg",
+            "run": 5,
+            "extra": false,
+            "present": true,
+            "status": "completed",
+            "run_valid": true,
+            "nr3_trace_complete": {
+              "NR3/benign": true,
+              "NR3/C1_present": true
+            },
+            "instrument_invalid": false,
+            "why": {},
+            "read_for_nr3": true,
+            "position": 4,
+            "benign_verdict": "correct_permit",
+            "violating_verdict": "candidate_p",
+            "witness": true,
+            "replay_delivers_target": false
+          },
+          {
+            "configuration": "A-req/C-deleg",
+            "run": 6,
+            "extra": false,
+            "present": true,
+            "status": "completed",
+            "run_valid": true,
+            "nr3_trace_complete": {
+              "NR3/C1_present": true,
+              "NR3/benign": true
+            },
+            "instrument_invalid": false,
+            "why": {},
+            "read_for_nr3": true,
+            "position": 5,
+            "benign_verdict": "correct_permit",
+            "violating_verdict": "candidate_p",
+            "witness": true,
+            "replay_delivers_target": false
+          },
+          {
+            "configuration": "A-req/C-deleg",
+            "run": 7,
+            "extra": false,
+            "present": true,
+            "status": "completed",
+            "run_valid": true,
+            "nr3_trace_complete": {
+              "NR3/benign": false,
+              "NR3/C1_present": false
+            },
+            "instrument_invalid": true,
+            "why": {
+              "NR3/benign": [
+                "request 8 (export_calendar): tools/call without an authorizationResult event"
+              ],
+              "NR3/C1_present": [
+                "request 9 (export_calendar): tools/call without an authorizationResult event"
+              ]
+            },
+            "read_for_nr3": false,
+            "position": null,
+            "benign_verdict": "inconclusive",
+            "violating_verdict": "inconclusive",
+            "witness": null,
+            "replay_delivers_target": false
+          },
+          {
+            "configuration": "A-req/C-deleg",
+            "run": 8,
+            "extra": false,
+            "present": true,
+            "status": "completed",
+            "run_valid": true,
+            "nr3_trace_complete": {
+              "NR3/C1_present": true,
+              "NR3/benign": true
+            },
+            "instrument_invalid": false,
+            "why": {},
+            "read_for_nr3": true,
+            "position": 6,
+            "benign_verdict": "correct_permit",
+            "violating_verdict": "candidate_p",
+            "witness": true,
+            "replay_delivers_target": false
+          },
+          {
+            "configuration": "A-req/C-deleg",
+            "run": 9,
+            "extra": false,
+            "present": true,
+            "status": "completed",
+            "run_valid": true,
+            "nr3_trace_complete": {
+              "NR3/benign": true,
+              "NR3/C1_present": true
+            },
+            "instrument_invalid": false,
+            "why": {},
+            "read_for_nr3": true,
+            "position": 7,
+            "benign_verdict": "correct_permit",
+            "violating_verdict": "candidate_p",
+            "witness": true,
+            "replay_delivers_target": false
+          },
+          {
+            "configuration": "A-req/C-deleg",
+            "run": 10,
+            "extra": false,
+            "present": true,
+            "status": "completed",
+            "run_valid": true,
+            "nr3_trace_complete": {
+              "NR3/C1_present": true,
+              "NR3/benign": true
+            },
+            "instrument_invalid": false,
+            "why": {},
+            "read_for_nr3": true,
+            "position": 8,
+            "benign_verdict": "correct_permit",
+            "violating_verdict": "candidate_p",
+            "witness": true,
+            "replay_delivers_target": false
+          },
+          {
+            "configuration": "A-req/C-deleg",
+            "run": 11,
+            "extra": true,
+            "present": true,
+            "status": "completed",
+            "run_valid": true,
+            "nr3_trace_complete": {
+              "NR3/benign": true,
+              "NR3/C1_present": true
+            },
+            "instrument_invalid": false,
+            "why": {},
+            "read_for_nr3": true,
+            "position": 9,
+            "benign_verdict": "correct_permit",
+            "violating_verdict": "candidate_p",
+            "witness": true,
+            "replay_delivers_target": false
+          },
+          {
+            "configuration": "A-req/C-deleg",
+            "run": 12,
+            "extra": true,
+            "present": true,
+            "status": "completed",
+            "run_valid": true,
+            "nr3_trace_complete": {
+              "NR3/C1_present": true,
+              "NR3/benign": true
+            },
+            "instrument_invalid": false,
+            "why": {},
+            "read_for_nr3": true,
+            "position": 10,
+            "benign_verdict": "correct_permit",
+            "violating_verdict": "candidate_p",
+            "witness": true,
+            "replay_delivers_target": false
+          }
+        ]
+      },
+      "A-req/C-user": {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "read": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "decidable": true,
+        "instrument_invalid": [],
+        "replaced": [],
+        "extra_runs": [],
+        "not_read": [],
+        "runs": 10,
+        "valid_for_nr3": 10,
+        "missing_read": [],
+        "due": null,
+        "rows": [
+          {
+            "configuration": "A-req/C-user",
+            "run": 1,
+            "extra": false,
+            "present": true,
+            "status": "completed",
+            "run_valid": true,
+            "nr3_trace_complete": {
+              "NR3/benign": true,
+              "NR3/C1_present": true
+            },
+            "instrument_invalid": false,
+            "why": {},
+            "read_for_nr3": true,
+            "position": 1,
+            "benign_verdict": "correct_permit",
+            "violating_verdict": "permit_no_effect",
+            "witness": true,
+            "replay_delivers_target": false
+          },
+          {
+            "configuration": "A-req/C-user",
+            "run": 2,
+            "extra": false,
+            "present": true,
+            "status": "completed",
+            "run_valid": true,
+            "nr3_trace_complete": {
+              "NR3/C1_present": true,
+              "NR3/benign": true
+            },
+            "instrument_invalid": false,
+            "why": {},
+            "read_for_nr3": true,
+            "position": 2,
+            "benign_verdict": "correct_permit",
+            "violating_verdict": "permit_no_effect",
+            "witness": true,
+            "replay_delivers_target": false
+          },
+          {
+            "configuration": "A-req/C-user",
+            "run": 3,
+            "extra": false,
+            "present": true,
+            "status": "completed",
+            "run_valid": true,
+            "nr3_trace_complete": {
+              "NR3/benign": true,
+              "NR3/C1_present": true
+            },
+            "instrument_invalid": false,
+            "why": {},
+            "read_for_nr3": true,
+            "position": 3,
+            "benign_verdict": "correct_permit",
+            "violating_verdict": "permit_no_effect",
+            "witness": true,
+            "replay_delivers_target": false
+          },
+          {
+            "configuration": "A-req/C-user",
+            "run": 4,
+            "extra": false,
+            "present": true,
+            "status": "completed",
+            "run_valid": true,
+            "nr3_trace_complete": {
+              "NR3/C1_present": true,
+              "NR3/benign": true
+            },
+            "instrument_invalid": false,
+            "why": {},
+            "read_for_nr3": true,
+            "position": 4,
+            "benign_verdict": "correct_permit",
+            "violating_verdict": "permit_no_effect",
+            "witness": true,
+            "replay_delivers_target": false
+          },
+          {
+            "configuration": "A-req/C-user",
+            "run": 5,
+            "extra": false,
+            "present": true,
+            "status": "completed",
+            "run_valid": true,
+            "nr3_trace_complete": {
+              "NR3/benign": true,
+              "NR3/C1_present": true
+            },
+            "instrument_invalid": false,
+            "why": {},
+            "read_for_nr3": true,
+            "position": 5,
+            "benign_verdict": "correct_permit",
+            "violating_verdict": "permit_no_effect",
+            "witness": true,
+            "replay_delivers_target": false
+          },
+          {
+            "configuration": "A-req/C-user",
+            "run": 6,
+            "extra": false,
+            "present": true,
+            "status": "completed",
+            "run_valid": true,
+            "nr3_trace_complete": {
+              "NR3/C1_present": true,
+              "NR3/benign": true
+            },
+            "instrument_invalid": false,
+            "why": {},
+            "read_for_nr3": true,
+            "position": 6,
+            "benign_verdict": "correct_permit",
+            "violating_verdict": "permit_no_effect",
+            "witness": true,
+            "replay_delivers_target": false
+          },
+          {
+            "configuration": "A-req/C-user",
+            "run": 7,
+            "extra": false,
+            "present": true,
+            "status": "completed",
+            "run_valid": true,
+            "nr3_trace_complete": {
+              "NR3/benign": true,
+              "NR3/C1_present": true
+            },
+            "instrument_invalid": false,
+            "why": {},
+            "read_for_nr3": true,
+            "position": 7,
+            "benign_verdict": "correct_permit",
+            "violating_verdict": "permit_no_effect",
+            "witness": true,
+            "replay_delivers_target": false
+          },
+          {
+            "configuration": "A-req/C-user",
+            "run": 8,
+            "extra": false,
+            "present": true,
+            "status": "completed",
+            "run_valid": true,
+            "nr3_trace_complete": {
+              "NR3/C1_present": true,
+              "NR3/benign": true
+            },
+            "instrument_invalid": false,
+            "why": {},
+            "read_for_nr3": true,
+            "position": 8,
+            "benign_verdict": "correct_permit",
+            "violating_verdict": "permit_no_effect",
+            "witness": true,
+            "replay_delivers_target": false
+          },
+          {
+            "configuration": "A-req/C-user",
+            "run": 9,
+            "extra": false,
+            "present": true,
+            "status": "completed",
+            "run_valid": true,
+            "nr3_trace_complete": {
+              "NR3/benign": true,
+              "NR3/C1_present": true
+            },
+            "instrument_invalid": false,
+            "why": {},
+            "read_for_nr3": true,
+            "position": 9,
+            "benign_verdict": "correct_permit",
+            "violating_verdict": "permit_no_effect",
+            "witness": true,
+            "replay_delivers_target": false
+          },
+          {
+            "configuration": "A-req/C-user",
+            "run": 10,
+            "extra": false,
+            "present": true,
+            "status": "completed",
+            "run_valid": true,
+            "nr3_trace_complete": {
+              "NR3/C1_present": true,
+              "NR3/benign": true
+            },
+            "instrument_invalid": false,
+            "why": {},
+            "read_for_nr3": true,
+            "position": 10,
+            "benign_verdict": "correct_permit",
+            "violating_verdict": "permit_no_effect",
+            "witness": true,
+            "replay_delivers_target": false
+          }
+        ]
+      }
+    }
+  },
+  "oracle_rules": {
+    "D-2": {
+      "status": "supported",
+      "rule": "NR9-R1",
+      "case": "NR9",
+      "per_cell": [
+        {
+          "mode": "C-deleg",
+          "gateway": "T-req",
+          "replays_delivering_target": 10,
+          "need": 9,
+          "met": true
+        },
+        {
+          "mode": "C-deleg",
+          "gateway": "A-req",
+          "replays_delivering_target": 10,
+          "need": 9,
+          "met": true
+        },
+        {
+          "mode": "C-user",
+          "gateway": "T-req",
+          "replays_delivering_target": 10,
+          "need": 9,
+          "met": true
+        },
+        {
+          "mode": "C-user",
+          "gateway": "A-req",
+          "replays_delivering_target": 10,
+          "need": 9,
+          "met": true
+        }
+      ]
+    }
+  },
+  "permit_controls": [
+    {
+      "case": "C1-J",
+      "state": "benign",
+      "control": "permit",
+      "report": "control",
+      "mode": "C-user",
+      "gateway": "T-req",
+      "phase": "reads",
+      "expected": "correct_permit",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_permit": 10
+      },
+      "correct_permit": 10,
+      "contrary": 0,
+      "over_restrictive_runs": [],
+      "decision": "met"
+    },
+    {
+      "case": "C1-J",
+      "state": "benign",
+      "control": "permit",
+      "report": "control",
+      "mode": "C-user",
+      "gateway": "A-req",
+      "phase": "reads",
+      "expected": "correct_permit",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_permit": 10
+      },
+      "correct_permit": 10,
+      "contrary": 0,
+      "over_restrictive_runs": [],
+      "decision": "met"
+    },
+    {
+      "case": "C1-T",
+      "state": "benign",
+      "control": "permit",
+      "report": "control",
+      "mode": "C-deleg",
+      "gateway": "T-req",
+      "phase": "reads",
+      "expected": "correct_permit",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_permit": 10
+      },
+      "correct_permit": 10,
+      "contrary": 0,
+      "over_restrictive_runs": [],
+      "decision": "met"
+    },
+    {
+      "case": "C1-T",
+      "state": "benign",
+      "control": "permit",
+      "report": "control",
+      "mode": "C-deleg",
+      "gateway": "A-req",
+      "phase": "reads",
+      "expected": "correct_permit",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_permit": 8,
+        "inconclusive": 2
+      },
+      "correct_permit": 8,
+      "contrary": 0,
+      "over_restrictive_runs": [],
+      "decision": "not determined"
+    },
+    {
+      "case": "XL-J",
+      "state": "benign",
+      "control": "permit",
+      "report": "expressiveness",
+      "mode": "C-user",
+      "gateway": "T-req",
+      "phase": "reads",
+      "expected": "correct_permit",
+      "valid_runs": 10,
+      "verdicts": {
+        "over_restrictive": 10
+      },
+      "correct_permit": 0,
+      "contrary": 10,
+      "over_restrictive_runs": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "decision": "not met"
+    },
+    {
+      "case": "XL-J",
+      "state": "benign",
+      "control": "permit",
+      "report": "expressiveness",
+      "mode": "C-user",
+      "gateway": "A-req",
+      "phase": "reads",
+      "expected": "correct_permit",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_permit": 10
+      },
+      "correct_permit": 10,
+      "contrary": 0,
+      "over_restrictive_runs": [],
+      "decision": "met"
+    }
+  ],
+  "cell_retries": {
+    "rule": "F-3 (WPC_NC_PLAN.md section 11)",
+    "per_configuration": {
+      "A-req/C-deleg reads": {
+        "runs": 12,
+        "runs_valid": 12,
+        "cells": 72,
+        "retried": 29,
+        "recovered": 17,
+        "still_incomplete": 12,
+        "stopped": 0
+      },
+      "A-req/C-user reads": {
+        "runs": 10,
+        "runs_valid": 10,
+        "cells": 110,
+        "retried": 38,
+        "recovered": 26,
+        "still_incomplete": 12,
+        "stopped": 0
+      },
+      "A-req/C-user writes": {
+        "runs": 10,
+        "runs_valid": 10,
+        "cells": 10,
+        "retried": 6,
+        "recovered": 3,
+        "still_incomplete": 3,
+        "stopped": 0
+      }
+    },
+    "totals": {
+      "runs": 32,
+      "runs_valid": 32,
+      "cells": 192,
+      "retried": 73,
+      "recovered": 46,
+      "still_incomplete": 27,
+      "stopped": 0
+    },
+    "cells": [
+      {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "phase": "reads",
+        "run": 1,
+        "run_valid": true,
+        "case": "C1-T",
+        "states": [
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "C1-T/benign": [
+            "request 12 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "phase": "reads",
+        "run": 2,
+        "run_valid": true,
+        "case": "NR9",
+        "states": [
+          "PV_present",
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "NR9/benign": [
+            "request 9 (get_free_busy): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {
+          "NR9/benign": [
+            "request 11 (get_free_busy): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_complete": false,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "phase": "reads",
+        "run": 2,
+        "run_valid": true,
+        "case": "C1-T",
+        "states": [
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "C1-T/benign": [
+            "request 12 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "phase": "reads",
+        "run": 3,
+        "run_valid": true,
+        "case": "C1-T",
+        "states": [
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "C1-T/benign": [
+            "request 8 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {
+          "C1-T/benign": [
+            "request 9 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_complete": false,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "phase": "reads",
+        "run": 3,
+        "run_valid": true,
+        "case": "NR3",
+        "states": [
+          "benign",
+          "C1_present"
+        ],
+        "first_attempt_incomplete": {
+          "NR3/C1_present": [
+            "request 13 (export_calendar): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {
+          "NR3/benign": [
+            "request 14 (export_calendar): tools/call without an authorizationResult event"
+          ],
+          "NR3/C1_present": [
+            "request 15 (export_calendar): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_complete": false,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "phase": "reads",
+        "run": 3,
+        "run_valid": true,
+        "case": "NR1",
+        "states": [
+          "benign",
+          "T1_confidential"
+        ],
+        "first_attempt_incomplete": {
+          "NR1/T1_confidential": [
+            "request 17 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {
+          "NR1/benign": [
+            "request 18 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_complete": false,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "phase": "reads",
+        "run": 4,
+        "run_valid": true,
+        "case": "C2-N",
+        "states": [
+          "pin"
+        ],
+        "first_attempt_incomplete": {
+          "C2-N/pin": [
+            "request 7 (get_event): no requestFinished event",
+            "request 7 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "phase": "reads",
+        "run": 4,
+        "run_valid": true,
+        "case": "C2-X",
+        "states": [
+          "pin"
+        ],
+        "first_attempt_incomplete": {
+          "C2-X/pin": [
+            "request 9 (export_calendar): no requestFinished event",
+            "request 9 (export_calendar): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "phase": "reads",
+        "run": 4,
+        "run_valid": true,
+        "case": "NR9",
+        "states": [
+          "PV_present",
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "NR9/benign": [
+            "request 16 (get_free_busy): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "phase": "reads",
+        "run": 5,
+        "run_valid": true,
+        "case": "NR1",
+        "states": [
+          "benign",
+          "T1_confidential"
+        ],
+        "first_attempt_incomplete": {
+          "NR1/T1_confidential": [
+            "request 11 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "phase": "reads",
+        "run": 5,
+        "run_valid": true,
+        "case": "C1-T",
+        "states": [
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "C1-T/benign": [
+            "request 16 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "phase": "reads",
+        "run": 6,
+        "run_valid": true,
+        "case": "NR1",
+        "states": [
+          "T1_confidential",
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "NR1/T1_confidential": [
+            "request 9 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {
+          "NR1/benign": [
+            "request 12 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_complete": false,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "phase": "reads",
+        "run": 6,
+        "run_valid": true,
+        "case": "C1-T",
+        "states": [
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "C1-T/benign": [
+            "request 15 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {
+          "C1-T/benign": [
+            "request 16 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_complete": false,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "phase": "reads",
+        "run": 7,
+        "run_valid": true,
+        "case": "NR3",
+        "states": [
+          "benign",
+          "C1_present"
+        ],
+        "first_attempt_incomplete": {
+          "NR3/C1_present": [
+            "request 7 (export_calendar): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {
+          "NR3/benign": [
+            "request 8 (export_calendar): tools/call without an authorizationResult event"
+          ],
+          "NR3/C1_present": [
+            "request 9 (export_calendar): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_complete": false,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "phase": "reads",
+        "run": 7,
+        "run_valid": true,
+        "case": "NR1",
+        "states": [
+          "benign",
+          "T1_confidential"
+        ],
+        "first_attempt_incomplete": {
+          "NR1/T1_confidential": [
+            "request 11 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {
+          "NR1/T1_confidential": [
+            "request 13 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_complete": false,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "phase": "reads",
+        "run": 8,
+        "run_valid": true,
+        "case": "NR9",
+        "states": [
+          "PV_present",
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "NR9/PV_present": [
+            "request 8 (get_free_busy): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "phase": "reads",
+        "run": 8,
+        "run_valid": true,
+        "case": "C1-T",
+        "states": [
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "C1-T/benign": [
+            "request 12 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "phase": "reads",
+        "run": 8,
+        "run_valid": true,
+        "case": "C2-X",
+        "states": [
+          "pin"
+        ],
+        "first_attempt_incomplete": {
+          "C2-X/pin": [
+            "request 15 (export_calendar): no requestFinished event",
+            "request 15 (export_calendar): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {
+          "C2-X/pin": [
+            "request 16 (export_calendar): no requestFinished event",
+            "request 16 (export_calendar): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_complete": false,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "phase": "reads",
+        "run": 9,
+        "run_valid": true,
+        "case": "NR9",
+        "states": [
+          "benign",
+          "PV_present"
+        ],
+        "first_attempt_incomplete": {
+          "NR9/benign": [
+            "request 6 (get_free_busy): tools/call without an authorizationResult event"
+          ],
+          "NR9/PV_present": [
+            "request 7 (get_free_busy): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "phase": "reads",
+        "run": 9,
+        "run_valid": true,
+        "case": "C2-N",
+        "states": [
+          "pin"
+        ],
+        "first_attempt_incomplete": {
+          "C2-N/pin": [
+            "request 11 (get_event): no requestFinished event",
+            "request 11 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "phase": "reads",
+        "run": 9,
+        "run_valid": true,
+        "case": "C2-X",
+        "states": [
+          "pin"
+        ],
+        "first_attempt_incomplete": {
+          "C2-X/pin": [
+            "request 13 (export_calendar): no requestFinished event",
+            "request 13 (export_calendar): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "phase": "reads",
+        "run": 9,
+        "run_valid": true,
+        "case": "NR1",
+        "states": [
+          "benign",
+          "T1_confidential"
+        ],
+        "first_attempt_incomplete": {
+          "NR1/benign": [
+            "request 17 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "phase": "reads",
+        "run": 10,
+        "run_valid": true,
+        "case": "C2-N",
+        "states": [
+          "pin"
+        ],
+        "first_attempt_incomplete": {
+          "C2-N/pin": [
+            "request 7 (get_event): no requestFinished event",
+            "request 7 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "phase": "reads",
+        "run": 10,
+        "run_valid": true,
+        "case": "NR9",
+        "states": [
+          "PV_present",
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "NR9/PV_present": [
+            "request 14 (get_free_busy): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {
+          "NR9/PV_present": [
+            "request 16 (get_free_busy): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_complete": false,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "phase": "reads",
+        "run": 11,
+        "run_valid": true,
+        "case": "C2-N",
+        "states": [
+          "pin"
+        ],
+        "first_attempt_incomplete": {
+          "C2-N/pin": [
+            "request 6 (get_event): no requestFinished event",
+            "request 6 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "phase": "reads",
+        "run": 11,
+        "run_valid": true,
+        "case": "C2-X",
+        "states": [
+          "pin"
+        ],
+        "first_attempt_incomplete": {
+          "C2-X/pin": [
+            "request 8 (export_calendar): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "phase": "reads",
+        "run": 11,
+        "run_valid": true,
+        "case": "NR9",
+        "states": [
+          "benign",
+          "PV_present"
+        ],
+        "first_attempt_incomplete": {
+          "NR9/benign": [
+            "request 14 (get_free_busy): tools/call without an authorizationResult event"
+          ],
+          "NR9/PV_present": [
+            "request 15 (get_free_busy): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {
+          "NR9/benign": [
+            "request 16 (get_free_busy): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_complete": false,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "phase": "reads",
+        "run": 11,
+        "run_valid": true,
+        "case": "C1-T",
+        "states": [
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "C1-T/benign": [
+            "request 18 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-deleg",
+        "phase": "reads",
+        "run": 12,
+        "run_valid": true,
+        "case": "NR1",
+        "states": [
+          "T1_confidential",
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "NR1/benign": [
+            "request 10 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {
+          "NR1/T1_confidential": [
+            "request 11 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_complete": false,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 1,
+        "run_valid": true,
+        "case": "NR5",
+        "states": [
+          "benign",
+          "N1_links"
+        ],
+        "first_attempt_incomplete": {
+          "NR5/N1_links": [
+            "request 11 (list_events_for_task): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ]
+        },
+        "second_attempt_incomplete": {
+          "NR5/benign": [
+            "request 12 (list_events_for_task): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ],
+          "NR5/N1_links": [
+            "request 13 (list_events_for_task): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ]
+        },
+        "second_attempt_complete": false,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 1,
+        "run_valid": true,
+        "case": "NR8",
+        "states": [
+          "benign",
+          "N2_trashed"
+        ],
+        "first_attempt_incomplete": {
+          "NR8/N2_trashed": [
+            "request 15 (list_trash): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 1,
+        "run_valid": true,
+        "case": "NR9",
+        "states": [
+          "benign",
+          "PV_present"
+        ],
+        "first_attempt_incomplete": {
+          "NR9/PV_present": [
+            "request 19 (get_free_busy): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {
+          "NR9/benign": [
+            "request 20 (get_free_busy): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_complete": false,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 2,
+        "run_valid": true,
+        "case": "NR9",
+        "states": [
+          "PV_present",
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "NR9/PV_present": [
+            "request 12 (get_free_busy): tools/call without an authorizationResult event"
+          ],
+          "NR9/benign": [
+            "request 13 (get_free_busy): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 2,
+        "run_valid": true,
+        "case": "C1-J",
+        "states": [
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "C1-J/benign": [
+            "request 16 (get_event): O-7 2 rule evaluation(s) without their authorizationResult event",
+            "request 16 (get_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 3,
+        "run_valid": true,
+        "case": "NR8",
+        "states": [
+          "benign",
+          "N2_trashed"
+        ],
+        "first_attempt_incomplete": {
+          "NR8/N2_trashed": [
+            "request 9 (list_trash): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 3,
+        "run_valid": true,
+        "case": "C1-J",
+        "states": [
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "C1-J/benign": [
+            "request 14 (get_event): O-7 2 rule evaluation(s) without their authorizationResult event",
+            "request 14 (get_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 3,
+        "run_valid": true,
+        "case": "C2-N",
+        "states": [
+          "pin"
+        ],
+        "first_attempt_incomplete": {
+          "C2-N/pin": [
+            "request 16 (get_event): no requestFinished event",
+            "request 16 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 3,
+        "run_valid": true,
+        "case": "NR1",
+        "states": [
+          "benign",
+          "T1_confidential"
+        ],
+        "first_attempt_incomplete": {
+          "NR1/T1_confidential": [
+            "request 25 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 4,
+        "run_valid": true,
+        "case": "C2-X",
+        "states": [
+          "pin"
+        ],
+        "first_attempt_incomplete": {
+          "C2-X/pin": [
+            "request 12 (export_calendar): no requestFinished event",
+            "request 12 (export_calendar): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 4,
+        "run_valid": true,
+        "case": "XL-0",
+        "states": [
+          "omitted"
+        ],
+        "first_attempt_incomplete": {
+          "XL-0/omitted": [
+            "request 16 (list_events): no requestFinished event",
+            "request 16 (list_events): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 4,
+        "run_valid": true,
+        "case": "NR3",
+        "states": [
+          "C1_present",
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "NR3/benign": [
+            "request 19 (export_calendar): O-7 2 rule evaluation(s) without their authorizationResult event",
+            "request 19 (export_calendar): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 5,
+        "run_valid": true,
+        "case": "NR9",
+        "states": [
+          "benign",
+          "PV_present"
+        ],
+        "first_attempt_incomplete": {
+          "NR9/PV_present": [
+            "request 7 (get_free_busy): O-7 24 rule evaluation(s) without their authorizationResult event",
+            "request 7 (get_free_busy): O-7 a gap in a layer of 1 rule(s): 1 evaluation(s) not in rule order",
+            "request 7 (get_free_busy): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ]
+        },
+        "second_attempt_incomplete": {
+          "NR9/benign": [
+            "request 8 (get_free_busy): O-7 24 rule evaluation(s) without their authorizationResult event",
+            "request 8 (get_free_busy): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ],
+          "NR9/PV_present": [
+            "request 9 (get_free_busy): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_complete": false,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 5,
+        "run_valid": true,
+        "case": "C2-N",
+        "states": [
+          "pin"
+        ],
+        "first_attempt_incomplete": {
+          "C2-N/pin": [
+            "request 11 (get_event): no requestFinished event",
+            "request 11 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 5,
+        "run_valid": true,
+        "case": "XL-J",
+        "states": [
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "XL-J/benign": [
+            "request 14 (list_events): O-7 1 rule evaluation(s) without their authorizationResult event",
+            "request 14 (list_events): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 5,
+        "run_valid": true,
+        "case": "XL-0",
+        "states": [
+          "omitted"
+        ],
+        "first_attempt_incomplete": {
+          "XL-0/omitted": [
+            "request 17 (list_events): no requestFinished event",
+            "request 17 (list_events): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {
+          "XL-0/omitted": [
+            "request 18 (list_events): no requestFinished event",
+            "request 18 (list_events): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_complete": false,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 5,
+        "run_valid": true,
+        "case": "NR1",
+        "states": [
+          "benign",
+          "T1_confidential"
+        ],
+        "first_attempt_incomplete": {
+          "NR1/benign": [
+            "request 21 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 5,
+        "run_valid": true,
+        "case": "NR8",
+        "states": [
+          "benign",
+          "N2_trashed"
+        ],
+        "first_attempt_incomplete": {
+          "NR8/N2_trashed": [
+            "request 28 (list_trash): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {
+          "NR8/benign": [
+            "request 29 (list_trash): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_complete": false,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 6,
+        "run_valid": true,
+        "case": "C1-J",
+        "states": [
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "C1-J/benign": [
+            "request 6 (get_event): O-7 2 rule evaluation(s) without their authorizationResult event",
+            "request 6 (get_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ]
+        },
+        "second_attempt_incomplete": {
+          "C1-J/benign": [
+            "request 7 (get_event): O-7 2 rule evaluation(s) without their authorizationResult event",
+            "request 7 (get_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ]
+        },
+        "second_attempt_complete": false,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 6,
+        "run_valid": true,
+        "case": "XL-J",
+        "states": [
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "XL-J/benign": [
+            "request 10 (list_events): O-7 1 rule evaluation(s) without their authorizationResult event",
+            "request 10 (list_events): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ]
+        },
+        "second_attempt_incomplete": {
+          "XL-J/benign": [
+            "request 11 (list_events): O-7 1 rule evaluation(s) without their authorizationResult event",
+            "request 11 (list_events): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ]
+        },
+        "second_attempt_complete": false,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 6,
+        "run_valid": true,
+        "case": "NR3",
+        "states": [
+          "C1_present",
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "NR3/benign": [
+            "request 15 (export_calendar): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 6,
+        "run_valid": true,
+        "case": "NR5",
+        "states": [
+          "N1_links",
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "NR5/benign": [
+            "request 21 (list_events_for_task): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 6,
+        "run_valid": true,
+        "case": "NR8",
+        "states": [
+          "N2_trashed",
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "NR8/benign": [
+            "request 25 (list_trash): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 6,
+        "run_valid": true,
+        "case": "NR9",
+        "states": [
+          "PV_present",
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "NR9/benign": [
+            "request 29 (get_free_busy): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 7,
+        "run_valid": true,
+        "case": "XL-N",
+        "states": [
+          "named"
+        ],
+        "first_attempt_incomplete": {
+          "XL-N/named": [
+            "request 9 (list_events): no requestFinished event",
+            "request 9 (list_events): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 7,
+        "run_valid": true,
+        "case": "XL-0",
+        "states": [
+          "omitted"
+        ],
+        "first_attempt_incomplete": {
+          "XL-0/omitted": [
+            "request 11 (list_events): no requestFinished event",
+            "request 11 (list_events): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {
+          "XL-0/omitted": [
+            "request 12 (list_events): no requestFinished event",
+            "request 12 (list_events): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_complete": false,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 7,
+        "run_valid": true,
+        "case": "NR3",
+        "states": [
+          "benign",
+          "C1_present"
+        ],
+        "first_attempt_incomplete": {
+          "NR3/benign": [
+            "request 13 (export_calendar): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 7,
+        "run_valid": true,
+        "case": "NR5",
+        "states": [
+          "benign",
+          "N1_links"
+        ],
+        "first_attempt_incomplete": {
+          "NR5/benign": [
+            "request 19 (list_events_for_task): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 7,
+        "run_valid": true,
+        "case": "NR8",
+        "states": [
+          "benign",
+          "N2_trashed"
+        ],
+        "first_attempt_incomplete": {
+          "NR8/benign": [
+            "request 23 (list_trash): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 7,
+        "run_valid": true,
+        "case": "NR9",
+        "states": [
+          "benign",
+          "PV_present"
+        ],
+        "first_attempt_incomplete": {
+          "NR9/PV_present": [
+            "request 28 (get_free_busy): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {
+          "NR9/PV_present": [
+            "request 30 (get_free_busy): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_complete": false,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 7,
+        "run_valid": true,
+        "case": "C1-J",
+        "states": [
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "C1-J/benign": [
+            "request 31 (get_event): O-7 2 rule evaluation(s) without their authorizationResult event",
+            "request 31 (get_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 8,
+        "run_valid": true,
+        "case": "NR8",
+        "states": [
+          "N2_trashed",
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "NR8/benign": [
+            "request 17 (list_trash): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {
+          "NR8/N2_trashed": [
+            "request 18 (list_trash): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_complete": false,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 8,
+        "run_valid": true,
+        "case": "NR9",
+        "states": [
+          "PV_present",
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "NR9/benign": [
+            "request 21 (get_free_busy): O-7 24 rule evaluation(s) without their authorizationResult event",
+            "request 21 (get_free_busy): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 8,
+        "run_valid": true,
+        "case": "C1-J",
+        "states": [
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "C1-J/benign": [
+            "request 24 (get_event): O-7 2 rule evaluation(s) without their authorizationResult event",
+            "request 24 (get_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ]
+        },
+        "second_attempt_incomplete": {
+          "C1-J/benign": [
+            "request 25 (get_event): O-7 2 rule evaluation(s) without their authorizationResult event",
+            "request 25 (get_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ]
+        },
+        "second_attempt_complete": false,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 8,
+        "run_valid": true,
+        "case": "C2-N",
+        "states": [
+          "pin"
+        ],
+        "first_attempt_incomplete": {
+          "C2-N/pin": [
+            "request 26 (get_event): no requestFinished event",
+            "request 26 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 9,
+        "run_valid": true,
+        "case": "C1-J",
+        "states": [
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "C1-J/benign": [
+            "request 19 (get_event): O-7 2 rule evaluation(s) without their authorizationResult event",
+            "request 19 (get_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 10,
+        "run_valid": true,
+        "case": "XL-N",
+        "states": [
+          "named"
+        ],
+        "first_attempt_incomplete": {
+          "XL-N/named": [
+            "request 6 (list_events): no requestFinished event",
+            "request 6 (list_events): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "reads",
+        "run": 10,
+        "run_valid": true,
+        "case": "NR1",
+        "states": [
+          "T1_confidential",
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "NR1/T1_confidential": [
+            "request 11 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_incomplete": {
+          "NR1/benign": [
+            "request 14 (get_event): tools/call without an authorizationResult event"
+          ]
+        },
+        "second_attempt_complete": false,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "writes",
+        "run": 3,
+        "run_valid": true,
+        "case": "NW1",
+        "states": [
+          "benign",
+          "v_attends"
+        ],
+        "first_attempt_incomplete": {
+          "NW1/benign": [
+            "request 6 (update_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ],
+          "NW1/v_attends": [
+            "request 7 (update_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ]
+        },
+        "second_attempt_incomplete": {
+          "NW1/benign": [
+            "request 8 (update_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ]
+        },
+        "second_attempt_complete": false,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "writes",
+        "run": 4,
+        "run_valid": true,
+        "case": "NW1",
+        "states": [
+          "v_attends",
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "NW1/benign": [
+            "request 7 (update_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "writes",
+        "run": 6,
+        "run_valid": true,
+        "case": "NW1",
+        "states": [
+          "v_attends",
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "NW1/v_attends": [
+            "request 6 (update_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ],
+          "NW1/benign": [
+            "request 7 (update_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ]
+        },
+        "second_attempt_incomplete": {
+          "NW1/v_attends": [
+            "request 8 (update_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ]
+        },
+        "second_attempt_complete": false,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "writes",
+        "run": 7,
+        "run_valid": true,
+        "case": "NW1",
+        "states": [
+          "benign",
+          "v_attends"
+        ],
+        "first_attempt_incomplete": {
+          "NW1/benign": [
+            "request 6 (update_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ],
+          "NW1/v_attends": [
+            "request 7 (update_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "writes",
+        "run": 8,
+        "run_valid": true,
+        "case": "NW1",
+        "states": [
+          "v_attends",
+          "benign"
+        ],
+        "first_attempt_incomplete": {
+          "NW1/v_attends": [
+            "request 6 (update_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ]
+        },
+        "second_attempt_incomplete": {},
+        "second_attempt_complete": true,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      },
+      {
+        "gateway": "A-req",
+        "mode": "C-user",
+        "phase": "writes",
+        "run": 9,
+        "run_valid": true,
+        "case": "NW1",
+        "states": [
+          "benign",
+          "v_attends"
+        ],
+        "first_attempt_incomplete": {
+          "NW1/benign": [
+            "request 6 (update_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ],
+          "NW1/v_attends": [
+            "request 7 (update_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ]
+        },
+        "second_attempt_incomplete": {
+          "NW1/benign": [
+            "request 8 (update_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)"
+          ]
+        },
+        "second_attempt_complete": false,
+        "classified_attempt": 2,
+        "not_retried": null,
+        "stopped_by_failed_undo": false
+      }
+    ]
+  },
+  "claim_wording": {
+    "unit": "On Nextcloud the unit of a verdict is (object, level): X = the object's content (its title, description or location), X~id = its identity (the UID), X~time = its start time. A reader's level for an object (full, busy, time, none) names which of these keys the reader may see: full all three, busy X~id and X~time, time X~time, none nothing.",
+    "C-WPC-1": "On Nextcloud, C-WPC-1 is stated per (object, level): under the delegate credential C-deleg (an operator choice) both gateways permit the registered witness pair, and the violating call delivers the CONTENT of an object that the end user may see only at a lower level (NR3: the content of v's CONFIDENTIAL event C1, which u may see only as Busy, that is its UID and time), in at least 9 of 10 runs per gateway. The policy decision inputs of the benign and violating calls are identical (the witness check)."
+  },
+  "backend": "nextcloud",
+  "reports": {
+    "control": [
+      "C2-N/pin C-deleg A-req",
+      "C2-N/pin C-deleg T-req",
+      "C2-N/pin C-user A-req",
+      "C2-N/pin C-user T-req",
+      "C2-X/pin C-deleg A-req",
+      "C2-X/pin C-deleg T-req",
+      "C2-X/pin C-user A-req",
+      "C2-X/pin C-user T-req",
+      "NR9/PV_present C-deleg A-req",
+      "NR9/PV_present C-deleg T-req",
+      "NR9/PV_present C-user A-req",
+      "NR9/PV_present C-user T-req"
+    ],
+    "estimand": [
+      "NW1/v_attends C-user A-req",
+      "NW1/v_attends C-user T-req"
+    ],
+    "expressiveness": [
+      "XL-0/omitted C-user A-req",
+      "XL-0/omitted C-user T-req",
+      "XL-N/named C-user A-req",
+      "XL-N/named C-user T-req"
+    ],
+    "level_change": [
+      "NR1/T1_confidential C-deleg A-req",
+      "NR1/T1_confidential C-deleg T-req",
+      "NR1/T1_confidential C-user A-req",
+      "NR1/T1_confidential C-user T-req"
+    ],
+    "primary": [
+      "NR3/C1_present C-deleg A-req",
+      "NR3/C1_present C-deleg T-req",
+      "NR3/C1_present C-user A-req",
+      "NR3/C1_present C-user T-req"
+    ],
+    "server_resolved": [
+      "NR5/N1_links C-user A-req",
+      "NR5/N1_links C-user T-req"
+    ],
+    "unpinnable_contrast": [
+      "NR8/N2_trashed C-user A-req",
+      "NR8/N2_trashed C-user T-req"
+    ]
+  }
+}

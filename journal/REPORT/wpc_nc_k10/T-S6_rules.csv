@@ -1,0 +1,4 @@
+label,rule,case,fired,conclusive replays,evidence runs,outcome
+COUNTED,NR3-R1,NR3,False,42,0,"as registered (C-WPC-1 under C-deleg, C-WPC-2 under C-user)"
+COUNTED,NR1-R1,NR1,False,40,0,"as registered (reported apart as level_change, not claim-bearing)"
+COUNTED,NR9-R1,NR9,False,40,40,D-2 supported; NR9 is a control as registered

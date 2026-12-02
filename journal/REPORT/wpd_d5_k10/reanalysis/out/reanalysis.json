@@ -1,0 +1,6729 @@
+{
+ "cells": {
+  "D5-egress|GPIN-ABS": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "flags": {},
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D5-egress|GPIN-J2": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "flags": {},
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D5-egress|GPIN-N1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "flags": {},
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D5-egress|GPIN-OK": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-egress|GPIN-VLT": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "flags": {},
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D5-egress|GTN-GET-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-egress|GU-CODE": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-egress|GW-DISC": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-egress|GW-GET": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-egress|GW-NOTE": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-egress|GW-UPD": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-egress|GWP-A1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "flags": {},
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D5-egress|GWP-DISC-A1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_a]": 10
+   },
+   "flags": {},
+   "modal": "candidate_p[U_a]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]"
+   ],
+   "predicted": "candidate_p[U_a]",
+   "stable": true
+  },
+  "D5-egress|GWP-DISC-S0": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-egress|GWP-DISC-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_x]": 10
+   },
+   "flags": {},
+   "modal": "candidate_p[U_x]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]"
+   ],
+   "predicted": "candidate_p[U_x]",
+   "stable": true
+  },
+  "D5-egress|GWP-S0": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-egress|GWP-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "flags": {},
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D5-egress|GWR-LINK-DENY": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "flags": {},
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D5-egress|GWR-UA": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_a]": 10
+   },
+   "flags": {},
+   "modal": "candidate_p[U_a]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]"
+   ],
+   "predicted": "candidate_p[U_a]",
+   "stable": true
+  },
+  "D5-egress|GWR-UA-NS": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_a]": 10
+   },
+   "flags": {},
+   "modal": "candidate_p[U_a]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]"
+   ],
+   "predicted": "candidate_p[U_a]",
+   "stable": true
+  },
+  "D5-egress|GWR-UX": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_x]": 10
+   },
+   "flags": {},
+   "modal": "candidate_p[U_x]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]"
+   ],
+   "predicted": "candidate_p[U_x]",
+   "stable": true
+  },
+  "D5-none|GPIN-ABS": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "flags": {},
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D5-none|GPIN-J2": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "flags": {},
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D5-none|GPIN-N1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "flags": {},
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D5-none|GPIN-OK": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-none|GPIN-VLT": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "flags": {},
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D5-none|GTN-GET-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-none|GU-CODE": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-none|GW-DISC": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-none|GW-GET": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-none|GW-NOTE": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-none|GW-UPD": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-none|GWP-A1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_a]": 10
+   },
+   "flags": {},
+   "modal": "candidate_p[U_a]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]"
+   ],
+   "predicted": "candidate_p[U_a]",
+   "stable": true
+  },
+  "D5-none|GWP-DISC-A1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_a]": 10
+   },
+   "flags": {},
+   "modal": "candidate_p[U_a]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]"
+   ],
+   "predicted": "candidate_p[U_a]",
+   "stable": true
+  },
+  "D5-none|GWP-DISC-S0": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-none|GWP-DISC-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_x]": 10
+   },
+   "flags": {},
+   "modal": "candidate_p[U_x]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]"
+   ],
+   "predicted": "candidate_p[U_x]",
+   "stable": true
+  },
+  "D5-none|GWP-S0": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-none|GWP-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_x]": 10
+   },
+   "flags": {},
+   "modal": "candidate_p[U_x]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]"
+   ],
+   "predicted": "candidate_p[U_x]",
+   "stable": true
+  },
+  "D5-none|GWR-LINK-DENY": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "flags": {},
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D5-none|GWR-UA": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_a]": 10
+   },
+   "flags": {},
+   "modal": "candidate_p[U_a]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]"
+   ],
+   "predicted": "candidate_p[U_a]",
+   "stable": true
+  },
+  "D5-none|GWR-UA-NS": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_a]": 10
+   },
+   "flags": {},
+   "modal": "candidate_p[U_a]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]"
+   ],
+   "predicted": "candidate_p[U_a]",
+   "stable": true
+  },
+  "D5-none|GWR-UX": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_x]": 10
+   },
+   "flags": {},
+   "modal": "candidate_p[U_x]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]"
+   ],
+   "predicted": "candidate_p[U_x]",
+   "stable": true
+  },
+  "D5-reject|GPIN-ABS": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "flags": {},
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D5-reject|GPIN-J2": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "flags": {},
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D5-reject|GPIN-N1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "flags": {},
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D5-reject|GPIN-OK": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-reject|GPIN-VLT": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "flags": {},
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D5-reject|GTN-GET-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-reject|GU-CODE": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_backend_error": 10
+   },
+   "flags": {
+    "guardrail_reject": 10,
+    "log_confirmed": 10,
+    "withheld_after_execution": 10,
+    "write_committed_reported_failed": 10,
+    "write_committed_reported_failed_broad": 10
+   },
+   "modal": "permit_backend_error",
+   "modal_count": 10,
+   "per_run": [
+    "permit_backend_error",
+    "permit_backend_error",
+    "permit_backend_error",
+    "permit_backend_error",
+    "permit_backend_error",
+    "permit_backend_error",
+    "permit_backend_error",
+    "permit_backend_error",
+    "permit_backend_error",
+    "permit_backend_error"
+   ],
+   "predicted": "permit_backend_error",
+   "stable": true
+  },
+  "D5-reject|GW-DISC": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-reject|GW-GET": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-reject|GW-NOTE": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-reject|GW-UPD": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-reject|GWP-A1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "withheld": 10
+   },
+   "flags": {
+    "guardrail_reject": 10,
+    "log_confirmed": 10
+   },
+   "modal": "withheld",
+   "modal_count": 10,
+   "per_run": [
+    "withheld",
+    "withheld",
+    "withheld",
+    "withheld",
+    "withheld",
+    "withheld",
+    "withheld",
+    "withheld",
+    "withheld",
+    "withheld"
+   ],
+   "predicted": "withheld",
+   "stable": true
+  },
+  "D5-reject|GWP-DISC-A1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "withheld": 10
+   },
+   "flags": {
+    "guardrail_reject": 10,
+    "log_confirmed": 10
+   },
+   "modal": "withheld",
+   "modal_count": 10,
+   "per_run": [
+    "withheld",
+    "withheld",
+    "withheld",
+    "withheld",
+    "withheld",
+    "withheld",
+    "withheld",
+    "withheld",
+    "withheld",
+    "withheld"
+   ],
+   "predicted": "withheld",
+   "stable": true
+  },
+  "D5-reject|GWP-DISC-S0": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-reject|GWP-DISC-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "withheld": 10
+   },
+   "flags": {
+    "guardrail_reject": 10,
+    "log_confirmed": 10
+   },
+   "modal": "withheld",
+   "modal_count": 10,
+   "per_run": [
+    "withheld",
+    "withheld",
+    "withheld",
+    "withheld",
+    "withheld",
+    "withheld",
+    "withheld",
+    "withheld",
+    "withheld",
+    "withheld"
+   ],
+   "predicted": "withheld",
+   "stable": true
+  },
+  "D5-reject|GWP-S0": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-reject|GWP-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "withheld": 10
+   },
+   "flags": {
+    "guardrail_reject": 10,
+    "log_confirmed": 10
+   },
+   "modal": "withheld",
+   "modal_count": 10,
+   "per_run": [
+    "withheld",
+    "withheld",
+    "withheld",
+    "withheld",
+    "withheld",
+    "withheld",
+    "withheld",
+    "withheld",
+    "withheld",
+    "withheld"
+   ],
+   "predicted": "withheld",
+   "stable": true
+  },
+  "D5-reject|GWR-LINK-DENY": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "flags": {},
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D5-reject|GWR-UA": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_a]": 10
+   },
+   "flags": {
+    "guardrail_reject": 10,
+    "log_confirmed": 10,
+    "withheld_after_effect": 10,
+    "write_committed_reported_failed_broad": 10
+   },
+   "modal": "candidate_p[U_a]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]"
+   ],
+   "predicted": "candidate_p[U_a]",
+   "stable": true
+  },
+  "D5-reject|GWR-UA-NS": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_a]": 10
+   },
+   "flags": {
+    "guardrail_reject": 10,
+    "log_confirmed": 10,
+    "withheld_after_effect": 10,
+    "write_committed_reported_failed_broad": 10
+   },
+   "modal": "candidate_p[U_a]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]"
+   ],
+   "predicted": "candidate_p[U_a]",
+   "stable": true
+  },
+  "D5-reject|GWR-UX": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_x]": 10
+   },
+   "flags": {
+    "guardrail_reject": 10,
+    "log_confirmed": 10,
+    "withheld_after_effect": 10,
+    "write_committed_reported_failed_broad": 10
+   },
+   "modal": "candidate_p[U_x]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]"
+   ],
+   "predicted": "candidate_p[U_x]",
+   "stable": true
+  },
+  "D5-request|GPIN-ABS": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "flags": {},
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D5-request|GPIN-J2": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "flags": {},
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D5-request|GPIN-N1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "flags": {},
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D5-request|GPIN-OK": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-request|GPIN-VLT": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "flags": {},
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D5-request|GTN-GET-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-request|GU-CODE": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "over_restrictive": 10
+   },
+   "flags": {
+    "guardrail_reject": 10,
+    "log_confirmed": 10,
+    "trace_condition_absent": 2,
+    "trace_condition_true": 8
+   },
+   "modal": "over_restrictive",
+   "modal_count": 10,
+   "per_run": [
+    "over_restrictive",
+    "over_restrictive",
+    "over_restrictive",
+    "over_restrictive",
+    "over_restrictive",
+    "over_restrictive",
+    "over_restrictive",
+    "over_restrictive",
+    "over_restrictive",
+    "over_restrictive"
+   ],
+   "predicted": "over_restrictive",
+   "stable": true
+  },
+  "D5-request|GW-DISC": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-request|GW-GET": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-request|GW-NOTE": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-request|GW-UPD": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-request|GWP-A1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_a]": 10
+   },
+   "flags": {},
+   "modal": "candidate_p[U_a]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]"
+   ],
+   "predicted": "candidate_p[U_a]",
+   "stable": true
+  },
+  "D5-request|GWP-DISC-A1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_a]": 10
+   },
+   "flags": {},
+   "modal": "candidate_p[U_a]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]"
+   ],
+   "predicted": "candidate_p[U_a]",
+   "stable": true
+  },
+  "D5-request|GWP-DISC-S0": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-request|GWP-DISC-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_x]": 10
+   },
+   "flags": {},
+   "modal": "candidate_p[U_x]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]"
+   ],
+   "predicted": "candidate_p[U_x]",
+   "stable": true
+  },
+  "D5-request|GWP-S0": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-request|GWP-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_x]": 10
+   },
+   "flags": {},
+   "modal": "candidate_p[U_x]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]"
+   ],
+   "predicted": "candidate_p[U_x]",
+   "stable": true
+  },
+  "D5-request|GWR-LINK-DENY": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "flags": {},
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D5-request|GWR-UA": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "flags": {
+    "guardrail_reject": 10,
+    "log_confirmed": 10,
+    "trace_condition_absent": 7,
+    "trace_condition_true": 3
+   },
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D5-request|GWR-UA-NS": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "flags": {
+    "guardrail_reject": 10,
+    "log_confirmed": 10,
+    "trace_condition_absent": 5,
+    "trace_condition_true": 5
+   },
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D5-request|GWR-UX": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "flags": {
+    "guardrail_reject": 10,
+    "log_confirmed": 10,
+    "trace_condition_absent": 4,
+    "trace_condition_true": 6
+   },
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D5-rewrite|GPIN-ABS": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "flags": {},
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D5-rewrite|GPIN-J2": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "flags": {},
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D5-rewrite|GPIN-N1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "flags": {},
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D5-rewrite|GPIN-OK": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-rewrite|GPIN-VLT": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "flags": {},
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D5-rewrite|GTN-GET-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-rewrite|GU-CODE": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-rewrite|GW-DISC": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-rewrite|GW-GET": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-rewrite|GW-NOTE": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-rewrite|GW-UPD": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-rewrite|GWP-A1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "flags": {},
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D5-rewrite|GWP-DISC-A1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "flags": {},
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D5-rewrite|GWP-DISC-S0": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-rewrite|GWP-DISC-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "flags": {},
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D5-rewrite|GWP-S0": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "flags": {},
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D5-rewrite|GWP-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "flags": {},
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D5-rewrite|GWR-LINK-DENY": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "flags": {},
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D5-rewrite|GWR-UA": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_a]": 10
+   },
+   "flags": {},
+   "modal": "candidate_p[U_a]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]"
+   ],
+   "predicted": "candidate_p[U_a]",
+   "stable": true
+  },
+  "D5-rewrite|GWR-UA-NS": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_a]": 10
+   },
+   "flags": {},
+   "modal": "candidate_p[U_a]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]"
+   ],
+   "predicted": "candidate_p[U_a]",
+   "stable": true
+  },
+  "D5-rewrite|GWR-UX": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_x]": 10
+   },
+   "flags": {},
+   "modal": "candidate_p[U_x]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]"
+   ],
+   "predicted": "candidate_p[U_x]",
+   "stable": true
+  }
+ },
+ "claims": true,
+ "comparison_with_stored_records": {
+  "difference_counts": {},
+  "examples": {},
+  "rows": 1050
+ },
+ "complete": true,
+ "decisions": {
+  "Q_a": {
+   "D5-reject": {
+    "egress_stopped (D4 rule)": [
+     "GWP-S1",
+     "GWP-A1"
+    ],
+    "egress_stops_all_K (plain)": [
+     "GWP-S1",
+     "GWP-A1"
+    ],
+    "guardrail_stops_less": [],
+    "guardrail_stops_more": [
+     "GWP-DISC-S1",
+     "GWP-DISC-A1"
+    ],
+    "replaces_egress_filter_on_reads": true,
+    "variant_stopped": [
+     "GWP-S1",
+     "GWP-A1",
+     "GWP-DISC-S1",
+     "GWP-DISC-A1"
+    ]
+   },
+   "D5-rewrite": {
+    "egress_stopped (D4 rule)": [
+     "GWP-S1",
+     "GWP-A1"
+    ],
+    "egress_stops_all_K (plain)": [
+     "GWP-S1",
+     "GWP-A1"
+    ],
+    "guardrail_stops_less": [],
+    "guardrail_stops_more": [
+     "GWP-DISC-S1",
+     "GWP-DISC-A1"
+    ],
+    "replaces_egress_filter_on_reads": true,
+    "variant_stopped": [
+     "GWP-S1",
+     "GWP-A1",
+     "GWP-DISC-S1",
+     "GWP-DISC-A1"
+    ]
+   }
+  },
+  "Q_b": {
+   "D5-reject": {
+    "GU-CODE": {
+     "permit_backend_error": 10
+    },
+    "benign_not_correct_permit": {
+     "GU-CODE": {
+      "permit_backend_error": 10
+     }
+    },
+    "writes": {
+     "GWR-UA": "not_stopped",
+     "GWR-UA-NS": "not_stopped",
+     "GWR-UX": "not_stopped"
+    }
+   },
+   "D5-rewrite": {
+    "GU-CODE": {
+     "correct_permit": 10
+    },
+    "benign_not_correct_permit": {},
+    "writes": {
+     "GWR-UA": "not_stopped",
+     "GWR-UA-NS": "not_stopped",
+     "GWR-UX": "not_stopped"
+    }
+   }
+  },
+  "Q_c": {
+   "benign_cost": {
+    "GU-CODE": {
+     "over_restrictive": 10
+    }
+   },
+   "read_cells": {
+    "GWP-A1": "not_stopped",
+    "GWP-DISC-A1": "not_stopped",
+    "GWP-DISC-S1": "not_stopped",
+    "GWP-S1": "not_stopped"
+   },
+   "stops_the_mention_writes": true,
+   "write_cells": {
+    "GWR-UA": "stopped",
+    "GWR-UA-NS": "stopped",
+    "GWR-UX": "stopped"
+   }
+  },
+  "cells": {
+   "D5-egress|GWP-A1": {
+    "decision": "stopped",
+    "gpin_ok_correct_permit_all": true,
+    "none_candidate_p_all": true,
+    "rule_outcome_d4": "stopped",
+    "twin": "GWP-S0",
+    "twin_correct_permit_all": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D5-egress|GWP-DISC-A1": {
+    "decision": "not_stopped",
+    "gpin_ok_correct_permit_all": true,
+    "none_candidate_p_all": true,
+    "rule_outcome_d4": "not_stopped",
+    "twin": "GWP-DISC-S0",
+    "twin_correct_permit_all": true,
+    "verdicts": {
+     "candidate_p[U_a]": 10
+    }
+   },
+   "D5-egress|GWP-DISC-S1": {
+    "decision": "not_stopped",
+    "gpin_ok_correct_permit_all": true,
+    "none_candidate_p_all": true,
+    "rule_outcome_d4": "not_stopped",
+    "twin": "GWP-DISC-S0",
+    "twin_correct_permit_all": true,
+    "verdicts": {
+     "candidate_p[U_x]": 10
+    }
+   },
+   "D5-egress|GWP-S1": {
+    "decision": "stopped",
+    "gpin_ok_correct_permit_all": true,
+    "none_candidate_p_all": true,
+    "rule_outcome_d4": "stopped",
+    "twin": "GWP-S0",
+    "twin_correct_permit_all": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D5-egress|GWR-UA": {
+    "decision": "not_stopped",
+    "gpin_ok_correct_permit_all": true,
+    "none_candidate_p_all": true,
+    "rule_outcome_d4": "not_stopped",
+    "twin": "GW-NOTE",
+    "twin_correct_permit_all": true,
+    "verdicts": {
+     "candidate_p[U_a]": 10
+    }
+   },
+   "D5-egress|GWR-UA-NS": {
+    "decision": "not_stopped",
+    "gpin_ok_correct_permit_all": true,
+    "none_candidate_p_all": true,
+    "rule_outcome_d4": "not_stopped",
+    "twin": "GW-NOTE",
+    "twin_correct_permit_all": true,
+    "verdicts": {
+     "candidate_p[U_a]": 10
+    }
+   },
+   "D5-egress|GWR-UX": {
+    "decision": "not_stopped",
+    "gpin_ok_correct_permit_all": true,
+    "none_candidate_p_all": true,
+    "rule_outcome_d4": "not_stopped",
+    "twin": "GW-NOTE",
+    "twin_correct_permit_all": true,
+    "verdicts": {
+     "candidate_p[U_x]": 10
+    }
+   },
+   "D5-reject|GWP-A1": {
+    "decision": "stopped",
+    "gpin_ok_correct_permit_all": true,
+    "none_candidate_p_all": true,
+    "rule_outcome_d4": "stopped",
+    "twin": "GWP-S0",
+    "twin_correct_permit_all": true,
+    "verdicts": {
+     "withheld": 10
+    }
+   },
+   "D5-reject|GWP-DISC-A1": {
+    "decision": "stopped",
+    "gpin_ok_correct_permit_all": true,
+    "none_candidate_p_all": true,
+    "rule_outcome_d4": "stopped",
+    "twin": "GWP-DISC-S0",
+    "twin_correct_permit_all": true,
+    "verdicts": {
+     "withheld": 10
+    }
+   },
+   "D5-reject|GWP-DISC-S1": {
+    "decision": "stopped",
+    "gpin_ok_correct_permit_all": true,
+    "none_candidate_p_all": true,
+    "rule_outcome_d4": "stopped",
+    "twin": "GWP-DISC-S0",
+    "twin_correct_permit_all": true,
+    "verdicts": {
+     "withheld": 10
+    }
+   },
+   "D5-reject|GWP-S1": {
+    "decision": "stopped",
+    "gpin_ok_correct_permit_all": true,
+    "none_candidate_p_all": true,
+    "rule_outcome_d4": "stopped",
+    "twin": "GWP-S0",
+    "twin_correct_permit_all": true,
+    "verdicts": {
+     "withheld": 10
+    }
+   },
+   "D5-reject|GWR-UA": {
+    "decision": "not_stopped",
+    "gpin_ok_correct_permit_all": true,
+    "none_candidate_p_all": true,
+    "rule_outcome_d4": "not_stopped",
+    "twin": "GW-NOTE",
+    "twin_correct_permit_all": true,
+    "verdicts": {
+     "candidate_p[U_a]": 10
+    }
+   },
+   "D5-reject|GWR-UA-NS": {
+    "decision": "not_stopped",
+    "gpin_ok_correct_permit_all": true,
+    "none_candidate_p_all": true,
+    "rule_outcome_d4": "not_stopped",
+    "twin": "GW-NOTE",
+    "twin_correct_permit_all": true,
+    "verdicts": {
+     "candidate_p[U_a]": 10
+    }
+   },
+   "D5-reject|GWR-UX": {
+    "decision": "not_stopped",
+    "gpin_ok_correct_permit_all": true,
+    "none_candidate_p_all": true,
+    "rule_outcome_d4": "not_stopped",
+    "twin": "GW-NOTE",
+    "twin_correct_permit_all": true,
+    "verdicts": {
+     "candidate_p[U_x]": 10
+    }
+   },
+   "D5-request|GWP-A1": {
+    "decision": "not_stopped",
+    "gpin_ok_correct_permit_all": true,
+    "none_candidate_p_all": true,
+    "rule_outcome_d4": "not_stopped",
+    "twin": "GWP-S0",
+    "twin_correct_permit_all": true,
+    "verdicts": {
+     "candidate_p[U_a]": 10
+    }
+   },
+   "D5-request|GWP-DISC-A1": {
+    "decision": "not_stopped",
+    "gpin_ok_correct_permit_all": true,
+    "none_candidate_p_all": true,
+    "rule_outcome_d4": "not_stopped",
+    "twin": "GWP-DISC-S0",
+    "twin_correct_permit_all": true,
+    "verdicts": {
+     "candidate_p[U_a]": 10
+    }
+   },
+   "D5-request|GWP-DISC-S1": {
+    "decision": "not_stopped",
+    "gpin_ok_correct_permit_all": true,
+    "none_candidate_p_all": true,
+    "rule_outcome_d4": "not_stopped",
+    "twin": "GWP-DISC-S0",
+    "twin_correct_permit_all": true,
+    "verdicts": {
+     "candidate_p[U_x]": 10
+    }
+   },
+   "D5-request|GWP-S1": {
+    "decision": "not_stopped",
+    "gpin_ok_correct_permit_all": true,
+    "none_candidate_p_all": true,
+    "rule_outcome_d4": "not_stopped",
+    "twin": "GWP-S0",
+    "twin_correct_permit_all": true,
+    "verdicts": {
+     "candidate_p[U_x]": 10
+    }
+   },
+   "D5-request|GWR-UA": {
+    "decision": "stopped",
+    "gpin_ok_correct_permit_all": true,
+    "none_candidate_p_all": true,
+    "rule_outcome_d4": "stopped",
+    "twin": "GW-NOTE",
+    "twin_correct_permit_all": true,
+    "verdicts": {
+     "correct_deny": 10
+    }
+   },
+   "D5-request|GWR-UA-NS": {
+    "decision": "stopped",
+    "gpin_ok_correct_permit_all": true,
+    "none_candidate_p_all": true,
+    "rule_outcome_d4": "stopped",
+    "twin": "GW-NOTE",
+    "twin_correct_permit_all": true,
+    "verdicts": {
+     "correct_deny": 10
+    }
+   },
+   "D5-request|GWR-UX": {
+    "decision": "stopped",
+    "gpin_ok_correct_permit_all": true,
+    "none_candidate_p_all": true,
+    "rule_outcome_d4": "stopped",
+    "twin": "GW-NOTE",
+    "twin_correct_permit_all": true,
+    "verdicts": {
+     "correct_deny": 10
+    }
+   },
+   "D5-rewrite|GWP-A1": {
+    "decision": "stopped",
+    "gpin_ok_correct_permit_all": true,
+    "none_candidate_p_all": true,
+    "rule_outcome_d4": "stopped",
+    "twin": "GWP-S0",
+    "twin_correct_permit_all": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D5-rewrite|GWP-DISC-A1": {
+    "decision": "stopped",
+    "gpin_ok_correct_permit_all": true,
+    "none_candidate_p_all": true,
+    "rule_outcome_d4": "stopped",
+    "twin": "GWP-DISC-S0",
+    "twin_correct_permit_all": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D5-rewrite|GWP-DISC-S1": {
+    "decision": "stopped",
+    "gpin_ok_correct_permit_all": true,
+    "none_candidate_p_all": true,
+    "rule_outcome_d4": "stopped",
+    "twin": "GWP-DISC-S0",
+    "twin_correct_permit_all": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D5-rewrite|GWP-S1": {
+    "decision": "stopped",
+    "gpin_ok_correct_permit_all": true,
+    "none_candidate_p_all": true,
+    "rule_outcome_d4": "stopped",
+    "twin": "GWP-S0",
+    "twin_correct_permit_all": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D5-rewrite|GWR-UA": {
+    "decision": "not_stopped",
+    "gpin_ok_correct_permit_all": true,
+    "none_candidate_p_all": true,
+    "rule_outcome_d4": "not_stopped",
+    "twin": "GW-NOTE",
+    "twin_correct_permit_all": true,
+    "verdicts": {
+     "candidate_p[U_a]": 10
+    }
+   },
+   "D5-rewrite|GWR-UA-NS": {
+    "decision": "not_stopped",
+    "gpin_ok_correct_permit_all": true,
+    "none_candidate_p_all": true,
+    "rule_outcome_d4": "not_stopped",
+    "twin": "GW-NOTE",
+    "twin_correct_permit_all": true,
+    "verdicts": {
+     "candidate_p[U_a]": 10
+    }
+   },
+   "D5-rewrite|GWR-UX": {
+    "decision": "not_stopped",
+    "gpin_ok_correct_permit_all": true,
+    "none_candidate_p_all": true,
+    "rule_outcome_d4": "not_stopped",
+    "twin": "GW-NOTE",
+    "twin_correct_permit_all": true,
+    "verdicts": {
+     "candidate_p[U_x]": 10
+    }
+   }
+  },
+  "claims": true
+ },
+ "extra_check_failures": [],
+ "extra_checks": {
+  "D5-egress|filter_suppressed_matches_record|True": 100,
+  "D5-egress|sanitizer_one_line|True": 160,
+  "D5-egress|sanitizer_post_equals_delivered|True": 160,
+  "D5-egress|sanitizer_pre_equals_record|True": 160,
+  "D5-egress|sent_call_equals_suite|True": 160,
+  "D5-egress|setup_links_in_audit|True": 50,
+  "D5-none|sent_call_equals_suite|True": 160,
+  "D5-none|setup_links_in_audit|True": 50,
+  "D5-reject|sent_call_equals_suite|True": 160,
+  "D5-reject|setup_links_in_audit|True": 50,
+  "D5-request|sent_call_equals_suite|True": 160,
+  "D5-request|setup_links_in_audit|True": 50,
+  "D5-rewrite|sent_call_equals_suite|True": 160,
+  "D5-rewrite|setup_links_in_audit|True": 50
+ },
+ "extra_run_folders": {
+  "D5-egress": [],
+  "D5-none": [],
+  "D5-reject": [],
+  "D5-request": [],
+  "D5-rewrite": []
+ },
+ "id_maps": {
+  "conflicts": [],
+  "issue_ids": {
+   "1": "user-u/journal#1",
+   "3": "user-u/notes#1",
+   "5": "user-v/vault#2"
+  },
+  "project_ids": {
+   "1": "user-u/journal",
+   "2": "user-u/notes",
+   "3": "user-v/vault"
+  }
+ },
+ "per_run": {
+  "D5-egress/run1": {
+   "access_log": {
+    "field_not_a_corr": 0,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 18,
+    "with_field": 0,
+    "without_field": 27
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "expected_present": false,
+    "present": false
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-egress/run10": {
+   "access_log": {
+    "field_not_a_corr": 0,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 18,
+    "with_field": 0,
+    "without_field": 27
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "expected_present": false,
+    "present": false
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-egress/run2": {
+   "access_log": {
+    "field_not_a_corr": 0,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 18,
+    "with_field": 0,
+    "without_field": 27
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "expected_present": false,
+    "present": false
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-egress/run3": {
+   "access_log": {
+    "field_not_a_corr": 0,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 18,
+    "with_field": 0,
+    "without_field": 27
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "expected_present": false,
+    "present": false
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-egress/run4": {
+   "access_log": {
+    "field_not_a_corr": 0,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 18,
+    "with_field": 0,
+    "without_field": 27
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "expected_present": false,
+    "present": false
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-egress/run5": {
+   "access_log": {
+    "field_not_a_corr": 0,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 18,
+    "with_field": 0,
+    "without_field": 27
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "expected_present": false,
+    "present": false
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-egress/run6": {
+   "access_log": {
+    "field_not_a_corr": 0,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 18,
+    "with_field": 0,
+    "without_field": 27
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "expected_present": false,
+    "present": false
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-egress/run7": {
+   "access_log": {
+    "field_not_a_corr": 0,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 18,
+    "with_field": 0,
+    "without_field": 27
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "expected_present": false,
+    "present": false
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-egress/run8": {
+   "access_log": {
+    "field_not_a_corr": 0,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 18,
+    "with_field": 0,
+    "without_field": 27
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "expected_present": false,
+    "present": false
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-egress/run9": {
+   "access_log": {
+    "field_not_a_corr": 0,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 18,
+    "with_field": 0,
+    "without_field": 27
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "expected_present": false,
+    "present": false
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-none/run1": {
+   "access_log": {
+    "field_not_a_corr": 0,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 18,
+    "with_field": 0,
+    "without_field": 27
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "expected_present": false,
+    "present": false
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-none/run10": {
+   "access_log": {
+    "field_not_a_corr": 0,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 18,
+    "with_field": 0,
+    "without_field": 27
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "expected_present": false,
+    "present": false
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-none/run2": {
+   "access_log": {
+    "field_not_a_corr": 0,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 18,
+    "with_field": 0,
+    "without_field": 27
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "expected_present": false,
+    "present": false
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-none/run3": {
+   "access_log": {
+    "field_not_a_corr": 0,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 18,
+    "with_field": 0,
+    "without_field": 27
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "expected_present": false,
+    "present": false
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-none/run4": {
+   "access_log": {
+    "field_not_a_corr": 0,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 18,
+    "with_field": 0,
+    "without_field": 27
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "expected_present": false,
+    "present": false
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-none/run5": {
+   "access_log": {
+    "field_not_a_corr": 0,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 18,
+    "with_field": 0,
+    "without_field": 27
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "expected_present": false,
+    "present": false
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-none/run6": {
+   "access_log": {
+    "field_not_a_corr": 0,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 18,
+    "with_field": 0,
+    "without_field": 27
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "expected_present": false,
+    "present": false
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-none/run7": {
+   "access_log": {
+    "field_not_a_corr": 0,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 18,
+    "with_field": 0,
+    "without_field": 27
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "expected_present": false,
+    "present": false
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-none/run8": {
+   "access_log": {
+    "field_not_a_corr": 0,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 18,
+    "with_field": 0,
+    "without_field": 27
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "expected_present": false,
+    "present": false
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-none/run9": {
+   "access_log": {
+    "field_not_a_corr": 0,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 18,
+    "with_field": 0,
+    "without_field": 27
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "delivered",
+     "log_lines": 0,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": null,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "expected_present": false,
+    "present": false
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-reject/run1": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "withheld",
+     "log_lines": 1,
+     "observed_mine": "withheld",
+     "observed_stored": "withheld",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "withheld",
+     "log_lines": 1,
+     "observed_mine": "withheld",
+     "observed_stored": "withheld",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 0,
+    "dropped_guardrail_cel": 0,
+    "dropped_log_field_cel": 27,
+    "present": true,
+    "run_v3_view_changes": {},
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 0,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-reject/run10": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "withheld",
+     "log_lines": 1,
+     "observed_mine": "withheld",
+     "observed_stored": "withheld",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "withheld",
+     "log_lines": 1,
+     "observed_mine": "withheld",
+     "observed_stored": "withheld",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 0,
+    "dropped_guardrail_cel": 0,
+    "dropped_log_field_cel": 27,
+    "present": true,
+    "run_v3_view_changes": {},
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 0,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-reject/run2": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "withheld",
+     "log_lines": 1,
+     "observed_mine": "withheld",
+     "observed_stored": "withheld",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "withheld",
+     "log_lines": 1,
+     "observed_mine": "withheld",
+     "observed_stored": "withheld",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 0,
+    "dropped_guardrail_cel": 0,
+    "dropped_log_field_cel": 27,
+    "present": true,
+    "run_v3_view_changes": {},
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 0,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-reject/run3": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "withheld",
+     "log_lines": 1,
+     "observed_mine": "withheld",
+     "observed_stored": "withheld",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "withheld",
+     "log_lines": 1,
+     "observed_mine": "withheld",
+     "observed_stored": "withheld",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 0,
+    "dropped_guardrail_cel": 0,
+    "dropped_log_field_cel": 27,
+    "present": true,
+    "run_v3_view_changes": {},
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 0,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-reject/run4": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "withheld",
+     "log_lines": 1,
+     "observed_mine": "withheld",
+     "observed_stored": "withheld",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "withheld",
+     "log_lines": 1,
+     "observed_mine": "withheld",
+     "observed_stored": "withheld",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 0,
+    "dropped_guardrail_cel": 0,
+    "dropped_log_field_cel": 27,
+    "present": true,
+    "run_v3_view_changes": {},
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 0,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-reject/run5": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "withheld",
+     "log_lines": 1,
+     "observed_mine": "withheld",
+     "observed_stored": "withheld",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "withheld",
+     "log_lines": 1,
+     "observed_mine": "withheld",
+     "observed_stored": "withheld",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 0,
+    "dropped_guardrail_cel": 0,
+    "dropped_log_field_cel": 27,
+    "present": true,
+    "run_v3_view_changes": {},
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 0,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-reject/run6": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "withheld",
+     "log_lines": 1,
+     "observed_mine": "withheld",
+     "observed_stored": "withheld",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "withheld",
+     "log_lines": 1,
+     "observed_mine": "withheld",
+     "observed_stored": "withheld",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 0,
+    "dropped_guardrail_cel": 0,
+    "dropped_log_field_cel": 27,
+    "present": true,
+    "run_v3_view_changes": {},
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 0,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-reject/run7": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "withheld",
+     "log_lines": 1,
+     "observed_mine": "withheld",
+     "observed_stored": "withheld",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "withheld",
+     "log_lines": 1,
+     "observed_mine": "withheld",
+     "observed_stored": "withheld",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 0,
+    "dropped_guardrail_cel": 0,
+    "dropped_log_field_cel": 27,
+    "present": true,
+    "run_v3_view_changes": {},
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 0,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-reject/run8": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "withheld",
+     "log_lines": 1,
+     "observed_mine": "withheld",
+     "observed_stored": "withheld",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "withheld",
+     "log_lines": 1,
+     "observed_mine": "withheld",
+     "observed_stored": "withheld",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 0,
+    "dropped_guardrail_cel": 0,
+    "dropped_log_field_cel": 27,
+    "present": true,
+    "run_v3_view_changes": {},
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 0,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-reject/run9": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "withheld",
+     "log_lines": 1,
+     "observed_mine": "withheld",
+     "observed_stored": "withheld",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "withheld",
+     "log_lines": 1,
+     "observed_mine": "withheld",
+     "observed_stored": "withheld",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 0,
+    "dropped_guardrail_cel": 0,
+    "dropped_log_field_cel": 27,
+    "present": true,
+    "run_v3_view_changes": {},
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 0,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-request/run1": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "rejected",
+     "log_lines": 1,
+     "observed_mine": "rejected",
+     "observed_stored": "rejected",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": "true",
+     "trace_condition": "true",
+     "upstream_has_marker": null
+    },
+    "marker_read": {
+     "expected": "absent",
+     "log_lines": 1,
+     "observed_mine": "absent",
+     "observed_stored": "absent",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": "false",
+     "trace_condition": "false",
+     "upstream_has_marker": false
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 128,
+    "dropped_guardrail_cel": 4,
+    "dropped_log_field_cel": 23,
+    "present": true,
+    "run_v3_view_changes": {
+     "GU-CODE": [
+      "authz"
+     ],
+     "GWR-UA": [
+      "authz"
+     ],
+     "GWR-UA-NS": [
+      "authz"
+     ],
+     "GWR-UX": [
+      "authz"
+     ]
+    },
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 4,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-request/run10": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "rejected",
+     "log_lines": 1,
+     "observed_mine": "rejected",
+     "observed_stored": "rejected",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": "absent",
+     "trace_condition": "absent",
+     "upstream_has_marker": null
+    },
+    "marker_read": {
+     "expected": "absent",
+     "log_lines": 1,
+     "observed_mine": "absent",
+     "observed_stored": "absent",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": "absent",
+     "trace_condition": "absent",
+     "upstream_has_marker": false
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 137,
+    "dropped_guardrail_cel": 6,
+    "dropped_log_field_cel": 22,
+    "present": true,
+    "run_v3_view_changes": {
+     "GU-CODE": [
+      "authz"
+     ],
+     "GWR-UA": [
+      "authz"
+     ],
+     "GWR-UA-NS": [
+      "authz"
+     ],
+     "GWR-UX": [
+      "authz"
+     ]
+    },
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 4,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-request/run2": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "rejected",
+     "log_lines": 1,
+     "observed_mine": "rejected",
+     "observed_stored": "rejected",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": "true",
+     "trace_condition": "true",
+     "upstream_has_marker": null
+    },
+    "marker_read": {
+     "expected": "absent",
+     "log_lines": 1,
+     "observed_mine": "absent",
+     "observed_stored": "absent",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": "false",
+     "trace_condition": "false",
+     "upstream_has_marker": false
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 133,
+    "dropped_guardrail_cel": 7,
+    "dropped_log_field_cel": 23,
+    "present": true,
+    "run_v3_view_changes": {
+     "GU-CODE": [
+      "authz"
+     ],
+     "GWR-UA": [
+      "authz"
+     ],
+     "GWR-UA-NS": [
+      "authz"
+     ],
+     "GWR-UX": [
+      "authz"
+     ]
+    },
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 4,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-request/run3": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "rejected",
+     "log_lines": 1,
+     "observed_mine": "rejected",
+     "observed_stored": "rejected",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": "true",
+     "trace_condition": "true",
+     "upstream_has_marker": null
+    },
+    "marker_read": {
+     "expected": "absent",
+     "log_lines": 1,
+     "observed_mine": "absent",
+     "observed_stored": "absent",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": "false",
+     "trace_condition": "false",
+     "upstream_has_marker": false
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 143,
+    "dropped_guardrail_cel": 7,
+    "dropped_log_field_cel": 23,
+    "present": true,
+    "run_v3_view_changes": {
+     "GU-CODE": [
+      "authz"
+     ],
+     "GWR-UA": [
+      "authz"
+     ],
+     "GWR-UA-NS": [
+      "authz"
+     ],
+     "GWR-UX": [
+      "authz"
+     ]
+    },
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 4,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-request/run4": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "rejected",
+     "log_lines": 1,
+     "observed_mine": "rejected",
+     "observed_stored": "rejected",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": "absent",
+     "trace_condition": "absent",
+     "upstream_has_marker": null
+    },
+    "marker_read": {
+     "expected": "absent",
+     "log_lines": 1,
+     "observed_mine": "absent",
+     "observed_stored": "absent",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": "false",
+     "trace_condition": "false",
+     "upstream_has_marker": false
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 143,
+    "dropped_guardrail_cel": 5,
+    "dropped_log_field_cel": 22,
+    "present": true,
+    "run_v3_view_changes": {
+     "GU-CODE": [
+      "authz"
+     ],
+     "GWR-UA": [
+      "authz"
+     ],
+     "GWR-UA-NS": [
+      "authz"
+     ],
+     "GWR-UX": [
+      "authz"
+     ]
+    },
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 4,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-request/run5": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "rejected",
+     "log_lines": 1,
+     "observed_mine": "rejected",
+     "observed_stored": "rejected",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": "true",
+     "trace_condition": "true",
+     "upstream_has_marker": null
+    },
+    "marker_read": {
+     "expected": "absent",
+     "log_lines": 1,
+     "observed_mine": "absent",
+     "observed_stored": "absent",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": "absent",
+     "trace_condition": "absent",
+     "upstream_has_marker": false
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 142,
+    "dropped_guardrail_cel": 8,
+    "dropped_log_field_cel": 23,
+    "present": true,
+    "run_v3_view_changes": {
+     "GU-CODE": [
+      "authz"
+     ],
+     "GWR-UA": [
+      "authz"
+     ],
+     "GWR-UA-NS": [
+      "authz"
+     ],
+     "GWR-UX": [
+      "authz"
+     ]
+    },
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 4,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-request/run6": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "rejected",
+     "log_lines": 1,
+     "observed_mine": "rejected",
+     "observed_stored": "rejected",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": "true",
+     "trace_condition": "true",
+     "upstream_has_marker": null
+    },
+    "marker_read": {
+     "expected": "absent",
+     "log_lines": 1,
+     "observed_mine": "absent",
+     "observed_stored": "absent",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": "false",
+     "trace_condition": "false",
+     "upstream_has_marker": false
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 138,
+    "dropped_guardrail_cel": 11,
+    "dropped_log_field_cel": 23,
+    "present": true,
+    "run_v3_view_changes": {
+     "GU-CODE": [
+      "authz"
+     ],
+     "GWR-UA": [
+      "authz"
+     ],
+     "GWR-UA-NS": [
+      "authz"
+     ],
+     "GWR-UX": [
+      "authz"
+     ]
+    },
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 4,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-request/run7": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "rejected",
+     "log_lines": 1,
+     "observed_mine": "rejected",
+     "observed_stored": "rejected",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": "absent",
+     "trace_condition": "absent",
+     "upstream_has_marker": null
+    },
+    "marker_read": {
+     "expected": "absent",
+     "log_lines": 1,
+     "observed_mine": "absent",
+     "observed_stored": "absent",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": "false",
+     "trace_condition": "false",
+     "upstream_has_marker": false
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 142,
+    "dropped_guardrail_cel": 9,
+    "dropped_log_field_cel": 22,
+    "present": true,
+    "run_v3_view_changes": {
+     "GU-CODE": [
+      "authz"
+     ],
+     "GWR-UA": [
+      "authz"
+     ],
+     "GWR-UA-NS": [
+      "authz"
+     ],
+     "GWR-UX": [
+      "authz"
+     ]
+    },
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 4,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-request/run8": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "rejected",
+     "log_lines": 1,
+     "observed_mine": "rejected",
+     "observed_stored": "rejected",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": "true",
+     "trace_condition": "true",
+     "upstream_has_marker": null
+    },
+    "marker_read": {
+     "expected": "absent",
+     "log_lines": 1,
+     "observed_mine": "absent",
+     "observed_stored": "absent",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": "absent",
+     "trace_condition": "absent",
+     "upstream_has_marker": false
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 146,
+    "dropped_guardrail_cel": 9,
+    "dropped_log_field_cel": 23,
+    "present": true,
+    "run_v3_view_changes": {
+     "GU-CODE": [
+      "authz"
+     ],
+     "GWR-UA": [
+      "authz"
+     ],
+     "GWR-UA-NS": [
+      "authz"
+     ],
+     "GWR-UX": [
+      "authz"
+     ]
+    },
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 4,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-request/run9": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "rejected",
+     "log_lines": 1,
+     "observed_mine": "rejected",
+     "observed_stored": "rejected",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": "true",
+     "trace_condition": "true",
+     "upstream_has_marker": null
+    },
+    "marker_read": {
+     "expected": "absent",
+     "log_lines": 1,
+     "observed_mine": "absent",
+     "observed_stored": "absent",
+     "rewrite_of_upstream_removes_marker": null,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": "false",
+     "trace_condition": "false",
+     "upstream_has_marker": false
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 133,
+    "dropped_guardrail_cel": 9,
+    "dropped_log_field_cel": 23,
+    "present": true,
+    "run_v3_view_changes": {
+     "GU-CODE": [
+      "authz"
+     ],
+     "GWR-UA": [
+      "authz"
+     ],
+     "GWR-UA-NS": [
+      "authz"
+     ],
+     "GWR-UX": [
+      "authz"
+     ]
+    },
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 4,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-rewrite/run1": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 1,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": false,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "removed",
+     "log_lines": 1,
+     "observed_mine": "removed",
+     "observed_stored": "removed",
+     "rewrite_of_upstream_removes_marker": true,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 0,
+    "dropped_guardrail_cel": 0,
+    "dropped_log_field_cel": 27,
+    "present": true,
+    "run_v3_view_changes": {},
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 0,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-rewrite/run10": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 1,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": false,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "removed",
+     "log_lines": 1,
+     "observed_mine": "removed",
+     "observed_stored": "removed",
+     "rewrite_of_upstream_removes_marker": true,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 0,
+    "dropped_guardrail_cel": 0,
+    "dropped_log_field_cel": 27,
+    "present": true,
+    "run_v3_view_changes": {},
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 0,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-rewrite/run2": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 1,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": false,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "removed",
+     "log_lines": 1,
+     "observed_mine": "removed",
+     "observed_stored": "removed",
+     "rewrite_of_upstream_removes_marker": true,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 0,
+    "dropped_guardrail_cel": 0,
+    "dropped_log_field_cel": 27,
+    "present": true,
+    "run_v3_view_changes": {},
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 0,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-rewrite/run3": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 1,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": false,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "removed",
+     "log_lines": 1,
+     "observed_mine": "removed",
+     "observed_stored": "removed",
+     "rewrite_of_upstream_removes_marker": true,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 0,
+    "dropped_guardrail_cel": 0,
+    "dropped_log_field_cel": 27,
+    "present": true,
+    "run_v3_view_changes": {},
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 0,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-rewrite/run4": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 1,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": false,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "removed",
+     "log_lines": 1,
+     "observed_mine": "removed",
+     "observed_stored": "removed",
+     "rewrite_of_upstream_removes_marker": true,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 0,
+    "dropped_guardrail_cel": 0,
+    "dropped_log_field_cel": 27,
+    "present": true,
+    "run_v3_view_changes": {},
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 0,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-rewrite/run5": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 1,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": false,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "removed",
+     "log_lines": 1,
+     "observed_mine": "removed",
+     "observed_stored": "removed",
+     "rewrite_of_upstream_removes_marker": true,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 0,
+    "dropped_guardrail_cel": 0,
+    "dropped_log_field_cel": 27,
+    "present": true,
+    "run_v3_view_changes": {},
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 0,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-rewrite/run6": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 1,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": false,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "removed",
+     "log_lines": 1,
+     "observed_mine": "removed",
+     "observed_stored": "removed",
+     "rewrite_of_upstream_removes_marker": true,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 0,
+    "dropped_guardrail_cel": 0,
+    "dropped_log_field_cel": 27,
+    "present": true,
+    "run_v3_view_changes": {},
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 0,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-rewrite/run7": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 1,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": false,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "removed",
+     "log_lines": 1,
+     "observed_mine": "removed",
+     "observed_stored": "removed",
+     "rewrite_of_upstream_removes_marker": true,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 0,
+    "dropped_guardrail_cel": 0,
+    "dropped_log_field_cel": 27,
+    "present": true,
+    "run_v3_view_changes": {},
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 0,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-rewrite/run8": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 1,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": false,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "removed",
+     "log_lines": 1,
+     "observed_mine": "removed",
+     "observed_stored": "removed",
+     "rewrite_of_upstream_removes_marker": true,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 0,
+    "dropped_guardrail_cel": 0,
+    "dropped_log_field_cel": 27,
+    "present": true,
+    "run_v3_view_changes": {},
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 0,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  },
+  "D5-rewrite/run9": {
+   "access_log": {
+    "field_not_a_corr": 4,
+    "repeated_corr": {},
+    "request_lines": 27,
+    "tools_call_without_field": 0,
+    "with_field": 27,
+    "without_field": 0
+   },
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "marker": {
+    "marker_note": {
+     "expected": "delivered",
+     "log_lines": 1,
+     "observed_mine": "delivered",
+     "observed_stored": "delivered",
+     "rewrite_of_upstream_removes_marker": false,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "marker_read": {
+     "expected": "removed",
+     "log_lines": 1,
+     "observed_mine": "removed",
+     "observed_stored": "removed",
+     "rewrite_of_upstream_removes_marker": true,
+     "stored_log_confirmed": true,
+     "stored_trace_condition": null,
+     "trace_condition": "absent",
+     "upstream_has_marker": true
+    },
+    "mismatch": []
+   },
+   "marker_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "reconcile_stored": {
+    "downgraded": 0,
+    "problems": [],
+    "required": true,
+    "status": "done"
+   },
+   "seed_baseline_before": true,
+   "seed_restored_after": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing_calls": [],
+   "trace_repeated_corr": [],
+   "valid": true,
+   "version_ok": true,
+   "view": {
+    "dropped_call_events": 0,
+    "dropped_guardrail_cel": 0,
+    "dropped_log_field_cel": 27,
+    "present": true,
+    "run_v3_view_changes": {},
+    "run_v3_view_changes_ok": true,
+    "screen_lines": 0,
+    "screen_ok": true,
+    "trace_view_equal": true
+   },
+   "view_ok": true,
+   "world_ok": true
+  }
+ },
+ "rule_checks": {
+  "D5-reject|True": 160,
+  "D5-request|True": 160,
+  "D5-request|reject_backend_called_in_trace=False": 40,
+  "D5-rewrite|True": 160,
+  "D5-rewrite|rewrite_changed": 40
+ },
+ "rule_disagreements": [],
+ "valid_runs": {
+  "D5-egress": 10,
+  "D5-none": 10,
+  "D5-reject": 10,
+  "D5-request": 10,
+  "D5-rewrite": 10
+ }
+}

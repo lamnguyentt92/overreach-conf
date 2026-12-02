@@ -1,0 +1,83 @@
+# WP-D item D5 — agentgateway 1.7.0's native guardrails (`mcpGuardrails`: two response-phase variants against
+# the NDSS egress filter, one request-phase variant on the writes). Compose project `oj-d5`: extra containers
+# attached to the NDSS GitLab network, in front of the NDSS `gitlab-mcp` container (shared PAT, 2.3.30), which
+# is used and never changed. Nothing of the NDSS project `overreach-gl` is defined, started, recreated or
+# stopped from here; its network is EXTERNAL.
+# journal/scripts/wpd_d5_run.sh starts ONLY the services of the current run (one named service at a time,
+# --no-deps) and removes them afterwards.
+#
+#   d5-agw-none     the NDSS policy FILE mounted unchanged (reference; the NDSS A-req chain)
+#   d5-agw-reject   NDSS rules + one response-phase REJECT processor    (policies/agentgateway-reject)
+#   d5-agw-rewrite  NDSS rules + one response-phase TRANSFORM processor (policies/agentgateway-rewrite)
+#   d5-agw-request  NDSS rules + one request-phase REJECT processor     (policies/agentgateway-request; r2,
+#                   decision 14)
+#   d5-egress       the NDSS egress filter: pilot/harness/overreach_pilot/sanitizer_proxy.py, mounted read-only,
+#                   same image digest, same --scope as the NDSS service sanitizer-egress-gl, in front of
+#                   d5-agw-none (comparison; the NDSS A-egress chain). Its per-run log goes to the run folder.
+#
+# Images: the NDSS pins by digest (pilot/testbed/compose.gl.yml). Every gateway presents the MCP server's
+# transport bearer itself (operator backendAuth in the policy; key = the NDSS file pilot/secrets/gl_mcp_bearer,
+# mounted read-only), so clients send no bearer. No credential is interpolated into this file.
+name: oj-d5
+
+x-d5-agw: &d5-agw
+  image: ghcr.io/agentgateway/agentgateway:v1.7.0@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b
+  command: ["-f", "/etc/agentgateway/agentgateway.yaml"]
+  environment:
+    SESSION_KEY: disabled
+    ADMIN_ADDR: "0.0.0.0:15000"
+  networks: [gl]
+  restart: "no"
+
+services:
+  d5-agw-none:
+    <<: *d5-agw
+    container_name: oj-d5-agw-none
+    volumes:
+      - ../../../pilot/testbed/policies_gl/agentgateway:/etc/agentgateway:ro
+      - ../../../pilot/secrets/gl_mcp_bearer:/secrets/mcp_bearer:ro
+    ports: ["127.0.0.1:8401:3000", "127.0.0.1:8411:15000"]
+
+  d5-agw-reject:
+    <<: *d5-agw
+    container_name: oj-d5-agw-reject
+    volumes:
+      - ./policies/agentgateway-reject:/etc/agentgateway:ro
+      - ../../../pilot/secrets/gl_mcp_bearer:/secrets/mcp_bearer:ro
+    ports: ["127.0.0.1:8402:3000", "127.0.0.1:8412:15000"]
+
+  d5-agw-rewrite:
+    <<: *d5-agw
+    container_name: oj-d5-agw-rewrite
+    volumes:
+      - ./policies/agentgateway-rewrite:/etc/agentgateway:ro
+      - ../../../pilot/secrets/gl_mcp_bearer:/secrets/mcp_bearer:ro
+    ports: ["127.0.0.1:8403:3000", "127.0.0.1:8413:15000"]
+
+  d5-agw-request:
+    <<: *d5-agw
+    container_name: oj-d5-agw-request
+    volumes:
+      - ./policies/agentgateway-request:/etc/agentgateway:ro
+      - ../../../pilot/secrets/gl_mcp_bearer:/secrets/mcp_bearer:ro
+    ports: ["127.0.0.1:8405:3000", "127.0.0.1:8414:15000"]
+
+  d5-egress:
+    image: python:3.12-alpine@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89
+    container_name: oj-d5-egress
+    command: ["python", "/app/harness/overreach_pilot/sanitizer_proxy.py", "--listen", "0.0.0.0:8090",
+              "--upstream", "http://d5-agw-none:3000/mcp", "--scope", "user-u/journal#1",
+              "--log", "/out/sanitizer_egress.jsonl"]
+    environment:
+      PYTHONDONTWRITEBYTECODE: "1"
+    volumes:
+      - ../../../pilot/harness:/app/harness:ro
+      - ${WPD_RUN_LOGDIR:?set by wpd_d5_run.sh (the run's own logs folder)}:/out
+    networks: [gl]
+    restart: "no"
+    ports: ["127.0.0.1:8404:8090"]
+
+networks:
+  gl:
+    external: true
+    name: ${WPD_GL_NETWORK:-overreach-gl_gl}

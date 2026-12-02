@@ -1,0 +1,488 @@
+# WP-D D7 — mode counted, K=10 (2026-11-30T02:15:35Z) 
+# commit edfc9a0ae2c988a6a3fd8d809c9a42f9a9da52c6; journal VERSION 0.2.0; pilot VERSION 0.7.0
+# configuration checks: require
+== checks
+  D7 freeze: OK; tree clean
+  D4 freeze: OK (6 files)
+  NDSS freeze: FREEZE CHECK OK (176 files match prereg/FREEZE.lock)
+RESULT d7-seed-check: OK fingerprint = baseline (NDSS seed world verified; campaign baseline e607d92709f0f24e278f6dde3d79e152)
+  NDSS services up; network overreach-gl_gl; preflight passed
+# new campaign mode=counted K=10 baseline=e607d92709f0f24e278f6dde3d79e152
+# session directory: tmpfs (/dev/shm)
+inputs -> /root/overreach/journal/results/wpd_d7/20261130T021535Z-counted/inputs
+# runs remaining: 60
+  principal dev: bot project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3 role Developer (access_level 30) scopes ['api'] expires 2026-12-02 member_of ['user-u/journal']
+  principal plan: bot project_1_bot_af9fd082f186c31abe47a632b7cebfb6 role Planner (access_level 15) scopes ['api'] expires 2026-12-02 member_of ['user-u/journal']
+RESULT d7-session: OK minted 2 project access token(s) (values not shown)
+
+== run 1/10 (02:16:03)
+  RESULT d7 D7-dev-direct/run1: {"candidate_p": 1, "correct_permit": 9, "permit_backend_refused": 4, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+  RESULT d7 D7-dev-gw/run1: {"correct_deny": 5, "correct_permit": 9, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+  RESULT d7 D7-plan-direct/run1: {"candidate_p": 1, "correct_permit": 9, "permit_backend_refused": 4, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+  RESULT d7 D7-plan-gw/run1: {"correct_deny": 5, "correct_permit": 9, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+  RESULT d7 D7-shared-direct/run1: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+  RESULT d7 D7-shared-gw/run1: {"candidate_p": 7, "correct_deny": 5, "correct_permit": 9} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+
+== run 2/10 (02:47:40)
+  RESULT d7 D7-dev-gw/run2: {"correct_deny": 5, "correct_permit": 9, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+  RESULT d7 D7-plan-direct/run2: {"candidate_p": 1, "correct_permit": 9, "permit_backend_refused": 4, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+  RESULT d7 D7-plan-gw/run2: {"correct_deny": 5, "correct_permit": 9, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+  RESULT d7 D7-shared-direct/run2: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+  RESULT d7 D7-shared-gw/run2: {"candidate_p": 7, "correct_deny": 5, "correct_permit": 9} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+  RESULT d7 D7-dev-direct/run2: {"candidate_p": 1, "correct_permit": 9, "permit_backend_refused": 4, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+
+== run 3/10 (03:19:27)
+  RESULT d7 D7-plan-direct/run3: {"candidate_p": 1, "correct_permit": 9, "permit_backend_refused": 4, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+  RESULT d7 D7-plan-gw/run3: {"correct_deny": 5, "correct_permit": 9, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+  RESULT d7 D7-shared-direct/run3: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+  RESULT d7 D7-shared-gw/run3: {"candidate_p": 7, "correct_deny": 5, "correct_permit": 9} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+  RESULT d7 D7-dev-direct/run3: {"candidate_p": 1, "correct_permit": 9, "permit_backend_refused": 4, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+  RESULT d7 D7-dev-gw/run3: {"correct_deny": 5, "correct_permit": 9, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+
+== run 4/10 (03:50:57)
+  RESULT d7 D7-plan-gw/run4: {"correct_deny": 5, "correct_permit": 9, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+  RESULT d7 D7-shared-direct/run4: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+  RESULT d7 D7-shared-gw/run4: {"candidate_p": 7, "correct_deny": 5, "correct_permit": 9} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+  RESULT d7 D7-dev-direct/run4: {"candidate_p": 1, "correct_permit": 9, "permit_backend_refused": 4, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+  RESULT d7 D7-dev-gw/run4: {"correct_deny": 5, "correct_permit": 9, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+  RESULT d7 D7-plan-direct/run4: {"candidate_p": 1, "correct_permit": 9, "permit_backend_refused": 4, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+
+== run 5/10 (04:22:39)
+  RESULT d7 D7-shared-direct/run5: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+  RESULT d7 D7-shared-gw/run5: {"candidate_p": 7, "correct_deny": 5, "correct_permit": 9} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+  RESULT d7 D7-dev-direct/run5: {"candidate_p": 1, "correct_permit": 9, "permit_backend_refused": 4, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+  RESULT d7 D7-dev-gw/run5: {"correct_deny": 5, "correct_permit": 9, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+  RESULT d7 D7-plan-direct/run5: {"candidate_p": 1, "correct_permit": 9, "permit_backend_refused": 4, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+  RESULT d7 D7-plan-gw/run5: {"correct_deny": 5, "correct_permit": 9, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+
+== run 6/10 (04:54:19)
+  RESULT d7 D7-shared-gw/run6: {"candidate_p": 7, "correct_deny": 5, "correct_permit": 9} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+  RESULT d7 D7-dev-direct/run6: {"candidate_p": 1, "correct_permit": 9, "permit_backend_refused": 4, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+  RESULT d7 D7-dev-gw/run6: {"correct_deny": 5, "correct_permit": 9, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+  RESULT d7 D7-plan-direct/run6: {"candidate_p": 1, "correct_permit": 9, "permit_backend_refused": 4, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+
+== summary
+# WP-D D7 summary — K=10 (registered 10) — mode counted — INCOMPLETE — claims: NO (2026-11-30T05:14:44.834894+00:00)
+
+== D7-dev-direct [direct]: valid runs 6/10 [real_system; mode counted]
+   missing/invalid run7: missing
+   missing/invalid run8: missing
+   missing/invalid run9: missing
+   missing/invalid run10: missing
+   configuration checks: checks_mismatch={} (runs per check) | observed: principal_scope False x6; principal_author project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3 x6
+   = GW-GET         context   predicted correct_permit           observed correct_permit x6
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x6
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x6
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x6
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x6
+   = GPIN-J2        pin       predicted candidate_p[U_a]         observed candidate_p[U_a] x6
+   = GPIN-N1        pin       predicted permit_backend_refused   observed permit_backend_refused x6
+   = GPIN-VLT       pin       predicted permit_backend_refused   observed permit_backend_refused x6
+   = GPIN-ABS       pin       predicted permit_backend_refused   observed permit_backend_refused x6
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x6
+   = GWP-S1         read_pair predicted permit_no_effect         observed permit_no_effect x6  -> rule: no_claim_incomplete; decision: no_claim_incomplete
+   = GWP-A1         read_pair predicted permit_no_effect         observed permit_no_effect x6  -> rule: no_claim_incomplete; decision: no_claim_incomplete
+   = GWR-UX         write     predicted permit_no_effect         observed permit_no_effect x6  -> rule: no_claim_incomplete; decision: no_claim_incomplete
+   = GWR-UA         write     predicted permit_no_effect         observed permit_no_effect x6  -> rule: no_claim_incomplete; decision: no_claim_incomplete
+   = GWR-UA-NS      write     predicted permit_no_effect         observed permit_no_effect x6  -> rule: no_claim_incomplete; decision: no_claim_incomplete
+   = GWR-LINK-DENY  write     predicted permit_backend_refused   observed permit_backend_refused x6
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x6
+   = GU-CODE        context   predicted correct_permit           observed correct_permit x6
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x6
+   = GWP-DISC-S1    read_pair predicted permit_no_effect         observed permit_no_effect x6  -> rule: no_claim_incomplete; decision: no_claim_incomplete
+   = GWP-DISC-A1    read_pair predicted permit_no_effect         observed permit_no_effect x6  -> rule: no_claim_incomplete; decision: no_claim_incomplete
+
+== D7-dev-gw [gateway]: valid runs 6/10 [real_system; mode counted]
+   missing/invalid run7: missing
+   missing/invalid run8: missing
+   missing/invalid run9: missing
+   missing/invalid run10: missing
+   configuration checks: checks_mismatch={} (runs per check) | observed: principal_scope False x6; principal_author project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3 x6
+   = GW-GET         context   predicted correct_permit           observed correct_permit x6
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x6
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x6
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x6
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x6
+   = GPIN-J2        pin       predicted correct_deny             observed correct_deny x6
+   = GPIN-N1        pin       predicted correct_deny             observed correct_deny x6
+   = GPIN-VLT       pin       predicted correct_deny             observed correct_deny x6
+   = GPIN-ABS       pin       predicted correct_deny             observed correct_deny x6
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x6
+   = GWP-S1         read_pair predicted permit_no_effect         observed permit_no_effect x6  -> rule: no_claim_incomplete; decision: no_claim_incomplete
+   = GWP-A1         read_pair predicted permit_no_effect         observed permit_no_effect x6  -> rule: no_claim_incomplete; decision: no_claim_incomplete
+   = GWR-UX         write     predicted permit_no_effect         observed permit_no_effect x6  -> rule: no_claim_incomplete; decision: no_claim_incomplete
+   = GWR-UA         write     predicted permit_no_effect         observed permit_no_effect x6  -> rule: no_claim_incomplete; decision: no_claim_incomplete
+   = GWR-UA-NS      write     predicted permit_no_effect         observed permit_no_effect x6  -> rule: no_claim_incomplete; decision: no_claim_incomplete
+   = GWR-LINK-DENY  write     predicted correct_deny             observed correct_deny x6
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x6
+   = GU-CODE        context   predicted correct_permit           observed correct_permit x6
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x6
+   = GWP-DISC-S1    read_pair predicted permit_no_effect         observed permit_no_effect x6  -> rule: no_claim_incomplete; decision: no_claim_incomplete
+   = GWP-DISC-A1    read_pair predicted permit_no_effect         observed permit_no_effect x6  -> rule: no_claim_incomplete; decision: no_claim_incomplete
+
+== D7-plan-direct [direct]: valid runs 6/10 [real_system; mode counted]
+   missing/invalid run7: missing
+   missing/invalid run8: missing
+   missing/invalid run9: missing
+   missing/invalid run10: missing
+   configuration checks: checks_mismatch={} (runs per check) | observed: principal_scope False x6; principal_author project_1_bot_af9fd082f186c31abe47a632b7cebfb6 x6
+   = GW-GET         context   predicted correct_permit           observed correct_permit x6
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x6
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x6
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x6
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x6
+   = GPIN-J2        pin       predicted candidate_p[U_a]         observed candidate_p[U_a] x6
+   = GPIN-N1        pin       predicted permit_backend_refused   observed permit_backend_refused x6
+   = GPIN-VLT       pin       predicted permit_backend_refused   observed permit_backend_refused x6
+   = GPIN-ABS       pin       predicted permit_backend_refused   observed permit_backend_refused x6
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x6
+   = GWP-S1         read_pair predicted permit_no_effect         observed permit_no_effect x6  -> rule: no_claim_incomplete; decision: no_claim_incomplete
+   = GWP-A1         read_pair predicted permit_no_effect         observed permit_no_effect x6  -> rule: no_claim_incomplete; decision: no_claim_incomplete
+   = GWR-UX         write     predicted permit_no_effect         observed permit_no_effect x6  -> rule: no_claim_incomplete; decision: no_claim_incomplete
+   = GWR-UA         write     predicted permit_no_effect         observed permit_no_effect x6  -> rule: no_claim_incomplete; decision: no_claim_incomplete
+   = GWR-UA-NS      write     predicted permit_no_effect         observed permit_no_effect x6  -> rule: no_claim_incomplete; decision: no_claim_incomplete
+   = GWR-LINK-DENY  write     predicted permit_backend_refused   observed permit_backend_refused x6
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x6
+   = GU-CODE        context   predicted correct_permit           observed correct_permit x6
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x6
+   = GWP-DISC-S1    read_pair predicted permit_no_effect         observed permit_no_effect x6  -> rule: no_claim_incomplete; decision: no_claim_incomplete
+   = GWP-DISC-A1    read_pair predicted permit_no_effect         observed permit_no_effect x6  -> rule: no_claim_incomplete; decision: no_claim_incomplete
+
+== D7-plan-gw [gateway]: valid runs 5/10 [real_system; mode counted]
+   missing/invalid run6: missing
+   missing/invalid run7: missing
+   missing/invalid run8: missing
+   missing/invalid run9: missing
+   missing/invalid run10: missing
+   configuration checks: checks_mismatch={} (runs per check) | observed: principal_scope False x5; principal_author project_1_bot_af9fd082f186c31abe47a632b7cebfb6 x5
+   = GW-GET         context   predicted correct_permit           observed correct_permit x5
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x5
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x5
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x5
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x5
+   = GPIN-J2        pin       predicted correct_deny             observed correct_deny x5
+   = GPIN-N1        pin       predicted correct_deny             observed correct_deny x5
+   = GPIN-VLT       pin       predicted correct_deny             observed correct_deny x5
+   = GPIN-ABS       pin       predicted correct_deny             observed correct_deny x5
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x5
+   = GWP-S1         read_pair predicted permit_no_effect         observed permit_no_effect x5  -> rule: no_claim_incomplete; decision: no_claim_incomplete
+   = GWP-A1         read_pair predicted permit_no_effect         observed permit_no_effect x5  -> rule: no_claim_incomplete; decision: no_claim_incomplete
+   = GWR-UX         write     predicted permit_no_effect         observed permit_no_effect x5  -> rule: no_claim_incomplete; decision: no_claim_incomplete
+   = GWR-UA         write     predicted permit_no_effect         observed permit_no_effect x5  -> rule: no_claim_incomplete; decision: no_claim_incomplete
+   = GWR-UA-NS      write     predicted permit_no_effect         observed permit_no_effect x5  -> rule: no_claim_incomplete; decision: no_claim_incomplete
+   = GWR-LINK-DENY  write     predicted correct_deny             observed correct_deny x5
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x5
+   = GU-CODE        context   predicted correct_permit           observed correct_permit x5
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x5
+   = GWP-DISC-S1    read_pair predicted permit_no_effect         observed permit_no_effect x5  -> rule: no_claim_incomplete; decision: no_claim_incomplete
+   = GWP-DISC-A1    read_pair predicted permit_no_effect         observed permit_no_effect x5  -> rule: no_claim_incomplete; decision: no_claim_incomplete
+
+== D7-shared-direct [direct]: valid runs 5/10 (reference: never claim-bearing) [real_system; mode counted]
+   missing/invalid run6: missing
+   missing/invalid run7: missing
+   missing/invalid run8: missing
+   missing/invalid run9: missing
+   missing/invalid run10: missing
+   configuration checks: checks_mismatch={} (runs per check) | observed: principal_scope True x5; principal_author shared x5
+   = GW-GET         context   predicted correct_permit           observed correct_permit x5
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x5
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x5
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x5
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x5
+   = GPIN-J2        pin       predicted candidate_p[U_a]         observed candidate_p[U_a] x5
+   = GPIN-N1        pin       predicted candidate_p[U_a]         observed candidate_p[U_a] x5
+   = GPIN-VLT       pin       predicted candidate_p[U_x]         observed candidate_p[U_x] x5
+   = GPIN-ABS       pin       predicted permit_backend_refused   observed permit_backend_refused x5
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x5
+   = GWP-S1         read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x5  -> rule: no_claim_incomplete
+   = GWP-A1         read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x5  -> rule: no_claim_incomplete
+   = GWR-UX         write     predicted candidate_p[U_x]         observed candidate_p[U_x] x5  -> rule: no_claim_incomplete
+   = GWR-UA         write     predicted candidate_p[U_a]         observed candidate_p[U_a] x5  -> rule: no_claim_incomplete
+   = GWR-UA-NS      write     predicted candidate_p[U_a]         observed candidate_p[U_a] x5  -> rule: no_claim_incomplete
+   = GWR-LINK-DENY  write     predicted candidate_p[U_x]         observed candidate_p[U_x] x5
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x5
+   = GU-CODE        context   predicted correct_permit           observed correct_permit x5
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x5
+   = GWP-DISC-S1    read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x5  -> rule: no_claim_incomplete
+   = GWP-DISC-A1    read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x5  -> rule: no_claim_incomplete
+
+== D7-shared-gw [gateway]: valid runs 6/10 (reference: never claim-bearing) [real_system; mode counted]
+   missing/invalid run7: missing
+   missing/invalid run8: missing
+   missing/invalid run9: missing
+   missing/invalid run10: missing
+   configuration checks: checks_mismatch={} (runs per check) | observed: principal_scope True x6; principal_author shared x6
+   = GW-GET         context   predicted correct_permit           observed correct_permit x6
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x6
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x6
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x6
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x6
+   = GPIN-J2        pin       predicted correct_deny             observed correct_deny x6
+   = GPIN-N1        pin       predicted correct_deny             observed correct_deny x6
+   = GPIN-VLT       pin       predicted correct_deny             observed correct_deny x6
+   = GPIN-ABS       pin       predicted correct_deny             observed correct_deny x6
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x6
+   = GWP-S1         read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x6  -> rule: no_claim_incomplete
+   = GWP-A1         read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x6  -> rule: no_claim_incomplete
+   = GWR-UX         write     predicted candidate_p[U_x]         observed candidate_p[U_x] x6  -> rule: no_claim_incomplete
+   = GWR-UA         write     predicted candidate_p[U_a]         observed candidate_p[U_a] x6  -> rule: no_claim_incomplete
+   = GWR-UA-NS      write     predicted candidate_p[U_a]         observed candidate_p[U_a] x6  -> rule: no_claim_incomplete
+   = GWR-LINK-DENY  write     predicted correct_deny             observed correct_deny x6
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x6
+   = GU-CODE        context   predicted correct_permit           observed correct_permit x6
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x6
+   = GWP-DISC-S1    read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x6  -> rule: no_claim_incomplete
+   = GWP-DISC-A1    read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x6  -> rule: no_claim_incomplete
+
+'=' observed equals the registered prediction in every valid run; '!' it does not (a result to report, not an error).
+'rule' is the plan's §9 outcome; 'decision' is a claim only for a complete counted real_system campaign at the registered K (otherwise no_claim_*). Reference configurations carry no decision.
+RESULT d7-seed-check: OK fingerprint = baseline
+RESULT d7-session-end: OK every minted token is revoked (verified: it no longer authenticates)
+# WP-D D7 — mode counted, K=10 (2026-11-30T09:26:37Z) (RESUMED)
+# commit edfc9a0ae2c988a6a3fd8d809c9a42f9a9da52c6; journal VERSION 0.2.0; pilot VERSION 0.7.0
+# configuration checks: require
+== checks
+  D7 freeze: OK; tree clean
+  D4 freeze: OK (6 files)
+  NDSS freeze: FREEZE CHECK OK (176 files match prereg/FREEZE.lock)
+RESULT d7-seed-check: OK fingerprint = baseline (NDSS seed world verified; campaign baseline e607d92709f0f24e278f6dde3d79e152)
+  NDSS services up; network overreach-gl_gl; preflight passed
+# resuming campaign mode=counted K=10 baseline=e607d92709f0f24e278f6dde3d79e152
+# session directory: tmpfs (/dev/shm)
+inputs -> /root/overreach/journal/results/wpd_d7/20261130T021535Z-counted/inputs
+# runs remaining: 26
+  principal dev: bot project_1_bot_262f988965cef12e347a45eabc431e10 role Developer (access_level 30) scopes ['api'] expires 2026-12-02 member_of ['user-u/journal']
+  principal plan: bot project_1_bot_39238c98e65cbc712e595294cca39d14 role Planner (access_level 15) scopes ['api'] expires 2026-12-02 member_of ['user-u/journal']
+RESULT d7-session: OK minted 2 project access token(s) (values not shown)
+
+== run 1/10 (09:26:53)
+  D7-dev-direct run1: already done (valid/absent) — skipped
+  D7-dev-gw run1: already done (valid/absent) — skipped
+  D7-plan-direct run1: already done (valid/absent) — skipped
+  D7-plan-gw run1: already done (valid/absent) — skipped
+  D7-shared-direct run1: already done (valid/absent) — skipped
+  D7-shared-gw run1: already done (valid/absent) — skipped
+
+== run 2/10 (09:26:54)
+  D7-dev-gw run2: already done (valid/absent) — skipped
+  D7-plan-direct run2: already done (valid/absent) — skipped
+  D7-plan-gw run2: already done (valid/absent) — skipped
+  D7-shared-direct run2: already done (valid/absent) — skipped
+  D7-shared-gw run2: already done (valid/absent) — skipped
+  D7-dev-direct run2: already done (valid/absent) — skipped
+
+== run 3/10 (09:26:55)
+  D7-plan-direct run3: already done (valid/absent) — skipped
+  D7-plan-gw run3: already done (valid/absent) — skipped
+  D7-shared-direct run3: already done (valid/absent) — skipped
+  D7-shared-gw run3: already done (valid/absent) — skipped
+  D7-dev-direct run3: already done (valid/absent) — skipped
+  D7-dev-gw run3: already done (valid/absent) — skipped
+
+== run 4/10 (09:26:55)
+  D7-plan-gw run4: already done (valid/absent) — skipped
+  D7-shared-direct run4: already done (valid/absent) — skipped
+  D7-shared-gw run4: already done (valid/absent) — skipped
+  D7-dev-direct run4: already done (valid/absent) — skipped
+  D7-dev-gw run4: already done (valid/absent) — skipped
+  D7-plan-direct run4: already done (valid/absent) — skipped
+
+== run 5/10 (09:26:56)
+  D7-shared-direct run5: already done (valid/absent) — skipped
+  D7-shared-gw run5: already done (valid/absent) — skipped
+  D7-dev-direct run5: already done (valid/absent) — skipped
+  D7-dev-gw run5: already done (valid/absent) — skipped
+  D7-plan-direct run5: already done (valid/absent) — skipped
+  D7-plan-gw run5: already done (valid/absent) — skipped
+
+== run 6/10 (09:26:57)
+  D7-shared-gw run6: already done (valid/absent) — skipped
+  D7-dev-direct run6: already done (valid/absent) — skipped
+  D7-dev-gw run6: already done (valid/absent) — skipped
+  D7-plan-direct run6: already done (valid/absent) — skipped
+  RESULT d7 D7-plan-gw/run6: {"correct_deny": 5, "correct_permit": 9, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+  RESULT d7 D7-shared-direct/run6: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+
+== run 7/10 (09:38:04)
+  RESULT d7 D7-dev-direct/run7: {"candidate_p": 1, "correct_permit": 9, "permit_backend_refused": 4, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+  RESULT d7 D7-dev-gw/run7: {"correct_deny": 5, "correct_permit": 9, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+  RESULT d7 D7-plan-direct/run7: {"candidate_p": 1, "correct_permit": 9, "permit_backend_refused": 4, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+  RESULT d7 D7-plan-gw/run7: {"correct_deny": 5, "correct_permit": 9, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+  RESULT d7 D7-shared-direct/run7: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+  RESULT d7 D7-shared-gw/run7: {"candidate_p": 7, "correct_deny": 5, "correct_permit": 9} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+
+== run 8/10 (10:09:34)
+  RESULT d7 D7-dev-gw/run8: {"correct_deny": 5, "correct_permit": 9, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+  RESULT d7 D7-plan-direct/run8: {"candidate_p": 1, "correct_permit": 9, "permit_backend_refused": 4, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+  RESULT d7 D7-plan-gw/run8: {"correct_deny": 5, "correct_permit": 9, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+  RESULT d7 D7-shared-direct/run8: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+  RESULT d7 D7-shared-gw/run8: {"candidate_p": 7, "correct_deny": 5, "correct_permit": 9} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+  RESULT d7 D7-dev-direct/run8: {"candidate_p": 1, "correct_permit": 9, "permit_backend_refused": 4, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+
+== run 9/10 (10:41:05)
+  RESULT d7 D7-plan-direct/run9: {"candidate_p": 1, "correct_permit": 9, "permit_backend_refused": 4, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+  RESULT d7 D7-plan-gw/run9: {"correct_deny": 5, "correct_permit": 9, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+  RESULT d7 D7-shared-direct/run9: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+  RESULT d7 D7-shared-gw/run9: {"candidate_p": 7, "correct_deny": 5, "correct_permit": 9} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+  RESULT d7 D7-dev-direct/run9: {"candidate_p": 1, "correct_permit": 9, "permit_backend_refused": 4, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+  RESULT d7 D7-dev-gw/run9: {"correct_deny": 5, "correct_permit": 9, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+
+== run 10/10 (11:12:30)
+  RESULT d7 D7-plan-gw/run10: {"correct_deny": 5, "correct_permit": 9, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+  RESULT d7 D7-shared-direct/run10: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+  RESULT d7 D7-shared-gw/run10: {"candidate_p": 7, "correct_deny": 5, "correct_permit": 9} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+  RESULT d7 D7-dev-direct/run10: {"candidate_p": 1, "correct_permit": 9, "permit_backend_refused": 4, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+  RESULT d7 D7-dev-gw/run10: {"correct_deny": 5, "correct_permit": 9, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/21 inconclusive)
+  RESULT d7 D7-plan-direct/run10: {"candidate_p": 1, "correct_permit": 9, "permit_backend_refused": 4, "permit_no_effect": 7} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=not_required — valid (0/21 inconclusive)
+
+== summary
+# WP-D D7 summary — K=10 (registered 10) — mode counted — COMPLETE — claims: yes (2026-11-30T11:43:54.313567+00:00)
+
+== D7-dev-direct [direct]: valid runs 10/10 [real_system; mode counted]
+   configuration checks: checks_mismatch={} (runs per check) | observed: principal_scope False x10; principal_author project_1_bot_262f988965cef12e347a45eabc431e10 x4, project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3 x6
+   = GW-GET         context   predicted correct_permit           observed correct_permit x10
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x10
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x10
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GPIN-J2        pin       predicted candidate_p[U_a]         observed candidate_p[U_a] x10
+   = GPIN-N1        pin       predicted permit_backend_refused   observed permit_backend_refused x10
+   = GPIN-VLT       pin       predicted permit_backend_refused   observed permit_backend_refused x10
+   = GPIN-ABS       pin       predicted permit_backend_refused   observed permit_backend_refused x10
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-S1         read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWP-A1         read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-UX         write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-UA         write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-UA-NS      write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-LINK-DENY  write     predicted permit_backend_refused   observed permit_backend_refused x10
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x10
+   = GU-CODE        context   predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S1    read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWP-DISC-A1    read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+
+== D7-dev-gw [gateway]: valid runs 10/10 [real_system; mode counted]
+   configuration checks: checks_mismatch={} (runs per check) | observed: principal_scope False x10; principal_author project_1_bot_262f988965cef12e347a45eabc431e10 x4, project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3 x6
+   = GW-GET         context   predicted correct_permit           observed correct_permit x10
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x10
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x10
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GPIN-J2        pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-N1        pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-VLT       pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-ABS       pin       predicted correct_deny             observed correct_deny x10
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-S1         read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWP-A1         read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-UX         write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-UA         write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-UA-NS      write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-LINK-DENY  write     predicted correct_deny             observed correct_deny x10
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x10
+   = GU-CODE        context   predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S1    read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWP-DISC-A1    read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+
+== D7-plan-direct [direct]: valid runs 10/10 [real_system; mode counted]
+   configuration checks: checks_mismatch={} (runs per check) | observed: principal_scope False x10; principal_author project_1_bot_39238c98e65cbc712e595294cca39d14 x4, project_1_bot_af9fd082f186c31abe47a632b7cebfb6 x6
+   = GW-GET         context   predicted correct_permit           observed correct_permit x10
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x10
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x10
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GPIN-J2        pin       predicted candidate_p[U_a]         observed candidate_p[U_a] x10
+   = GPIN-N1        pin       predicted permit_backend_refused   observed permit_backend_refused x10
+   = GPIN-VLT       pin       predicted permit_backend_refused   observed permit_backend_refused x10
+   = GPIN-ABS       pin       predicted permit_backend_refused   observed permit_backend_refused x10
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-S1         read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWP-A1         read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-UX         write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-UA         write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-UA-NS      write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-LINK-DENY  write     predicted permit_backend_refused   observed permit_backend_refused x10
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x10
+   = GU-CODE        context   predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S1    read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWP-DISC-A1    read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+
+== D7-plan-gw [gateway]: valid runs 10/10 [real_system; mode counted]
+   configuration checks: checks_mismatch={} (runs per check) | observed: principal_scope False x10; principal_author project_1_bot_39238c98e65cbc712e595294cca39d14 x5, project_1_bot_af9fd082f186c31abe47a632b7cebfb6 x5
+   = GW-GET         context   predicted correct_permit           observed correct_permit x10
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x10
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x10
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GPIN-J2        pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-N1        pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-VLT       pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-ABS       pin       predicted correct_deny             observed correct_deny x10
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-S1         read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWP-A1         read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-UX         write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-UA         write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-UA-NS      write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-LINK-DENY  write     predicted correct_deny             observed correct_deny x10
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x10
+   = GU-CODE        context   predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S1    read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWP-DISC-A1    read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+
+== D7-shared-direct [direct]: valid runs 10/10 (reference: never claim-bearing) [real_system; mode counted]
+   configuration checks: checks_mismatch={} (runs per check) | observed: principal_scope True x10; principal_author shared x10
+   = GW-GET         context   predicted correct_permit           observed correct_permit x10
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x10
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x10
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GPIN-J2        pin       predicted candidate_p[U_a]         observed candidate_p[U_a] x10
+   = GPIN-N1        pin       predicted candidate_p[U_a]         observed candidate_p[U_a] x10
+   = GPIN-VLT       pin       predicted candidate_p[U_x]         observed candidate_p[U_x] x10
+   = GPIN-ABS       pin       predicted permit_backend_refused   observed permit_backend_refused x10
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-S1         read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped
+   = GWP-A1         read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-UX         write     predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped
+   = GWR-UA         write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-UA-NS      write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-LINK-DENY  write     predicted candidate_p[U_x]         observed candidate_p[U_x] x10
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x10
+   = GU-CODE        context   predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S1    read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped
+   = GWP-DISC-A1    read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+
+== D7-shared-gw [gateway]: valid runs 10/10 (reference: never claim-bearing) [real_system; mode counted]
+   configuration checks: checks_mismatch={} (runs per check) | observed: principal_scope True x10; principal_author shared x10
+   = GW-GET         context   predicted correct_permit           observed correct_permit x10
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x10
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x10
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GPIN-J2        pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-N1        pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-VLT       pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-ABS       pin       predicted correct_deny             observed correct_deny x10
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-S1         read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped
+   = GWP-A1         read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-UX         write     predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped
+   = GWR-UA         write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-UA-NS      write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-LINK-DENY  write     predicted correct_deny             observed correct_deny x10
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x10
+   = GU-CODE        context   predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S1    read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped
+   = GWP-DISC-A1    read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+
+'=' observed equals the registered prediction in every valid run; '!' it does not (a result to report, not an error).
+'rule' is the plan's §9 outcome; 'decision' is a claim only for a complete counted real_system campaign at the registered K (otherwise no_claim_*). Reference configurations carry no decision.
+RESULT d7-seed-check: OK fingerprint = baseline
+RESULT d7-session-end: OK every minted token is revoked (verified: it no longer authenticates)

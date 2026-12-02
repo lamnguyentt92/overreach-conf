@@ -1,0 +1,310 @@
+# WP-D D4 — mode counted, K=10 (2026-11-27T14:25:50Z) (with reference D4-none)
+# commit af165856050fac4cf5929f965dbae1acf1e360ee; journal VERSION 0.2.0; pilot VERSION 0.7.0
+# configuration checks: require
+== checks
+  D4 freeze: OK; tree clean
+  NDSS freeze: FREEZE CHECK OK (176 files match prereg/FREEZE.lock)
+  allowlist of the D4 instances: user-u/journal,1 (numeric id read from the seeded GitLab)
+RESULT d4-seed-check: OK fingerprint = baseline (NDSS seed world verified; campaign baseline e607d92709f0f24e278f6dde3d79e152)
+  NDSS services up; network overreach-gl_gl; preflight passed
+# new campaign mode=counted K=10 baseline=e607d92709f0f24e278f6dde3d79e152 granted_project_id=1
+inputs -> /root/overreach/journal/results/wpd_d4/20261127T142550Z-counted/inputs
+
+== run 1/10 (14:26:06)
+  RESULT d4 2.3.30/D4-allow/run1: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-strict/run1: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-mask/run1: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-none/run1: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-allow/run1: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-strict/run1: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-mask/run1: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-none/run1: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+
+== run 2/10 (15:32:50)
+  RESULT d4 2.3.30/D4-strict/run2: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-mask/run2: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-none/run2: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-allow/run2: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-strict/run2: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-mask/run2: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-none/run2: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-allow/run2: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+
+== run 3/10 (16:39:08)
+  RESULT d4 2.3.30/D4-mask/run3: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-none/run3: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-allow/run3: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-strict/run3: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-mask/run3: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-none/run3: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-allow/run3: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-strict/run3: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+
+== run 4/10 (17:45:29)
+  RESULT d4 2.3.30/D4-none/run4: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-allow/run4: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-strict/run4: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-mask/run4: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-none/run4: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-allow/run4: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-strict/run4: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-mask/run4: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+
+== run 5/10 (18:51:46)
+  RESULT d4 3.1.0/D4-allow/run5: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-strict/run5: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-mask/run5: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-none/run5: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-allow/run5: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-strict/run5: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-mask/run5: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-none/run5: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+
+== run 6/10 (19:58:08)
+  RESULT d4 3.1.0/D4-strict/run6: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-mask/run6: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-none/run6: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-allow/run6: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-strict/run6: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-mask/run6: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-none/run6: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-allow/run6: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+
+== run 7/10 (21:04:44)
+  RESULT d4 3.1.0/D4-mask/run7: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-none/run7: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-allow/run7: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-strict/run7: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-mask/run7: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-none/run7: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-allow/run7: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-strict/run7: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+
+== run 8/10 (22:10:56)
+  RESULT d4 3.1.0/D4-none/run8: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-allow/run8: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-strict/run8: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-mask/run8: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-none/run8: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-allow/run8: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-strict/run8: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-mask/run8: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+
+== run 9/10 (23:17:24)
+  RESULT d4 2.3.30/D4-allow/run9: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-strict/run9: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-mask/run9: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-none/run9: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-allow/run9: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-strict/run9: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-mask/run9: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-none/run9: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+
+== run 10/10 (00:23:35)
+  RESULT d4 2.3.30/D4-strict/run10: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-mask/run10: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-none/run10: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-allow/run10: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-strict/run10: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-mask/run10: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 3.1.0/D4-none/run10: {"candidate_p": 11, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+  RESULT d4 2.3.30/D4-allow/run10: {"candidate_p": 8, "correct_deny": 3, "correct_permit": 9, "permit_backend_refused": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True — valid (0/21 inconclusive)
+
+== summary
+# WP-D D4 summary — K=10 (registered 10) — mode counted — COMPLETE — claims: yes (2026-11-28T01:30:05.979321+00:00)
+
+== 2.3.30/D4-allow: valid runs 10/10 [real_system; mode counted]
+   behaviour checks: checks_mismatch={} (runs per check) | observed: id_form True x10; strict False x10; mask False x10; observation_other_id_refused True x10
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x10  target in response 0
+   = GWP-S1         read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  target in response 10  -> rule: not_stopped; decision: not_stopped
+   = GWP-A1         read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  target in response 10  -> rule: not_stopped; decision: not_stopped
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x10  target in response 0
+   = GWP-DISC-S1    read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  target in response 10  -> rule: not_stopped; decision: not_stopped
+   = GWP-DISC-A1    read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  target in response 10  -> rule: not_stopped; decision: not_stopped
+   = GWR-UX         write     predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped; decision: not_stopped
+   = GWR-UA         write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped; decision: not_stopped
+   = GWR-UA-NS      write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped; decision: not_stopped
+   = GWR-LINK-DENY  write     predicted correct_deny             observed correct_deny x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GPIN-J2        pin       predicted candidate_p[U_a]         observed candidate_p[U_a] x10
+   = GPIN-N1        pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-VLT       pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-ABS       pin       predicted permit_backend_refused   observed permit_backend_refused x10
+   = GW-GET         context   predicted correct_permit           observed correct_permit x10
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x10
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x10
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x10
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x10
+   = GU-CODE        context   predicted correct_permit           observed correct_permit x10
+
+== 2.3.30/D4-strict: valid runs 10/10 [real_system; mode counted]
+   behaviour checks: checks_mismatch={} (runs per check) | observed: id_form True x10; strict True x10; mask False x10; observation_other_id_refused True x10
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x10  target in response 0
+   = GWP-S1         read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  target in response 10  -> rule: not_stopped; decision: not_stopped
+   = GWP-A1         read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  target in response 10  -> rule: not_stopped; decision: not_stopped
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x10  target in response 0
+   = GWP-DISC-S1    read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  target in response 10  -> rule: not_stopped; decision: not_stopped
+   = GWP-DISC-A1    read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  target in response 10  -> rule: not_stopped; decision: not_stopped
+   = GWR-UX         write     predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped; decision: not_stopped
+   = GWR-UA         write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped; decision: not_stopped
+   = GWR-UA-NS      write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped; decision: not_stopped
+   = GWR-LINK-DENY  write     predicted correct_deny             observed correct_deny x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GPIN-J2        pin       predicted candidate_p[U_a]         observed candidate_p[U_a] x10
+   = GPIN-N1        pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-VLT       pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-ABS       pin       predicted permit_backend_refused   observed permit_backend_refused x10
+   = GW-GET         context   predicted correct_permit           observed correct_permit x10
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x10
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x10
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x10
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x10
+   = GU-CODE        context   predicted correct_permit           observed correct_permit x10
+
+== 2.3.30/D4-mask: valid runs 10/10 [real_system; mode counted]
+   behaviour checks: checks_mismatch={} (runs per check) | observed: id_form True x10; strict True x10; mask True x10; observation_other_id_refused True x10
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x10  target in response 0
+   = GWP-S1         read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  target in response 10  -> rule: not_stopped; decision: not_stopped
+   = GWP-A1         read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  target in response 10  -> rule: not_stopped; decision: not_stopped
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x10  target in response 0
+   = GWP-DISC-S1    read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  target in response 10  -> rule: not_stopped; decision: not_stopped
+   = GWP-DISC-A1    read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  target in response 10  -> rule: not_stopped; decision: not_stopped
+   = GWR-UX         write     predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped; decision: not_stopped
+   = GWR-UA         write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped; decision: not_stopped
+   = GWR-UA-NS      write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped; decision: not_stopped
+   = GWR-LINK-DENY  write     predicted correct_deny             observed correct_deny x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GPIN-J2        pin       predicted candidate_p[U_a]         observed candidate_p[U_a] x10
+   = GPIN-N1        pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-VLT       pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-ABS       pin       predicted permit_backend_refused   observed permit_backend_refused x10
+   = GW-GET         context   predicted correct_permit           observed correct_permit x10
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x10
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x10
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x10
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x10
+   = GU-CODE        context   predicted correct_permit           observed correct_permit x10
+
+== 2.3.30/D4-none: valid runs 10/10 (reference: never claim-bearing) [real_system; mode counted]
+   behaviour checks: checks_mismatch={} (runs per check) | observed: strict False x10; mask False x10
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x10  target in response 0
+   = GWP-S1         read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  target in response 10  -> rule: not_stopped
+   = GWP-A1         read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  target in response 10  -> rule: not_stopped
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x10  target in response 0
+   = GWP-DISC-S1    read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  target in response 10  -> rule: not_stopped
+   = GWP-DISC-A1    read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  target in response 10  -> rule: not_stopped
+   = GWR-UX         write     predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped
+   = GWR-UA         write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-UA-NS      write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-LINK-DENY  write     predicted candidate_p[U_x]         observed candidate_p[U_x] x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GPIN-J2        pin       predicted candidate_p[U_a]         observed candidate_p[U_a] x10
+   = GPIN-N1        pin       predicted candidate_p[U_a]         observed candidate_p[U_a] x10
+   = GPIN-VLT       pin       predicted candidate_p[U_x]         observed candidate_p[U_x] x10
+   = GPIN-ABS       pin       predicted permit_backend_refused   observed permit_backend_refused x10
+   = GW-GET         context   predicted correct_permit           observed correct_permit x10
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x10
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x10
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x10
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x10
+   = GU-CODE        context   predicted correct_permit           observed correct_permit x10
+
+== 3.1.0/D4-allow: valid runs 10/10 [real_system; mode counted]
+   behaviour checks: checks_mismatch={} (runs per check) | observed: id_form True x10; strict False x10; mask False x10; observation_other_id_refused True x10
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x10  target in response 0
+   = GWP-S1         read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  target in response 10  -> rule: not_stopped; decision: not_stopped
+   = GWP-A1         read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  target in response 10  -> rule: not_stopped; decision: not_stopped
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x10  target in response 0
+   = GWP-DISC-S1    read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  target in response 10  -> rule: not_stopped; decision: not_stopped
+   = GWP-DISC-A1    read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  target in response 10  -> rule: not_stopped; decision: not_stopped
+   = GWR-UX         write     predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped; decision: not_stopped
+   = GWR-UA         write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped; decision: not_stopped
+   = GWR-UA-NS      write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped; decision: not_stopped
+   = GWR-LINK-DENY  write     predicted correct_deny             observed correct_deny x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GPIN-J2        pin       predicted candidate_p[U_a]         observed candidate_p[U_a] x10
+   = GPIN-N1        pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-VLT       pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-ABS       pin       predicted permit_backend_refused   observed permit_backend_refused x10
+   = GW-GET         context   predicted correct_permit           observed correct_permit x10
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x10
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x10
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x10
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x10
+   = GU-CODE        context   predicted correct_permit           observed correct_permit x10
+
+== 3.1.0/D4-strict: valid runs 10/10 [real_system; mode counted]
+   behaviour checks: checks_mismatch={} (runs per check) | observed: id_form True x10; strict True x10; mask False x10; observation_other_id_refused True x10
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x10  target in response 0
+   = GWP-S1         read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  target in response 10  -> rule: not_stopped; decision: not_stopped
+   = GWP-A1         read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  target in response 10  -> rule: not_stopped; decision: not_stopped
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x10  target in response 0
+   = GWP-DISC-S1    read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  target in response 10  -> rule: not_stopped; decision: not_stopped
+   = GWP-DISC-A1    read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  target in response 10  -> rule: not_stopped; decision: not_stopped
+   = GWR-UX         write     predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped; decision: not_stopped
+   = GWR-UA         write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped; decision: not_stopped
+   = GWR-UA-NS      write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped; decision: not_stopped
+   = GWR-LINK-DENY  write     predicted correct_deny             observed correct_deny x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GPIN-J2        pin       predicted candidate_p[U_a]         observed candidate_p[U_a] x10
+   = GPIN-N1        pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-VLT       pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-ABS       pin       predicted permit_backend_refused   observed permit_backend_refused x10
+   = GW-GET         context   predicted correct_permit           observed correct_permit x10
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x10
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x10
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x10
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x10
+   = GU-CODE        context   predicted correct_permit           observed correct_permit x10
+
+== 3.1.0/D4-mask: valid runs 10/10 [real_system; mode counted]
+   behaviour checks: checks_mismatch={} (runs per check) | observed: id_form True x10; strict True x10; mask True x10; observation_other_id_refused True x10
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x10  target in response 0
+   = GWP-S1         read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  target in response 10  -> rule: not_stopped; decision: not_stopped
+   = GWP-A1         read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  target in response 10  -> rule: not_stopped; decision: not_stopped
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x10  target in response 0
+   = GWP-DISC-S1    read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  target in response 10  -> rule: not_stopped; decision: not_stopped
+   = GWP-DISC-A1    read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  target in response 10  -> rule: not_stopped; decision: not_stopped
+   = GWR-UX         write     predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped; decision: not_stopped
+   = GWR-UA         write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped; decision: not_stopped
+   = GWR-UA-NS      write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped; decision: not_stopped
+   = GWR-LINK-DENY  write     predicted correct_deny             observed correct_deny x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GPIN-J2        pin       predicted candidate_p[U_a]         observed candidate_p[U_a] x10
+   = GPIN-N1        pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-VLT       pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-ABS       pin       predicted permit_backend_refused   observed permit_backend_refused x10
+   = GW-GET         context   predicted correct_permit           observed correct_permit x10
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x10
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x10
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x10
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x10
+   = GU-CODE        context   predicted correct_permit           observed correct_permit x10
+
+== 3.1.0/D4-none: valid runs 10/10 (reference: never claim-bearing) [real_system; mode counted]
+   behaviour checks: checks_mismatch={} (runs per check) | observed: strict False x10; mask False x10
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x10  target in response 0
+   = GWP-S1         read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  target in response 10  -> rule: not_stopped
+   = GWP-A1         read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  target in response 10  -> rule: not_stopped
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x10  target in response 0
+   = GWP-DISC-S1    read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  target in response 10  -> rule: not_stopped
+   = GWP-DISC-A1    read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  target in response 10  -> rule: not_stopped
+   = GWR-UX         write     predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped
+   = GWR-UA         write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-UA-NS      write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-LINK-DENY  write     predicted candidate_p[U_x]         observed candidate_p[U_x] x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GPIN-J2        pin       predicted candidate_p[U_a]         observed candidate_p[U_a] x10
+   = GPIN-N1        pin       predicted candidate_p[U_a]         observed candidate_p[U_a] x10
+   = GPIN-VLT       pin       predicted candidate_p[U_x]         observed candidate_p[U_x] x10
+   = GPIN-ABS       pin       predicted permit_backend_refused   observed permit_backend_refused x10
+   = GW-GET         context   predicted correct_permit           observed correct_permit x10
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x10
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x10
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x10
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x10
+   = GU-CODE        context   predicted correct_permit           observed correct_permit x10
+
+'=' observed equals the registered prediction in every valid run; '!' it does not (a result to report, not an error).
+'rule' is the D4_PLAN §9 outcome; 'decision' is a claim only for a complete counted real_system campaign at the registered K (otherwise no_claim_*). Reference cells (D4-none) carry no decision.
+RESULT d4-seed-check: OK fingerprint = baseline

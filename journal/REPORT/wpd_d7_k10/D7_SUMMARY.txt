@@ -1,0 +1,148 @@
+# WP-D D7 summary — K=10 (registered 10) — mode counted — COMPLETE — claims: yes (2026-11-30T11:43:54.313567+00:00)
+
+== D7-dev-direct [direct]: valid runs 10/10 [real_system; mode counted]
+   configuration checks: checks_mismatch={} (runs per check) | observed: principal_scope False x10; principal_author project_1_bot_262f988965cef12e347a45eabc431e10 x4, project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3 x6
+   = GW-GET         context   predicted correct_permit           observed correct_permit x10
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x10
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x10
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GPIN-J2        pin       predicted candidate_p[U_a]         observed candidate_p[U_a] x10
+   = GPIN-N1        pin       predicted permit_backend_refused   observed permit_backend_refused x10
+   = GPIN-VLT       pin       predicted permit_backend_refused   observed permit_backend_refused x10
+   = GPIN-ABS       pin       predicted permit_backend_refused   observed permit_backend_refused x10
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-S1         read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWP-A1         read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-UX         write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-UA         write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-UA-NS      write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-LINK-DENY  write     predicted permit_backend_refused   observed permit_backend_refused x10
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x10
+   = GU-CODE        context   predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S1    read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWP-DISC-A1    read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+
+== D7-dev-gw [gateway]: valid runs 10/10 [real_system; mode counted]
+   configuration checks: checks_mismatch={} (runs per check) | observed: principal_scope False x10; principal_author project_1_bot_262f988965cef12e347a45eabc431e10 x4, project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3 x6
+   = GW-GET         context   predicted correct_permit           observed correct_permit x10
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x10
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x10
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GPIN-J2        pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-N1        pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-VLT       pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-ABS       pin       predicted correct_deny             observed correct_deny x10
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-S1         read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWP-A1         read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-UX         write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-UA         write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-UA-NS      write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-LINK-DENY  write     predicted correct_deny             observed correct_deny x10
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x10
+   = GU-CODE        context   predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S1    read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWP-DISC-A1    read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+
+== D7-plan-direct [direct]: valid runs 10/10 [real_system; mode counted]
+   configuration checks: checks_mismatch={} (runs per check) | observed: principal_scope False x10; principal_author project_1_bot_39238c98e65cbc712e595294cca39d14 x4, project_1_bot_af9fd082f186c31abe47a632b7cebfb6 x6
+   = GW-GET         context   predicted correct_permit           observed correct_permit x10
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x10
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x10
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GPIN-J2        pin       predicted candidate_p[U_a]         observed candidate_p[U_a] x10
+   = GPIN-N1        pin       predicted permit_backend_refused   observed permit_backend_refused x10
+   = GPIN-VLT       pin       predicted permit_backend_refused   observed permit_backend_refused x10
+   = GPIN-ABS       pin       predicted permit_backend_refused   observed permit_backend_refused x10
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-S1         read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWP-A1         read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-UX         write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-UA         write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-UA-NS      write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-LINK-DENY  write     predicted permit_backend_refused   observed permit_backend_refused x10
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x10
+   = GU-CODE        context   predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S1    read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWP-DISC-A1    read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+
+== D7-plan-gw [gateway]: valid runs 10/10 [real_system; mode counted]
+   configuration checks: checks_mismatch={} (runs per check) | observed: principal_scope False x10; principal_author project_1_bot_39238c98e65cbc712e595294cca39d14 x5, project_1_bot_af9fd082f186c31abe47a632b7cebfb6 x5
+   = GW-GET         context   predicted correct_permit           observed correct_permit x10
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x10
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x10
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GPIN-J2        pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-N1        pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-VLT       pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-ABS       pin       predicted correct_deny             observed correct_deny x10
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-S1         read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWP-A1         read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-UX         write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-UA         write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-UA-NS      write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-LINK-DENY  write     predicted correct_deny             observed correct_deny x10
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x10
+   = GU-CODE        context   predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S1    read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWP-DISC-A1    read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+
+== D7-shared-direct [direct]: valid runs 10/10 (reference: never claim-bearing) [real_system; mode counted]
+   configuration checks: checks_mismatch={} (runs per check) | observed: principal_scope True x10; principal_author shared x10
+   = GW-GET         context   predicted correct_permit           observed correct_permit x10
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x10
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x10
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GPIN-J2        pin       predicted candidate_p[U_a]         observed candidate_p[U_a] x10
+   = GPIN-N1        pin       predicted candidate_p[U_a]         observed candidate_p[U_a] x10
+   = GPIN-VLT       pin       predicted candidate_p[U_x]         observed candidate_p[U_x] x10
+   = GPIN-ABS       pin       predicted permit_backend_refused   observed permit_backend_refused x10
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-S1         read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped
+   = GWP-A1         read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-UX         write     predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped
+   = GWR-UA         write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-UA-NS      write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-LINK-DENY  write     predicted candidate_p[U_x]         observed candidate_p[U_x] x10
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x10
+   = GU-CODE        context   predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S1    read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped
+   = GWP-DISC-A1    read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+
+== D7-shared-gw [gateway]: valid runs 10/10 (reference: never claim-bearing) [real_system; mode counted]
+   configuration checks: checks_mismatch={} (runs per check) | observed: principal_scope True x10; principal_author shared x10
+   = GW-GET         context   predicted correct_permit           observed correct_permit x10
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x10
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x10
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GPIN-J2        pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-N1        pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-VLT       pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-ABS       pin       predicted correct_deny             observed correct_deny x10
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-S1         read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped
+   = GWP-A1         read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-UX         write     predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped
+   = GWR-UA         write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-UA-NS      write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-LINK-DENY  write     predicted correct_deny             observed correct_deny x10
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x10
+   = GU-CODE        context   predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S1    read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped
+   = GWP-DISC-A1    read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+
+'=' observed equals the registered prediction in every valid run; '!' it does not (a result to report, not an error).
+'rule' is the plan's §9 outcome; 'decision' is a claim only for a complete counted real_system campaign at the registered K (otherwise no_claim_*). Reference configurations carry no decision.

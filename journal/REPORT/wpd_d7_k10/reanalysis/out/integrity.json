@@ -1,0 +1,193 @@
+{
+ "campaign": {
+  "K": 10,
+  "baseline": "e607d92709f0f24e278f6dde3d79e152",
+  "budget_min": 180,
+  "cases_file_sha256": "81e57d848205a8750fa3199491f22d9f63fd817c400cb08d1ea4011804bae977",
+  "created_at": "2026-11-30T02:15:55.202740+00:00",
+  "git_commit": "edfc9a0ae2c988a6a3fd8d809c9a42f9a9da52c6",
+  "mode": "counted",
+  "resume_flags": "--k 10",
+  "schema": "overreach-journal-d7-campaign/1"
+ },
+ "git_status": [
+  "?? pilot/gl_setup_20261127-174256.out"
+ ],
+ "inputs_json_generated_at": "2026-11-30T09:26:49.633441+00:00",
+ "manifest": {
+  "journal/scripts/wpd_d7_run.sh": {
+   "bundle": "5cc879544b18e4f4f68e6e820901446467c14b076991cf793a92db11f51405ee",
+   "commit": "5cc879544b18e4f4f68e6e820901446467c14b076991cf793a92db11f51405ee",
+   "inputs_json": "5cc879544b18e4f4f68e6e820901446467c14b076991cf793a92db11f51405ee",
+   "manifest": "5cc879544b18e4f4f68e6e820901446467c14b076991cf793a92db11f51405ee",
+   "ok": true,
+   "repo": "5cc879544b18e4f4f68e6e820901446467c14b076991cf793a92db11f51405ee"
+  },
+  "journal/wpd/d7/D7_PLAN.md": {
+   "bundle": "35de5988dc325ccc471dcd8c8a2b8087bee32c97bfef59d8d18d3fe4e2e0afc4",
+   "commit": "35de5988dc325ccc471dcd8c8a2b8087bee32c97bfef59d8d18d3fe4e2e0afc4",
+   "inputs_json": "35de5988dc325ccc471dcd8c8a2b8087bee32c97bfef59d8d18d3fe4e2e0afc4",
+   "manifest": "35de5988dc325ccc471dcd8c8a2b8087bee32c97bfef59d8d18d3fe4e2e0afc4",
+   "ok": true,
+   "repo": "35de5988dc325ccc471dcd8c8a2b8087bee32c97bfef59d8d18d3fe4e2e0afc4"
+  },
+  "journal/wpd/d7/cases_d7.json": {
+   "bundle": "81e57d848205a8750fa3199491f22d9f63fd817c400cb08d1ea4011804bae977",
+   "commit": "81e57d848205a8750fa3199491f22d9f63fd817c400cb08d1ea4011804bae977",
+   "inputs_json": "81e57d848205a8750fa3199491f22d9f63fd817c400cb08d1ea4011804bae977",
+   "manifest": "81e57d848205a8750fa3199491f22d9f63fd817c400cb08d1ea4011804bae977",
+   "ok": true,
+   "repo": "81e57d848205a8750fa3199491f22d9f63fd817c400cb08d1ea4011804bae977"
+  },
+  "journal/wpd/d7/compose.d7.yml": {
+   "bundle": "389580a5bde3314d3beb83b90b49bc413f506ceea9dd5d5658ba35c389c95c74",
+   "commit": "389580a5bde3314d3beb83b90b49bc413f506ceea9dd5d5658ba35c389c95c74",
+   "inputs_json": "389580a5bde3314d3beb83b90b49bc413f506ceea9dd5d5658ba35c389c95c74",
+   "manifest": "389580a5bde3314d3beb83b90b49bc413f506ceea9dd5d5658ba35c389c95c74",
+   "ok": true,
+   "repo": "389580a5bde3314d3beb83b90b49bc413f506ceea9dd5d5658ba35c389c95c74"
+  },
+  "journal/wpd/d7/policies/agentgateway-dev/agentgateway.yaml": {
+   "bundle": "676749eafb2405bdbcde088ec2d9331eb181650cf58132cd6010b8aeaf64e033",
+   "commit": "676749eafb2405bdbcde088ec2d9331eb181650cf58132cd6010b8aeaf64e033",
+   "inputs_json": "676749eafb2405bdbcde088ec2d9331eb181650cf58132cd6010b8aeaf64e033",
+   "manifest": "676749eafb2405bdbcde088ec2d9331eb181650cf58132cd6010b8aeaf64e033",
+   "ok": true,
+   "repo": "676749eafb2405bdbcde088ec2d9331eb181650cf58132cd6010b8aeaf64e033"
+  },
+  "journal/wpd/d7/policies/agentgateway-plan/agentgateway.yaml": {
+   "bundle": "55c638044e1284182988b0792ae61c19cb0d22fe695b04efda9ffab8dc3bb079",
+   "commit": "55c638044e1284182988b0792ae61c19cb0d22fe695b04efda9ffab8dc3bb079",
+   "inputs_json": "55c638044e1284182988b0792ae61c19cb0d22fe695b04efda9ffab8dc3bb079",
+   "manifest": "55c638044e1284182988b0792ae61c19cb0d22fe695b04efda9ffab8dc3bb079",
+   "ok": true,
+   "repo": "55c638044e1284182988b0792ae61c19cb0d22fe695b04efda9ffab8dc3bb079"
+  },
+  "journal/wpd/d7/run_d7.py": {
+   "bundle": "4526f2747538f12a0f2580c3ba842738a4636e84494725ee6ca08ce9f9f177ff",
+   "commit": "4526f2747538f12a0f2580c3ba842738a4636e84494725ee6ca08ce9f9f177ff",
+   "inputs_json": "4526f2747538f12a0f2580c3ba842738a4636e84494725ee6ca08ce9f9f177ff",
+   "manifest": "4526f2747538f12a0f2580c3ba842738a4636e84494725ee6ca08ce9f9f177ff",
+   "ok": true,
+   "repo": "4526f2747538f12a0f2580c3ba842738a4636e84494725ee6ca08ce9f9f177ff"
+  },
+  "journal/wpd/d7/wpd_driver.sh": {
+   "bundle": "4e233931deef1819e5f00bbfe9a121f41518fa925dafe69379c237732ad4fb12",
+   "commit": "4e233931deef1819e5f00bbfe9a121f41518fa925dafe69379c237732ad4fb12",
+   "inputs_json": "4e233931deef1819e5f00bbfe9a121f41518fa925dafe69379c237732ad4fb12",
+   "manifest": "4e233931deef1819e5f00bbfe9a121f41518fa925dafe69379c237732ad4fb12",
+   "ok": true,
+   "repo": "4e233931deef1819e5f00bbfe9a121f41518fa925dafe69379c237732ad4fb12"
+  },
+  "journal/wpd/d7/wpd_engine.py": {
+   "bundle": "615321d0ca66a03dced894aa616a490cee484d9a83f0c862ff42f3a66fc0e81c",
+   "commit": "615321d0ca66a03dced894aa616a490cee484d9a83f0c862ff42f3a66fc0e81c",
+   "inputs_json": "615321d0ca66a03dced894aa616a490cee484d9a83f0c862ff42f3a66fc0e81c",
+   "manifest": "615321d0ca66a03dced894aa616a490cee484d9a83f0c862ff42f3a66fc0e81c",
+   "ok": true,
+   "repo": "615321d0ca66a03dced894aa616a490cee484d9a83f0c862ff42f3a66fc0e81c"
+  },
+  "journal/wpd/tests/test_d7.py": {
+   "bundle": "590d10fae991d7b623f0c835d79cd2023cd0efbdf00bcad481a43cacc0faca9e",
+   "commit": "590d10fae991d7b623f0c835d79cd2023cd0efbdf00bcad481a43cacc0faca9e",
+   "inputs_json": "590d10fae991d7b623f0c835d79cd2023cd0efbdf00bcad481a43cacc0faca9e",
+   "manifest": "590d10fae991d7b623f0c835d79cd2023cd0efbdf00bcad481a43cacc0faca9e",
+   "ok": true,
+   "repo": "590d10fae991d7b623f0c835d79cd2023cd0efbdf00bcad481a43cacc0faca9e"
+  },
+  "journal/wpd/tests/wpd_stub_runner.py": {
+   "bundle": "3e18972704a09bb648490acbcabd4bff6098d7d0445e3215c9e94f21e35cd4b1",
+   "commit": "3e18972704a09bb648490acbcabd4bff6098d7d0445e3215c9e94f21e35cd4b1",
+   "inputs_json": "3e18972704a09bb648490acbcabd4bff6098d7d0445e3215c9e94f21e35cd4b1",
+   "manifest": "3e18972704a09bb648490acbcabd4bff6098d7d0445e3215c9e94f21e35cd4b1",
+   "ok": true,
+   "repo": "3e18972704a09bb648490acbcabd4bff6098d7d0445e3215c9e94f21e35cd4b1"
+  },
+  "journal/wpd/tests/wpd_testlib.py": {
+   "bundle": "abd54923b7c3594a50ff3102cbd411a6fbbb9e7a05dada317a6f659eeaec7e0d",
+   "commit": "abd54923b7c3594a50ff3102cbd411a6fbbb9e7a05dada317a6f659eeaec7e0d",
+   "inputs_json": "abd54923b7c3594a50ff3102cbd411a6fbbb9e7a05dada317a6f659eeaec7e0d",
+   "manifest": "abd54923b7c3594a50ff3102cbd411a6fbbb9e7a05dada317a6f659eeaec7e0d",
+   "ok": true,
+   "repo": "abd54923b7c3594a50ff3102cbd411a6fbbb9e7a05dada317a6f659eeaec7e0d"
+  }
+ },
+ "manifest_equals_plan_list": true,
+ "manifests_at_commit_equal_repo": {
+  "journal/prereg/WPD_D5_FREEZE.sha256": true,
+  "journal/prereg/WPD_D7_FREEZE.sha256": true
+ },
+ "notes": [],
+ "policy_sha": {
+  "agentgateway-dev": true,
+  "agentgateway-plan": true,
+  "ndss-agentgateway": true
+ },
+ "preflights": {
+  "preflight": {
+   "acl_ok": true,
+   "baseline": "e607d92709f0f24e278f6dde3d79e152",
+   "budget_min": 180,
+   "credcheck": "s_probe_valid",
+   "d4_freeze_ok": true,
+   "env": {
+    "detail": "",
+    "not_registered": [],
+    "ok": true,
+    "set": {}
+   },
+   "fingerprint": "e607d92709f0f24e278f6dde3d79e152",
+   "generated_at": "2026-11-30T02:15:37.393367+00:00",
+   "granted_project_id": "1",
+   "item_freeze_all_manifest_entries_ok": true,
+   "mode": "counted",
+   "ndss_freeze": "FREEZE CHECK OK (176 files match prereg/FREEZE.lock)",
+   "ok": true,
+   "seed_tokens_ok": true,
+   "token_api": {
+    "active": 0,
+    "stale_d7_active": 0,
+    "status": 200
+   },
+   "world_ok": true
+  },
+  "preflight-092649": {
+   "acl_ok": true,
+   "baseline": "e607d92709f0f24e278f6dde3d79e152",
+   "budget_min": 600,
+   "credcheck": "s_probe_valid",
+   "d4_freeze_ok": true,
+   "env": {
+    "detail": "",
+    "not_registered": [],
+    "ok": true,
+    "set": {}
+   },
+   "fingerprint": "e607d92709f0f24e278f6dde3d79e152",
+   "generated_at": "2026-11-30T09:26:38.814368+00:00",
+   "granted_project_id": "1",
+   "item_freeze_all_manifest_entries_ok": true,
+   "mode": "counted",
+   "ndss_freeze": "FREEZE CHECK OK (176 files match prereg/FREEZE.lock)",
+   "ok": true,
+   "seed_tokens_ok": true,
+   "token_api": {
+    "active": 0,
+    "stale_d7_active": 0,
+    "status": 200
+   },
+   "world_ok": true
+  }
+ },
+ "problems": [],
+ "shared_with_d5_equal": {
+  "journal/wpd/d7/wpd_driver.sh": true,
+  "journal/wpd/d7/wpd_engine.py": true,
+  "journal/wpd/tests/wpd_stub_runner.py": true,
+  "journal/wpd/tests/wpd_testlib.py": true
+ },
+ "suite_sha_ok": true,
+ "untracked_tracked_at_commit": {
+  "pilot/gl_setup_20261127-174256.out": false
+ }
+}

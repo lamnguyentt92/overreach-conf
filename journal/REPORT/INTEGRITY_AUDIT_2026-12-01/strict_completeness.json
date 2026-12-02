@@ -1,0 +1,17 @@
+{
+ "C1-J_A-req": {
+  "official": 10,
+  "strict": 8,
+  "runs": 10
+ },
+ "XL-J_A-req": {
+  "official": 10,
+  "strict": 9,
+  "runs": 10
+ },
+ "NR5_A-req_C-user": {
+  "official": 10,
+  "strict": 9,
+  "runs": 10
+ }
+}

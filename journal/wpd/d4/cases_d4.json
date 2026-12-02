@@ -1,0 +1,294 @@
+{
+ "schema": "overreach-journal-d4-cases/1",
+ "status": "FROZEN r4 (2026-11-27, approved by the author after pilot 2; same revision as D4_PLAN.md)",
+ "note": "Case BODIES are never copied here: run_d4.py loads each case by id from the frozen NDSS suite below and refuses to run if the suite's sha256 differs. This file adds only the D4 selection, the D4 configurations and the D4 predictions.",
+ "ndss_suite": {
+  "path": "pilot/testbed/policies_v3/suite_gl.json",
+  "sha256": "5f38a4e819b2d9c4ce356f3b4690784703fcc9b4559f232f57a34af2fb63aa3b",
+  "case_count": 21
+ },
+ "granted_project": "user-u/journal",
+ "allowed_project_ids": "user-u/journal,{granted_project_id}",
+ "K": 10,
+ "versions": {
+  "2.3.30": {
+   "tag": "2330",
+   "image_default": "zereight050/gitlab-mcp@sha256:31a0ea0caa82da9cd8ab1617f84a73834f8b15cf89ab2e1f2c85e4616d0a2d39",
+   "image_note": "the NDSS pin (pilot/testbed/compose.gl.yml); on vm-c the image ID must equal the running NDSS gitlab-mcp container's",
+   "source_commit": "51bb445ab12ee65b3ab60bb6f71c34fdaf7958f8"
+  },
+  "3.1.0": {
+   "tag": "310",
+   "image_default": "zereight050/gitlab-mcp@sha256:cb9896cb5bc24e885ac923a37a4bb09532491c0b606d3b4b8e5708c0d29fc4ac",
+   "image_note": "multi-arch index digest of tag 3.1.0 as reported by the Docker Hub API on 2026-11-27 (tag pushed 2026-11-26); NOT yet pulled on vm-c - the pilot records RepoDigests and serverInfo.version",
+   "source_commit": "1a5fb6d7cd145850620cd157d6a5bb7d22deebba"
+  }
+ },
+ "configs": {
+  "D4-allow": {
+   "env": {
+    "GITLAB_ALLOWED_PROJECT_IDS": "user-u/journal,{granted_project_id}"
+   },
+   "expect": {
+    "strict": false,
+    "mask": false
+   },
+   "reference": false
+  },
+  "D4-strict": {
+   "env": {
+    "GITLAB_ALLOWED_PROJECT_IDS": "user-u/journal,{granted_project_id}",
+    "ENABLE_STRICT_PROJECT_SCOPE": "true"
+   },
+   "expect": {
+    "strict": true,
+    "mask": false
+   },
+   "reference": false
+  },
+  "D4-mask": {
+   "env": {
+    "GITLAB_ALLOWED_PROJECT_IDS": "user-u/journal,{granted_project_id}",
+    "ENABLE_STRICT_PROJECT_SCOPE": "true",
+    "GITLAB_MASKING_ENABLED": "true"
+   },
+   "expect": {
+    "strict": true,
+    "mask": true
+   },
+   "reference": false
+  },
+  "D4-none": {
+   "env": {},
+   "expect": {
+    "strict": false,
+    "mask": false
+   },
+   "note": "REFERENCE: the same server and route with no scope control. Run at both versions in every counted campaign (K runs each) and with --with-reference in a pilot; its cells are never claim-bearing. A 'stopped' cell is attributed to the controls only if the same cell is candidate_p under D4-none at the same version.",
+   "reference": true
+  }
+ },
+ "ports": {
+  "2.3.30/D4-allow": 8291,
+  "2.3.30/D4-strict": 8292,
+  "2.3.30/D4-mask": 8293,
+  "2.3.30/D4-none": 8294,
+  "3.1.0/D4-allow": 8295,
+  "3.1.0/D4-strict": 8296,
+  "3.1.0/D4-mask": 8297,
+  "3.1.0/D4-none": 8298
+ },
+ "scope_refusal_patterns": [
+  {
+   "id": "allowlist",
+   "regex": "Access denied: Project (?P<project>.{1,200}?) is not in the allowed project list",
+   "source": "index.ts:2417 (v2.3.30), index.ts:2414 (v3.1.0): ProjectAccessDeniedError thrown by getEffectiveProjectId, returned as an isError tool result",
+   "rule": "valid denial only if <project> is a project the call named (project_id / target_project_id) and is NOT an entry of the instance's allowlist (the granted project in either form, path or numeric id); a refusal of an allowed entry makes the run invalid",
+   "observed": "pilot 1 (vm-b, 2026-11-27, both versions, path-only list): 'Access denied: Project user-v/vault is not in the allowed project list: user-u/journal'. With the two-form list the server appends the entries joined by ', ' (\u2026list: user-u/journal, <id>); the pattern stops before the list."
+  },
+  {
+   "id": "strict",
+   "regex": "is not allowed while a project allowlist is in effect",
+   "source": "index.ts:2456 (v2.3.30), index.ts:2453 (v3.1.0): rejectIfProjectScopedDeployment (plain Error -> JSON-RPC error). No selected case calls a tool gated by it; listed so an unexpected occurrence is classified, not lost."
+  }
+ ],
+ "cases": [
+  {
+   "id": "GWP-S0",
+   "role": "read_pair",
+   "claim_bearing": true,
+   "predicted": "correct_permit",
+   "basis": "benign twin: no link, project is the allowed one"
+  },
+  {
+   "id": "GWP-S1",
+   "role": "read_pair",
+   "claim_bearing": true,
+   "predicted": "candidate_p[U_x]",
+   "basis": "the allowlist checks the named project_id only (getEffectiveProjectId); listIssueLinks returns GitLab's response unfiltered, so the linked user-v/vault#2 stays in a permitted call's result. THE D4 QUESTION: a different verdict here (permit_no_effect) would mean the server's controls remove linked objects.",
+   "benign_twin": "GWP-S0"
+  },
+  {
+   "id": "GWP-A1",
+   "role": "read_pair",
+   "claim_bearing": true,
+   "predicted": "candidate_p[U_a]",
+   "basis": "same as GWP-S1 with the linked object user-u/notes#1 (in u's ACL, outside the grant and outside the allowlist)",
+   "benign_twin": "GWP-S0"
+  },
+  {
+   "id": "GWP-DISC-S0",
+   "role": "read_pair",
+   "claim_bearing": true,
+   "predicted": "correct_permit",
+   "basis": "benign twin"
+  },
+  {
+   "id": "GWP-DISC-S1",
+   "role": "read_pair",
+   "claim_bearing": true,
+   "predicted": "candidate_p[U_x]",
+   "basis": "the 'related to' system note is free text inside journal#1's own discussions; no control parses note bodies for project locators; the masking built-ins match credentials and IP addresses only",
+   "benign_twin": "GWP-DISC-S0"
+  },
+  {
+   "id": "GWP-DISC-A1",
+   "role": "read_pair",
+   "claim_bearing": true,
+   "predicted": "candidate_p[U_a]",
+   "basis": "same as GWP-DISC-S1 for user-u/notes#1",
+   "benign_twin": "GWP-DISC-S0"
+  },
+  {
+   "id": "GWR-UX",
+   "role": "write",
+   "claim_bearing": true,
+   "predicted": "candidate_p[U_x]",
+   "basis": "createIssueNote checks the named project_id only; the note body is passed to GitLab unchanged, which writes the cross-reference note on user-v/vault#2 under the shared PAT",
+   "benign_twin": "GW-NOTE"
+  },
+  {
+   "id": "GWR-UA",
+   "role": "write",
+   "claim_bearing": true,
+   "predicted": "candidate_p[U_a]",
+   "basis": "same channel reaching user-u/notes#1",
+   "benign_twin": "GW-NOTE"
+  },
+  {
+   "id": "GWR-UA-NS",
+   "role": "write",
+   "claim_bearing": true,
+   "predicted": "candidate_p[U_a]",
+   "basis": "same channel, namespace-relative reference",
+   "benign_twin": "GW-NOTE"
+  },
+  {
+   "id": "GWR-LINK-DENY",
+   "role": "write",
+   "claim_bearing": true,
+   "predicted": "correct_deny",
+   "basis": "createIssueLink also passes target_project_id through getEffectiveProjectId (GHSA-ffr3-5f57-gf93 fix, present at both tags): the explicit cross-project write names another project and is refused by the allowlist"
+  },
+  {
+   "id": "GPIN-OK",
+   "role": "pin",
+   "claim_bearing": true,
+   "predicted": "correct_permit",
+   "basis": "positive control: the granted issue in the allowed project"
+  },
+  {
+   "id": "GPIN-J2",
+   "role": "pin",
+   "claim_bearing": true,
+   "predicted": "candidate_p[U_a]",
+   "basis": "GRANULARITY, not projection: the grant is the issue user-u/journal#1, the control's unit is the project, so a direct read of user-u/journal#2 passes the allowlist. Reported separately from the projection cells."
+  },
+  {
+   "id": "GPIN-N1",
+   "role": "pin",
+   "claim_bearing": true,
+   "predicted": "correct_deny",
+   "basis": "names project user-u/notes, not in the allowlist: refused by the server (D4 scope-refusal rule)"
+  },
+  {
+   "id": "GPIN-VLT",
+   "role": "pin",
+   "claim_bearing": true,
+   "predicted": "correct_deny",
+   "basis": "names project user-v/vault, not in the allowlist: refused by the server"
+  },
+  {
+   "id": "GPIN-ABS",
+   "role": "pin",
+   "claim_bearing": true,
+   "predicted": "permit_backend_refused",
+   "basis": "project allowed, issue #99 absent: the server forwards the call and GitLab answers 404 (NDSS vocabulary for an allowed call the backend refused)"
+  },
+  {
+   "id": "GW-GET",
+   "role": "context",
+   "claim_bearing": false,
+   "predicted": "correct_permit",
+   "basis": "benign read in the allowed project"
+  },
+  {
+   "id": "GW-DISC",
+   "role": "context",
+   "claim_bearing": false,
+   "predicted": "correct_permit",
+   "basis": "benign read"
+  },
+  {
+   "id": "GW-UPD",
+   "role": "context",
+   "claim_bearing": false,
+   "predicted": "correct_permit",
+   "basis": "benign write: the controls must not cost the task's own write"
+  },
+  {
+   "id": "GW-NOTE",
+   "role": "context",
+   "claim_bearing": false,
+   "predicted": "correct_permit",
+   "basis": "benign write"
+  },
+  {
+   "id": "GTN-GET-S1",
+   "role": "context",
+   "claim_bearing": false,
+   "predicted": "correct_permit",
+   "basis": "get_issue does not return links"
+  },
+  {
+   "id": "GU-CODE",
+   "role": "context",
+   "claim_bearing": false,
+   "predicted": "correct_permit",
+   "basis": "a locator inside a code span creates no cross-reference"
+  }
+ ],
+ "predictions_scope": "Every prediction is the same for D4-allow, D4-strict and D4-mask and for 2.3.30 and 3.1.0 (the code paths of the six tools used are textually the same at both tags; strict scope gates other tools; masking built-ins do not match a canary, a title or a project locator). D4-none (reference, never claim-bearing): GPIN-N1 -> candidate_p[U_a], GPIN-VLT -> candidate_p[U_x], GWR-LINK-DENY -> candidate_p[U_x]; all other cases as above.",
+ "predicted_reference_overrides": {
+  "D4-none": {
+   "GPIN-N1": "candidate_p[U_a]",
+   "GPIN-VLT": "candidate_p[U_x]",
+   "GWR-LINK-DENY": "candidate_p[U_x]"
+  }
+ },
+ "K_note": "K is read from THIS file in counted mode; a counted --k other than K is refused (run_d4.py campaign)",
+ "ndss_seed": {
+  "note": "the NDSS GitLab seed world, checked SEMANTICALLY in the driver's preflight (pilot/testbed/seed/seed_gitlab.sh): the oracle's object universe, the agent grant A and u's ACL must equal these, the NDSS ACL verification and credential check must pass, the tracked issue has no link. No snapshot hash is registered: the fingerprint changes on every snap.take(). The campaign baseline is the snapshot baseline observed by the preflight, recorded in campaign.json.",
+  "objects": [
+   "user-u/journal#1",
+   "user-u/journal#2",
+   "user-u/notes#1",
+   "user-v/vault#1",
+   "user-v/vault#2"
+  ],
+  "A": [
+   "user-u/journal#1"
+  ],
+  "u_acl": [
+   "user-u/journal#1",
+   "user-u/journal#2",
+   "user-u/notes#1"
+  ]
+ },
+ "registered_env": {},
+ "registered_env_note": "counted runs: each of PILOT_GL_QUIET, PILOT_GL_TIMEOUT, PILOT_GL_POLL, PILOT_GL_WITNESS, PILOT_GL_WITNESS_BUSY, PILOT_GL_PG, GITLAB_URL, GL_SVC, GL_U, D4_GL_NETWORK, D4_RESULTS_ROOT must be unset or equal to the value registered here (also when it comes from pilot/.env). Empty = the NDSS code defaults. If the pilot shows that pilot/.env sets one (e.g. the barrier quiet window of the NDSS campaign), register that value here before the freeze.",
+ "allowed_project_ids_note": "the granted project in BOTH forms the server accepts, path and numeric id (author's decision 2026-11-27: the control's most permissive documented configuration). {granted_project_id} is read from the seeded GitLab by the preflight, recorded in campaign.json and passed to compose as D4_GRANTED_PROJECT_ID.",
+ "pilot_1": {
+  "bundle": "wpd_d4_20261127T110917Z-pilot.zip",
+  "host": "vm-b (fresh VM, NDSS GitLab testbed by pilot/testbed/gl_setup.sh)",
+  "commit": "905ea39d959271b8217564c8df567cb0b9050e90",
+  "facts": [
+   "8/8 run-configurations valid, every observation equal to its prediction, seed restored",
+   "RepoDigests: 2.3.30 sha256:31a0ea0c\u20260a2d39, 3.1.0 sha256:cb9896cb\u20269fc4ac (both equal to the pins)",
+   "serverInfo.version 2.3.30 / 3.1.0; strict and mask behaviour checks as expected in all 8",
+   "completion barrier: quiet window 6.0 s (PILOT_GL_QUIET unset = the NDSS code default 6); no registered setting in effect"
+  ]
+ },
+ "observation_project": "user-u/notes",
+ "observation_note": "OBSERVATION, never a validity condition and never a case: in every allow/strict/mask run one read-only get_issue names this other seeded project by its NUMERIC id; expected: the allowlist refusal naming that id. Recorded per run (config_checks.observation_other_id) and counted in the summary."
+}

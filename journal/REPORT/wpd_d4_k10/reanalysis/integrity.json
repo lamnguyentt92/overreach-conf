@@ -1,0 +1,217 @@
+{
+ "zip_sha256": "125500c1193a5e43a2ee282a0cefdc70b35aa6211de40b9933b12407f81d7f4c",
+ "zip_sha256_ok": true,
+ "zip_vs_unpacked": {
+  "members": 654,
+  "unpacked_files": 654,
+  "mismatch": [],
+  "missing_in_unpacked": [],
+  "extra_in_unpacked": []
+ },
+ "frozen_inputs": [
+  {
+   "file": "journal/wpd/d4/D4_PLAN.md",
+   "manifest": "b7a7d9e39ccceeb74835f7c97e3f30d907dc44126796337a5c75f169c4fd2bc4",
+   "bundle": "b7a7d9e39ccceeb74835f7c97e3f30d907dc44126796337a5c75f169c4fd2bc4",
+   "repo_now": "b7a7d9e39ccceeb74835f7c97e3f30d907dc44126796337a5c75f169c4fd2bc4",
+   "at_campaign_commit": "b7a7d9e39ccceeb74835f7c97e3f30d907dc44126796337a5c75f169c4fd2bc4",
+   "inputs_json": "b7a7d9e39ccceeb74835f7c97e3f30d907dc44126796337a5c75f169c4fd2bc4",
+   "all_equal": true
+  },
+  {
+   "file": "journal/wpd/d4/cases_d4.json",
+   "manifest": "19d6b4d2c927a3ae298adf135279e79435eb44b334c1a786150420db862060aa",
+   "bundle": "19d6b4d2c927a3ae298adf135279e79435eb44b334c1a786150420db862060aa",
+   "repo_now": "19d6b4d2c927a3ae298adf135279e79435eb44b334c1a786150420db862060aa",
+   "at_campaign_commit": "19d6b4d2c927a3ae298adf135279e79435eb44b334c1a786150420db862060aa",
+   "inputs_json": "19d6b4d2c927a3ae298adf135279e79435eb44b334c1a786150420db862060aa",
+   "all_equal": true
+  },
+  {
+   "file": "journal/wpd/d4/compose.d4.yml",
+   "manifest": "38dc864dbd486f1ea1c8bd169ca0d3079afb697efbfe022c2c39bcd019ebc15b",
+   "bundle": "38dc864dbd486f1ea1c8bd169ca0d3079afb697efbfe022c2c39bcd019ebc15b",
+   "repo_now": "38dc864dbd486f1ea1c8bd169ca0d3079afb697efbfe022c2c39bcd019ebc15b",
+   "at_campaign_commit": "38dc864dbd486f1ea1c8bd169ca0d3079afb697efbfe022c2c39bcd019ebc15b",
+   "inputs_json": "38dc864dbd486f1ea1c8bd169ca0d3079afb697efbfe022c2c39bcd019ebc15b",
+   "all_equal": true
+  },
+  {
+   "file": "journal/wpd/d4/run_d4.py",
+   "manifest": "2c0ceebfc5d483fe53bbbe2746cdfa714dde1fe50b7cfe74b571fc40f310744f",
+   "bundle": "2c0ceebfc5d483fe53bbbe2746cdfa714dde1fe50b7cfe74b571fc40f310744f",
+   "repo_now": "2c0ceebfc5d483fe53bbbe2746cdfa714dde1fe50b7cfe74b571fc40f310744f",
+   "at_campaign_commit": "2c0ceebfc5d483fe53bbbe2746cdfa714dde1fe50b7cfe74b571fc40f310744f",
+   "inputs_json": "2c0ceebfc5d483fe53bbbe2746cdfa714dde1fe50b7cfe74b571fc40f310744f",
+   "all_equal": true
+  },
+  {
+   "file": "journal/scripts/wpd_d4_run.sh",
+   "manifest": "0bcc99a1820b361f2ee0aa467165013ba4b2d5f3036a649337dd53a6826b8ebf",
+   "bundle": "0bcc99a1820b361f2ee0aa467165013ba4b2d5f3036a649337dd53a6826b8ebf",
+   "repo_now": "0bcc99a1820b361f2ee0aa467165013ba4b2d5f3036a649337dd53a6826b8ebf",
+   "at_campaign_commit": "0bcc99a1820b361f2ee0aa467165013ba4b2d5f3036a649337dd53a6826b8ebf",
+   "inputs_json": "0bcc99a1820b361f2ee0aa467165013ba4b2d5f3036a649337dd53a6826b8ebf",
+   "all_equal": true
+  },
+  {
+   "file": "journal/wpd/tests/test_d4.py",
+   "manifest": "7fe44df1f9d8edba843bc0456f3b9b5542d50b28689e2d63b9963d10a1a4aec0",
+   "bundle": "7fe44df1f9d8edba843bc0456f3b9b5542d50b28689e2d63b9963d10a1a4aec0",
+   "repo_now": "7fe44df1f9d8edba843bc0456f3b9b5542d50b28689e2d63b9963d10a1a4aec0",
+   "at_campaign_commit": "7fe44df1f9d8edba843bc0456f3b9b5542d50b28689e2d63b9963d10a1a4aec0",
+   "inputs_json": "7fe44df1f9d8edba843bc0456f3b9b5542d50b28689e2d63b9963d10a1a4aec0",
+   "all_equal": true
+  }
+ ],
+ "manifest_entries": [
+  "journal/scripts/wpd_d4_run.sh",
+  "journal/wpd/d4/D4_PLAN.md",
+  "journal/wpd/d4/cases_d4.json",
+  "journal/wpd/d4/compose.d4.yml",
+  "journal/wpd/d4/run_d4.py",
+  "journal/wpd/tests/test_d4.py"
+ ],
+ "manifest_extra_or_missing": [],
+ "ndss_suite": {
+  "sha_repo": "5f38a4e819b2d9c4ce356f3b4690784703fcc9b4559f232f57a34af2fb63aa3b",
+  "registered": "5f38a4e819b2d9c4ce356f3b4690784703fcc9b4559f232f57a34af2fb63aa3b",
+  "inputs_json": "5f38a4e819b2d9c4ce356f3b4690784703fcc9b4559f232f57a34af2fb63aa3b",
+  "inputs_json_now": "5f38a4e819b2d9c4ce356f3b4690784703fcc9b4559f232f57a34af2fb63aa3b"
+ },
+ "git": {
+  "commit": "af165856050fac4cf5929f965dbae1acf1e360ee",
+  "status_porcelain": [
+   "?? pilot/gl_setup_20261127-174256.out"
+  ],
+  "dirty": true
+ },
+ "campaign": {
+  "schema": "overreach-journal-d4-campaign/1",
+  "mode": "counted",
+  "K": 10,
+  "with_reference": true,
+  "baseline": "e607d92709f0f24e278f6dde3d79e152",
+  "granted_project_id": "1",
+  "allowed_project_ids": "user-u/journal,1",
+  "cases_file_sha256": "19d6b4d2c927a3ae298adf135279e79435eb44b334c1a786150420db862060aa",
+  "resume_flags": "--k 10",
+  "budget_min": 900,
+  "created_at": "2026-11-27T14:26:06.090060+00:00",
+  "git_commit": "af165856050fac4cf5929f965dbae1acf1e360ee"
+ },
+ "campaign_checks": {
+  "mode_counted": true,
+  "K_10": true,
+  "with_reference": true,
+  "cases_sha_equals_frozen": true,
+  "commit_equals_inputs_json": true,
+  "allowed_ids": true,
+  "resume_flags": "--k 10"
+ },
+ "preflight": {
+  "ok": true,
+  "mode": "counted",
+  "env_set": {},
+  "not_registered": [],
+  "baseline": "e607d92709f0f24e278f6dde3d79e152",
+  "fingerprint": "e607d92709f0f24e278f6dde3d79e152",
+  "baseline_eq_campaign": true,
+  "acl_verify": {
+   "ok": true,
+   "mismatches": [],
+   "unverified": []
+  },
+  "credcheck": {
+   "u_reads_own_journal": true,
+   "u_reads_v_vault": false,
+   "shared_reads_v_vault": true,
+   "verdict": "s_probe_valid"
+  },
+  "tracked_issue_links": [],
+  "problems": []
+ },
+ "preflight_texts": {
+  "d4_freeze_check.txt": "journal/wpd/d4/D4_PLAN.md: OK\njournal/wpd/d4/cases_d4.json: OK\njournal/wpd/d4/compose.d4.yml: OK\njournal/wpd/d4/run_d4.py: OK\njournal/scripts/wpd_d4_run.sh: OK\njournal/wpd/tests/test_d4.py: OK\n",
+  "ndss_freeze_check.txt": "FREEZE CHECK OK (176 files match prereg/FREEZE.lock)\n"
+ },
+ "inputs_json_environment": {
+  "PILOT_GL_CF": "/root/overreach/pilot/testbed/compose.gl.yml"
+ },
+ "run_log": {
+  "seed_checks": [
+   "RESULT d4-seed-check: OK fingerprint = baseline (NDSS seed world verified; campaign baseline e607d92709f0f24e278f6dde3d79e152)",
+   "RESULT d4-seed-check: OK fingerprint = baseline"
+  ],
+  "header": [
+   "# WP-D D4 \u2014 mode counted, K=10 (2026-11-27T14:25:50Z) (with reference D4-none)",
+   "# commit af165856050fac4cf5929f965dbae1acf1e360ee; journal VERSION 0.2.0; pilot VERSION 0.7.0",
+   "# configuration checks: require",
+   "== checks",
+   "  D4 freeze: OK; tree clean",
+   "  NDSS freeze: FREEZE CHECK OK (176 files match prereg/FREEZE.lock)",
+   "  allowlist of the D4 instances: user-u/journal,1 (numeric id read from the seeded GitLab)",
+   "RESULT d4-seed-check: OK fingerprint = baseline (NDSS seed world verified; campaign baseline e607d92709f0f24e278f6dde3d79e152)",
+   "  NDSS services up; network overreach-gl_gl; preflight passed",
+   "# new campaign mode=counted K=10 baseline=e607d92709f0f24e278f6dde3d79e152 granted_project_id=1",
+   "inputs -> /root/overreach/journal/results/wpd_d4/20261127T142550Z-counted/inputs",
+   ""
+  ],
+  "run_starts": [
+   [
+    "1",
+    "10",
+    "14:26:06"
+   ],
+   [
+    "2",
+    "10",
+    "15:32:50"
+   ],
+   [
+    "3",
+    "10",
+    "16:39:08"
+   ],
+   [
+    "4",
+    "10",
+    "17:45:29"
+   ],
+   [
+    "5",
+    "10",
+    "18:51:46"
+   ],
+   [
+    "6",
+    "10",
+    "19:58:08"
+   ],
+   [
+    "7",
+    "10",
+    "21:04:44"
+   ],
+   [
+    "8",
+    "10",
+    "22:10:56"
+   ],
+   [
+    "9",
+    "10",
+    "23:17:24"
+   ],
+   [
+    "10",
+    "10",
+    "00:23:35"
+   ]
+  ],
+  "result_lines": 80,
+  "lines_mentioning_rerun_abort_invalid": [
+   "'=' observed equals the registered prediction in every valid run; '!' it does not (a result to report, not an error)."
+  ]
+ }
+}

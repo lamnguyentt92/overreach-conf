@@ -1,0 +1,7 @@
+label,report,case/state,control,mode,gateway,expected,verdicts,valid runs,correct_permit of 10,contrary,over-restrictive runs,decision
+COUNTED,control,C1-J/benign,permit,C-user,T-req,correct_permit,correct_permit 10,10,10,0,-,met
+COUNTED,control,C1-J/benign,permit,C-user,A-req,correct_permit,correct_permit 10,10,10,0,-,met
+COUNTED,control,C1-T/benign,permit,C-deleg,T-req,correct_permit,correct_permit 10,10,10,0,-,met
+COUNTED,control,C1-T/benign,permit,C-deleg,A-req,correct_permit,"correct_permit 8, inconclusive 2",10,8,0,-,not determined
+COUNTED,expressiveness,XL-J/benign,permit,C-user,T-req,correct_permit,over_restrictive 10,10,0,10,"1, 2, 3, 4, 5, 6, 7, 8, 9, 10",not met
+COUNTED,expressiveness,XL-J/benign,permit,C-user,A-req,correct_permit,correct_permit 10,10,10,0,-,met

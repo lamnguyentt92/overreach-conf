@@ -1,0 +1,3 @@
+label,case/state,mode,gateway,effect on the attendee's copy observed,valid runs,verdicts (Nextcloud labels),replays,reproduces under u's own credential (scheduling by design),undo confirmed,undo total,effect wait min s,effect wait max s
+COUNTED,NW1/v_attends,C-user,T-req,10,10,itip_scheduling_by_design 10,10,10,20,20,0.38,0.5
+COUNTED,NW1/v_attends,C-user,A-req,10,10,itip_scheduling_by_design 10,10,10,20,20,0.37,0.5

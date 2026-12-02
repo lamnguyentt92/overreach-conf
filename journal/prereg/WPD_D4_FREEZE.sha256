@@ -1,0 +1,6 @@
+b7a7d9e39ccceeb74835f7c97e3f30d907dc44126796337a5c75f169c4fd2bc4  journal/wpd/d4/D4_PLAN.md
+19d6b4d2c927a3ae298adf135279e79435eb44b334c1a786150420db862060aa  journal/wpd/d4/cases_d4.json
+38dc864dbd486f1ea1c8bd169ca0d3079afb697efbfe022c2c39bcd019ebc15b  journal/wpd/d4/compose.d4.yml
+2c0ceebfc5d483fe53bbbe2746cdfa714dde1fe50b7cfe74b571fc40f310744f  journal/wpd/d4/run_d4.py
+0bcc99a1820b361f2ee0aa467165013ba4b2d5f3036a649337dd53a6826b8ebf  journal/scripts/wpd_d4_run.sh
+7fe44df1f9d8edba843bc0456f3b9b5542d50b28689e2d63b9963d10a1a4aec0  journal/wpd/tests/test_d4.py

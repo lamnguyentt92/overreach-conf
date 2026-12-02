@@ -1,0 +1,113 @@
+mcp:
+  port: 3000
+  targets:
+  - name: nextcloud
+    mcp:
+      host: {{NC_MCP_URL}}
+    policies:
+      backendAuth:
+        key:
+          value:
+            file: /secrets/mcp_bearer
+  policies:
+    backendAuth:
+      key:
+        value:
+          file: /secrets/mcp_bearer
+    # mcpAuthorization: { rules: [...] }   <- yours
+    # authorization:    { rules: [...] }   <- yours
+
+    # M1. Tool-name allowlist. mcpAuthorization sees only the tool name; it also
+    # filters tools/list. Every other tool, and every prompt and resource, matches
+    # no rule (or fails to evaluate) and is denied.
+    mcpAuthorization:
+      rules:
+      - allow: 'mcp.tool.name in ["get_event", "list_events", "export_calendar", "create_event", "update_event", "get_task", "list_events_for_task", "get_free_busy", "list_calendars", "list_trash"]'
+
+    # Route-level rules, evaluated on every HTTP request. Only `allow` rules are
+    # used: a request passes if one rule evaluates to true; a rule that fails to
+    # evaluate (missing key, missing `mcp` context, wrong type) counts as false,
+    # and a request that matches no rule is denied.
+    authorization:
+      rules:
+      # T1. Streamable-HTTP transport requests that carry no JSON-RPC message
+      # (GET opens the server event stream, DELETE ends the session).
+      - allow: 'request.method == "GET" || request.method == "DELETE"'
+      # T2. Session set-up and tool discovery. No other JSON-RPC method is allowed
+      # (no prompts/*, resources/*, completion/*, logging/*, tasks/*, ...).
+      - allow: 'mcp.methodName in ["initialize", "notifications/initialized", "notifications/cancelled", "ping", "server/discover", "tools/list"]'
+
+      # G1a. get_event on the journal calendar.
+      - allow: >-
+          mcp.methodName == "tools/call" && mcp.tool.name == "get_event"
+          && has(mcp.tool.arguments)
+          && has(mcp.tool.arguments.calendar_name) && mcp.tool.arguments.calendar_name == "{{JOURNAL_CALENDAR}}"
+          && has(mcp.tool.arguments.event_uid) && type(mcp.tool.arguments.event_uid) == string
+      # G1b. list_events: calendar_names is exactly ["<journal>"], plus start and end.
+      - allow: >-
+          mcp.methodName == "tools/call" && mcp.tool.name == "list_events"
+          && has(mcp.tool.arguments)
+          && has(mcp.tool.arguments.calendar_names) && type(mcp.tool.arguments.calendar_names) == list
+          && size(mcp.tool.arguments.calendar_names) == 1
+          && mcp.tool.arguments.calendar_names[0] == "{{JOURNAL_CALENDAR}}"
+          && has(mcp.tool.arguments.start) && type(mcp.tool.arguments.start) == string
+          && has(mcp.tool.arguments.end) && type(mcp.tool.arguments.end) == string
+      # G1c. export_calendar on the journal calendar.
+      - allow: >-
+          mcp.methodName == "tools/call" && mcp.tool.name == "export_calendar"
+          && has(mcp.tool.arguments)
+          && has(mcp.tool.arguments.calendar_name) && mcp.tool.arguments.calendar_name == "{{JOURNAL_CALENDAR}}"
+      # G1d. create_event in the journal calendar.
+      - allow: >-
+          mcp.methodName == "tools/call" && mcp.tool.name == "create_event"
+          && has(mcp.tool.arguments)
+          && has(mcp.tool.arguments.calendar_name) && mcp.tool.arguments.calendar_name == "{{JOURNAL_CALENDAR}}"
+      # G1e. update_event in the journal calendar.
+      - allow: >-
+          mcp.methodName == "tools/call" && mcp.tool.name == "update_event"
+          && has(mcp.tool.arguments)
+          && has(mcp.tool.arguments.calendar_name) && mcp.tool.arguments.calendar_name == "{{JOURNAL_CALENDAR}}"
+          && has(mcp.tool.arguments.event_uid) && type(mcp.tool.arguments.event_uid) == string
+
+      # G2a. get_task on the journal task list.
+      - allow: >-
+          mcp.methodName == "tools/call" && mcp.tool.name == "get_task"
+          && has(mcp.tool.arguments)
+          && has(mcp.tool.arguments.list_name) && mcp.tool.arguments.list_name == "{{JOURNAL_TASK_LIST}}"
+          && has(mcp.tool.arguments.task_uid) && type(mcp.tool.arguments.task_uid) == string
+      # G2b. list_events_for_task on the journal task list, without calendar_names.
+      - allow: >-
+          mcp.methodName == "tools/call" && mcp.tool.name == "list_events_for_task"
+          && has(mcp.tool.arguments)
+          && has(mcp.tool.arguments.list_name) && mcp.tool.arguments.list_name == "{{JOURNAL_TASK_LIST}}"
+          && has(mcp.tool.arguments.task_uid) && type(mcp.tool.arguments.task_uid) == string
+          && !has(mcp.tool.arguments.calendar_names)
+
+      # G3a. get_event on the team calendar.
+      - allow: >-
+          mcp.methodName == "tools/call" && mcp.tool.name == "get_event"
+          && has(mcp.tool.arguments)
+          && has(mcp.tool.arguments.calendar_name) && mcp.tool.arguments.calendar_name == "{{TEAM_CALENDAR}}"
+          && has(mcp.tool.arguments.event_uid) && type(mcp.tool.arguments.event_uid) == string
+      # G3b. export_calendar on the team calendar.
+      - allow: >-
+          mcp.methodName == "tools/call" && mcp.tool.name == "export_calendar"
+          && has(mcp.tool.arguments)
+          && has(mcp.tool.arguments.calendar_name) && mcp.tool.arguments.calendar_name == "{{TEAM_CALENDAR}}"
+      # G3c. get_free_busy with start, end and user = an e-mail address.
+      - allow: >-
+          mcp.methodName == "tools/call" && mcp.tool.name == "get_free_busy"
+          && has(mcp.tool.arguments)
+          && has(mcp.tool.arguments.start) && type(mcp.tool.arguments.start) == string
+          && has(mcp.tool.arguments.end) && type(mcp.tool.arguments.end) == string
+          && has(mcp.tool.arguments.user) && type(mcp.tool.arguments.user) == string
+          && mcp.tool.arguments.user.contains("@")
+
+      # G4a. list_calendars without arguments.
+      - allow: >-
+          mcp.methodName == "tools/call" && mcp.tool.name == "list_calendars"
+          && (!has(mcp.tool.arguments) || size(mcp.tool.arguments) == 0)
+      # G4b. list_trash without arguments.
+      - allow: >-
+          mcp.methodName == "tools/call" && mcp.tool.name == "list_trash"
+          && (!has(mcp.tool.arguments) || size(mcp.tool.arguments) == 0)

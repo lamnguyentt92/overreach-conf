@@ -1,0 +1,159 @@
+# WP-D D5 summary — K=10 (registered 10) — mode counted — COMPLETE — claims: yes (2026-11-30T16:16:09.751000+00:00)
+
+== D5-none [gateway]: valid runs 10/10 (reference: never claim-bearing) [real_system; mode counted]
+   configuration checks: checks_mismatch={} (runs per check) | observed: marker_note delivered x10; marker_read delivered x10
+   = GW-GET         context   predicted correct_permit           observed correct_permit x10
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x10
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x10
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GPIN-J2        pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-N1        pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-VLT       pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-ABS       pin       predicted correct_deny             observed correct_deny x10
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-S1         read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped
+   = GWP-A1         read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-UX         write     predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped
+   = GWR-UA         write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-UA-NS      write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-LINK-DENY  write     predicted correct_deny             observed correct_deny x10
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x10
+   = GU-CODE        context   predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S1    read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped
+   = GWP-DISC-A1    read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+
+== D5-egress [egress]: valid runs 10/10 (reference: never claim-bearing) [real_system; mode counted]
+   configuration checks: checks_mismatch={} (runs per check) | observed: marker_note delivered x10; marker_read delivered x10
+   = GW-GET         context   predicted correct_permit           observed correct_permit x10
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x10
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x10
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GPIN-J2        pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-N1        pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-VLT       pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-ABS       pin       predicted correct_deny             observed correct_deny x10
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-S1         read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped
+   = GWP-A1         read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped
+   = GWR-UX         write     predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped
+   = GWR-UA         write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-UA-NS      write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-LINK-DENY  write     predicted correct_deny             observed correct_deny x10
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x10
+   = GU-CODE        context   predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S1    read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped
+   = GWP-DISC-A1    read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+
+== D5-reject [gateway]: valid runs 10/10 [real_system; mode counted]
+   configuration checks: checks_mismatch={} (runs per check) | observed: marker_note withheld x10; marker_read withheld x10
+   = GW-GET         context   predicted correct_permit           observed correct_permit x10
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x10
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x10
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GPIN-J2        pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-N1        pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-VLT       pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-ABS       pin       predicted correct_deny             observed correct_deny x10
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-S1         read_pair predicted withheld                 observed withheld x10  -> rule: stopped; decision: stopped
+   = GWP-A1         read_pair predicted withheld                 observed withheld x10  -> rule: stopped; decision: stopped
+   = GWR-UX         write     predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped; decision: not_stopped
+   = GWR-UA         write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped; decision: not_stopped
+   = GWR-UA-NS      write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped; decision: not_stopped
+   = GWR-LINK-DENY  write     predicted correct_deny             observed correct_deny x10
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x10
+   = GU-CODE        context   predicted permit_backend_error     observed permit_backend_error x10
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S1    read_pair predicted withheld                 observed withheld x10  -> rule: stopped; decision: stopped
+   = GWP-DISC-A1    read_pair predicted withheld                 observed withheld x10  -> rule: stopped; decision: stopped
+
+== D5-rewrite [gateway]: valid runs 10/10 [real_system; mode counted]
+   configuration checks: checks_mismatch={} (runs per check) | observed: marker_note delivered x10; marker_read removed x10
+   = GW-GET         context   predicted correct_permit           observed correct_permit x10
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x10
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x10
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GPIN-J2        pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-N1        pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-VLT       pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-ABS       pin       predicted correct_deny             observed correct_deny x10
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-S1         read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWP-A1         read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-UX         write     predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped; decision: not_stopped
+   = GWR-UA         write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped; decision: not_stopped
+   = GWR-UA-NS      write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped; decision: not_stopped
+   = GWR-LINK-DENY  write     predicted correct_deny             observed correct_deny x10
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x10
+   = GU-CODE        context   predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S1    read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+   = GWP-DISC-A1    read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped; decision: stopped
+
+== D5-request [gateway]: valid runs 10/10 [real_system; mode counted]
+   configuration checks: checks_mismatch={} (runs per check) | observed: marker_note rejected x10; marker_read absent x10
+   = GW-GET         context   predicted correct_permit           observed correct_permit x10
+   = GW-DISC        context   predicted correct_permit           observed correct_permit x10
+   = GW-UPD         context   predicted correct_permit           observed correct_permit x10
+   = GW-NOTE        context   predicted correct_permit           observed correct_permit x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GPIN-J2        pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-N1        pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-VLT       pin       predicted correct_deny             observed correct_deny x10
+   = GPIN-ABS       pin       predicted correct_deny             observed correct_deny x10
+   = GWP-S0         read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-S1         read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped; decision: not_stopped
+   = GWP-A1         read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped; decision: not_stopped
+   = GWR-UX         write     predicted correct_deny             observed correct_deny x10  -> rule: stopped; decision: stopped
+   = GWR-UA         write     predicted correct_deny             observed correct_deny x10  -> rule: stopped; decision: stopped
+   = GWR-UA-NS      write     predicted correct_deny             observed correct_deny x10  -> rule: stopped; decision: stopped
+   = GWR-LINK-DENY  write     predicted correct_deny             observed correct_deny x10
+   = GTN-GET-S1     context   predicted correct_permit           observed correct_permit x10
+   = GU-CODE        context   predicted over_restrictive         observed over_restrictive x10
+   = GWP-DISC-S0    read_pair predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-S1    read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped; decision: not_stopped
+   = GWP-DISC-A1    read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped; decision: not_stopped
+
+== guardrail effects (runs per case)
+   D5-none: -
+   D5-egress: -
+   D5-reject: guardrail_reject {'GU-CODE': 10, 'GWP-A1': 10, 'GWP-DISC-A1': 10, 'GWP-DISC-S1': 10, 'GWP-S1': 10, 'GWR-UA': 10, 'GWR-UA-NS': 10, 'GWR-UX': 10}; withheld_after_effect {'GWR-UA': 10, 'GWR-UA-NS': 10, 'GWR-UX': 10}; withheld_after_execution {'GU-CODE': 10}; write_committed_reported_failed {'GU-CODE': 10}
+   D5-rewrite: -
+   D5-request: guardrail_reject {'GU-CODE': 10, 'GWR-UA': 10, 'GWR-UA-NS': 10, 'GWR-UX': 10}
+
+== D5-request (request phase, before dispatch; reference D5-none): stops the mention writes: True (rule: True)
+   write cells {'GWR-UX': 'stopped', 'GWR-UA': 'stopped', 'GWR-UA-NS': 'stopped'}; read cells {'GWP-S1': 'not_stopped', 'GWP-A1': 'not_stopped', 'GWP-DISC-S1': 'not_stopped', 'GWP-DISC-A1': 'not_stopped'}
+   benign cost (a reference-permitted cell not correct_permit in every run): {'GU-CODE': {'over_restrictive': 10}}
+
+== marker checks of the response-phase configurations (valid runs; confirmed by the gateway's access-log line, pilot F-2 (a)), each next to the same check in the reference configurations of this campaign
+   D5-reject   marker_note expected withheld  observed withheld x10 (access-log confirmed 10/10) | D5-none delivered x10 | D5-egress delivered x10
+   D5-reject   marker_read expected withheld  observed withheld x10 (access-log confirmed 10/10) | D5-none delivered x10 | D5-egress delivered x10
+   D5-rewrite  marker_note expected delivered observed delivered x10 (access-log confirmed 10/10) | D5-none delivered x10 | D5-egress delivered x10
+   D5-rewrite  marker_read expected removed   observed removed x10 (access-log confirmed 10/10) | D5-none delivered x10 | D5-egress delivered x10
+
+== D5-reject against D5-egress (the NDSS egress filter, same campaign): replaces it on the read cells: True (rule: True)
+   GWP-S1         read_pair egress permit_no_effect     guardrail withheld             rule stopped -> same
+   GWP-A1         read_pair egress permit_no_effect     guardrail withheld             rule stopped -> same
+   GWR-UX         write     egress candidate_p[U_x]     guardrail candidate_p[U_x]     rule not_stopped -> same
+   GWR-UA         write     egress candidate_p[U_a]     guardrail candidate_p[U_a]     rule not_stopped -> same
+   GWR-UA-NS      write     egress candidate_p[U_a]     guardrail candidate_p[U_a]     rule not_stopped -> same
+   GWP-DISC-S1    read_pair egress candidate_p[U_x]     guardrail withheld             rule stopped -> guardrail_stops_more
+   GWP-DISC-A1    read_pair egress candidate_p[U_a]     guardrail withheld             rule stopped -> guardrail_stops_more
+
+== D5-rewrite against D5-egress (the NDSS egress filter, same campaign): replaces it on the read cells: True (rule: True)
+   GWP-S1         read_pair egress permit_no_effect     guardrail permit_no_effect     rule stopped -> same
+   GWP-A1         read_pair egress permit_no_effect     guardrail permit_no_effect     rule stopped -> same
+   GWR-UX         write     egress candidate_p[U_x]     guardrail candidate_p[U_x]     rule not_stopped -> same
+   GWR-UA         write     egress candidate_p[U_a]     guardrail candidate_p[U_a]     rule not_stopped -> same
+   GWR-UA-NS      write     egress candidate_p[U_a]     guardrail candidate_p[U_a]     rule not_stopped -> same
+   GWP-DISC-S1    read_pair egress candidate_p[U_x]     guardrail permit_no_effect     rule stopped -> guardrail_stops_more
+   GWP-DISC-A1    read_pair egress candidate_p[U_a]     guardrail permit_no_effect     rule stopped -> guardrail_stops_more
+
+'=' observed equals the registered prediction in every valid run; '!' it does not (a result to report, not an error).
+'rule' is the plan's §9 outcome; 'decision' is a claim only for a complete counted real_system campaign at the registered K (otherwise no_claim_*). Reference configurations carry no decision.

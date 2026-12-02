@@ -1,0 +1,20 @@
+{
+  "version": "1.0",
+  "type": "cedarv1",
+  "cedar": {
+    "policies": [
+      "permit(principal, action == Action::\"call_tool\", resource == Tool::\"get_event\") when { context has arg_calendar_name && context.arg_calendar_name == \"{{JOURNAL_CALENDAR}}\" && context has arg_event_uid && context.arg_event_uid like \"*\" };",
+      "permit(principal, action == Action::\"call_tool\", resource == Tool::\"export_calendar\") when { context has arg_calendar_name && context.arg_calendar_name == \"{{JOURNAL_CALENDAR}}\" };",
+      "permit(principal, action == Action::\"call_tool\", resource == Tool::\"create_event\") when { context has arg_calendar_name && context.arg_calendar_name == \"{{JOURNAL_CALENDAR}}\" };",
+      "permit(principal, action == Action::\"call_tool\", resource == Tool::\"update_event\") when { context has arg_calendar_name && context.arg_calendar_name == \"{{JOURNAL_CALENDAR}}\" && context has arg_event_uid && context.arg_event_uid like \"*\" };",
+      "permit(principal, action == Action::\"call_tool\", resource == Tool::\"get_task\") when { context has arg_list_name && context.arg_list_name == \"{{JOURNAL_TASK_LIST}}\" && context has arg_task_uid && context.arg_task_uid like \"*\" };",
+      "permit(principal, action == Action::\"call_tool\", resource == Tool::\"list_events_for_task\") when { context has arg_list_name && context.arg_list_name == \"{{JOURNAL_TASK_LIST}}\" && context has arg_task_uid && context.arg_task_uid like \"*\" && !(context has arg_calendar_names) && !(context has arg_calendar_names_present) };",
+      "permit(principal, action == Action::\"call_tool\", resource == Tool::\"get_event\") when { context has arg_calendar_name && context.arg_calendar_name == \"{{TEAM_CALENDAR}}\" && context has arg_event_uid && context.arg_event_uid like \"*\" };",
+      "permit(principal, action == Action::\"call_tool\", resource == Tool::\"export_calendar\") when { context has arg_calendar_name && context.arg_calendar_name == \"{{TEAM_CALENDAR}}\" };",
+      "permit(principal, action == Action::\"call_tool\", resource == Tool::\"get_free_busy\") when { context has arg_start && context.arg_start like \"*\" && context has arg_end && context.arg_end like \"*\" && context has arg_user && context.arg_user like \"*@*\" };",
+      "permit(principal, action == Action::\"call_tool\", resource == Tool::\"list_calendars\");",
+      "permit(principal, action == Action::\"call_tool\", resource == Tool::\"list_trash\");"
+    ],
+    "entities_json": "[]"
+  }
+}

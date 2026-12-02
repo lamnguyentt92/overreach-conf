@@ -5,6 +5,7 @@
 #
 # The tree keeps the repository's own paths (pilot/...), so scripts, tests and FREEZE.lock paths stay valid.
 # It is taken from the committed tree (git archive HEAD); uncommitted files are never exported.
+# Files under pilot/deposit/public_overlay/ are then written at their own paths (stand-ins for withheld files).
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"; REPO="$(cd "${HERE}/../.." && pwd)"
 OUT="${1:?usage: public_export.sh OUT_DIR}"
@@ -25,4 +26,7 @@ for s in "${specs[@]}"; do
 done
 mkdir -p "${OUT}"
 git -C "${REPO}" archive --format=tar HEAD -- "${fixed[@]}" | tar -C "${OUT}" -xf -
+# stand-ins for withheld files (committed overlay only), e.g. journal/wpc/stuga/seed.py
+git -C "${REPO}" archive --format=tar HEAD -- pilot/deposit/public_overlay \
+  | tar -C "${OUT}" -xf - --strip-components=3
 echo "[export] $(find "${OUT}" -type f | wc -l) files, $(du -sh "${OUT}" | cut -f1), commit $(git -C "${REPO}" rev-parse --short HEAD)"

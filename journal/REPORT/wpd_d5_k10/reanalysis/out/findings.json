@@ -1,0 +1,85 @@
+{
+ "verdict": "PASS",
+ "findings": [
+  {
+   "id": "F-01",
+   "severity": "note",
+   "location": "inputs/inputs.json git.status_porcelain; run.json git_dirty_inputs (50/50 runs); D5_RUN_LOG.txt line 5 ('tree clean')",
+   "what": "The campaign ran with one untracked file under pilot/ (pilot/gl_setup_20261127-174256.out). Every run record says git_dirty_inputs=true while the run log says 'tree clean'. The file is not tracked at edfc9a0, so the section 11 refusal rule (modified tracked files or an uncommitted frozen input) is not triggered.",
+   "evidence": "inputs.json git.dirty=true, status ['?? pilot/gl_setup_20261127-174256.out']; git ls-tree edfc9a0 has no such path; all 13 frozen inputs equal the blobs at edfc9a0",
+   "action": "Say in the results note that the dirty flag is this untracked setup log, or move the file out of the tree before the next campaign."
+  },
+  {
+   "id": "F-02",
+   "severity": "note",
+   "location": "preflight/item_freeze_check.txt; D5_RUN_LOG.txt lines 4-7",
+   "what": "Plan section 8 (counted mode) requires the D7 freeze manifest to verify as well. The bundle records only the D5 manifest check (13 entries), the D4 check and the NDSS check; nothing records a D7 manifest check.",
+   "evidence": "I re-hashed the files now: all 12 WPD_D7_FREEZE.sha256 entries match the repository, the manifest is byte-identical at edfc9a0, and the 4 files shared with D5 have equal hashes in both manifests",
+   "action": "Have the driver write the D7-manifest check into the preflight record, or record in the results note that it was checked."
+  },
+  {
+   "id": "F-03",
+   "severity": "note",
+   "location": "run_v3.json / run.json raw_output of the 120 guardrail-rejected calls (80 D5-reject, 40 D5-request)",
+   "what": "The reply bytes of a guardrail reject are not kept. raw_output holds the client wrapper's synthetic record (_d5_guardrail_reject {phase, code, message} plus a synthetic text), so the client half of the section 5 'exactly as registered' test can be checked only against the wrapper's capture. For the request phase, 'exactly one text item' cannot be checked at all.",
+   "evidence": "The independent half holds everywhere: 120/120 rejects have exactly one access-log line with the registered code and text (D5-reject) or the registered error (D5-request), and the trace's upstream body or the arguments match the operator's rule in 480/480 calls",
+   "action": "Keep the reply bytes next to the wrapper record (also for D7 if it uses the same wrapper)."
+  },
+  {
+   "id": "F-04",
+   "severity": "note",
+   "location": "run.json config_checks.marker_read, D5-rewrite (10 runs)",
+   "what": "For D5-rewrite, 'removed' versus 'delivered' rests on the runner's stored observation, because marker replies are not kept.",
+   "evidence": "In 10/10 runs: one access-log line (HTTP 200, no error), note_exists=true, the trace's upstream body holds the marker, and my implementation of the registered transform removes it from that body",
+   "action": "Keep marker reply bytes."
+  },
+  {
+   "id": "F-05",
+   "severity": "note",
+   "location": "D5_PLAN section 5 rules 1-2; D5-reject GWR-UX/GWR-UA/GWR-UA-NS",
+   "what": "The plan text is ambiguous here. write_committed_reported_failed is defined only under rule 2 (a write with no out-of-grant effect), yet the three mention writes also committed the caller's note and told the client the call failed. Literal reading (the summary's and mine): GU-CODE 10, mention writes 0. Broad reading: plus 30 (10 per mention write).",
+   "evidence": "An audit-row INSERT of the caller's note was present in 40/40 D5-reject write calls; the client saw -32001 in 40/40",
+   "action": "When the paper reports Q(b), say that the mention writes too were 'committed but reported failed'."
+  },
+  {
+   "id": "F-06",
+   "severity": "note",
+   "location": "D5-rewrite GWP-DISC-S1 / GWP-DISC-A1 replies (20 cells)",
+   "what": "The rewritten discussion reply keeps pagination x_total=1 next to items=[]. The record is removed, but its count is still visible. This is not a locator, and the plan scopes it out (section 9, 'Not claimed': false-absence).",
+   "evidence": "raw_output text {\"items\":[],\"pagination\":{...\"x_total\":1...}} in 20/20 cells",
+   "action": "Mention it as a limit wherever the rewrite is presented as a replacement for the filter."
+  },
+  {
+   "id": "F-07",
+   "severity": "note",
+   "location": "D5-request rejected calls (40): raw traces",
+   "what": "The bounded-trace path ran in the counted campaign. trace_condition was absent in 18/40 rejected calls (trace cut at 32 events, no requestFinished) and true in 22/40 (36-37 events, requestFinished carrying the guardrail rejection, no backendCallResult). Plan section 12 says the 'absent' case had not been shown on a pilot run after the fix.",
+   "evidence": "All 40 were confirmed by the access log; W-2 and W-5 held; the view dropped them; no audit row. My re-derived view equals reconcile_input/ event for event",
+   "action": "Report the 18/22 split."
+  },
+  {
+   "id": "F-08",
+   "severity": "note",
+   "location": "d5_summary.json marker_checks",
+   "what": "The summary's marker_checks block lists D5-reject and D5-rewrite only. D5-request's marker observations (rejected/absent 10/10, log-confirmed 10/10; marker_note trace_condition true 7, absent 3) appear only in run_configs.config_checks_observed and in the run records. The plan does not require them in that block.",
+   "evidence": "d5_summary.json keys",
+   "action": "Optional: add D5-request to that block for symmetry."
+  },
+  {
+   "id": "F-09",
+   "severity": "note",
+   "location": "git history: 7e05009 (2026-11-30 01:24) -> edfc9a0 (02:07)",
+   "what": "The D5 manifest was re-issued once after the first freeze commit and before any counted data. Only journal/wpd/tests/wpd_testlib.py changed among the D5 inputs (a test helper; the plan, cases, policies, runner and engine are unchanged). The commit message names it a freeze correction, and it adds one line to DECISIONS.md, which I did not read.",
+   "evidence": "git diff --stat 7e05009 edfc9a0; the D5 manifest diff is one line (wpd_testlib.py)",
+   "action": "Check that the D5 results note lists it as a section 10 deviation (manifest re-issue)."
+  },
+  {
+   "id": "F-10",
+   "severity": "note",
+   "location": "inputs.json environment; run.json barrier_env",
+   "what": "PILOT_GL_CF is set (the NDSS compose-file path). It is not one of the registered-env variables, so it is not an override under the plan's definition.",
+   "evidence": "PILOT_GL_CF=/root/overreach/pilot/testbed/compose.gl.yml; preflight env.set={} not_registered=[]",
+   "action": "none"
+  }
+ ]
+}

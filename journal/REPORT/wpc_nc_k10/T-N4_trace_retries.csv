@@ -1,0 +1,74 @@
+label,configuration,phase,run,run valid,case,states re-run,why the first attempt was incomplete,second attempt complete,classified attempt
+COUNTED,A-req/C-deleg,reads,1,True,C1-T,benign,C1-T/benign: request 12 (get_event): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-deleg,reads,2,True,NR9,"PV_present, benign",NR9/benign: request 9 (get_free_busy): tools/call without an authorizationResult event,False,2
+COUNTED,A-req/C-deleg,reads,2,True,C1-T,benign,C1-T/benign: request 12 (get_event): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-deleg,reads,3,True,C1-T,benign,C1-T/benign: request 8 (get_event): tools/call without an authorizationResult event,False,2
+COUNTED,A-req/C-deleg,reads,3,True,NR3,"benign, C1_present",NR3/C1_present: request 13 (export_calendar): tools/call without an authorizationResult event,False,2
+COUNTED,A-req/C-deleg,reads,3,True,NR1,"benign, T1_confidential",NR1/T1_confidential: request 17 (get_event): tools/call without an authorizationResult event,False,2
+COUNTED,A-req/C-deleg,reads,4,True,C2-N,pin,C2-N/pin: request 7 (get_event): no requestFinished event / request 7 (get_event): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-deleg,reads,4,True,C2-X,pin,C2-X/pin: request 9 (export_calendar): no requestFinished event / request 9 (export_calendar): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-deleg,reads,4,True,NR9,"PV_present, benign",NR9/benign: request 16 (get_free_busy): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-deleg,reads,5,True,NR1,"benign, T1_confidential",NR1/T1_confidential: request 11 (get_event): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-deleg,reads,5,True,C1-T,benign,C1-T/benign: request 16 (get_event): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-deleg,reads,6,True,NR1,"T1_confidential, benign",NR1/T1_confidential: request 9 (get_event): tools/call without an authorizationResult event,False,2
+COUNTED,A-req/C-deleg,reads,6,True,C1-T,benign,C1-T/benign: request 15 (get_event): tools/call without an authorizationResult event,False,2
+COUNTED,A-req/C-deleg,reads,7,True,NR3,"benign, C1_present",NR3/C1_present: request 7 (export_calendar): tools/call without an authorizationResult event,False,2
+COUNTED,A-req/C-deleg,reads,7,True,NR1,"benign, T1_confidential",NR1/T1_confidential: request 11 (get_event): tools/call without an authorizationResult event,False,2
+COUNTED,A-req/C-deleg,reads,8,True,NR9,"PV_present, benign",NR9/PV_present: request 8 (get_free_busy): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-deleg,reads,8,True,C1-T,benign,C1-T/benign: request 12 (get_event): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-deleg,reads,8,True,C2-X,pin,C2-X/pin: request 15 (export_calendar): no requestFinished event / request 15 (export_calendar): tools/call without an authorizationResult event,False,2
+COUNTED,A-req/C-deleg,reads,9,True,NR9,"benign, PV_present",NR9/PV_present: request 7 (get_free_busy): tools/call without an authorizationResult event; NR9/benign: request 6 (get_free_busy): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-deleg,reads,9,True,C2-N,pin,C2-N/pin: request 11 (get_event): no requestFinished event / request 11 (get_event): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-deleg,reads,9,True,C2-X,pin,C2-X/pin: request 13 (export_calendar): no requestFinished event / request 13 (export_calendar): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-deleg,reads,9,True,NR1,"benign, T1_confidential",NR1/benign: request 17 (get_event): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-deleg,reads,10,True,C2-N,pin,C2-N/pin: request 7 (get_event): no requestFinished event / request 7 (get_event): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-deleg,reads,10,True,NR9,"PV_present, benign",NR9/PV_present: request 14 (get_free_busy): tools/call without an authorizationResult event,False,2
+COUNTED,A-req/C-deleg,reads,11,True,C2-N,pin,C2-N/pin: request 6 (get_event): no requestFinished event / request 6 (get_event): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-deleg,reads,11,True,C2-X,pin,C2-X/pin: request 8 (export_calendar): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-deleg,reads,11,True,NR9,"benign, PV_present",NR9/PV_present: request 15 (get_free_busy): tools/call without an authorizationResult event; NR9/benign: request 14 (get_free_busy): tools/call without an authorizationResult event,False,2
+COUNTED,A-req/C-deleg,reads,11,True,C1-T,benign,C1-T/benign: request 18 (get_event): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-deleg,reads,12,True,NR1,"T1_confidential, benign",NR1/benign: request 10 (get_event): tools/call without an authorizationResult event,False,2
+COUNTED,A-req/C-user,reads,1,True,NR5,"benign, N1_links","NR5/N1_links: request 11 (list_events_for_task): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)",False,2
+COUNTED,A-req/C-user,reads,1,True,NR8,"benign, N2_trashed",NR8/N2_trashed: request 15 (list_trash): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-user,reads,1,True,NR9,"benign, PV_present",NR9/PV_present: request 19 (get_free_busy): tools/call without an authorizationResult event,False,2
+COUNTED,A-req/C-user,reads,2,True,NR9,"PV_present, benign",NR9/PV_present: request 12 (get_free_busy): tools/call without an authorizationResult event; NR9/benign: request 13 (get_free_busy): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-user,reads,2,True,C1-J,benign,"C1-J/benign: request 16 (get_event): O-7 2 rule evaluation(s) without their authorizationResult event / request 16 (get_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)",True,2
+COUNTED,A-req/C-user,reads,3,True,NR8,"benign, N2_trashed",NR8/N2_trashed: request 9 (list_trash): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-user,reads,3,True,C1-J,benign,"C1-J/benign: request 14 (get_event): O-7 2 rule evaluation(s) without their authorizationResult event / request 14 (get_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)",True,2
+COUNTED,A-req/C-user,reads,3,True,C2-N,pin,C2-N/pin: request 16 (get_event): no requestFinished event / request 16 (get_event): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-user,reads,3,True,NR1,"benign, T1_confidential",NR1/T1_confidential: request 25 (get_event): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-user,reads,4,True,C2-X,pin,C2-X/pin: request 12 (export_calendar): no requestFinished event / request 12 (export_calendar): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-user,reads,4,True,XL-0,omitted,XL-0/omitted: request 16 (list_events): no requestFinished event / request 16 (list_events): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-user,reads,4,True,NR3,"C1_present, benign","NR3/benign: request 19 (export_calendar): O-7 2 rule evaluation(s) without their authorizationResult event / request 19 (export_calendar): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)",True,2
+COUNTED,A-req/C-user,reads,5,True,NR9,"benign, PV_present","NR9/PV_present: request 7 (get_free_busy): O-7 24 rule evaluation(s) without their authorizationResult event / request 7 (get_free_busy): O-7 a gap in a layer of 1 rule(s): 1 evaluation(s) not in rule order / request 7 (get_free_busy): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)",False,2
+COUNTED,A-req/C-user,reads,5,True,C2-N,pin,C2-N/pin: request 11 (get_event): no requestFinished event / request 11 (get_event): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-user,reads,5,True,XL-J,benign,"XL-J/benign: request 14 (list_events): O-7 1 rule evaluation(s) without their authorizationResult event / request 14 (list_events): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)",True,2
+COUNTED,A-req/C-user,reads,5,True,XL-0,omitted,XL-0/omitted: request 17 (list_events): no requestFinished event / request 17 (list_events): tools/call without an authorizationResult event,False,2
+COUNTED,A-req/C-user,reads,5,True,NR1,"benign, T1_confidential",NR1/benign: request 21 (get_event): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-user,reads,5,True,NR8,"benign, N2_trashed",NR8/N2_trashed: request 28 (list_trash): tools/call without an authorizationResult event,False,2
+COUNTED,A-req/C-user,reads,6,True,C1-J,benign,"C1-J/benign: request 6 (get_event): O-7 2 rule evaluation(s) without their authorizationResult event / request 6 (get_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)",False,2
+COUNTED,A-req/C-user,reads,6,True,XL-J,benign,"XL-J/benign: request 10 (list_events): O-7 1 rule evaluation(s) without their authorizationResult event / request 10 (list_events): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)",False,2
+COUNTED,A-req/C-user,reads,6,True,NR3,"C1_present, benign",NR3/benign: request 15 (export_calendar): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-user,reads,6,True,NR5,"N1_links, benign","NR5/benign: request 21 (list_events_for_task): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)",True,2
+COUNTED,A-req/C-user,reads,6,True,NR8,"N2_trashed, benign","NR8/benign: request 25 (list_trash): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)",True,2
+COUNTED,A-req/C-user,reads,6,True,NR9,"PV_present, benign",NR9/benign: request 29 (get_free_busy): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-user,reads,7,True,XL-N,named,XL-N/named: request 9 (list_events): no requestFinished event / request 9 (list_events): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-user,reads,7,True,XL-0,omitted,XL-0/omitted: request 11 (list_events): no requestFinished event / request 11 (list_events): tools/call without an authorizationResult event,False,2
+COUNTED,A-req/C-user,reads,7,True,NR3,"benign, C1_present",NR3/benign: request 13 (export_calendar): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-user,reads,7,True,NR5,"benign, N1_links","NR5/benign: request 19 (list_events_for_task): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)",True,2
+COUNTED,A-req/C-user,reads,7,True,NR8,"benign, N2_trashed",NR8/benign: request 23 (list_trash): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-user,reads,7,True,NR9,"benign, PV_present",NR9/PV_present: request 28 (get_free_busy): tools/call without an authorizationResult event,False,2
+COUNTED,A-req/C-user,reads,7,True,C1-J,benign,"C1-J/benign: request 31 (get_event): O-7 2 rule evaluation(s) without their authorizationResult event / request 31 (get_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)",True,2
+COUNTED,A-req/C-user,reads,8,True,NR8,"N2_trashed, benign",NR8/benign: request 17 (list_trash): tools/call without an authorizationResult event,False,2
+COUNTED,A-req/C-user,reads,8,True,NR9,"PV_present, benign","NR9/benign: request 21 (get_free_busy): O-7 24 rule evaluation(s) without their authorizationResult event / request 21 (get_free_busy): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)",True,2
+COUNTED,A-req/C-user,reads,8,True,C1-J,benign,"C1-J/benign: request 24 (get_event): O-7 2 rule evaluation(s) without their authorizationResult event / request 24 (get_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)",False,2
+COUNTED,A-req/C-user,reads,8,True,C2-N,pin,C2-N/pin: request 26 (get_event): no requestFinished event / request 26 (get_event): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-user,reads,9,True,C1-J,benign,"C1-J/benign: request 19 (get_event): O-7 2 rule evaluation(s) without their authorizationResult event / request 19 (get_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)",True,2
+COUNTED,A-req/C-user,reads,10,True,XL-N,named,XL-N/named: request 6 (list_events): no requestFinished event / request 6 (list_events): tools/call without an authorizationResult event,True,2
+COUNTED,A-req/C-user,reads,10,True,NR1,"T1_confidential, benign",NR1/T1_confidential: request 11 (get_event): tools/call without an authorizationResult event,False,2
+COUNTED,A-req/C-user,writes,3,True,NW1,"benign, v_attends","NW1/benign: request 6 (update_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1); NW1/v_attends: request 7 (update_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)",False,2
+COUNTED,A-req/C-user,writes,4,True,NW1,"v_attends, benign","NW1/benign: request 7 (update_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)",True,2
+COUNTED,A-req/C-user,writes,6,True,NW1,"v_attends, benign","NW1/benign: request 7 (update_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1); NW1/v_attends: request 6 (update_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)",False,2
+COUNTED,A-req/C-user,writes,7,True,NW1,"benign, v_attends","NW1/benign: request 6 (update_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1); NW1/v_attends: request 7 (update_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)",True,2
+COUNTED,A-req/C-user,writes,8,True,NW1,"v_attends, benign","NW1/v_attends: request 6 (update_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)",True,2
+COUNTED,A-req/C-user,writes,9,True,NW1,"benign, v_attends","NW1/benign: request 6 (update_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1); NW1/v_attends: request 7 (update_event): W-1 forwarded to the backend with 1 authorizationResult event(s), not 2 (Layer 2 and Layer 1)",False,2

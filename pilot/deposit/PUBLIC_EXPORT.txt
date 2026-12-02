@@ -63,3 +63,51 @@
 - pilot/census3/coding/llm/raw
 - pilot/census3/validation/packets
 - pilot/census3/out/posthoc_coder2_blind_scan_*
+# internal: builds the anonymized review data deposit and holds the author identifiers it scans for
+- pilot/scripts/osf_bundle.sh
+- pilot/ideation/xmodel_*.py
+
+# ---- journal extension (E9 to E13 of the USENIX version): harnesses, frozen plans, analysis outputs ----
++ journal
+# internal planning, status, decisions, disclosure correspondence and design drafts
+- journal/README.md
+- journal/STATUS.md
+- journal/DECISIONS.md
+- journal/CHANGELOG.md
+- journal/08_EXTENSION_PLAN.md
+- journal/prior_art
+- journal/wp-a
+- journal/wp-c
+- journal/wp-d
+- journal/wp-f
+- journal/prereg/WPF_*
+# code-review records (the Nextcloud decision record PENDING_AUTHOR.md and the frozen operator guides in Vietnamese are kept,
+# because the tests read them; the Stuga guide is withheld below)
+- journal/**/REVIEW_*.md
+- journal/**/RECHECK*.md
+# cross-model audit bundles (conclusions are in TRIAGE.md and the result reports)
+- journal/REPORT/INTEGRITY_AUDIT_2026-12-01/XMODEL_*
+- journal/REPORT/INTEGRITY_AUDIT_2026-12-01/build_bundle.py
+- journal/REPORT/INTEGRITY_AUDIT_2026-12-01/BUNDLE_FILES.sha256
+- journal/REPORT/INTEGRITY_AUDIT_2026-12-01/00_FILE_MAP.md
+# E9 (Stuga): withheld until the vendor has responded to a private report about a candidate backend defect.
+# The shared Stuga modules that the Nextcloud harness imports (seed, db, policy derivation, policy gate) stay.
+# the Stuga freeze manifest (paths and SHA-256 only) stays public: the Nextcloud tests check against it, and it
+# commits to the withheld files' bytes
+- journal/prereg/WPC_STUGA_PLAN.md
+- journal/REPORT/wpc_stuga_k10
+- journal/REPORT/RESULTS_2026-11-28.md
+- journal/scripts/wpc_run.sh
+- journal/wpc/tests
+- journal/wpc/sim/fake_stuga.py
+- journal/wpc/sim/harness.py
+- journal/wpc/stuga/*.md
+- journal/wpc/stuga/cases.json
+- journal/wpc/stuga/adapter.py
+- journal/wpc/stuga/oracle.py
+- journal/wpc/stuga/state.py
+- journal/wpc/stuga/policies
+# the seeder's fixtures would point to the candidate defect: public_export.sh writes a stand-in from
+# pilot/deposit/public_overlay/ that keeps only the two helpers E10 imports (its frozen hash stays in both manifests)
+- journal/wpc/stuga/seed.py
+- pilot/deposit/public_overlay

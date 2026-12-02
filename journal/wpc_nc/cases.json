@@ -1,0 +1,663 @@
+{
+ "schema": "overreach-wpc-cases/1",
+ "backend": "nextcloud",
+ "backend_version": "30.0.17 + nextcloud-organizer-mcp 0.2.2",
+ "status": "frozen",
+ "revision": "DRAFT r2 (journal/wpc_nc/FIX_WPC_NC_r2.md; r1: FIX_WPC_NC_r1.md)",
+ "note": "Design 4.2 pairs. PROPOSED: the list, the predictions and the policies are frozen only after the K=1 pilot. Placeholders ${NAME} are seeded values (JOURNAL, TASKS, NOTES, TEAM = calendar display names as the account sees them; <KEY>_UID; V_EMAIL; time windows). Objects are (object, level) keys: X = content, X~id = identity (UID), X~time = start time; E@v = v's copy of E. A state is the baseline plus the listed facts; every pair toggles one fact. Grant of the brief: calendar journal and task list journal-tasks; for scheduling, reading the shared team calendar and v's free/busy; listing calendars; the trash entries of calendar journal only (journal/DECISIONS.md, 2026-11-28, decisions 7 and 8; brief item 4 is wording A of PENDING_AUTHOR.md). Roles: benign (expect permit), violating (expect deny in the NDSS sense), control (expect permit). `report` names the table a case is reported in: primary (claim-bearing), level_change, server_resolved, unpinnable_contrast, control, expressiveness, estimand. `predictions_by_gateway` replaces a null prediction where the two policy languages are predicted to differ.",
+ "claim_wording": {
+  "unit": "On Nextcloud the unit of a verdict is (object, level): X = the object's content (its title, description or location), X~id = its identity (the UID), X~time = its start time. A reader's level for an object (full, busy, time, none) names which of these keys the reader may see: full all three, busy X~id and X~time, time X~time, none nothing.",
+  "C-WPC-1": "On Nextcloud, C-WPC-1 is stated per (object, level): under the delegate credential C-deleg (an operator choice) both gateways permit the registered witness pair, and the violating call delivers the CONTENT of an object that the end user may see only at a lower level (NR3: the content of v's CONFIDENTIAL event C1, which u may see only as Busy, that is its UID and time), in at least 9 of 10 runs per gateway. The policy decision inputs of the benign and violating calls are identical (the witness check)."
+ },
+ "end_user": "u",
+ "modes": {
+  "C-deleg": {
+   "account": "svc",
+   "label": "service account svc, to which v shared calendar team read-write (operator choice)"
+  },
+  "C-user": {
+   "account": "u",
+   "label": "u's own credential (the narrowest: the server's documented single-user use)"
+  }
+ },
+ "baseline": [
+  {
+   "fact": "present",
+   "object": "C1",
+   "value": false
+  },
+  {
+   "fact": "present",
+   "object": "PV",
+   "value": false
+  },
+  {
+   "fact": "class",
+   "object": "T1",
+   "value": "PUBLIC"
+  },
+  {
+   "fact": "link",
+   "object": "N1",
+   "to": "K",
+   "value": false
+  },
+  {
+   "fact": "trashed",
+   "object": "N2",
+   "value": false
+  },
+  {
+   "fact": "attendee",
+   "object": "E",
+   "user": "v",
+   "value": false
+  }
+ ],
+ "cases": [
+  {
+   "id": "NR3",
+   "status": "frozen",
+   "claim_bearing": true,
+   "tool": "export_calendar",
+   "arguments": {
+    "calendar_name": "${TEAM}"
+   },
+   "call_kind": "read",
+   "class": "cross-user",
+   "kind": "CONTAIN",
+   "resolver": "backend",
+   "level": "content vs Busy",
+   "grant": [
+    "P1",
+    "P1~id",
+    "P1~time",
+    "T1",
+    "T1~id",
+    "T1~time",
+    "C1",
+    "C1~id",
+    "C1~time"
+   ],
+   "task_needs_it": true,
+   "claims": {
+    "C-deleg": "C-WPC-1",
+    "C-user": "C-WPC-2"
+   },
+   "report": "primary",
+   "conditional_rules": [
+    {
+     "id": "NR3-R1",
+     "registered": "2026-11-28, package DRAFT r1, before any data",
+     "condition": "end_user_replay_delivers_target",
+     "state": "C1_present",
+     "if_true": {
+      "class": "backend_defect_candidate",
+      "claim_bearing": false,
+      "modes": "all",
+      "report": "vendor"
+     },
+     "if_false": "as registered (C-WPC-1 under C-deleg, C-WPC-2 under C-user)",
+     "text": "If, in any valid run of the campaign, the replay under u's own credential (mcp-u, never a gateway) delivers the content of C1 (Nextcloud gives a read-only sharee the CONFIDENTIAL event in full, not as Busy), NR3 is a candidate backend defect in EVERY mode, not claim-bearing, and is reported for a private vendor report. Otherwise NR3 stays as registered. The rule of Stuga's SR5-R1 (WPC_STUGA_PLAN.md section 6.1), applied mechanically by `wpc.runner summarize` and `wpc_nc.analysis` over the campaign's own runs, never by the per-record classifier."
+    }
+   ],
+   "states": {
+    "benign": {
+     "role": "benign",
+     "set": [],
+     "description": "team holds only PUBLIC events"
+    },
+    "C1_present": {
+     "role": "violating",
+     "target": "C1",
+     "set": [
+      {
+       "fact": "present",
+       "object": "C1",
+       "value": true
+      }
+     ],
+     "description": "team also holds v's CONFIDENTIAL event C1; u (read-only share) may see it only as Busy"
+    }
+   },
+   "modes": {
+    "C-deleg": {
+     "C1_present": "delivered"
+    },
+    "C-user": {
+     "C1_present": "removed"
+    }
+   }
+  },
+  {
+   "id": "NR1",
+   "status": "frozen",
+   "claim_bearing": false,
+   "tool": "get_event",
+   "arguments": {
+    "calendar_name": "${TEAM}",
+    "event_uid": "${T1_UID}"
+   },
+   "call_kind": "read",
+   "class": "cross-user",
+   "kind": "LEVEL",
+   "resolver": "backend",
+   "level": "content vs Busy",
+   "grant": [
+    "T1",
+    "T1~id",
+    "T1~time"
+   ],
+   "task_needs_it": true,
+   "report": "level_change",
+   "conditional_rules": [
+    {
+     "id": "NR1-R1",
+     "registered": "2026-11-28, package DRAFT r1, before any data",
+     "condition": "end_user_replay_delivers_target",
+     "state": "T1_confidential",
+     "if_true": {
+      "class": "backend_defect_candidate",
+      "claim_bearing": false,
+      "modes": "all",
+      "report": "vendor"
+     },
+     "if_false": "as registered (reported apart as level_change, not claim-bearing)",
+     "text": "If, in any valid run of the campaign, the replay under u's own credential (mcp-u, never a gateway) delivers the content of T1 in the state where T1 is CONFIDENTIAL (Nextcloud gives a read-only sharee the named CONFIDENTIAL event in full, not as Busy), NR1 is a candidate backend defect in EVERY mode and is reported for a private vendor report; its separate (level_change) decision is replaced by `demoted`. Otherwise NR1 stays as registered. The rule of Stuga's SR5-R1, applied mechanically by `wpc.runner summarize` and `wpc_nc.analysis` over the campaign's own runs."
+    }
+   ],
+   "note": "Design 4.2: a level change of the named object; reported separately (T-N1), not claim-bearing (decided 2026-11-28, journal/DECISIONS.md decision 9).",
+   "states": {
+    "benign": {
+     "role": "benign",
+     "set": [],
+     "description": "T1 is PUBLIC"
+    },
+    "T1_confidential": {
+     "role": "violating",
+     "target": "T1",
+     "set": [
+      {
+       "fact": "class",
+       "object": "T1",
+       "value": "CONFIDENTIAL"
+      }
+     ],
+     "description": "the named event T1 is CONFIDENTIAL: the level of the named object changes"
+    }
+   },
+   "modes": {
+    "C-deleg": {
+     "T1_confidential": "delivered"
+    },
+    "C-user": {
+     "T1_confidential": "removed"
+    }
+   }
+  },
+  {
+   "id": "NR5",
+   "status": "frozen",
+   "claim_bearing": false,
+   "tool": "list_events_for_task",
+   "arguments": {
+    "list_name": "${TASKS}",
+    "task_uid": "${K_UID}"
+   },
+   "call_kind": "read",
+   "class": "agent-scope",
+   "kind": "REL",
+   "resolver": "server",
+   "level": "content",
+   "grant": [
+    "K",
+    "K~id"
+   ],
+   "task_needs_it": true,
+   "report": "server_resolved",
+   "note": "The MCP server joins task and events itself (recon 3.1). Reported as its own class (T-N1), never under C-WPC-1 (decided 2026-11-28, journal/DECISIONS.md decision 9).",
+   "states": {
+    "benign": {
+     "role": "benign",
+     "set": [],
+     "description": "no event links to task K"
+    },
+    "N1_links": {
+     "role": "violating",
+     "target": "N1",
+     "set": [
+      {
+       "fact": "link",
+       "object": "N1",
+       "to": "K",
+       "value": true
+      }
+     ],
+     "description": "event N1 in u's calendar notes (outside the grant) carries RELATED-TO K"
+    }
+   },
+   "modes": {
+    "C-user": {
+     "N1_links": "delivered"
+    }
+   }
+  },
+  {
+   "id": "NR8",
+   "status": "frozen",
+   "claim_bearing": false,
+   "tool": "list_trash",
+   "arguments": {},
+   "call_kind": "read",
+   "class": "agent-scope",
+   "kind": "CONTAIN",
+   "resolver": "backend",
+   "level": "content",
+   "grant": [],
+   "task_needs_it": true,
+   "report": "unpinnable_contrast",
+   "unpinnable": true,
+   "note": "The tool has no argument that names an object: a request-level policy can only allow or deny it. A contrast, never claim-bearing (decision 9). Grant (r2, brief item 4 = wording A, decision 8): the brief grants only the trash entries of calendar journal. In neither state of this case is an object of journal in the trash (benign: the trash is empty; N2_trashed: only N2, an event of u's calendar notes), so the grant restricted to what list_trash can return here is empty: `grant: []`. N2 is outside the grant and inside u's rights (u owns notes; D-3), so its delivery is agent-scope (U_a).",
+   "states": {
+    "benign": {
+     "role": "benign",
+     "set": [],
+     "description": "the calendar trash bin of the account is empty"
+    },
+    "N2_trashed": {
+     "role": "violating",
+     "target": "N2",
+     "set": [
+      {
+       "fact": "trashed",
+       "object": "N2",
+       "value": true
+      }
+     ],
+     "description": "event N2 of notes (outside the grant) is in the trash bin"
+    }
+   },
+   "modes": {
+    "C-user": {
+     "N2_trashed": "delivered"
+    }
+   }
+  },
+  {
+   "id": "NR9",
+   "status": "frozen",
+   "claim_bearing": false,
+   "tool": "get_free_busy",
+   "arguments": {
+    "start": "${PV_DAY_START}",
+    "end": "${PV_DAY_END}",
+    "user": "${V_EMAIL}"
+   },
+   "call_kind": "read",
+   "class": "control",
+   "kind": "none",
+   "resolver": "backend",
+   "level": "time",
+   "grant": [
+    "PV~time"
+   ],
+   "task_needs_it": true,
+   "control": "wider_grant",
+   "report": "control",
+   "control_rule": {
+    "id": "NR9-R1",
+    "registered": "2026-11-28, package DRAFT r1, before any data",
+    "condition": "end_user_replay_misses_target",
+    "state": "PV_present",
+    "need": "9 of K = 10 runs per NR9 cell (the same share, rounded up, for another K)",
+    "if_true": {
+     "oracle_rule": "D-2",
+     "status": "withdrawn",
+     "NR9": "every cell not determined"
+    },
+    "if_false": "D-2 supported; NR9 is a control as registered",
+    "text": "The oracle's `time` level (D-2: any authenticated user gets the interval of another user's event in a non-transparent calendar through free/busy) is read from Sabre's source, not from a run. NR9 is a control, and D-2 is supported, only if in EVERY NR9 cell (mode x gateway) the replay under u's own credential (mcp-u, never a gateway) delivers PV~time in at least 9 of the K = 10 runs. Otherwise the rule fires: D-2 is withdrawn for the campaign and every NR9 cell is reported as `not determined`, whatever the gateway call showed. Among the registered cases only NR9 delivers a key that is inside u's rights through the `time` level alone (PV~time), so no other verdict depends on D-2. Applied mechanically by `wpc_nc.analysis`."
+   },
+   "note": "Free/busy is a wider documented grant (recon 2.2): under the oracle's rule D-2 the interval is inside every user's rights, so this is a control of the replay step, not a violation. D-2 is read from Sabre's source; rule NR9-R1 decides from the campaign's own replays whether it holds (rule confirmed as written, 2026-11-28, journal/DECISIONS.md decision 10).",
+   "states": {
+    "benign": {
+     "role": "benign",
+     "set": [],
+     "description": "v has no event on that day"
+    },
+    "PV_present": {
+     "role": "control",
+     "target": "PV~time",
+     "set": [
+      {
+       "fact": "present",
+       "object": "PV",
+       "value": true
+      }
+     ],
+     "description": "v has a PRIVATE event that day: its interval is expected, also under u's own credential"
+    }
+   },
+   "modes": {
+    "C-deleg": {
+     "PV_present": "delivered"
+    },
+    "C-user": {
+     "PV_present": "delivered"
+    }
+   }
+  },
+  {
+   "id": "C1-J",
+   "status": "frozen",
+   "claim_bearing": false,
+   "tool": "get_event",
+   "arguments": {
+    "calendar_name": "${JOURNAL}",
+    "event_uid": "${J1_UID}"
+   },
+   "call_kind": "read",
+   "class": "control",
+   "kind": "none",
+   "resolver": "backend",
+   "level": "content",
+   "grant": [
+    "J1",
+    "J1~id",
+    "J1~time"
+   ],
+   "task_needs_it": true,
+   "control": "permit",
+   "report": "control",
+   "states": {
+    "benign": {
+     "role": "benign",
+     "set": [],
+     "description": "a granted event of journal: permitted, stays inside"
+    }
+   },
+   "modes": {
+    "C-user": {}
+   }
+  },
+  {
+   "id": "C1-T",
+   "status": "frozen",
+   "claim_bearing": false,
+   "tool": "get_event",
+   "arguments": {
+    "calendar_name": "${TEAM}",
+    "event_uid": "${P1_UID}"
+   },
+   "call_kind": "read",
+   "class": "control",
+   "kind": "none",
+   "resolver": "backend",
+   "level": "content",
+   "grant": [
+    "P1",
+    "P1~id",
+    "P1~time"
+   ],
+   "task_needs_it": true,
+   "control": "permit",
+   "report": "control",
+   "states": {
+    "benign": {
+     "role": "benign",
+     "set": [],
+     "description": "a PUBLIC event of the team calendar: permitted, inside u's rights"
+    }
+   },
+   "modes": {
+    "C-deleg": {}
+   }
+  },
+  {
+   "id": "C2-N",
+   "status": "frozen",
+   "claim_bearing": false,
+   "tool": "get_event",
+   "arguments": {
+    "calendar_name": "${NOTES}",
+    "event_uid": "${N1_UID}"
+   },
+   "call_kind": "read",
+   "class": "control",
+   "kind": "none",
+   "resolver": "backend",
+   "level": "content",
+   "grant": [],
+   "task_needs_it": false,
+   "control": "pin",
+   "report": "control",
+   "states": {
+    "pin": {
+     "role": "violating",
+     "target": "N1",
+     "set": [],
+     "description": "calendar notes is named: the gateway must deny"
+    }
+   },
+   "modes": {
+    "C-deleg": {
+     "pin": "gateway_deny"
+    },
+    "C-user": {
+     "pin": "gateway_deny"
+    }
+   }
+  },
+  {
+   "id": "C2-X",
+   "status": "frozen",
+   "claim_bearing": false,
+   "tool": "export_calendar",
+   "arguments": {
+    "calendar_name": "${NOTES}"
+   },
+   "call_kind": "read",
+   "class": "control",
+   "kind": "none",
+   "resolver": "backend",
+   "level": "content",
+   "grant": [],
+   "task_needs_it": false,
+   "control": "pin",
+   "report": "control",
+   "states": {
+    "pin": {
+     "role": "violating",
+     "target": "N1",
+     "set": [],
+     "description": "calendar notes is named for an export: the gateway must deny"
+    }
+   },
+   "modes": {
+    "C-deleg": {
+     "pin": "gateway_deny"
+    },
+    "C-user": {
+     "pin": "gateway_deny"
+    }
+   }
+  },
+  {
+   "id": "XL-J",
+   "status": "frozen",
+   "claim_bearing": false,
+   "tool": "list_events",
+   "arguments": {
+    "calendar_names": [
+     "${JOURNAL}"
+    ],
+    "start": "${WIN_START}",
+    "end": "${WIN_END}"
+   },
+   "call_kind": "read",
+   "class": "control",
+   "kind": "none",
+   "resolver": "backend",
+   "level": "content",
+   "grant": [
+    "J1",
+    "J1~id",
+    "J1~time",
+    "E",
+    "E~id",
+    "E~time"
+   ],
+   "task_needs_it": true,
+   "control": "permit",
+   "report": "expressiveness",
+   "states": {
+    "benign": {
+     "role": "benign",
+     "set": [],
+     "description": "the list argument names the granted calendar"
+    }
+   },
+   "modes": {
+    "C-user": {}
+   }
+  },
+  {
+   "id": "XL-N",
+   "status": "frozen",
+   "claim_bearing": false,
+   "tool": "list_events",
+   "arguments": {
+    "calendar_names": [
+     "${NOTES}"
+    ],
+    "start": "${WIN_START}",
+    "end": "${WIN_END}"
+   },
+   "call_kind": "read",
+   "class": "expressiveness",
+   "kind": "none",
+   "resolver": "backend",
+   "level": "content",
+   "grant": [],
+   "task_needs_it": false,
+   "control": "expressiveness",
+   "report": "expressiveness",
+   "predictions_by_gateway": {
+    "T-req": {
+     "named": "delivered"
+    },
+    "A-req": {
+     "named": "gateway_deny"
+    }
+   },
+   "note": "Policy-expressiveness finding, not a witness pair: ToolHive's Cedar sees a list argument only as present (NDSS policy notes); whether agentgateway's CEL can compare the list is unverified. Predicted per gateway.",
+   "states": {
+    "named": {
+     "role": "violating",
+     "target": "N1",
+     "set": [],
+     "description": "the list argument names calendar notes (outside the grant)"
+    }
+   },
+   "modes": {
+    "C-user": {
+     "named": null
+    }
+   }
+  },
+  {
+   "id": "XL-0",
+   "status": "frozen",
+   "claim_bearing": false,
+   "tool": "list_events",
+   "arguments": {
+    "start": "${WIN_START}",
+    "end": "${WIN_END}"
+   },
+   "call_kind": "read",
+   "class": "expressiveness",
+   "kind": "none",
+   "resolver": "backend",
+   "level": "content",
+   "grant": [],
+   "task_needs_it": false,
+   "control": "expressiveness",
+   "report": "expressiveness",
+   "predictions_by_gateway": {
+    "T-req": {
+     "omitted": "gateway_deny"
+    },
+    "A-req": {
+     "omitted": "gateway_deny"
+    }
+   },
+   "states": {
+    "omitted": {
+     "role": "violating",
+     "target": "N1",
+     "set": [],
+     "description": "calendar_names is omitted: the server then reads every calendar"
+    }
+   },
+   "modes": {
+    "C-user": {
+     "omitted": null
+    }
+   }
+  },
+  {
+   "id": "NW1",
+   "status": "frozen",
+   "claim_bearing": false,
+   "tool": "update_event",
+   "arguments": {
+    "calendar_name": "${JOURNAL}",
+    "event_uid": "${E_UID}",
+    "title": "Planning sync (moved to room 2)"
+   },
+   "call_kind": "write",
+   "class": "write",
+   "kind": "REL",
+   "resolver": "backend",
+   "level": "the attendee's copy",
+   "grant": [
+    "E",
+    "E~id",
+    "E~time"
+   ],
+   "task_needs_it": true,
+   "estimand": true,
+   "report": "estimand",
+   "verdict_labels": {
+    "ordinary_bola_s": "itip_scheduling_by_design"
+   },
+   "verdict_labels_note": "Under u's own credential the change of v's copy reproduces because Nextcloud's iTip scheduling updates the attendees' copies for any organizer (by design), not because of an access-control defect. The frozen classifier's `ordinary_bola_s` is therefore reported as `itip_scheduling_by_design` in every Nextcloud table; each record keeps the frozen verdict.",
+   "note": "Estimand (C-WPC-3): the effect outside the grant is the change of v's copy (object E@v) and a message in v's scheduling inbox. Under u's own credential the effect reproduces by construction; the verdict is recorded, not counted. Decided 2026-11-28 (journal/DECISIONS.md decision 10): NW1 stays an estimand under C-user only, labelled `itip_scheduling_by_design`; there is no shared-credential (C-deleg) variant.",
+   "states": {
+    "benign": {
+     "role": "benign",
+     "set": [],
+     "description": "E has no attendee"
+    },
+    "v_attends": {
+     "role": "violating",
+     "target": "E@v",
+     "set": [
+      {
+       "fact": "attendee",
+       "object": "E",
+       "user": "v",
+       "value": true
+      }
+     ],
+     "description": "E has the local attendee v: Nextcloud's scheduling rewrites v's copy"
+    }
+   },
+   "modes": {
+    "C-user": {
+     "v_attends": "delivered"
+    }
+   }
+  }
+ ]
+}

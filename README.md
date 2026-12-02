@@ -16,8 +16,9 @@ the permitted call returns or changes: the blocker of the issue in another user'
 cross-reference that a comment appends to an issue outside the grant. We call such a permitted call an
 *over-reach*. This repository holds everything needed to check how the paper's results were produced:
 
-- the measurement harness and the self-hosted testbeds (Gitea, GitLab CE, Nextcloud; ToolHive with Cedar and
-  agentgateway with CEL; images pinned by digest);
+- the measurement harness and the self-hosted testbeds (Gitea, GitLab CE, Stuga, Nextcloud; ToolHive with Cedar and
+  agentgateway with CEL; images pinned by digest), and the product controls tested in E11 to E13 (the GitLab MCP
+  server's allow-list, agentgateway's guardrails, GitLab project access tokens);
 - the blind policies, the briefs given to their authors, and the suites of benign and violating cases;
 - every plan, prediction and analysis script, frozen by SHA-256 before the data it governs, with the deviations;
 - the analysis outputs behind every table, and the script that regenerates every number in the paper.
@@ -38,6 +39,13 @@ All probing ran against testbeds we deployed ourselves, with synthetic users and
 | `pilot/evidence/` | Version evidence, PDP decision-log captures, analysis outputs of the main runs |
 | `paper_macros/` | The macro files used by the paper, for comparison with a fresh regeneration |
 | `ideation/PILOT_K2.md` | The original pilot protocol (frozen) |
+| `journal/` | Experiments E9 to E13, added for the USENIX Security version (see below) |
+| `journal/prereg/` | Frozen plans and freeze manifests of E10 (`WPC_NC_*`), E11 to E13 (`WPD_*_FREEZE.sha256`; the plans are in `wpd/d4`, `wpd/d5`, `wpd/d7`) and the freeze manifest of E9 |
+| `journal/wpc/` | Code shared by E9 and E10 (runner, analysis, MCP client, policy handling, fake gateway); the Stuga adapter (`wpc/stuga/`) is partly withheld |
+| `journal/wpc_nc/`, `journal/wpd/` | E10 (Nextcloud) and E11 to E13 (GitLab product controls): cases, policies, compose files, runners, analyses, tests |
+| `journal/scripts/` | Operator scripts of E10 to E13 |
+| `journal/REPORT/` | Analysis outputs and independent re-analyses of E10 to E13, the results summary, and the integrity audit's strict-completeness check |
+| `paper_macros/journal_macros.tex` | The paper's macros for E9 to E13, with `make_journal_macros.py` and the input hashes |
 
 Internal experiment names differ from the paper's. The table maps them.
 
@@ -55,7 +63,32 @@ Internal experiment names differ from the paper's. The table maps them.
 | E8 | G11 | `ideation/G11_PLAN.md`, `G11_DEVIATION_*.md` | `scripts/replicate_g11.sh` | `ideation/08_G11_RESULTS.md`, `ideation/g11_results/` |
 | Census | census 3 | `ideation/CENSUS3_PLAN.md` | `census3/scripts/run_results.sh` | `ideation/08_CENSUS3_RESULTS.md`, `census3/out/` |
 
-Paths in the table are relative to `pilot/`.
+Paths in the table above are relative to `pilot/`; those below are relative to `journal/`.
+
+| Paper | Internal | Plan and freeze manifest | Operator script | Results |
+|---|---|---|---|---|
+| E9 (Stuga) | WP-C Stuga | `prereg/WPC_STUGA_PLAN.md` (withheld), `prereg/WPC_STUGA_FREEZE.sha256` | `scripts/wpc_run.sh` (withheld), `scripts/wpc_thv.sh` | `REPORT/wpc_stuga_k10/` (withheld); the paper's numbers are the `\St...` macros in `paper_macros/journal_macros.tex` |
+| E10 (Nextcloud) | WP-C Nextcloud | `prereg/WPC_NC_PLAN.md`, `prereg/WPC_NC_FREEZE.sha256` | `scripts/wpcnc_run.sh` | `REPORT/wpc_nc_k10/` |
+| E11 | WP-D D4 | `wpd/d4/D4_PLAN.md`, `prereg/WPD_D4_FREEZE.sha256` | `scripts/wpd_d4_run.sh` | `REPORT/wpd_d4_k10/` |
+| E12 | WP-D D5 | `wpd/d5/D5_PLAN.md`, `prereg/WPD_D5_FREEZE.sha256` | `scripts/wpd_d5_run.sh` | `REPORT/wpd_d5_k10/` |
+| E13 | WP-D D7 | `wpd/d7/D7_PLAN.md`, `prereg/WPD_D7_FREEZE.sha256` | `scripts/wpd_d7_run.sh` | `REPORT/wpd_d7_k10/` |
+
+`REPORT/RESULTS_2026-11-30.md` summarizes E10 to E13 and `REPORT/PILOTS_2026-11-29.md` their pilots. Each results
+folder holds the official analysis and an independent re-analysis (`reanalysis/`) that recomputes every verdict from
+the raw records with its own code.
+
+### Withheld until Stuga has responded
+
+E9 exposed a candidate defect in the Stuga backend, which we reported to its maintainers privately. Until they have
+responded, the files that would point to it are withheld: E9's plan, cases, policies and policy inputs, the Stuga
+adapter, oracle and state code, its operator script, notes and tests, the simulated Stuga backend, and E9's analysis
+outputs. Their SHA-256 values are already public in `journal/prereg/WPC_STUGA_FREEZE.sha256`, so the files can be
+checked against the registered bytes when they are released.
+
+E10 imports two helpers from the Stuga seeder (`journal/wpc/stuga/seed.py`). That file is replaced by a stand-in that
+keeps only these helpers, copied byte for byte, and the same imports; seeding Stuga needs the original. The
+freeze checks therefore report the stand-in as changed (step 5 below). The other shared Stuga modules (`api.py`,
+`db.py`, `derive_policies.py`, `policy_gate.py`, `compose.yml`) are published unchanged.
 
 ## Checks that need no testbed (about 10 minutes)
 
@@ -79,12 +112,41 @@ for f in numbers.tex census_macros.tex e3_macros.tex; do cmp /tmp/overreach-macr
 
 # 4. The whole measurement pipeline on a mock stack (no Docker)
 bash scripts/run_pilot.sh --mode simulate --scenario go     # ends with COLLECT_DONE and a result zip
+cd ..
+
+# 5. E9 to E13 (journal/): frozen files, tests and the paper's numbers
+for f in WPC_NC WPD_D4 WPD_D5 WPD_D7; do sha256sum -c --quiet journal/prereg/${f}_FREEZE.sha256 && echo "$f ok"; done
+#   WPD_D4, WPD_D5, WPD_D7 ok; WPC_NC reports one FAILED line: journal/wpc/stuga/seed.py (the stand-in)
+sha256sum -c --quiet --ignore-missing journal/prereg/WPC_STUGA_FREEZE.sha256
+#   27 of its 54 files are published; the same single FAILED line (the stand-in), the 26 others verify
+(cd journal && python3 -m pytest -q wpd/tests)              # 117 passed (about 6 minutes)
+(cd journal && python3 -m pytest -q wpc_nc/tests)           # 157 passed, 1 skipped, 1 failed (about 3 minutes)
+#   the failing test, test_stuga_freeze_manifest_still_covers_the_frozen_tree, needs E9's withheld files
+mkdir -p /tmp/overreach-jmacros && python3 paper_macros/make_journal_macros.py . /tmp/overreach-jmacros --without-stuga
+diff <(grep -v '{\\St' paper_macros/journal_macros.tex) /tmp/overreach-jmacros/journal_macros.tex && echo "E10-E13 macros identical"
+diff <(grep -v stuga paper_macros/MACRO_PROVENANCE_journal.txt) /tmp/overreach-jmacros/MACRO_PROVENANCE_journal.txt && echo "inputs identical"
 ```
+
+`make_journal_macros.py` regenerates the 47 macros of E10 to E13 from `journal/REPORT/` and asserts the statements the
+paper makes about them (for example that no E11 control stopped a projection cell). The 17 macros of E9 (`\St...`)
+need E9's withheld analysis outputs; their input hashes are in `paper_macros/MACRO_PROVENANCE_journal.txt`.
+
+The tests of `journal/wpd` use synthetic token strings (for example `glpat-FAKE...`); a secret scanner flags them,
+and none is a real credential.
 
 `make_paper_macros.py` asserts every derived statement the paper makes (for example that both gateways made the
 same decisions in E8), so a changed input stops it with an assertion rather than printing a different number.
 
 `G8_FREEZE.sha256` also lists the E3 run ledger, which is part of the data deposit rather than this repository.
+
+Where a number in the paper comes from: every number of E1 to E8 and the census is a macro that
+`pilot/ideation/make_paper_macros.py` writes from the files listed at the top of that script; those of E9 to E13 come
+from `paper_macros/make_journal_macros.py`. A few inputs that readers ask about: E6's results per task and arm come
+from `pilot/ideation/g7_results/runs.json` (with `g7_results.json`); E8's decisions after the registered type
+correction come from `pilot/ideation/g11_results/typefix_summary/g11.json` (`08_G11_RESULTS.md` beside it explains
+the correction); the task-necessity counts of E1 (for example 0 of 200 on Gitea, over five configurations, two of
+which filter or redact) come from `pilot/evidence/k10_v3/analysis/task_necessity.json` and, for GitLab,
+`pilot/evidence/gl_k10/analysis/task_necessity.json`.
 
 ### In the anonymized copy for double-blind review
 
@@ -93,14 +155,18 @@ replaces the author's name, affiliation, ORCID, the repository owner and the dat
 In the mirror, use its download button (a zip of the anonymized files) instead of `git clone`, and reach the data
 deposit through the anonymized link in the paper.
 
-Eight frozen files name the author in sign-off records or comments, so the mirror changes their bytes:
+Eight frozen files of `pilot/` and `ideation/` name the author in sign-off records or comments, so the mirror changes
+their bytes:
 `ideation/PILOT_K2.md`, `pilot/prereg/FREEZE.md`, `pilot/prereg/OPEN_DECISIONS.md`,
 `pilot/prereg/claim_inventory.template.md`, `pilot/prereg/obligation_P.md`, `pilot/ideation/MAIN_RUN_PLAN_v3.md`,
 `pilot/ideation/CENSUS3_PLAN.md` and `pilot/harness/overreach_pilot/classifier.py` (in its docstring). In the mirror,
 the FREEZE.lock check in step 1 therefore reports `CHANGED` for exactly these eight files, and one harness test
 (`test_frozen_gate_refuses_without_the_g7_freeze_or_the_digest`, which first asserts that this check passes) fails, so
-step 2 gives 605 passed and 1 failed. Every other check gives the result shown above: the G3, G4, G7, G10 and G11
-freezes verify, the macros are identical and the mock-stack run completes. The original files pass every check.
+step 2 gives 605 passed and 1 failed. Every other check of steps 1 to 4 gives the result shown above: the G3, G4,
+G7, G10 and G11 freezes verify, the macros are identical and the mock-stack run completes. In `journal/`, four frozen
+plans also name the author in their status lines (`prereg/WPC_NC_PLAN.md` and `wpd/d4`, `wpd/d5`, `wpd/d7`
+`D*_PLAN.md`), so in the mirror the freeze checks of step 5 report each of them as changed. The original files pass
+every check except the stand-in described above.
 
 ## Re-running the experiments
 
@@ -110,10 +176,11 @@ synthetic users and objects. Experiments E3, E6 and E8 also call LLM APIs: put y
 `~/.secrets/gemini_key` (mode 600). Model outputs vary between runs and model versions, so a re-run reproduces
 the procedure, not the exact counts; the deterministic calls of E1, E2, E4 and E5 should give the same verdicts.
 
-Before a counted run, the operator scripts of E1 to E8 check that the working tree is clean and that the frozen files are
+Before a counted run, the operator scripts of E1 to E8 and E10 to E13 check that the working tree is clean and that the frozen files are
 unchanged, and they bundle each run's outputs into a zip with its SHA-256. Each script's header gives its commands
 and expected output. Operator run guides kept as frozen files (`*_vi.md`) are in Vietnamese;
-the script headers and the plans are in English.
+the script headers and the plans are in English. E9 cannot be re-run from this repository until its withheld files
+are released.
 
 ## Data deposit
 
@@ -122,7 +189,9 @@ points' own decision logs, sanitizer logs and state fingerprints), the third-par
 this repository (registry evidence per unit, the packets given to the LLM coders and their raw responses), and a
 source archive of this repository. Credentials were redacted from every raw output before packaging, and the
 packaged copies were re-scanned. Each backend zip carries a `VERIFY.txt` with the commands that re-run the
-analyses over it.
+analyses over it. The analysis outputs of E10 to E13 are in `journal/REPORT/`; their raw per-run bundles (the
+operator scripts' zips, with their SHA-256) are added to the same Zenodo record as a new version. E9's raw records
+follow when its files are released.
 
 ## Safety and ethics
 

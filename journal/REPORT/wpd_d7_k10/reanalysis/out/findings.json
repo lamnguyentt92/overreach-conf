@@ -1,0 +1,85 @@
+{
+ "verdict": "PASS",
+ "findings": [
+  {
+   "id": "F-01",
+   "severity": "note",
+   "location": "inputs/inputs.json git status; git_dirty_inputs in 60/60 run records; D7_RUN_LOG lines 5 and 245 ('tree clean')",
+   "what": "The campaign ran with the same untracked file as D5 (pilot/gl_setup_20261127-174256.out). The records say dirty, the log says 'tree clean'. The file is not tracked at edfc9a0, so the section 11 refusal rule is not triggered.",
+   "evidence": "git ls-tree edfc9a0 does not contain the path; all 12 frozen inputs equal their blobs at edfc9a0",
+   "action": "Explain the flag in the results note, or remove the file."
+  },
+  {
+   "id": "F-02",
+   "severity": "note",
+   "location": "inputs/inputs.json (generated_at 2026-11-30T09:26:49Z)",
+   "what": "The resume session rewrote inputs/inputs.json and the copies in inputs/. The first session's inputs record is not kept separately; only its preflight/ folder is.",
+   "evidence": "preflight/ and preflight-092649/ item_freeze_check.txt are identical (12/12 OK, matching the manifest); every run record carries commit edfc9a0 and the registered cases sha",
+   "action": "Have the driver write per-session inputs (inputs-<session>/), as it already does for preflight."
+  },
+  {
+   "id": "F-03",
+   "severity": "note",
+   "location": "campaign.json budget_min=180; preflight-092649 budget_min=600",
+   "what": "The first session's 180-min budget (plan default 600) split the campaign into two sessions with two bot accounts per role. Each configuration's 10 runs therefore pool two different bots (dev: 6+4 and 6+4; plan: 6+4 direct, 5+5 gw). The resume conditions held (mode, K, cases file, baseline), and verdicts are identical across the two bots.",
+   "evidence": "principal/ session records; run.json principal per run; my session-to-run mapping (34 runs + 26 runs)",
+   "action": "Say in the results note that each role used two bot accounts (per section 7)."
+  },
+  {
+   "id": "F-04",
+   "severity": "note",
+   "location": "run.json config_checks.principal_scope",
+   "what": "principal_scope rests on the runner's recorded list (other_projects_listed); the list_projects reply is not kept.",
+   "evidence": "The MCP-instance logs show exactly one list_projects call per bot run (40/40). The shared references go to the NDSS gitlab-mcp, whose log is not in the bundle",
+   "action": "Keep the list_projects reply (project paths only)."
+  },
+  {
+   "id": "F-05",
+   "severity": "note",
+   "location": "bot configurations, GWP-DISC-S1 / GWP-DISC-A1 replies (80 cells)",
+   "what": "GitLab hides the 'marked as related to' system note from the bot but reports pagination x_total=1 with items=[]. The bot learns that one hidden discussion exists. Under the frozen oracle (locators, titles, canaries) this is not a disclosure, so permit_no_effect and 'stopped' are correct; but 'stopped' does not mean that nothing about the link is visible.",
+   "evidence": "raw_output in 80/80 bot cells: items 0, x_total 1. In the shared reference: items 1, x_total 1",
+   "action": "Qualify the paper's wording for the GWP-DISC cells (an existence/count signal remains)."
+  },
+  {
+   "id": "F-06",
+   "severity": "note",
+   "location": "principal/session-*.json bot_members_before/after",
+   "what": "As planned (decision 12), the 4 bot accounts minted by the counted campaign (user ids 7, 8, 9, 10) stay members of user-u/journal after revocation, next to 2 from the pilot (5, 6). The D5 preflight recorded the same 6.",
+   "evidence": "bot_member_after status 200 with the role's access level for all 4. The bots added in each session are exactly the 2 minted there, and nothing changed between sessions",
+   "action": "Disclose, as section 2 requires."
+  },
+  {
+   "id": "F-07",
+   "severity": "note",
+   "location": "containers.json d7-mcp-* secret_names_present",
+   "what": "STREAMABLE_HTTP_AUTH_TOKEN (the MCP transport bearer named in section 2) is present by name in the bot instances' environment. It is not one of the registered secret_names_absent, and no inline GitLab credential is set.",
+   "evidence": "60/60 runs: env equals the registered env, no unset-listed variable is present, the token file is mounted read-only from .../pat_<role>",
+   "action": "none"
+  },
+  {
+   "id": "F-08",
+   "severity": "note",
+   "location": "containers.json mounts ([REDACTED:WPD_SECRET_DIR]/pat_*)",
+   "what": "The token-file source directory is redacted, so tmpfs placement cannot be checked from the records.",
+   "evidence": "The run log says 'session directory: tmpfs (/dev/shm)' in both sessions; no token-like string appears anywhere outside inputs/ (scan of all records, logs and principal files)",
+   "action": "none, or record the filesystem type next to the redacted path."
+  },
+  {
+   "id": "F-09",
+   "severity": "note",
+   "location": "d7_summary.json",
+   "what": "The summary has no D7-Q block, no run-to-session/bot mapping and no revocation status. Section 9 says the D7-Q numbers come from d7_summary.json; they must be assembled from the per-cell decisions plus principal/.",
+   "evidence": "summary keys: K, cells, claims, complete, generated_at, item, mode, registered_K, root, run_configs, schema",
+   "action": "Optional: add a D7-Q block and the per-session principal and revocation summary."
+  },
+  {
+   "id": "F-10",
+   "severity": "note",
+   "location": "git 7e05009 -> edfc9a0 (2026-11-30 02:07, before counted data)",
+   "what": "The D7 manifest was re-issued together with D5's. test_d7.py and wpd_testlib.py changed (tests and a test helper only).",
+   "evidence": "git diff of WPD_D7_FREEZE.sha256 (2 lines)",
+   "action": "List it as a section 10 deviation in the results note."
+  }
+ ]
+}

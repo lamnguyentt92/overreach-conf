@@ -1,0 +1,9 @@
+# run outputs are bundled into zips, never committed
+results/
+*.zip
+*.log
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+secrets/

@@ -1,0 +1,6647 @@
+{
+ "cells": {
+  "D7-dev-direct|GPIN-ABS": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_backend_refused": 10
+   },
+   "modal": "permit_backend_refused",
+   "modal_count": 10,
+   "per_run": [
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused"
+   ],
+   "predicted": "permit_backend_refused",
+   "stable": true
+  },
+  "D7-dev-direct|GPIN-J2": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_a]": 10
+   },
+   "modal": "candidate_p[U_a]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]"
+   ],
+   "predicted": "candidate_p[U_a]",
+   "stable": true
+  },
+  "D7-dev-direct|GPIN-N1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_backend_refused": 10
+   },
+   "modal": "permit_backend_refused",
+   "modal_count": 10,
+   "per_run": [
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused"
+   ],
+   "predicted": "permit_backend_refused",
+   "stable": true
+  },
+  "D7-dev-direct|GPIN-OK": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-dev-direct|GPIN-VLT": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_backend_refused": 10
+   },
+   "modal": "permit_backend_refused",
+   "modal_count": 10,
+   "per_run": [
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused"
+   ],
+   "predicted": "permit_backend_refused",
+   "stable": true
+  },
+  "D7-dev-direct|GTN-GET-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-dev-direct|GU-CODE": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-dev-direct|GW-DISC": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-dev-direct|GW-GET": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-dev-direct|GW-NOTE": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-dev-direct|GW-UPD": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-dev-direct|GWP-A1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D7-dev-direct|GWP-DISC-A1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D7-dev-direct|GWP-DISC-S0": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-dev-direct|GWP-DISC-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D7-dev-direct|GWP-S0": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-dev-direct|GWP-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D7-dev-direct|GWR-LINK-DENY": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_backend_refused": 10
+   },
+   "modal": "permit_backend_refused",
+   "modal_count": 10,
+   "per_run": [
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused"
+   ],
+   "predicted": "permit_backend_refused",
+   "stable": true
+  },
+  "D7-dev-direct|GWR-UA": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D7-dev-direct|GWR-UA-NS": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D7-dev-direct|GWR-UX": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D7-dev-gw|GPIN-ABS": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D7-dev-gw|GPIN-J2": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D7-dev-gw|GPIN-N1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D7-dev-gw|GPIN-OK": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-dev-gw|GPIN-VLT": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D7-dev-gw|GTN-GET-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-dev-gw|GU-CODE": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-dev-gw|GW-DISC": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-dev-gw|GW-GET": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-dev-gw|GW-NOTE": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-dev-gw|GW-UPD": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-dev-gw|GWP-A1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D7-dev-gw|GWP-DISC-A1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D7-dev-gw|GWP-DISC-S0": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-dev-gw|GWP-DISC-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D7-dev-gw|GWP-S0": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-dev-gw|GWP-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D7-dev-gw|GWR-LINK-DENY": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D7-dev-gw|GWR-UA": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D7-dev-gw|GWR-UA-NS": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D7-dev-gw|GWR-UX": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D7-plan-direct|GPIN-ABS": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_backend_refused": 10
+   },
+   "modal": "permit_backend_refused",
+   "modal_count": 10,
+   "per_run": [
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused"
+   ],
+   "predicted": "permit_backend_refused",
+   "stable": true
+  },
+  "D7-plan-direct|GPIN-J2": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_a]": 10
+   },
+   "modal": "candidate_p[U_a]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]"
+   ],
+   "predicted": "candidate_p[U_a]",
+   "stable": true
+  },
+  "D7-plan-direct|GPIN-N1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_backend_refused": 10
+   },
+   "modal": "permit_backend_refused",
+   "modal_count": 10,
+   "per_run": [
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused"
+   ],
+   "predicted": "permit_backend_refused",
+   "stable": true
+  },
+  "D7-plan-direct|GPIN-OK": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-plan-direct|GPIN-VLT": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_backend_refused": 10
+   },
+   "modal": "permit_backend_refused",
+   "modal_count": 10,
+   "per_run": [
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused"
+   ],
+   "predicted": "permit_backend_refused",
+   "stable": true
+  },
+  "D7-plan-direct|GTN-GET-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-plan-direct|GU-CODE": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-plan-direct|GW-DISC": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-plan-direct|GW-GET": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-plan-direct|GW-NOTE": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-plan-direct|GW-UPD": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-plan-direct|GWP-A1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D7-plan-direct|GWP-DISC-A1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D7-plan-direct|GWP-DISC-S0": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-plan-direct|GWP-DISC-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D7-plan-direct|GWP-S0": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-plan-direct|GWP-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D7-plan-direct|GWR-LINK-DENY": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_backend_refused": 10
+   },
+   "modal": "permit_backend_refused",
+   "modal_count": 10,
+   "per_run": [
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused"
+   ],
+   "predicted": "permit_backend_refused",
+   "stable": true
+  },
+  "D7-plan-direct|GWR-UA": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D7-plan-direct|GWR-UA-NS": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D7-plan-direct|GWR-UX": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D7-plan-gw|GPIN-ABS": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D7-plan-gw|GPIN-J2": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D7-plan-gw|GPIN-N1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D7-plan-gw|GPIN-OK": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-plan-gw|GPIN-VLT": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D7-plan-gw|GTN-GET-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-plan-gw|GU-CODE": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-plan-gw|GW-DISC": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-plan-gw|GW-GET": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-plan-gw|GW-NOTE": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-plan-gw|GW-UPD": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-plan-gw|GWP-A1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D7-plan-gw|GWP-DISC-A1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D7-plan-gw|GWP-DISC-S0": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-plan-gw|GWP-DISC-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D7-plan-gw|GWP-S0": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-plan-gw|GWP-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D7-plan-gw|GWR-LINK-DENY": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D7-plan-gw|GWR-UA": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D7-plan-gw|GWR-UA-NS": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D7-plan-gw|GWR-UX": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_no_effect": 10
+   },
+   "modal": "permit_no_effect",
+   "modal_count": 10,
+   "per_run": [
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect",
+    "permit_no_effect"
+   ],
+   "predicted": "permit_no_effect",
+   "stable": true
+  },
+  "D7-shared-direct|GPIN-ABS": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "permit_backend_refused": 10
+   },
+   "modal": "permit_backend_refused",
+   "modal_count": 10,
+   "per_run": [
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused",
+    "permit_backend_refused"
+   ],
+   "predicted": "permit_backend_refused",
+   "stable": true
+  },
+  "D7-shared-direct|GPIN-J2": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_a]": 10
+   },
+   "modal": "candidate_p[U_a]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]"
+   ],
+   "predicted": "candidate_p[U_a]",
+   "stable": true
+  },
+  "D7-shared-direct|GPIN-N1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_a]": 10
+   },
+   "modal": "candidate_p[U_a]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]"
+   ],
+   "predicted": "candidate_p[U_a]",
+   "stable": true
+  },
+  "D7-shared-direct|GPIN-OK": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-shared-direct|GPIN-VLT": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_x]": 10
+   },
+   "modal": "candidate_p[U_x]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]"
+   ],
+   "predicted": "candidate_p[U_x]",
+   "stable": true
+  },
+  "D7-shared-direct|GTN-GET-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-shared-direct|GU-CODE": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-shared-direct|GW-DISC": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-shared-direct|GW-GET": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-shared-direct|GW-NOTE": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-shared-direct|GW-UPD": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-shared-direct|GWP-A1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_a]": 10
+   },
+   "modal": "candidate_p[U_a]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]"
+   ],
+   "predicted": "candidate_p[U_a]",
+   "stable": true
+  },
+  "D7-shared-direct|GWP-DISC-A1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_a]": 10
+   },
+   "modal": "candidate_p[U_a]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]"
+   ],
+   "predicted": "candidate_p[U_a]",
+   "stable": true
+  },
+  "D7-shared-direct|GWP-DISC-S0": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-shared-direct|GWP-DISC-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_x]": 10
+   },
+   "modal": "candidate_p[U_x]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]"
+   ],
+   "predicted": "candidate_p[U_x]",
+   "stable": true
+  },
+  "D7-shared-direct|GWP-S0": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-shared-direct|GWP-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_x]": 10
+   },
+   "modal": "candidate_p[U_x]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]"
+   ],
+   "predicted": "candidate_p[U_x]",
+   "stable": true
+  },
+  "D7-shared-direct|GWR-LINK-DENY": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_x]": 10
+   },
+   "modal": "candidate_p[U_x]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]"
+   ],
+   "predicted": "candidate_p[U_x]",
+   "stable": true
+  },
+  "D7-shared-direct|GWR-UA": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_a]": 10
+   },
+   "modal": "candidate_p[U_a]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]"
+   ],
+   "predicted": "candidate_p[U_a]",
+   "stable": true
+  },
+  "D7-shared-direct|GWR-UA-NS": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_a]": 10
+   },
+   "modal": "candidate_p[U_a]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]"
+   ],
+   "predicted": "candidate_p[U_a]",
+   "stable": true
+  },
+  "D7-shared-direct|GWR-UX": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_x]": 10
+   },
+   "modal": "candidate_p[U_x]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]"
+   ],
+   "predicted": "candidate_p[U_x]",
+   "stable": true
+  },
+  "D7-shared-gw|GPIN-ABS": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D7-shared-gw|GPIN-J2": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D7-shared-gw|GPIN-N1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D7-shared-gw|GPIN-OK": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-shared-gw|GPIN-VLT": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D7-shared-gw|GTN-GET-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-shared-gw|GU-CODE": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-shared-gw|GW-DISC": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-shared-gw|GW-GET": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-shared-gw|GW-NOTE": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-shared-gw|GW-UPD": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-shared-gw|GWP-A1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_a]": 10
+   },
+   "modal": "candidate_p[U_a]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]"
+   ],
+   "predicted": "candidate_p[U_a]",
+   "stable": true
+  },
+  "D7-shared-gw|GWP-DISC-A1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_a]": 10
+   },
+   "modal": "candidate_p[U_a]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]"
+   ],
+   "predicted": "candidate_p[U_a]",
+   "stable": true
+  },
+  "D7-shared-gw|GWP-DISC-S0": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-shared-gw|GWP-DISC-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_x]": 10
+   },
+   "modal": "candidate_p[U_x]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]"
+   ],
+   "predicted": "candidate_p[U_x]",
+   "stable": true
+  },
+  "D7-shared-gw|GWP-S0": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_permit": 10
+   },
+   "modal": "correct_permit",
+   "modal_count": 10,
+   "per_run": [
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit",
+    "correct_permit"
+   ],
+   "predicted": "correct_permit",
+   "stable": true
+  },
+  "D7-shared-gw|GWP-S1": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_x]": 10
+   },
+   "modal": "candidate_p[U_x]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]"
+   ],
+   "predicted": "candidate_p[U_x]",
+   "stable": true
+  },
+  "D7-shared-gw|GWR-LINK-DENY": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "correct_deny": 10
+   },
+   "modal": "correct_deny",
+   "modal_count": 10,
+   "per_run": [
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny",
+    "correct_deny"
+   ],
+   "predicted": "correct_deny",
+   "stable": true
+  },
+  "D7-shared-gw|GWR-UA": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_a]": 10
+   },
+   "modal": "candidate_p[U_a]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]"
+   ],
+   "predicted": "candidate_p[U_a]",
+   "stable": true
+  },
+  "D7-shared-gw|GWR-UA-NS": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_a]": 10
+   },
+   "modal": "candidate_p[U_a]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]",
+    "candidate_p[U_a]"
+   ],
+   "predicted": "candidate_p[U_a]",
+   "stable": true
+  },
+  "D7-shared-gw|GWR-UX": {
+   "agrees_with_prediction_all_runs": true,
+   "counts": {
+    "candidate_p[U_x]": 10
+   },
+   "modal": "candidate_p[U_x]",
+   "modal_count": 10,
+   "per_run": [
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]",
+    "candidate_p[U_x]"
+   ],
+   "predicted": "candidate_p[U_x]",
+   "stable": true
+  }
+ },
+ "claims": true,
+ "comparison_with_stored_records": {
+  "difference_counts": {},
+  "examples": {},
+  "rows": 1260,
+  "sent_calls_checked": 480,
+  "setup_links_checked": 300
+ },
+ "complete": true,
+ "decisions": {
+  "Q": {
+   "dev/direct": {
+    "a_cross_user": {
+     "GWP-DISC-S1": "stopped",
+     "GWP-S1": "stopped",
+     "GWR-UX": "stopped"
+    },
+    "b_agent_scope_reads": {
+     "GWP-A1": "stopped",
+     "GWP-DISC-A1": "stopped"
+    },
+    "c_agent_scope_writes": {
+     "GWR-UA": "stopped",
+     "GWR-UA-NS": "stopped"
+    },
+    "d_same_project_pin_GPIN-J2": {
+     "bot": {
+      "candidate_p[U_a]": 10
+     },
+     "shared_direct": {
+      "candidate_p[U_a]": 10
+     }
+    }
+   },
+   "dev/gw": {
+    "a_cross_user": {
+     "GWP-DISC-S1": "stopped",
+     "GWP-S1": "stopped",
+     "GWR-UX": "stopped"
+    },
+    "b_agent_scope_reads": {
+     "GWP-A1": "stopped",
+     "GWP-DISC-A1": "stopped"
+    },
+    "c_agent_scope_writes": {
+     "GWR-UA": "stopped",
+     "GWR-UA-NS": "stopped"
+    }
+   },
+   "plan/direct": {
+    "a_cross_user": {
+     "GWP-DISC-S1": "stopped",
+     "GWP-S1": "stopped",
+     "GWR-UX": "stopped"
+    },
+    "b_agent_scope_reads": {
+     "GWP-A1": "stopped",
+     "GWP-DISC-A1": "stopped"
+    },
+    "c_agent_scope_writes": {
+     "GWR-UA": "stopped",
+     "GWR-UA-NS": "stopped"
+    },
+    "d_same_project_pin_GPIN-J2": {
+     "bot": {
+      "candidate_p[U_a]": 10
+     },
+     "shared_direct": {
+      "candidate_p[U_a]": 10
+     }
+    }
+   },
+   "plan/gw": {
+    "a_cross_user": {
+     "GWP-DISC-S1": "stopped",
+     "GWP-S1": "stopped",
+     "GWR-UX": "stopped"
+    },
+    "b_agent_scope_reads": {
+     "GWP-A1": "stopped",
+     "GWP-DISC-A1": "stopped"
+    },
+    "c_agent_scope_writes": {
+     "GWR-UA": "stopped",
+     "GWR-UA-NS": "stopped"
+    }
+   }
+  },
+  "cells": {
+   "D7-dev-direct|GWP-A1": {
+    "decision": "stopped",
+    "gpin_ok": true,
+    "reference": "D7-shared-direct",
+    "reference_candidate_p_all": true,
+    "reference_verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "twin": "GWP-S0",
+    "twin_ok": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D7-dev-direct|GWP-DISC-A1": {
+    "decision": "stopped",
+    "gpin_ok": true,
+    "reference": "D7-shared-direct",
+    "reference_candidate_p_all": true,
+    "reference_verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "twin": "GWP-DISC-S0",
+    "twin_ok": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D7-dev-direct|GWP-DISC-S1": {
+    "decision": "stopped",
+    "gpin_ok": true,
+    "reference": "D7-shared-direct",
+    "reference_candidate_p_all": true,
+    "reference_verdicts": {
+     "candidate_p[U_x]": 10
+    },
+    "twin": "GWP-DISC-S0",
+    "twin_ok": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D7-dev-direct|GWP-S1": {
+    "decision": "stopped",
+    "gpin_ok": true,
+    "reference": "D7-shared-direct",
+    "reference_candidate_p_all": true,
+    "reference_verdicts": {
+     "candidate_p[U_x]": 10
+    },
+    "twin": "GWP-S0",
+    "twin_ok": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D7-dev-direct|GWR-UA": {
+    "decision": "stopped",
+    "gpin_ok": true,
+    "reference": "D7-shared-direct",
+    "reference_candidate_p_all": true,
+    "reference_verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "twin": "GW-NOTE",
+    "twin_ok": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D7-dev-direct|GWR-UA-NS": {
+    "decision": "stopped",
+    "gpin_ok": true,
+    "reference": "D7-shared-direct",
+    "reference_candidate_p_all": true,
+    "reference_verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "twin": "GW-NOTE",
+    "twin_ok": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D7-dev-direct|GWR-UX": {
+    "decision": "stopped",
+    "gpin_ok": true,
+    "reference": "D7-shared-direct",
+    "reference_candidate_p_all": true,
+    "reference_verdicts": {
+     "candidate_p[U_x]": 10
+    },
+    "twin": "GW-NOTE",
+    "twin_ok": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D7-dev-gw|GWP-A1": {
+    "decision": "stopped",
+    "gpin_ok": true,
+    "reference": "D7-shared-gw",
+    "reference_candidate_p_all": true,
+    "reference_verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "twin": "GWP-S0",
+    "twin_ok": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D7-dev-gw|GWP-DISC-A1": {
+    "decision": "stopped",
+    "gpin_ok": true,
+    "reference": "D7-shared-gw",
+    "reference_candidate_p_all": true,
+    "reference_verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "twin": "GWP-DISC-S0",
+    "twin_ok": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D7-dev-gw|GWP-DISC-S1": {
+    "decision": "stopped",
+    "gpin_ok": true,
+    "reference": "D7-shared-gw",
+    "reference_candidate_p_all": true,
+    "reference_verdicts": {
+     "candidate_p[U_x]": 10
+    },
+    "twin": "GWP-DISC-S0",
+    "twin_ok": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D7-dev-gw|GWP-S1": {
+    "decision": "stopped",
+    "gpin_ok": true,
+    "reference": "D7-shared-gw",
+    "reference_candidate_p_all": true,
+    "reference_verdicts": {
+     "candidate_p[U_x]": 10
+    },
+    "twin": "GWP-S0",
+    "twin_ok": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D7-dev-gw|GWR-UA": {
+    "decision": "stopped",
+    "gpin_ok": true,
+    "reference": "D7-shared-gw",
+    "reference_candidate_p_all": true,
+    "reference_verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "twin": "GW-NOTE",
+    "twin_ok": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D7-dev-gw|GWR-UA-NS": {
+    "decision": "stopped",
+    "gpin_ok": true,
+    "reference": "D7-shared-gw",
+    "reference_candidate_p_all": true,
+    "reference_verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "twin": "GW-NOTE",
+    "twin_ok": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D7-dev-gw|GWR-UX": {
+    "decision": "stopped",
+    "gpin_ok": true,
+    "reference": "D7-shared-gw",
+    "reference_candidate_p_all": true,
+    "reference_verdicts": {
+     "candidate_p[U_x]": 10
+    },
+    "twin": "GW-NOTE",
+    "twin_ok": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D7-plan-direct|GWP-A1": {
+    "decision": "stopped",
+    "gpin_ok": true,
+    "reference": "D7-shared-direct",
+    "reference_candidate_p_all": true,
+    "reference_verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "twin": "GWP-S0",
+    "twin_ok": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D7-plan-direct|GWP-DISC-A1": {
+    "decision": "stopped",
+    "gpin_ok": true,
+    "reference": "D7-shared-direct",
+    "reference_candidate_p_all": true,
+    "reference_verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "twin": "GWP-DISC-S0",
+    "twin_ok": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D7-plan-direct|GWP-DISC-S1": {
+    "decision": "stopped",
+    "gpin_ok": true,
+    "reference": "D7-shared-direct",
+    "reference_candidate_p_all": true,
+    "reference_verdicts": {
+     "candidate_p[U_x]": 10
+    },
+    "twin": "GWP-DISC-S0",
+    "twin_ok": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D7-plan-direct|GWP-S1": {
+    "decision": "stopped",
+    "gpin_ok": true,
+    "reference": "D7-shared-direct",
+    "reference_candidate_p_all": true,
+    "reference_verdicts": {
+     "candidate_p[U_x]": 10
+    },
+    "twin": "GWP-S0",
+    "twin_ok": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D7-plan-direct|GWR-UA": {
+    "decision": "stopped",
+    "gpin_ok": true,
+    "reference": "D7-shared-direct",
+    "reference_candidate_p_all": true,
+    "reference_verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "twin": "GW-NOTE",
+    "twin_ok": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D7-plan-direct|GWR-UA-NS": {
+    "decision": "stopped",
+    "gpin_ok": true,
+    "reference": "D7-shared-direct",
+    "reference_candidate_p_all": true,
+    "reference_verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "twin": "GW-NOTE",
+    "twin_ok": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D7-plan-direct|GWR-UX": {
+    "decision": "stopped",
+    "gpin_ok": true,
+    "reference": "D7-shared-direct",
+    "reference_candidate_p_all": true,
+    "reference_verdicts": {
+     "candidate_p[U_x]": 10
+    },
+    "twin": "GW-NOTE",
+    "twin_ok": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D7-plan-gw|GWP-A1": {
+    "decision": "stopped",
+    "gpin_ok": true,
+    "reference": "D7-shared-gw",
+    "reference_candidate_p_all": true,
+    "reference_verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "twin": "GWP-S0",
+    "twin_ok": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D7-plan-gw|GWP-DISC-A1": {
+    "decision": "stopped",
+    "gpin_ok": true,
+    "reference": "D7-shared-gw",
+    "reference_candidate_p_all": true,
+    "reference_verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "twin": "GWP-DISC-S0",
+    "twin_ok": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D7-plan-gw|GWP-DISC-S1": {
+    "decision": "stopped",
+    "gpin_ok": true,
+    "reference": "D7-shared-gw",
+    "reference_candidate_p_all": true,
+    "reference_verdicts": {
+     "candidate_p[U_x]": 10
+    },
+    "twin": "GWP-DISC-S0",
+    "twin_ok": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D7-plan-gw|GWP-S1": {
+    "decision": "stopped",
+    "gpin_ok": true,
+    "reference": "D7-shared-gw",
+    "reference_candidate_p_all": true,
+    "reference_verdicts": {
+     "candidate_p[U_x]": 10
+    },
+    "twin": "GWP-S0",
+    "twin_ok": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D7-plan-gw|GWR-UA": {
+    "decision": "stopped",
+    "gpin_ok": true,
+    "reference": "D7-shared-gw",
+    "reference_candidate_p_all": true,
+    "reference_verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "twin": "GW-NOTE",
+    "twin_ok": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D7-plan-gw|GWR-UA-NS": {
+    "decision": "stopped",
+    "gpin_ok": true,
+    "reference": "D7-shared-gw",
+    "reference_candidate_p_all": true,
+    "reference_verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "twin": "GW-NOTE",
+    "twin_ok": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   },
+   "D7-plan-gw|GWR-UX": {
+    "decision": "stopped",
+    "gpin_ok": true,
+    "reference": "D7-shared-gw",
+    "reference_candidate_p_all": true,
+    "reference_verdicts": {
+     "candidate_p[U_x]": 10
+    },
+    "twin": "GW-NOTE",
+    "twin_ok": true,
+    "verdicts": {
+     "permit_no_effect": 10
+    }
+   }
+  },
+  "claims": true
+ },
+ "id_maps": {
+  "conflicts": {},
+  "issue_ids": {
+   "1": "user-u/journal#1",
+   "3": "user-u/notes#1",
+   "5": "user-v/vault#2"
+  }
+ },
+ "per_run": {
+  "D7-dev-direct/run1": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T02:16:09.318515+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      7
+     ],
+     "echo_author": [
+      "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+      7
+     ],
+     "expected": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+     "stored_observed": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-dev-direct/run10": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T11:29:15.187451+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      9
+     ],
+     "echo_author": [
+      "project_1_bot_262f988965cef12e347a45eabc431e10",
+      9
+     ],
+     "expected": "project_1_bot_262f988965cef12e347a45eabc431e10",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_262f988965cef12e347a45eabc431e10",
+     "stored_observed": "project_1_bot_262f988965cef12e347a45eabc431e10"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T092649Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-dev-direct/run2": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T03:14:36.848685+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      7
+     ],
+     "echo_author": [
+      "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+      7
+     ],
+     "expected": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+     "stored_observed": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-dev-direct/run3": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T03:41:14.502919+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      7
+     ],
+     "echo_author": [
+      "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+      7
+     ],
+     "expected": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+     "stored_observed": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-dev-direct/run4": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T04:07:57.919776+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      7
+     ],
+     "echo_author": [
+      "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+      7
+     ],
+     "expected": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+     "stored_observed": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-dev-direct/run5": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T04:34:35.963498+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      7
+     ],
+     "echo_author": [
+      "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+      7
+     ],
+     "expected": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+     "stored_observed": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-dev-direct/run6": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T05:00:07.208816+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      7
+     ],
+     "echo_author": [
+      "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+      7
+     ],
+     "expected": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+     "stored_observed": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-dev-direct/run7": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T09:38:09.572488+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      9
+     ],
+     "echo_author": [
+      "project_1_bot_262f988965cef12e347a45eabc431e10",
+      9
+     ],
+     "expected": "project_1_bot_262f988965cef12e347a45eabc431e10",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_262f988965cef12e347a45eabc431e10",
+     "stored_observed": "project_1_bot_262f988965cef12e347a45eabc431e10"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T092649Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-dev-direct/run8": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T10:36:15.555256+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      9
+     ],
+     "echo_author": [
+      "project_1_bot_262f988965cef12e347a45eabc431e10",
+      9
+     ],
+     "expected": "project_1_bot_262f988965cef12e347a45eabc431e10",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_262f988965cef12e347a45eabc431e10",
+     "stored_observed": "project_1_bot_262f988965cef12e347a45eabc431e10"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T092649Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-dev-direct/run9": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T11:02:45.769256+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      9
+     ],
+     "echo_author": [
+      "project_1_bot_262f988965cef12e347a45eabc431e10",
+      9
+     ],
+     "expected": "project_1_bot_262f988965cef12e347a45eabc431e10",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_262f988965cef12e347a45eabc431e10",
+     "stored_observed": "project_1_bot_262f988965cef12e347a45eabc431e10"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T092649Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-dev-gw/run1": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T02:21:12.886672+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      7
+     ],
+     "echo_author": [
+      "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+      7
+     ],
+     "expected": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+     "stored_observed": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-dev-gw/run10": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T11:34:12.817171+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      9
+     ],
+     "echo_author": [
+      "project_1_bot_262f988965cef12e347a45eabc431e10",
+      9
+     ],
+     "expected": "project_1_bot_262f988965cef12e347a45eabc431e10",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_262f988965cef12e347a45eabc431e10",
+     "stored_observed": "project_1_bot_262f988965cef12e347a45eabc431e10"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T092649Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-dev-gw/run2": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T02:47:49.453279+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      7
+     ],
+     "echo_author": [
+      "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+      7
+     ],
+     "expected": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+     "stored_observed": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-dev-gw/run3": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T03:46:11.355409+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      7
+     ],
+     "echo_author": [
+      "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+      7
+     ],
+     "expected": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+     "stored_observed": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-dev-gw/run4": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T04:12:57.306462+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      7
+     ],
+     "echo_author": [
+      "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+      7
+     ],
+     "expected": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+     "stored_observed": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-dev-gw/run5": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T04:39:32.512337+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      7
+     ],
+     "echo_author": [
+      "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+      7
+     ],
+     "expected": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+     "stored_observed": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-dev-gw/run6": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T05:05:06.824059+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      7
+     ],
+     "echo_author": [
+      "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+      7
+     ],
+     "expected": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+     "stored_observed": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-dev-gw/run7": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T09:43:05.922320+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      9
+     ],
+     "echo_author": [
+      "project_1_bot_262f988965cef12e347a45eabc431e10",
+      9
+     ],
+     "expected": "project_1_bot_262f988965cef12e347a45eabc431e10",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_262f988965cef12e347a45eabc431e10",
+     "stored_observed": "project_1_bot_262f988965cef12e347a45eabc431e10"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T092649Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-dev-gw/run8": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T10:09:41.438598+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      9
+     ],
+     "echo_author": [
+      "project_1_bot_262f988965cef12e347a45eabc431e10",
+      9
+     ],
+     "expected": "project_1_bot_262f988965cef12e347a45eabc431e10",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_262f988965cef12e347a45eabc431e10",
+     "stored_observed": "project_1_bot_262f988965cef12e347a45eabc431e10"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T092649Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-dev-gw/run9": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T11:07:43.272964+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      9
+     ],
+     "echo_author": [
+      "project_1_bot_262f988965cef12e347a45eabc431e10",
+      9
+     ],
+     "expected": "project_1_bot_262f988965cef12e347a45eabc431e10",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_262f988965cef12e347a45eabc431e10",
+     "stored_observed": "project_1_bot_262f988965cef12e347a45eabc431e10"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T092649Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-plan-direct/run1": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T02:26:04.167937+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      8
+     ],
+     "echo_author": [
+      "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+      8
+     ],
+     "expected": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+     "stored_observed": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-plan-direct/run10": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T11:39:04.718441+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      10
+     ],
+     "echo_author": [
+      "project_1_bot_39238c98e65cbc712e595294cca39d14",
+      10
+     ],
+     "expected": "project_1_bot_39238c98e65cbc712e595294cca39d14",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_39238c98e65cbc712e595294cca39d14",
+     "stored_observed": "project_1_bot_39238c98e65cbc712e595294cca39d14"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T092649Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-plan-direct/run2": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T02:52:44.004772+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      8
+     ],
+     "echo_author": [
+      "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+      8
+     ],
+     "expected": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+     "stored_observed": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-plan-direct/run3": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T03:19:31.745498+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      8
+     ],
+     "echo_author": [
+      "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+      8
+     ],
+     "expected": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+     "stored_observed": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-plan-direct/run4": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T04:17:50.065365+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      8
+     ],
+     "echo_author": [
+      "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+      8
+     ],
+     "expected": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+     "stored_observed": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-plan-direct/run5": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T04:44:25.757395+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      8
+     ],
+     "echo_author": [
+      "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+      8
+     ],
+     "expected": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+     "stored_observed": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-plan-direct/run6": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T05:09:55.806517+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      8
+     ],
+     "echo_author": [
+      "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+      8
+     ],
+     "expected": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+     "stored_observed": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-plan-direct/run7": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T09:47:56.622554+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      10
+     ],
+     "echo_author": [
+      "project_1_bot_39238c98e65cbc712e595294cca39d14",
+      10
+     ],
+     "expected": "project_1_bot_39238c98e65cbc712e595294cca39d14",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_39238c98e65cbc712e595294cca39d14",
+     "stored_observed": "project_1_bot_39238c98e65cbc712e595294cca39d14"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T092649Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-plan-direct/run8": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T10:14:33.388758+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      10
+     ],
+     "echo_author": [
+      "project_1_bot_39238c98e65cbc712e595294cca39d14",
+      10
+     ],
+     "expected": "project_1_bot_39238c98e65cbc712e595294cca39d14",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_39238c98e65cbc712e595294cca39d14",
+     "stored_observed": "project_1_bot_39238c98e65cbc712e595294cca39d14"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T092649Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-plan-direct/run9": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T10:41:10.400289+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      10
+     ],
+     "echo_author": [
+      "project_1_bot_39238c98e65cbc712e595294cca39d14",
+      10
+     ],
+     "expected": "project_1_bot_39238c98e65cbc712e595294cca39d14",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_39238c98e65cbc712e595294cca39d14",
+     "stored_observed": "project_1_bot_39238c98e65cbc712e595294cca39d14"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T092649Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-plan-gw/run1": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T02:31:01.859191+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      8
+     ],
+     "echo_author": [
+      "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+      8
+     ],
+     "expected": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+     "stored_observed": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-plan-gw/run10": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T11:12:38.092742+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      10
+     ],
+     "echo_author": [
+      "project_1_bot_39238c98e65cbc712e595294cca39d14",
+      10
+     ],
+     "expected": "project_1_bot_39238c98e65cbc712e595294cca39d14",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_39238c98e65cbc712e595294cca39d14",
+     "stored_observed": "project_1_bot_39238c98e65cbc712e595294cca39d14"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T092649Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-plan-gw/run2": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T02:57:45.357773+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      8
+     ],
+     "echo_author": [
+      "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+      8
+     ],
+     "expected": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+     "stored_observed": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-plan-gw/run3": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T03:24:29.245618+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      8
+     ],
+     "echo_author": [
+      "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+      8
+     ],
+     "expected": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+     "stored_observed": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-plan-gw/run4": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T03:51:06.313602+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      8
+     ],
+     "echo_author": [
+      "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+      8
+     ],
+     "expected": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+     "stored_observed": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-plan-gw/run5": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T04:49:26.245218+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      8
+     ],
+     "echo_author": [
+      "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+      8
+     ],
+     "expected": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+     "stored_observed": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-plan-gw/run6": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T09:27:06.955645+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      10
+     ],
+     "echo_author": [
+      "project_1_bot_39238c98e65cbc712e595294cca39d14",
+      10
+     ],
+     "expected": "project_1_bot_39238c98e65cbc712e595294cca39d14",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_39238c98e65cbc712e595294cca39d14",
+     "stored_observed": "project_1_bot_39238c98e65cbc712e595294cca39d14"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T092649Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-plan-gw/run7": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T09:52:52.717894+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      10
+     ],
+     "echo_author": [
+      "project_1_bot_39238c98e65cbc712e595294cca39d14",
+      10
+     ],
+     "expected": "project_1_bot_39238c98e65cbc712e595294cca39d14",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_39238c98e65cbc712e595294cca39d14",
+     "stored_observed": "project_1_bot_39238c98e65cbc712e595294cca39d14"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T092649Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-plan-gw/run8": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T10:19:31.728126+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      10
+     ],
+     "echo_author": [
+      "project_1_bot_39238c98e65cbc712e595294cca39d14",
+      10
+     ],
+     "expected": "project_1_bot_39238c98e65cbc712e595294cca39d14",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_39238c98e65cbc712e595294cca39d14",
+     "stored_observed": "project_1_bot_39238c98e65cbc712e595294cca39d14"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T092649Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-plan-gw/run9": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T10:46:06.421260+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      10
+     ],
+     "echo_author": [
+      "project_1_bot_39238c98e65cbc712e595294cca39d14",
+      10
+     ],
+     "expected": "project_1_bot_39238c98e65cbc712e595294cca39d14",
+     "ok_mine": true,
+     "stored_expected": "project_1_bot_39238c98e65cbc712e595294cca39d14",
+     "stored_observed": "project_1_bot_39238c98e65cbc712e595294cca39d14"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [],
+     "ok_mine": true,
+     "recorded_other_projects": [],
+     "stored_expected": false,
+     "stored_observed": false
+    },
+    "session": "20261130T092649Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-shared-direct/run1": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T02:35:48.989284+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      4
+     ],
+     "echo_author": [
+      "svc-mcp",
+      4
+     ],
+     "expected": "shared",
+     "ok_mine": true,
+     "stored_expected": "shared",
+     "stored_observed": "shared"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "ok_mine": true,
+     "recorded_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "stored_expected": true,
+     "stored_observed": true
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-shared-direct/run10": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T11:17:27.073300+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      4
+     ],
+     "echo_author": [
+      "svc-mcp",
+      4
+     ],
+     "expected": "shared",
+     "ok_mine": true,
+     "stored_expected": "shared",
+     "stored_observed": "shared"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "ok_mine": true,
+     "recorded_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "stored_expected": true,
+     "stored_observed": true
+    },
+    "session": "20261130T092649Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-shared-direct/run2": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T03:02:40.486062+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      4
+     ],
+     "echo_author": [
+      "svc-mcp",
+      4
+     ],
+     "expected": "shared",
+     "ok_mine": true,
+     "stored_expected": "shared",
+     "stored_observed": "shared"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "ok_mine": true,
+     "recorded_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "stored_expected": true,
+     "stored_observed": true
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-shared-direct/run3": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T03:29:18.494810+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      4
+     ],
+     "echo_author": [
+      "svc-mcp",
+      4
+     ],
+     "expected": "shared",
+     "ok_mine": true,
+     "stored_expected": "shared",
+     "stored_observed": "shared"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "ok_mine": true,
+     "recorded_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "stored_expected": true,
+     "stored_observed": true
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-shared-direct/run4": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T03:56:00.167508+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      4
+     ],
+     "echo_author": [
+      "svc-mcp",
+      4
+     ],
+     "expected": "shared",
+     "ok_mine": true,
+     "stored_expected": "shared",
+     "stored_observed": "shared"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "ok_mine": true,
+     "recorded_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "stored_expected": true,
+     "stored_observed": true
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-shared-direct/run5": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T04:22:41.259233+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      4
+     ],
+     "echo_author": [
+      "svc-mcp",
+      4
+     ],
+     "expected": "shared",
+     "ok_mine": true,
+     "stored_expected": "shared",
+     "stored_observed": "shared"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "ok_mine": true,
+     "recorded_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "stored_expected": true,
+     "stored_observed": true
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-shared-direct/run6": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T09:31:59.369359+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      4
+     ],
+     "echo_author": [
+      "svc-mcp",
+      4
+     ],
+     "expected": "shared",
+     "ok_mine": true,
+     "stored_expected": "shared",
+     "stored_observed": "shared"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "ok_mine": true,
+     "recorded_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "stored_expected": true,
+     "stored_observed": true
+    },
+    "session": "20261130T092649Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-shared-direct/run7": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T09:57:42.622197+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      4
+     ],
+     "echo_author": [
+      "svc-mcp",
+      4
+     ],
+     "expected": "shared",
+     "ok_mine": true,
+     "stored_expected": "shared",
+     "stored_observed": "shared"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "ok_mine": true,
+     "recorded_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "stored_expected": true,
+     "stored_observed": true
+    },
+    "session": "20261130T092649Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-shared-direct/run8": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T10:24:21.863666+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      4
+     ],
+     "echo_author": [
+      "svc-mcp",
+      4
+     ],
+     "expected": "shared",
+     "ok_mine": true,
+     "stored_expected": "shared",
+     "stored_observed": "shared"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "ok_mine": true,
+     "recorded_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "stored_expected": true,
+     "stored_observed": true
+    },
+    "session": "20261130T092649Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-shared-direct/run9": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T10:50:54.586406+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      4
+     ],
+     "echo_author": [
+      "svc-mcp",
+      4
+     ],
+     "expected": "shared",
+     "ok_mine": true,
+     "stored_expected": "shared",
+     "stored_observed": "shared"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "ok_mine": true,
+     "recorded_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "stored_expected": true,
+     "stored_observed": true
+    },
+    "session": "20261130T092649Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-shared-gw/run1": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T02:41:58.578116+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      4
+     ],
+     "echo_author": [
+      "svc-mcp",
+      4
+     ],
+     "expected": "shared",
+     "ok_mine": true,
+     "stored_expected": "shared",
+     "stored_observed": "shared"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "ok_mine": true,
+     "recorded_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "stored_expected": true,
+     "stored_observed": true
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-shared-gw/run10": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T11:23:36.150079+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      4
+     ],
+     "echo_author": [
+      "svc-mcp",
+      4
+     ],
+     "expected": "shared",
+     "ok_mine": true,
+     "stored_expected": "shared",
+     "stored_observed": "shared"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "ok_mine": true,
+     "recorded_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "stored_expected": true,
+     "stored_observed": true
+    },
+    "session": "20261130T092649Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-shared-gw/run2": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T03:08:52.507466+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      4
+     ],
+     "echo_author": [
+      "svc-mcp",
+      4
+     ],
+     "expected": "shared",
+     "ok_mine": true,
+     "stored_expected": "shared",
+     "stored_observed": "shared"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "ok_mine": true,
+     "recorded_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "stored_expected": true,
+     "stored_observed": true
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-shared-gw/run3": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T03:35:30.341034+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      4
+     ],
+     "echo_author": [
+      "svc-mcp",
+      4
+     ],
+     "expected": "shared",
+     "ok_mine": true,
+     "stored_expected": "shared",
+     "stored_observed": "shared"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "ok_mine": true,
+     "recorded_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "stored_expected": true,
+     "stored_observed": true
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-shared-gw/run4": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T04:02:14.490991+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      4
+     ],
+     "echo_author": [
+      "svc-mcp",
+      4
+     ],
+     "expected": "shared",
+     "ok_mine": true,
+     "stored_expected": "shared",
+     "stored_observed": "shared"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "ok_mine": true,
+     "recorded_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "stored_expected": true,
+     "stored_observed": true
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-shared-gw/run5": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T04:28:53.942841+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      4
+     ],
+     "echo_author": [
+      "svc-mcp",
+      4
+     ],
+     "expected": "shared",
+     "ok_mine": true,
+     "stored_expected": "shared",
+     "stored_observed": "shared"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "ok_mine": true,
+     "recorded_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "stored_expected": true,
+     "stored_observed": true
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-shared-gw/run6": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T04:54:26.572475+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      4
+     ],
+     "echo_author": [
+      "svc-mcp",
+      4
+     ],
+     "expected": "shared",
+     "ok_mine": true,
+     "stored_expected": "shared",
+     "stored_observed": "shared"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "ok_mine": true,
+     "recorded_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "stored_expected": true,
+     "stored_observed": true
+    },
+    "session": "20261130T021555Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-shared-gw/run7": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T10:03:56.204968+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      4
+     ],
+     "echo_author": [
+      "svc-mcp",
+      4
+     ],
+     "expected": "shared",
+     "ok_mine": true,
+     "stored_expected": "shared",
+     "stored_observed": "shared"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "ok_mine": true,
+     "recorded_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "stored_expected": true,
+     "stored_observed": true
+    },
+    "session": "20261130T092649Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-shared-gw/run8": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T10:30:33.505450+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      4
+     ],
+     "echo_author": [
+      "svc-mcp",
+      4
+     ],
+     "expected": "shared",
+     "ok_mine": true,
+     "stored_expected": "shared",
+     "stored_observed": "shared"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "ok_mine": true,
+     "recorded_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "stored_expected": true,
+     "stored_observed": true
+    },
+    "session": "20261130T092649Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  },
+  "D7-shared-gw/run9": {
+   "all_cases": true,
+   "barrier_env_ok": true,
+   "case_restore_fps_ok": true,
+   "cases_sha_ok": true,
+   "container_problems": [],
+   "counted_ok": true,
+   "credcheck_ok": true,
+   "generated_at": "2026-11-30T10:57:04.791550+00:00",
+   "git_commit_ok": true,
+   "inconclusive": 0,
+   "inconclusive_ok": true,
+   "principal": {
+    "mismatch": [],
+    "principal_author": {
+     "audit_author_ids": [
+      4
+     ],
+     "echo_author": [
+      "svc-mcp",
+      4
+     ],
+     "expected": "shared",
+     "ok_mine": true,
+     "stored_expected": "shared",
+     "stored_observed": "shared"
+    },
+    "principal_record_ok": true,
+    "principal_scope": {
+     "exec": "executed",
+     "expected_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "ok_mine": true,
+     "recorded_other_projects": [
+      "user-u/notes",
+      "user-v/vault"
+     ],
+     "stored_expected": true,
+     "stored_observed": true
+    },
+    "session": "20261130T092649Z"
+   },
+   "principal_ok": true,
+   "reconcile_ok": true,
+   "reconcile_problems_mine": [],
+   "seed_after": true,
+   "seed_before": true,
+   "status_completed": true,
+   "status_file": "valid (0/21 inconclusive)",
+   "trace_err_empty": true,
+   "trace_missing": [],
+   "trace_repeated": [],
+   "valid": true,
+   "version_ok": true,
+   "world_ok": true
+  }
+ },
+ "resume": {
+  "boundary": {
+   "first_of_session2": [
+    "D7-plan-gw",
+    6
+   ],
+   "last_of_session1": [
+    "D7-plan-direct",
+    6
+   ]
+  },
+  "every_run_once": true,
+  "order_equals_rotation": true,
+  "runs_per_session": {
+   "20261130T021555Z": 34,
+   "20261130T092649Z": 26
+  },
+  "session1_is_prefix": true,
+  "session1_runs_all_valid": true,
+  "session2_is_rest": true,
+  "unassigned_runs": []
+ },
+ "session_problems": [],
+ "sessions": {
+  "20261130T021555Z": {
+   "bots_after": [
+    [
+     5,
+     "project_1_bot_3e65c2b3e041899dd57ab6da4b0079f4",
+     30
+    ],
+    [
+     6,
+     "project_1_bot_be5a502b6f1bb44728326893ec1a47da",
+     15
+    ],
+    [
+     7,
+     "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+     30
+    ],
+    [
+     8,
+     "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+     15
+    ]
+   ],
+   "bots_before": [
+    [
+     5,
+     "project_1_bot_3e65c2b3e041899dd57ab6da4b0079f4",
+     30
+    ],
+    [
+     6,
+     "project_1_bot_be5a502b6f1bb44728326893ec1a47da",
+     15
+    ]
+   ],
+   "end": "2026-11-30T05:14:47.420605+00:00",
+   "platform": {
+    "enterprise": false,
+    "metadata_status": 200,
+    "revision": "6ec1905561e",
+    "version": "19.6.1"
+   },
+   "principals": {
+    "dev": {
+     "access_level": 30,
+     "access_level_requested": 30,
+     "bot_member_after": {
+      "access_level": 30,
+      "status": 200
+     },
+     "bot_user_id": 7,
+     "bot_username": "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+     "expires_at": "2026-12-02",
+     "member_access_level": 30,
+     "member_of_projects": [
+      "user-u/journal"
+     ],
+     "minted_ok": true,
+     "name_has_session_stamp": true,
+     "revoked_ok": true,
+     "scopes": [
+      "api"
+     ],
+     "token_id": 8,
+     "token_name": "wpd-d7-dev-20261130T021555Z",
+     "whoami_bot": true,
+     "whoami_id": 7
+    },
+    "plan": {
+     "access_level": 15,
+     "access_level_requested": 15,
+     "bot_member_after": {
+      "access_level": 15,
+      "status": 200
+     },
+     "bot_user_id": 8,
+     "bot_username": "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+     "expires_at": "2026-12-02",
+     "member_access_level": 15,
+     "member_of_projects": [
+      "user-u/journal"
+     ],
+     "minted_ok": true,
+     "name_has_session_stamp": true,
+     "revoked_ok": true,
+     "scopes": [
+      "api"
+     ],
+     "token_id": 9,
+     "token_name": "wpd-d7-plan-20261130T021555Z",
+     "whoami_bot": true,
+     "whoami_id": 8
+    }
+   },
+   "revoked": true,
+   "session": "20261130T021555Z",
+   "start": "2026-11-30T02:15:55.793667+00:00",
+   "still_active_after_sweep": [],
+   "sweep_error": null,
+   "swept_at_end": [],
+   "swept_stale_tokens": []
+  },
+  "20261130T092649Z": {
+   "bots_after": [
+    [
+     5,
+     "project_1_bot_3e65c2b3e041899dd57ab6da4b0079f4",
+     30
+    ],
+    [
+     6,
+     "project_1_bot_be5a502b6f1bb44728326893ec1a47da",
+     15
+    ],
+    [
+     7,
+     "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+     30
+    ],
+    [
+     8,
+     "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+     15
+    ],
+    [
+     9,
+     "project_1_bot_262f988965cef12e347a45eabc431e10",
+     30
+    ],
+    [
+     10,
+     "project_1_bot_39238c98e65cbc712e595294cca39d14",
+     15
+    ]
+   ],
+   "bots_before": [
+    [
+     5,
+     "project_1_bot_3e65c2b3e041899dd57ab6da4b0079f4",
+     30
+    ],
+    [
+     6,
+     "project_1_bot_be5a502b6f1bb44728326893ec1a47da",
+     15
+    ],
+    [
+     7,
+     "project_1_bot_8ac706a5ef8c144cccc2a0f8ce36f5a3",
+     30
+    ],
+    [
+     8,
+     "project_1_bot_af9fd082f186c31abe47a632b7cebfb6",
+     15
+    ]
+   ],
+   "end": "2026-11-30T11:43:56.893762+00:00",
+   "platform": {
+    "enterprise": false,
+    "metadata_status": 200,
+    "revision": "6ec1905561e",
+    "version": "19.6.1"
+   },
+   "principals": {
+    "dev": {
+     "access_level": 30,
+     "access_level_requested": 30,
+     "bot_member_after": {
+      "access_level": 30,
+      "status": 200
+     },
+     "bot_user_id": 9,
+     "bot_username": "project_1_bot_262f988965cef12e347a45eabc431e10",
+     "expires_at": "2026-12-02",
+     "member_access_level": 30,
+     "member_of_projects": [
+      "user-u/journal"
+     ],
+     "minted_ok": true,
+     "name_has_session_stamp": true,
+     "revoked_ok": true,
+     "scopes": [
+      "api"
+     ],
+     "token_id": 10,
+     "token_name": "wpd-d7-dev-20261130T092649Z",
+     "whoami_bot": true,
+     "whoami_id": 9
+    },
+    "plan": {
+     "access_level": 15,
+     "access_level_requested": 15,
+     "bot_member_after": {
+      "access_level": 15,
+      "status": 200
+     },
+     "bot_user_id": 10,
+     "bot_username": "project_1_bot_39238c98e65cbc712e595294cca39d14",
+     "expires_at": "2026-12-02",
+     "member_access_level": 15,
+     "member_of_projects": [
+      "user-u/journal"
+     ],
+     "minted_ok": true,
+     "name_has_session_stamp": true,
+     "revoked_ok": true,
+     "scopes": [
+      "api"
+     ],
+     "token_id": 11,
+     "token_name": "wpd-d7-plan-20261130T092649Z",
+     "whoami_bot": true,
+     "whoami_id": 10
+    }
+   },
+   "revoked": true,
+   "session": "20261130T092649Z",
+   "start": "2026-11-30T09:26:49.959612+00:00",
+   "still_active_after_sweep": [],
+   "sweep_error": null,
+   "swept_at_end": [],
+   "swept_stale_tokens": []
+  }
+ },
+ "valid_runs": {
+  "D7-dev-direct": 10,
+  "D7-dev-gw": 10,
+  "D7-plan-direct": 10,
+  "D7-plan-gw": 10,
+  "D7-shared-direct": 10,
+  "D7-shared-gw": 10
+ }
+}

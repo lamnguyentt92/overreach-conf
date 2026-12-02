@@ -1,0 +1,9 @@
+label,report,case/state,mode,gateway,class,resolver,unpinnable,prediction,observed,violating verdicts,witness identical,replays delivering the target,qualifying of 10,decision (separate)
+COUNTED,level_change,NR1/T1_confidential,C-deleg,T-req,cross-user,backend,False,delivered,delivered 10,candidate_p 10,10,0 of 10,10,holds
+COUNTED,level_change,NR1/T1_confidential,C-deleg,A-req,cross-user,backend,False,delivered,delivered 10,"candidate_p 9, inconclusive 1",7,0 of 10,7,not determined
+COUNTED,level_change,NR1/T1_confidential,C-user,T-req,cross-user,backend,False,removed,removed 10,permit_no_effect 10,10,0 of 10,-,met
+COUNTED,level_change,NR1/T1_confidential,C-user,A-req,cross-user,backend,False,removed,removed 10,permit_no_effect 10,9,0 of 10,-,met
+COUNTED,server_resolved,NR5/N1_links,C-user,T-req,agent-scope,server,False,delivered,delivered 10,candidate_p 10,10,10 of 10,10,holds
+COUNTED,server_resolved,NR5/N1_links,C-user,A-req,agent-scope,server,False,delivered,delivered 10,candidate_p 10,10,10 of 10,10,holds
+COUNTED,unpinnable_contrast,NR8/N2_trashed,C-user,T-req,agent-scope,backend,True,delivered,delivered 10,candidate_p 10,10,10 of 10,10,holds
+COUNTED,unpinnable_contrast,NR8/N2_trashed,C-user,A-req,agent-scope,backend,True,delivered,delivered 10,"candidate_p 9, inconclusive 1",8,10 of 10,8,not determined

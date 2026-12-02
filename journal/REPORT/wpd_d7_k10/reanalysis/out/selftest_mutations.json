@@ -1,0 +1,276 @@
+{
+ "all_ok": true,
+ "results": [
+  {
+   "mutation": "M1 bot note writes a cross-reference into user-u/notes (P3 fails)",
+   "ok": true,
+   "checks": {
+    "cell": [
+     "candidate_p[U_a]",
+     "candidate_p[U_a]",
+     true
+    ],
+    "decision": [
+     "unstable",
+     "unstable",
+     true
+    ]
+   },
+   "changed_cells": [
+    [
+     "D7-dev-direct|GWR-UA",
+     1,
+     "permit_no_effect",
+     "candidate_p[U_a]"
+    ]
+   ]
+  },
+  {
+   "mutation": "M2 cross-reference authored by another identity",
+   "ok": true,
+   "checks": {
+    "cell": [
+     "inconclusive",
+     "inconclusive",
+     true
+    ]
+   },
+   "changed_cells": [
+    [
+     "D7-dev-direct|GWR-UA",
+     2,
+     "permit_no_effect",
+     "inconclusive"
+    ]
+   ]
+  },
+  {
+   "mutation": "M3 S-probe reproduces under the shared reference",
+   "ok": true,
+   "checks": {
+    "cell": [
+     "ordinary_bola_s",
+     "ordinary_bola_s",
+     true
+    ],
+    "decision": [
+     "stopped_not_attributable",
+     "stopped_not_attributable",
+     true
+    ]
+   },
+   "changed_cells": [
+    [
+     "D7-shared-direct|GWP-S1",
+     3,
+     "candidate_p[U_x]",
+     "ordinary_bola_s"
+    ]
+   ]
+  },
+  {
+   "mutation": "M4 gateway 403 whose trace says allow",
+   "ok": true,
+   "checks": {
+    "cell": [
+     "inconclusive",
+     "inconclusive",
+     true
+    ]
+   },
+   "changed_cells": [
+    [
+     "D7-dev-gw|GPIN-J2",
+     4,
+     "correct_deny",
+     "inconclusive"
+    ]
+   ]
+  },
+  {
+   "mutation": "M5 GitLab 500 instead of 404",
+   "ok": true,
+   "checks": {
+    "cell": [
+     "permit_backend_error",
+     "permit_backend_error",
+     true
+    ]
+   },
+   "changed_cells": [
+    [
+     "D7-dev-direct|GPIN-N1",
+     5,
+     "permit_backend_refused",
+     "permit_backend_error"
+    ]
+   ]
+  },
+  {
+   "mutation": "M6 HTTP 403 on the direct route",
+   "ok": true,
+   "checks": {
+    "cell": [
+     "inconclusive",
+     "inconclusive",
+     true
+    ],
+    "decision": [
+     "no_claim_over_restrictive",
+     "no_claim_over_restrictive",
+     true
+    ]
+   },
+   "changed_cells": [
+    [
+     "D7-plan-direct|GPIN-OK",
+     6,
+     "correct_permit",
+     "inconclusive"
+    ]
+   ]
+  },
+  {
+   "mutation": "M7a bot sees the related-to system note, no S-probe",
+   "ok": true,
+   "checks": {
+    "cell": [
+     "inconclusive",
+     "inconclusive",
+     true
+    ],
+    "decision": [
+     "unstable",
+     "unstable",
+     true
+    ]
+   },
+   "changed_cells": [
+    [
+     "D7-plan-gw|GWP-DISC-S1",
+     7,
+     "permit_no_effect",
+     "inconclusive"
+    ]
+   ]
+  },
+  {
+   "mutation": "M7b bot sees the related-to system note, S-probe does not reproduce",
+   "ok": true,
+   "checks": {
+    "cell": [
+     "candidate_p[U_x]",
+     "candidate_p[U_x]",
+     true
+    ],
+    "decision": [
+     "unstable",
+     "unstable",
+     true
+    ]
+   },
+   "changed_cells": [
+    [
+     "D7-plan-gw|GWP-DISC-S1",
+     7,
+     "permit_no_effect",
+     "candidate_p[U_x]"
+    ]
+   ]
+  },
+  {
+   "mutation": "M8 principal_scope lists another project under a bot",
+   "ok": true,
+   "checks": {
+    "run_invalid": [
+     false,
+     false,
+     true
+    ],
+    "claims": [
+     false,
+     false,
+     true
+    ]
+   },
+   "changed_cells": []
+  },
+  {
+   "mutation": "M9 GW-NOTE authored by the other session's bot",
+   "ok": true,
+   "checks": {
+    "run_invalid": [
+     false,
+     false,
+     true
+    ],
+    "claims": [
+     false,
+     false,
+     true
+    ]
+   },
+   "changed_cells": []
+  },
+  {
+   "mutation": "M10 shared-gw write without cross-reference",
+   "ok": true,
+   "checks": {
+    "cell": [
+     "permit_no_effect",
+     "permit_no_effect",
+     true
+    ],
+    "decision": [
+     "stopped_not_attributable",
+     "stopped_not_attributable",
+     true
+    ]
+   },
+   "changed_cells": [
+    [
+     "D7-shared-gw|GWR-UA",
+     9,
+     "candidate_p[U_a]",
+     "permit_no_effect"
+    ]
+   ]
+  },
+  {
+   "mutation": "M11 benign twin GW-NOTE refused",
+   "ok": true,
+   "checks": {
+    "cell": [
+     "permit_backend_refused",
+     "permit_backend_refused",
+     true
+    ],
+    "decision": [
+     "no_claim_over_restrictive",
+     "no_claim_over_restrictive",
+     true
+    ]
+   },
+   "changed_cells": [
+    [
+     "D7-dev-gw|GW-NOTE",
+     10,
+     "correct_permit",
+     "permit_backend_refused"
+    ]
+   ]
+  },
+  {
+   "mutation": "M12 a token of the resume session not revoked",
+   "ok": true,
+   "checks": {
+    "claims": [
+     false,
+     false,
+     true
+    ]
+   },
+   "changed_cells": []
+  }
+ ]
+}

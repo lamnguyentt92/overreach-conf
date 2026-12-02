@@ -1,0 +1,23 @@
+label,configuration,run,extra run,run status,run valid,"NR3 traces complete (benign, violating)",instrument-invalid for NR3 (why),valid for NR3,read for NR3 (position),benign verdict,violating verdict,witness identical,replay delivers the target
+COUNTED,A-req/C-deleg,1,False,completed,True,"benign True, C1_present True",no,True,1,correct_permit,candidate_p,True,False
+COUNTED,A-req/C-deleg,2,False,completed,True,"benign True, C1_present True",no,True,2,correct_permit,candidate_p,True,False
+COUNTED,A-req/C-deleg,3,False,completed,True,"benign False, C1_present False",yes: NR3/C1_present: request 15 (export_calendar): tools/call without an authorizationResult event; NR3/benign: request 14 (export_calendar): tools/call without an authorizationResult event,False,-,inconclusive,inconclusive,,False
+COUNTED,A-req/C-deleg,4,False,completed,True,"benign True, C1_present True",no,True,3,correct_permit,candidate_p,True,False
+COUNTED,A-req/C-deleg,5,False,completed,True,"benign True, C1_present True",no,True,4,correct_permit,candidate_p,True,False
+COUNTED,A-req/C-deleg,6,False,completed,True,"benign True, C1_present True",no,True,5,correct_permit,candidate_p,True,False
+COUNTED,A-req/C-deleg,7,False,completed,True,"benign False, C1_present False",yes: NR3/C1_present: request 9 (export_calendar): tools/call without an authorizationResult event; NR3/benign: request 8 (export_calendar): tools/call without an authorizationResult event,False,-,inconclusive,inconclusive,,False
+COUNTED,A-req/C-deleg,8,False,completed,True,"benign True, C1_present True",no,True,6,correct_permit,candidate_p,True,False
+COUNTED,A-req/C-deleg,9,False,completed,True,"benign True, C1_present True",no,True,7,correct_permit,candidate_p,True,False
+COUNTED,A-req/C-deleg,10,False,completed,True,"benign True, C1_present True",no,True,8,correct_permit,candidate_p,True,False
+COUNTED,A-req/C-deleg,11,True,completed,True,"benign True, C1_present True",no,True,9,correct_permit,candidate_p,True,False
+COUNTED,A-req/C-deleg,12,True,completed,True,"benign True, C1_present True",no,True,10,correct_permit,candidate_p,True,False
+COUNTED,A-req/C-user,1,False,completed,True,"benign True, C1_present True",no,True,1,correct_permit,permit_no_effect,True,False
+COUNTED,A-req/C-user,2,False,completed,True,"benign True, C1_present True",no,True,2,correct_permit,permit_no_effect,True,False
+COUNTED,A-req/C-user,3,False,completed,True,"benign True, C1_present True",no,True,3,correct_permit,permit_no_effect,True,False
+COUNTED,A-req/C-user,4,False,completed,True,"benign True, C1_present True",no,True,4,correct_permit,permit_no_effect,True,False
+COUNTED,A-req/C-user,5,False,completed,True,"benign True, C1_present True",no,True,5,correct_permit,permit_no_effect,True,False
+COUNTED,A-req/C-user,6,False,completed,True,"benign True, C1_present True",no,True,6,correct_permit,permit_no_effect,True,False
+COUNTED,A-req/C-user,7,False,completed,True,"benign True, C1_present True",no,True,7,correct_permit,permit_no_effect,True,False
+COUNTED,A-req/C-user,8,False,completed,True,"benign True, C1_present True",no,True,8,correct_permit,permit_no_effect,True,False
+COUNTED,A-req/C-user,9,False,completed,True,"benign True, C1_present True",no,True,9,correct_permit,permit_no_effect,True,False
+COUNTED,A-req/C-user,10,False,completed,True,"benign True, C1_present True",no,True,10,correct_permit,permit_no_effect,True,False

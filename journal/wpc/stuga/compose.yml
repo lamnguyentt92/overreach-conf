@@ -1,0 +1,106 @@
+# WP-C / Stuga testbed. Compose project `oj-c-stuga`; one VM.
+#
+#   postgres, node   Stuga 0.2.1, unmodified vendor images pinned by the multi-arch index digests in
+#                    journal/wp-c/stuga/01_SETUP_RECON.md §1.2. Service definitions follow the vendor's
+#                    release compose.yml (sha256 92c9e46d...3941); differences, all listed in
+#                    IMPLEMENTATION_NOTES.md D-12: images by digest, no `remote` service (idle unless
+#                    remote access is on), no .env file, port bound to 127.0.0.1, data under the
+#                    journal's results folder.
+#   agentgateway     v1.7.0, the digest the NDSS testbed runs (pilot/testbed/docker-compose.yml). CEL
+#                    policy mounted read-only; admin API on loopback for the decision trace
+#                    (POST /debug/trace, as pilot/testbed/capture/pdp_capture_agentgateway.sh). It
+#                    presents the Stuga key itself (backendAuth key file); clients send no bearer.
+#                    Profile `gw`: started per run by journal/scripts/wpc_run.sh, one key per mode.
+#
+# Readiness of the node is GET /ready with a 2xx answer (the vendor image's own health check).
+#
+# ToolHive is NOT a container here: as in the NDSS T-req pattern (pilot/testbed/capture/gl_run_config.sh)
+# the pinned `thv` CLI v0.66.0 runs on the host as a proxy in front of Stuga's /mcp:
+#
+#   TOOLHIVE_SECRETS_PROVIDER=environment TOOLHIVE_SECRET_OJ_STUGA_KEY="$(cat <key file>)" \
+#   thv run http://127.0.0.1:8787/mcp --name oj-c-stuga-thv \
+#     --transport streamable-http --proxy-mode streamable-http --proxy-port 9403 \
+#     --authz-config <deployed>/toolhive_authz.json \
+#     --enable-audit --audit-config <run>/pdp/audit-config.json \
+#     --remote-auth-bearer-token "OJ_STUGA_KEY,target=bearer_token" \
+#     --stateless --debug --foreground
+#
+# Flags checked in the v0.66.0 source (toolhive-0.66.0/cmd/thv/app): run_flags.go:186 --transport,
+# :187 --proxy-mode, :198 --proxy-port, :235 --authz-config, :236 --audit-config, :237 --enable-audit,
+# :325 --stateless ("POST-only, no SSE"; Stuga answers GET with 405), :340 --foreground;
+# auth_flags.go:181 --remote-auth-bearer-token; commands.go:52 --debug. A plain-text bearer would be
+# stored in ToolHive's secrets manager (pkg/auth/secrets/secrets.go:68-93), which needs an interactive
+# `thv secret setup`; a `NAME,target=bearer_token` reference with the environment provider
+# (pkg/secrets/environment.go, prefix TOOLHIVE_SECRET_) avoids that and keeps the key off the command line.
+# UNVERIFIED until the pilot (IMPLEMENTATION_NOTES U-1..U-3): that Cedar authorization applies to this
+# remote proxy with --stateless, and that both gateways accept a server that issues no session id.
+name: oj-c-stuga
+
+services:
+  postgres:
+    image: ghcr.io/stuga-dev/stuga-postgres@sha256:01b65d087993850571de8241f4fe0f7a228375d61893666e59cfef6e86326019  # 0.2.1
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: stuga
+      POSTGRES_PASSWORD: ${OJ_STUGA_PG_PASSWORD:-stuga}
+      POSTGRES_DB: stuga
+    networks: [db]
+    volumes:
+      - pgdata:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U stuga -d stuga"]
+      interval: 3s
+      timeout: 5s
+      retries: 20
+
+  node:
+    image: ghcr.io/stuga-dev/stuga-node@sha256:fa1d3fa676aec3486e3736faea000a18d0ac74ba444f1efe68b4e8751f0199a8  # 0.2.1
+    restart: unless-stopped
+    stop_grace_period: 30s
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgres://stuga:${OJ_STUGA_PG_PASSWORD:-stuga}@postgres:5432/stuga
+      DATA_DIR: /data
+      BACKUP_DIR: /backups
+      BIND: 0.0.0.0
+      PORT: "8787"
+      PUBLIC_ORIGIN: ${OJ_STUGA_PUBLIC_ORIGIN:-http://127.0.0.1:8787}
+    networks: [db, default]
+    volumes:
+      - ${OJ_STUGA_DATA_DIR:-./_stack/node-data}:/data
+      - ${OJ_STUGA_BACKUP_DIR:-./_stack/backups}:/backups
+    ports:
+      - "127.0.0.1:${OJ_STUGA_PORT:-8787}:8787"
+
+  agentgateway:
+    image: ghcr.io/agentgateway/agentgateway:v1.7.0@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b
+    profiles: ["gw"]
+    # Run as the operator's uid so the 0600 key file below is readable without widening its mode
+    # (the image's own user is not the host user). wpc_run.sh exports OJ_AGW_USER="$(id -u):$(id -g)".
+    # UNVERIFIED until the pilot (IMPLEMENTATION_NOTES U-17).
+    user: "${OJ_AGW_USER:-65532:65532}"
+    command: ["-f", "/etc/agentgateway/agentgateway.yaml"]
+    environment:
+      SESSION_KEY: disabled
+      ADMIN_ADDR: "0.0.0.0:15000"
+    volumes:
+      # the DEPLOYED policy (derive_policies.py output of policies/agentgateway.yaml), read-only
+      - ${OJ_AGW_POLICY_DIR:-./policies/_not_deployed}:/etc/agentgateway:ro
+      # the Stuga key of the credential mode under test (backendAuth key file), read-only
+      - ${OJ_AGW_KEY_FILE:-/dev/null}:/secrets/mcp_bearer:ro
+    networks: [default]
+    ports:
+      - "127.0.0.1:${OJ_AGW_PORT:-9400}:3000"
+      - "127.0.0.1:${OJ_AGW_ADMIN_PORT:-15400}:15000"
+    depends_on: [node]
+
+networks:
+  # Postgres and the node only, with no way out (as the vendor's compose file)
+  db:
+    internal: true
+
+volumes:
+  pgdata:
+    name: oj_c_stuga_pgdata

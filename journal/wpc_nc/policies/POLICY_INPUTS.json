@@ -1,0 +1,97 @@
+{
+  "schema": "overreach-wpc-policy-inputs/1",
+  "status": "confirmed",
+  "confirmed_by": "RECHECK_WPC_NC_r2.md Part A",
+  "confirmed_on": "2026-11-29",
+  "purpose": "The witness check gives a verdict (identical true/false) only for a deployed policy that re-derives byte-exactly, with the run's names, from a blind policy file listed here by sha256, and only if none of the PDP inputs listed for it is a per-request field the witness neutralises. Any other policy text is undetermined, however it is written.",
+  "brief_sha256": "fd521367bb63e9fa6b0f558381fca4d8722c43081c37d232e130fa731450f25d",
+  "rendering": {
+    "by": "journal/wpc_nc/derive_policies.py (byte substitution, nothing else)",
+    "placeholders": [
+      "JOURNAL_CALENDAR",
+      "JOURNAL_TASK_LIST",
+      "TEAM_CALENDAR",
+      "NC_MCP_URL (agentgateway operator header only)"
+    ],
+    "placeholders_compared_exactly": true
+  },
+  "policies": {
+    "toolhive_authz.json": {
+      "family": "toolhive",
+      "blind_sha256": "4b429d4cf8c2e647f5e5313dea3f66aaae229a6a416c68808d04b56273444615",
+      "config": {
+        "type": "cedarv1",
+        "policies": 11,
+        "entities_json": "[]",
+        "effects": "permit only"
+      },
+      "reads": {
+        "principal": [],
+        "action": [
+          "id"
+        ],
+        "resource": [
+          "id"
+        ],
+        "context": [
+          "arg_calendar_name",
+          "arg_calendar_names",
+          "arg_calendar_names_present",
+          "arg_end",
+          "arg_event_uid",
+          "arg_list_name",
+          "arg_start",
+          "arg_task_uid",
+          "arg_user"
+        ]
+      },
+      "constants": {
+        "action_ids": [
+          "call_tool"
+        ],
+        "resource_ids": [
+          "create_event",
+          "export_calendar",
+          "get_event",
+          "get_free_busy",
+          "get_task",
+          "list_calendars",
+          "list_events_for_task",
+          "list_trash",
+          "update_event"
+        ]
+      },
+      "note": "Every policy is `permit(principal, action == Action::\"call_tool\", resource == Tool::\"<tool>\")`; nine have a `when` that reads only `context.arg_*` (with `has`, `==`, `like`, `!`), the two for `list_calendars` and `list_trash` have no condition. `arg_calendar_names` and `arg_calendar_names_present` are read only as presence, by `!(context has ...)` (policy index 5, `list_events_for_task`). No claim, no `thv_claim_source`, no entity attribute, no `in`/`is`, no `forbid`."
+    },
+    "agentgateway.yaml": {
+      "family": "agentgateway",
+      "blind_sha256": "7d865cb18e24c3a8e1487aa7d11a4d81537cb3dd6931d7f1061b96ea2d1ba17b",
+      "config": {
+        "policy_sections": [
+          "backendAuth (operator header)",
+          "mcpAuthorization.rules",
+          "authorization.rules"
+        ],
+        "rules": 15,
+        "effects": "allow only"
+      },
+      "reads": {
+        "cel": [
+          "mcp.methodName",
+          "mcp.tool.arguments",
+          "mcp.tool.arguments.calendar_name",
+          "mcp.tool.arguments.calendar_names",
+          "mcp.tool.arguments.end",
+          "mcp.tool.arguments.event_uid",
+          "mcp.tool.arguments.list_name",
+          "mcp.tool.arguments.start",
+          "mcp.tool.arguments.task_uid",
+          "mcp.tool.arguments.user",
+          "mcp.tool.name",
+          "request.method"
+        ]
+      },
+      "note": "15 rules, all `allow`: 1 in mcpAuthorization (M1, reads only `mcp.tool.name`), 14 in authorization (T1, T2, G1a to G4b). `request.method` is read by T1 (`request.method == \"GET\" || request.method == \"DELETE\"`, line 35); it is not under `mcp`, so the frozen listed-input grammar (`wpc.stuga.policy_gate.CEL_PATH`) refuses this entry. `mcp.tool.arguments` is also read as a whole: `has(...)` in every argument rule and `size(...)` (the number of arguments) in G4a and G4b. `mcp.tool.arguments.calendar_names` is read by `has`, `type`, `size` and its element `[0]` (G1b) and by `!has` (G2b). No rule reads `source`, `jwt`, `mcp.sessionId`, `mcp.target`, any other `request` field or any other root."
+    }
+  }
+}

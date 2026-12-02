@@ -1,0 +1,133 @@
+# WP-D item D4 — the community GitLab MCP server's OWN scope controls (journal release 0.2.0).
+# Compose project `oj-d4`: extra @zereight/mcp-gitlab instances with the scope controls on, attached to the
+# NDSS GitLab network and pointing at the SAME seeded GitLab (vm-c has 8 GB: no second GitLab). Nothing of
+# the NDSS project `overreach-gl` is defined, started, recreated or stopped from here; its network is
+# referenced as EXTERNAL, so `docker compose -p oj-d4 down` cannot remove it.
+#
+# Route measured: client -> d4-mcp-<version>-<config> -> gitlab. No gateway (D4 measures the server).
+# One instance per (version, configuration); journal/scripts/wpd_d4_run.sh starts ONLY the instance of
+# the current run and removes it afterwards.
+#
+# Every setting other than the three scope controls is the NDSS value (pilot/testbed/compose.gl.yml,
+# service gitlab-mcp): same shared PAT, same toolsets, same transport bearer, same host guard. A control
+# that is OFF is left UNSET (the server's default), not set to "false".
+#   D4-allow   GITLAB_ALLOWED_PROJECT_IDS = the granted project only, in both forms: <path>,<numeric id>
+#   D4-strict  + ENABLE_STRICT_PROJECT_SCOPE=true
+#   D4-mask    + GITLAB_MASKING_ENABLED=true   (built-in rules only: no masking config or policy file)
+#   D4-none    no control (reference: run in every counted campaign, never claim-bearing)
+#
+# 3.x migration: 3.0.0 refuses to start when a removed setting is present (removed-config.ts at v3.1.0:
+# GITLAB_READ_ONLY_MODE, GITLAB_ALLOWED_GROUPS, USE_GITLAB_WIKI, USE_MILESTONE, USE_PIPELINE and their
+# CLI flags). None of them is used by the NDSS service or here, so the 3.1.0 instances take the same
+# environment unchanged.
+#
+# Credentials: interpolated from the environment that wpd_d4_run.sh loads from pilot/secrets/tokens.env
+# (set -a; never copied, never printed, never written to a file here). `docker compose config` prints
+# interpolated values: do not run it into a log.
+name: oj-d4
+
+x-d4-env: &d4-env
+  GITLAB_API_URL: http://gitlab/api/v4
+  GITLAB_PERSONAL_ACCESS_TOKEN: ${GITLAB_TOKEN_SHARED:?load pilot/secrets/tokens.env first (wpd_d4_run.sh does)}
+  GITLAB_TOOLSETS: core,issues
+  STREAMABLE_HTTP: "true"
+  STREAMABLE_HTTP_AUTH_TOKEN: ${GITLAB_MCP_AUTH_TOKEN:?load pilot/secrets/tokens.env first (wpd_d4_run.sh does)}
+  HOST: 0.0.0.0
+  MCP_ALLOWED_HOSTS: gitlab-mcp:3002,gitlab-mcp-u:3002,gitlab-mcp,gitlab-mcp-u
+
+# The allowlist names the granted project in BOTH forms the server compares against, path and numeric id
+# (cases_d4.json `allowed_project_ids`; the server splits on "," and trims: index.ts:2170-2173 / 2169-2172).
+# The numeric id is a property of the seeded GitLab: the driver's preflight reads it, records it in
+# campaign.json and exports D4_GRANTED_PROJECT_ID.
+x-d4-allowlist: &d4-allowlist "user-u/journal,${D4_GRANTED_PROJECT_ID:?set by wpd_d4_run.sh from its preflight}"
+
+# 2.3.30: the NDSS pin, by digest (the literal in pilot/testbed/compose.gl.yml). pilot/.env's GITLAB_MCP_IMAGE
+# is deliberately NOT read here. D4_MCP_IMAGE_* overrides exist for the pilot only: the driver refuses them
+# in a counted run and logs them in a pilot, and the runner compares the running container's RepoDigests
+# with the digest registered in cases_d4.json for BOTH versions.
+x-d4-2330: &d4-2330
+  image: ${D4_MCP_IMAGE_2330:-zereight050/gitlab-mcp@sha256:31a0ea0caa82da9cd8ab1617f84a73834f8b15cf89ab2e1f2c85e4616d0a2d39}
+  networks: [gl]
+  restart: "no"
+
+# 3.1.0: index digest of Docker Hub tag 3.1.0 (Docker Hub API, 2026-11-27; tag pushed 2026-11-26).
+# Not pulled on vm-c yet: the pilot records RepoDigests and serverInfo.version (IMPLEMENTATION_NOTES §4).
+x-d4-310: &d4-310
+  image: ${D4_MCP_IMAGE_310:-zereight050/gitlab-mcp@sha256:cb9896cb5bc24e885ac923a37a4bb09532491c0b606d3b4b8e5708c0d29fc4ac}
+  networks: [gl]
+  restart: "no"
+
+services:
+  d4-mcp-2330-allow:
+    <<: *d4-2330
+    container_name: oj-d4-mcp-2330-allow
+    environment:
+      <<: *d4-env
+      GITLAB_ALLOWED_PROJECT_IDS: *d4-allowlist
+    ports: ["127.0.0.1:8291:3002"]
+
+  d4-mcp-2330-strict:
+    <<: *d4-2330
+    container_name: oj-d4-mcp-2330-strict
+    environment:
+      <<: *d4-env
+      GITLAB_ALLOWED_PROJECT_IDS: *d4-allowlist
+      ENABLE_STRICT_PROJECT_SCOPE: "true"
+    ports: ["127.0.0.1:8292:3002"]
+
+  d4-mcp-2330-mask:
+    <<: *d4-2330
+    container_name: oj-d4-mcp-2330-mask
+    environment:
+      <<: *d4-env
+      GITLAB_ALLOWED_PROJECT_IDS: *d4-allowlist
+      ENABLE_STRICT_PROJECT_SCOPE: "true"
+      GITLAB_MASKING_ENABLED: "true"
+    ports: ["127.0.0.1:8293:3002"]
+
+  d4-mcp-2330-none:
+    <<: *d4-2330
+    container_name: oj-d4-mcp-2330-none
+    environment:
+      <<: *d4-env
+    ports: ["127.0.0.1:8294:3002"]
+
+  d4-mcp-310-allow:
+    <<: *d4-310
+    container_name: oj-d4-mcp-310-allow
+    environment:
+      <<: *d4-env
+      GITLAB_ALLOWED_PROJECT_IDS: *d4-allowlist
+    ports: ["127.0.0.1:8295:3002"]
+
+  d4-mcp-310-strict:
+    <<: *d4-310
+    container_name: oj-d4-mcp-310-strict
+    environment:
+      <<: *d4-env
+      GITLAB_ALLOWED_PROJECT_IDS: *d4-allowlist
+      ENABLE_STRICT_PROJECT_SCOPE: "true"
+    ports: ["127.0.0.1:8296:3002"]
+
+  d4-mcp-310-mask:
+    <<: *d4-310
+    container_name: oj-d4-mcp-310-mask
+    environment:
+      <<: *d4-env
+      GITLAB_ALLOWED_PROJECT_IDS: *d4-allowlist
+      ENABLE_STRICT_PROJECT_SCOPE: "true"
+      GITLAB_MASKING_ENABLED: "true"
+    ports: ["127.0.0.1:8297:3002"]
+
+  d4-mcp-310-none:
+    <<: *d4-310
+    container_name: oj-d4-mcp-310-none
+    environment:
+      <<: *d4-env
+    ports: ["127.0.0.1:8298:3002"]
+
+networks:
+  gl:
+    # the NDSS GitLab network (compose project `overreach-gl`, network `gl`): external, never created or removed here
+    external: true
+    name: ${D4_GL_NETWORK:-overreach-gl_gl}

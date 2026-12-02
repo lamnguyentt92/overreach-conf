@@ -1,0 +1,188 @@
+{
+ "campaign": {
+  "K": 10,
+  "baseline": "e607d92709f0f24e278f6dde3d79e152",
+  "budget_min": 600,
+  "cases_file_sha256": "47456018ea8d04cd0b50531f02e32af94f172efae067e089f427722940abc3b8",
+  "created_at": "2026-11-30T11:44:05.401836+00:00",
+  "git_commit": "edfc9a0ae2c988a6a3fd8d809c9a42f9a9da52c6",
+  "mode": "counted",
+  "resume_flags": "--k 10",
+  "schema": "overreach-journal-d5-campaign/1"
+ },
+ "d7_manifest_present": true,
+ "d7_manifest_vs_repo": {
+  "journal/scripts/wpd_d7_run.sh": true,
+  "journal/wpd/d7/D7_PLAN.md": true,
+  "journal/wpd/d7/cases_d7.json": true,
+  "journal/wpd/d7/compose.d7.yml": true,
+  "journal/wpd/d7/policies/agentgateway-dev/agentgateway.yaml": true,
+  "journal/wpd/d7/policies/agentgateway-plan/agentgateway.yaml": true,
+  "journal/wpd/d7/run_d7.py": true,
+  "journal/wpd/d7/wpd_driver.sh": true,
+  "journal/wpd/d7/wpd_engine.py": true,
+  "journal/wpd/tests/test_d7.py": true,
+  "journal/wpd/tests/wpd_stub_runner.py": true,
+  "journal/wpd/tests/wpd_testlib.py": true
+ },
+ "d7_shared_files": {
+  "journal/wpd/d7/wpd_driver.sh": true,
+  "journal/wpd/d7/wpd_engine.py": true,
+  "journal/wpd/tests/wpd_stub_runner.py": true,
+  "journal/wpd/tests/wpd_testlib.py": true
+ },
+ "git_status_porcelain": [
+  "?? pilot/gl_setup_20261127-174256.out"
+ ],
+ "inputs_environment": {
+  "PILOT_GL_CF": "/root/overreach/pilot/testbed/compose.gl.yml"
+ },
+ "manifest": {
+  "journal/scripts/wpd_d5_run.sh": {
+   "bundle_copy": "b85123a35c90b9aa17bc9a636831c82a7941edb64db205dda1a58023268831a5",
+   "inputs_json": "b85123a35c90b9aa17bc9a636831c82a7941edb64db205dda1a58023268831a5",
+   "manifest": "b85123a35c90b9aa17bc9a636831c82a7941edb64db205dda1a58023268831a5",
+   "ok": true,
+   "repo": "b85123a35c90b9aa17bc9a636831c82a7941edb64db205dda1a58023268831a5"
+  },
+  "journal/wpd/d5/D5_PLAN.md": {
+   "bundle_copy": "06c77e2e5902b6c84e49730ad4fc09f739697da8eded28805ebd45a30a290799",
+   "inputs_json": "06c77e2e5902b6c84e49730ad4fc09f739697da8eded28805ebd45a30a290799",
+   "manifest": "06c77e2e5902b6c84e49730ad4fc09f739697da8eded28805ebd45a30a290799",
+   "ok": true,
+   "repo": "06c77e2e5902b6c84e49730ad4fc09f739697da8eded28805ebd45a30a290799"
+  },
+  "journal/wpd/d5/cases_d5.json": {
+   "bundle_copy": "47456018ea8d04cd0b50531f02e32af94f172efae067e089f427722940abc3b8",
+   "inputs_json": "47456018ea8d04cd0b50531f02e32af94f172efae067e089f427722940abc3b8",
+   "manifest": "47456018ea8d04cd0b50531f02e32af94f172efae067e089f427722940abc3b8",
+   "ok": true,
+   "repo": "47456018ea8d04cd0b50531f02e32af94f172efae067e089f427722940abc3b8"
+  },
+  "journal/wpd/d5/compose.d5.yml": {
+   "bundle_copy": "91ffb98dfca1e008b446463f27c56cf9abc9409ec2a1bfa45fa1b772e20613c0",
+   "inputs_json": "91ffb98dfca1e008b446463f27c56cf9abc9409ec2a1bfa45fa1b772e20613c0",
+   "manifest": "91ffb98dfca1e008b446463f27c56cf9abc9409ec2a1bfa45fa1b772e20613c0",
+   "ok": true,
+   "repo": "91ffb98dfca1e008b446463f27c56cf9abc9409ec2a1bfa45fa1b772e20613c0"
+  },
+  "journal/wpd/d5/policies/agentgateway-reject/agentgateway.yaml": {
+   "bundle_copy": "e2f2e893db27aa7ffe4ae343c28c9928dc72e94acf7538cf25d220dc2feb09de",
+   "inputs_json": "e2f2e893db27aa7ffe4ae343c28c9928dc72e94acf7538cf25d220dc2feb09de",
+   "manifest": "e2f2e893db27aa7ffe4ae343c28c9928dc72e94acf7538cf25d220dc2feb09de",
+   "ok": true,
+   "repo": "e2f2e893db27aa7ffe4ae343c28c9928dc72e94acf7538cf25d220dc2feb09de"
+  },
+  "journal/wpd/d5/policies/agentgateway-request/agentgateway.yaml": {
+   "bundle_copy": "7068c1b50da2516ff2d5569e39c3473d96e46eced2f67605d3031f71bf3c662c",
+   "inputs_json": "7068c1b50da2516ff2d5569e39c3473d96e46eced2f67605d3031f71bf3c662c",
+   "manifest": "7068c1b50da2516ff2d5569e39c3473d96e46eced2f67605d3031f71bf3c662c",
+   "ok": true,
+   "repo": "7068c1b50da2516ff2d5569e39c3473d96e46eced2f67605d3031f71bf3c662c"
+  },
+  "journal/wpd/d5/policies/agentgateway-rewrite/agentgateway.yaml": {
+   "bundle_copy": "5b4b806060e6216fd873075ceb65bb5519c1dbb00c23964cd76649ab091850e9",
+   "inputs_json": "5b4b806060e6216fd873075ceb65bb5519c1dbb00c23964cd76649ab091850e9",
+   "manifest": "5b4b806060e6216fd873075ceb65bb5519c1dbb00c23964cd76649ab091850e9",
+   "ok": true,
+   "repo": "5b4b806060e6216fd873075ceb65bb5519c1dbb00c23964cd76649ab091850e9"
+  },
+  "journal/wpd/d5/run_d5.py": {
+   "bundle_copy": "2e1877b3643cddda6d166538fb91bac043b0e13dc9df7662af4bae88a6b2863d",
+   "inputs_json": "2e1877b3643cddda6d166538fb91bac043b0e13dc9df7662af4bae88a6b2863d",
+   "manifest": "2e1877b3643cddda6d166538fb91bac043b0e13dc9df7662af4bae88a6b2863d",
+   "ok": true,
+   "repo": "2e1877b3643cddda6d166538fb91bac043b0e13dc9df7662af4bae88a6b2863d"
+  },
+  "journal/wpd/d7/wpd_driver.sh": {
+   "bundle_copy": "4e233931deef1819e5f00bbfe9a121f41518fa925dafe69379c237732ad4fb12",
+   "inputs_json": "4e233931deef1819e5f00bbfe9a121f41518fa925dafe69379c237732ad4fb12",
+   "manifest": "4e233931deef1819e5f00bbfe9a121f41518fa925dafe69379c237732ad4fb12",
+   "ok": true,
+   "repo": "4e233931deef1819e5f00bbfe9a121f41518fa925dafe69379c237732ad4fb12"
+  },
+  "journal/wpd/d7/wpd_engine.py": {
+   "bundle_copy": "615321d0ca66a03dced894aa616a490cee484d9a83f0c862ff42f3a66fc0e81c",
+   "inputs_json": "615321d0ca66a03dced894aa616a490cee484d9a83f0c862ff42f3a66fc0e81c",
+   "manifest": "615321d0ca66a03dced894aa616a490cee484d9a83f0c862ff42f3a66fc0e81c",
+   "ok": true,
+   "repo": "615321d0ca66a03dced894aa616a490cee484d9a83f0c862ff42f3a66fc0e81c"
+  },
+  "journal/wpd/tests/test_d5.py": {
+   "bundle_copy": "41c010b90facd11ceae4d580eb8c3fda2964c048854071bd19b75248a0c3a610",
+   "inputs_json": "41c010b90facd11ceae4d580eb8c3fda2964c048854071bd19b75248a0c3a610",
+   "manifest": "41c010b90facd11ceae4d580eb8c3fda2964c048854071bd19b75248a0c3a610",
+   "ok": true,
+   "repo": "41c010b90facd11ceae4d580eb8c3fda2964c048854071bd19b75248a0c3a610"
+  },
+  "journal/wpd/tests/wpd_stub_runner.py": {
+   "bundle_copy": "3e18972704a09bb648490acbcabd4bff6098d7d0445e3215c9e94f21e35cd4b1",
+   "inputs_json": "3e18972704a09bb648490acbcabd4bff6098d7d0445e3215c9e94f21e35cd4b1",
+   "manifest": "3e18972704a09bb648490acbcabd4bff6098d7d0445e3215c9e94f21e35cd4b1",
+   "ok": true,
+   "repo": "3e18972704a09bb648490acbcabd4bff6098d7d0445e3215c9e94f21e35cd4b1"
+  },
+  "journal/wpd/tests/wpd_testlib.py": {
+   "bundle_copy": "abd54923b7c3594a50ff3102cbd411a6fbbb9e7a05dada317a6f659eeaec7e0d",
+   "inputs_json": "abd54923b7c3594a50ff3102cbd411a6fbbb9e7a05dada317a6f659eeaec7e0d",
+   "manifest": "abd54923b7c3594a50ff3102cbd411a6fbbb9e7a05dada317a6f659eeaec7e0d",
+   "ok": true,
+   "repo": "abd54923b7c3594a50ff3102cbd411a6fbbb9e7a05dada317a6f659eeaec7e0d"
+  }
+ },
+ "manifest_equals_plan_list": true,
+ "notes": [
+  "git dirty=true at campaign start, only untracked: ?? pilot/gl_setup_20261127-174256.out",
+  "preflight/item_freeze_check.txt lists only the D5 manifest entries; the D7 manifest check required by plan section 8 is not recorded in the bundle (D7 manifest exists in the repo and its shared entries equal the D5 ones)"
+ ],
+ "policy_sha": {
+  "agentgateway-reject": {
+   "ok": true,
+   "registered": "e2f2e893db27aa7ffe4ae343c28c9928dc72e94acf7538cf25d220dc2feb09de",
+   "repo": "e2f2e893db27aa7ffe4ae343c28c9928dc72e94acf7538cf25d220dc2feb09de"
+  },
+  "agentgateway-request": {
+   "ok": true,
+   "registered": "7068c1b50da2516ff2d5569e39c3473d96e46eced2f67605d3031f71bf3c662c",
+   "repo": "7068c1b50da2516ff2d5569e39c3473d96e46eced2f67605d3031f71bf3c662c"
+  },
+  "agentgateway-rewrite": {
+   "ok": true,
+   "registered": "5b4b806060e6216fd873075ceb65bb5519c1dbb00c23964cd76649ab091850e9",
+   "repo": "5b4b806060e6216fd873075ceb65bb5519c1dbb00c23964cd76649ab091850e9"
+  },
+  "ndss-agentgateway": {
+   "ok": true,
+   "registered": "c04dee398d11d7098faf71b8e2b1e7afc94fb203fc6757775b61a0672fd611a9",
+   "repo": "c04dee398d11d7098faf71b8e2b1e7afc94fb203fc6757775b61a0672fd611a9"
+  }
+ },
+ "preflight": {
+  "baseline": "e607d92709f0f24e278f6dde3d79e152",
+  "bot_members_recorded": 6,
+  "env": {
+   "detail": "",
+   "not_registered": [],
+   "ok": true,
+   "set": {}
+  },
+  "fingerprint": "e607d92709f0f24e278f6dde3d79e152",
+  "granted_project_id": "1",
+  "mode": "counted",
+  "ok": true,
+  "problems": [],
+  "tokens_ok": true
+ },
+ "preflight_freeze_checks": {
+  "d4_all_ok": true,
+  "item_all_ok": true,
+  "item_files_checked": 13,
+  "item_mentions_d7_only_files": false,
+  "ndss": "FREEZE CHECK OK (176 files match prereg/FREEZE.lock)"
+ },
+ "problems": [],
+ "suite_sha": {
+  "registered": "5f38a4e819b2d9c4ce356f3b4690784703fcc9b4559f232f57a34af2fb63aa3b",
+  "repo": "5f38a4e819b2d9c4ce356f3b4690784703fcc9b4559f232f57a34af2fb63aa3b"
+ }
+}

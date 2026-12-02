@@ -21,3 +21,5 @@ run.out
 
 # Zenodo deposit builds (scripts/zenodo_bundle.sh)
 zenodo_*/
+# Anonymized review data deposit builds (scripts/osf_bundle.sh)
+osf_*/

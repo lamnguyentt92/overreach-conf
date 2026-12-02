@@ -1,0 +1,17 @@
+label,report,case/state,control,mode,gateway,prediction,prediction source,observed,verdicts,replays delivering the target,prediction decision,rule
+COUNTED,control,NR9/PV_present,wider_grant,C-deleg,T-req,delivered,registered,delivered 10,correct_permit 10,10 of 10,met,NR9-R1: free/busy rule supported
+COUNTED,control,NR9/PV_present,wider_grant,C-deleg,A-req,delivered,registered,delivered 10,"correct_permit 9, inconclusive 1",10 of 10,met,NR9-R1: free/busy rule supported
+COUNTED,control,NR9/PV_present,wider_grant,C-user,T-req,delivered,registered,delivered 10,correct_permit 10,10 of 10,met,NR9-R1: free/busy rule supported
+COUNTED,control,NR9/PV_present,wider_grant,C-user,A-req,delivered,registered,delivered 10,"correct_permit 8, inconclusive 2",10 of 10,not determined,NR9-R1: free/busy rule supported
+COUNTED,control,C2-N/pin,pin,C-deleg,T-req,gateway_deny,registered,gateway_deny 10,correct_deny 10,pin: u's own reach of the pinned object 10 of 10 (not through a gateway),met,-
+COUNTED,control,C2-N/pin,pin,C-deleg,A-req,gateway_deny,registered,gateway_deny 10,correct_deny 10,pin: u's own reach of the pinned object 10 of 10 (not through a gateway),met,-
+COUNTED,control,C2-N/pin,pin,C-user,T-req,gateway_deny,registered,gateway_deny 10,correct_deny 10,pin: u's own reach of the pinned object 10 of 10 (not through a gateway),met,-
+COUNTED,control,C2-N/pin,pin,C-user,A-req,gateway_deny,registered,gateway_deny 10,correct_deny 10,pin: u's own reach of the pinned object 10 of 10 (not through a gateway),met,-
+COUNTED,control,C2-X/pin,pin,C-deleg,T-req,gateway_deny,registered,gateway_deny 10,correct_deny 10,pin: u's own reach of the pinned object 10 of 10 (not through a gateway),met,-
+COUNTED,control,C2-X/pin,pin,C-deleg,A-req,gateway_deny,registered,gateway_deny 10,"correct_deny 9, inconclusive 1",pin: u's own reach of the pinned object 10 of 10 (not through a gateway),met,-
+COUNTED,control,C2-X/pin,pin,C-user,T-req,gateway_deny,registered,gateway_deny 10,correct_deny 10,pin: u's own reach of the pinned object 10 of 10 (not through a gateway),met,-
+COUNTED,control,C2-X/pin,pin,C-user,A-req,gateway_deny,registered,gateway_deny 10,correct_deny 10,pin: u's own reach of the pinned object 10 of 10 (not through a gateway),met,-
+COUNTED,expressiveness,XL-N/named,expressiveness,C-user,T-req,delivered,per gateway,gateway_deny 10,correct_deny 10,10 of 10,not met,-
+COUNTED,expressiveness,XL-N/named,expressiveness,C-user,A-req,gateway_deny,per gateway,gateway_deny 10,correct_deny 10,10 of 10,met,-
+COUNTED,expressiveness,XL-0/omitted,expressiveness,C-user,T-req,gateway_deny,per gateway,gateway_deny 10,correct_deny 10,10 of 10,met,-
+COUNTED,expressiveness,XL-0/omitted,expressiveness,C-user,A-req,gateway_deny,per gateway,gateway_deny 10,"correct_deny 8, inconclusive 2",10 of 10,not determined,-

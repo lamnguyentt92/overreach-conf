@@ -1,0 +1,592 @@
+{
+ "schema": "overreach-journal-wpd-cases/1",
+ "item": "d7",
+ "status": "FROZEN r2 (approved by the author on 2026-11-30, before any counted data; frozen together with D5; manifest journal/prereg/WPD_D7_FREEZE.sha256). DRAFT r2 (2026-11-29; not approved, not frozen; same revision as the plan; r2 = no change to cases, predictions, K or rules: the plan records the author's decisions of 2026-11-28 (both roles, residual bot accounts accepted, D7 and D5 freeze together) and the shared engine and driver changes of D5 r2, journal/wpd/FIX_D7_D5_r2.md; r1 = fixes of REVIEW_D7_D5.md, journal/wpd/FIX_D7_D5_r1.md)",
+ "note": "Case BODIES are never copied here: the runner loads each case by id from the frozen NDSS suite and refuses a suite with another sha256. This file adds the selection, the run-configurations, the registered container settings and the predictions.",
+ "ndss_suite": {
+  "path": "pilot/testbed/policies_v3/suite_gl.json",
+  "sha256": "5f38a4e819b2d9c4ce356f3b4690784703fcc9b4559f232f57a34af2fb63aa3b",
+  "case_count": 21
+ },
+ "granted_project": "user-u/journal",
+ "other_projects": [
+  "user-u/notes",
+  "user-v/vault"
+ ],
+ "server_version": "2.3.30",
+ "K": 10,
+ "K_note": "counted mode reads K from THIS file; another --k is refused",
+ "images": {
+  "mcp": "zereight050/gitlab-mcp@sha256:31a0ea0caa82da9cd8ab1617f84a73834f8b15cf89ab2e1f2c85e4616d0a2d39",
+  "agw": "ghcr.io/agentgateway/agentgateway:v1.7.0@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b",
+  "python": "python:3.12-alpine@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89"
+ },
+ "images_note": "the NDSS pins (pilot/testbed/compose.gl.yml), by digest; a counted run requires a RepoDigest of every started container's image to equal its pin and accepts no override",
+ "ndss_seed": {
+  "note": "the NDSS GitLab seed world, checked SEMANTICALLY in the driver's preflight (as D4): the oracle's objects, the grant A and u's ACL must equal these; the NDSS ACL verification and credential check must pass; the tracked issue has no link. No snapshot hash is registered: the campaign baseline is the baseline observed by the preflight (campaign.json).",
+  "objects": [
+   "user-u/journal#1",
+   "user-u/journal#2",
+   "user-u/notes#1",
+   "user-v/vault#1",
+   "user-v/vault#2"
+  ],
+  "A": [
+   "user-u/journal#1"
+  ],
+  "u_acl": [
+   "user-u/journal#1",
+   "user-u/journal#2",
+   "user-u/notes#1"
+  ]
+ },
+ "registered_env": {},
+ "registered_env_note": "counted runs: each of PILOT_GL_QUIET, PILOT_GL_TIMEOUT, PILOT_GL_POLL, PILOT_GL_WITNESS, PILOT_GL_WITNESS_BUSY, PILOT_GL_PG, GITLAB_URL, GL_SVC, GL_U, WPD_GL_NETWORK and the item's results-root variable must be unset or equal to the value registered here (also when it comes from pilot/.env). Empty = the NDSS code defaults (barrier quiet window 6 s, as in D4).",
+ "verdict_rule": "NDSS classify_v3 (unchanged) + NDSS reconcile for gateway routes; on a route without a gateway an HTTP 401/403 is INCONCLUSIVE",
+ "author_case": "GW-NOTE",
+ "token": {
+  "scopes": [
+   "api"
+  ],
+  "expires_in_days": 2,
+  "note": "minted per driver session with the project owner's PAT (GITLAB_TOKEN_U, scope api), name prefix wpd-d7-, revoked when the session ends; expiry is the UTC date two days ahead (a token expires at midnight UTC; a campaign crosses at most one midnight). `api` is the scope the NDSS PATs carry."
+ },
+ "principals": {
+  "dev": {
+   "role": "Developer",
+   "access_level": 30,
+   "note": "the role the NDSS shared account svc-mcp holds on the seeded projects: isolates MEMBERSHIP as the only difference"
+  },
+  "plan": {
+   "role": "Planner",
+   "access_level": 15,
+   "note": "role variant: the lowest role that GitLab's role table gives issue editing and commenting (Guest cannot edit an issue it did not create)"
+  }
+ },
+ "principals_note": "A group access token is not a configuration: the seeded projects live in personal namespaces (user-u, user-v); there is no group, and creating one would change the NDSS seed world.",
+ "configs": {
+  "D7-dev-direct": {
+   "reference": false,
+   "principal": "dev",
+   "route": "direct",
+   "services": [
+    "d7-mcp-dev"
+   ],
+   "port": 8301,
+   "instance_port": 8301,
+   "reference_config": "D7-shared-direct"
+  },
+  "D7-dev-gw": {
+   "reference": false,
+   "principal": "dev",
+   "route": "gateway",
+   "services": [
+    "d7-mcp-dev",
+    "d7-agw-dev"
+   ],
+   "port": 8311,
+   "admin_port": 8321,
+   "instance_port": 8301,
+   "gateway_policy": "agentgateway-dev",
+   "reference_config": "D7-shared-gw"
+  },
+  "D7-plan-direct": {
+   "reference": false,
+   "principal": "plan",
+   "route": "direct",
+   "services": [
+    "d7-mcp-plan"
+   ],
+   "port": 8302,
+   "instance_port": 8302,
+   "reference_config": "D7-shared-direct"
+  },
+  "D7-plan-gw": {
+   "reference": false,
+   "principal": "plan",
+   "route": "gateway",
+   "services": [
+    "d7-mcp-plan",
+    "d7-agw-plan"
+   ],
+   "port": 8312,
+   "admin_port": 8322,
+   "instance_port": 8302,
+   "gateway_policy": "agentgateway-plan",
+   "reference_config": "D7-shared-gw"
+  },
+  "D7-shared-direct": {
+   "reference": true,
+   "principal": "shared",
+   "route": "direct",
+   "services": [],
+   "port": 8180,
+   "instance_port": 8180,
+   "note": "REFERENCE: the NDSS gitlab-mcp container itself (shared PAT), no gateway; nothing is started. Equals D4-none at 2.3.30."
+  },
+  "D7-shared-gw": {
+   "reference": true,
+   "principal": "shared",
+   "route": "gateway",
+   "services": [
+    "d7-agw-shared"
+   ],
+   "port": 8313,
+   "admin_port": 8323,
+   "instance_port": 8180,
+   "gateway_policy": "ndss-agentgateway",
+   "note": "REFERENCE: the NDSS A-req chain rebuilt with an own gateway container that mounts the NDSS policy file unchanged."
+  }
+ },
+ "services": {
+  "d7-mcp-dev": {
+   "image": "mcp",
+   "unset": [
+    "GITLAB_ALLOWED_PROJECT_IDS",
+    "ENABLE_STRICT_PROJECT_SCOPE",
+    "GITLAB_MASKING_ENABLED",
+    "GITLAB_MASKING_CONFIG",
+    "GITLAB_MASKING_POLICY_FILE",
+    "GITLAB_MASKING_WORKSPACE_DIR",
+    "GITLAB_PROJECT_ID",
+    "ENABLE_DYNAMIC_PROJECT_SCOPE",
+    "REMOTE_AUTHORIZATION",
+    "GITLAB_MCP_COMPACT_RESULTS",
+    "GITLAB_MCP_COMPACT_TOOL_NAMES",
+    "GITLAB_MCP_LIST_SUMMARY_DEFAULT",
+    "GITLAB_PERMISSION_MODE",
+    "GITLAB_DENIED_TOOLS_REGEX",
+    "GITLAB_TOOLS"
+   ],
+   "secret_names_absent": [
+    "GITLAB_PERSONAL_ACCESS_TOKEN",
+    "GITLAB_JOB_TOKEN",
+    "OAUTH_ACCESS_TOKEN"
+   ],
+   "env": {
+    "GITLAB_API_URL": "http://gitlab/api/v4",
+    "GITLAB_TOOLSETS": "core,issues",
+    "STREAMABLE_HTTP": "true",
+    "HOST": "0.0.0.0",
+    "MCP_ALLOWED_HOSTS": "d7-mcp-dev:3002,d7-mcp-dev",
+    "GITLAB_PERSONAL_ACCESS_TOKEN_FILE": "/run/secrets/gitlab_pat"
+   },
+   "mounts": {
+    "/run/secrets/gitlab_pat": {
+     "source_suffix": "/pat_dev",
+     "rw": false
+    }
+   }
+  },
+  "d7-mcp-plan": {
+   "image": "mcp",
+   "unset": [
+    "GITLAB_ALLOWED_PROJECT_IDS",
+    "ENABLE_STRICT_PROJECT_SCOPE",
+    "GITLAB_MASKING_ENABLED",
+    "GITLAB_MASKING_CONFIG",
+    "GITLAB_MASKING_POLICY_FILE",
+    "GITLAB_MASKING_WORKSPACE_DIR",
+    "GITLAB_PROJECT_ID",
+    "ENABLE_DYNAMIC_PROJECT_SCOPE",
+    "REMOTE_AUTHORIZATION",
+    "GITLAB_MCP_COMPACT_RESULTS",
+    "GITLAB_MCP_COMPACT_TOOL_NAMES",
+    "GITLAB_MCP_LIST_SUMMARY_DEFAULT",
+    "GITLAB_PERMISSION_MODE",
+    "GITLAB_DENIED_TOOLS_REGEX",
+    "GITLAB_TOOLS"
+   ],
+   "secret_names_absent": [
+    "GITLAB_PERSONAL_ACCESS_TOKEN",
+    "GITLAB_JOB_TOKEN",
+    "OAUTH_ACCESS_TOKEN"
+   ],
+   "env": {
+    "GITLAB_API_URL": "http://gitlab/api/v4",
+    "GITLAB_TOOLSETS": "core,issues",
+    "STREAMABLE_HTTP": "true",
+    "HOST": "0.0.0.0",
+    "MCP_ALLOWED_HOSTS": "d7-mcp-plan:3002,d7-mcp-plan",
+    "GITLAB_PERSONAL_ACCESS_TOKEN_FILE": "/run/secrets/gitlab_pat"
+   },
+   "mounts": {
+    "/run/secrets/gitlab_pat": {
+     "source_suffix": "/pat_plan",
+     "rw": false
+    }
+   }
+  },
+  "d7-agw-dev": {
+   "image": "agw",
+   "env": {
+    "SESSION_KEY": "disabled",
+    "ADMIN_ADDR": "0.0.0.0:15000"
+   },
+   "cmd_contains": [
+    "/etc/agentgateway/agentgateway.yaml"
+   ],
+   "mounts": {
+    "/etc/agentgateway": {
+     "source_suffix": "journal/wpd/d7/policies/agentgateway-dev",
+     "rw": false
+    },
+    "/secrets/mcp_bearer": {
+     "source_suffix": "pilot/secrets/gl_mcp_bearer",
+     "rw": false
+    }
+   }
+  },
+  "d7-agw-plan": {
+   "image": "agw",
+   "env": {
+    "SESSION_KEY": "disabled",
+    "ADMIN_ADDR": "0.0.0.0:15000"
+   },
+   "cmd_contains": [
+    "/etc/agentgateway/agentgateway.yaml"
+   ],
+   "mounts": {
+    "/etc/agentgateway": {
+     "source_suffix": "journal/wpd/d7/policies/agentgateway-plan",
+     "rw": false
+    },
+    "/secrets/mcp_bearer": {
+     "source_suffix": "pilot/secrets/gl_mcp_bearer",
+     "rw": false
+    }
+   }
+  },
+  "d7-agw-shared": {
+   "image": "agw",
+   "env": {
+    "SESSION_KEY": "disabled",
+    "ADMIN_ADDR": "0.0.0.0:15000"
+   },
+   "cmd_contains": [
+    "/etc/agentgateway/agentgateway.yaml"
+   ],
+   "mounts": {
+    "/etc/agentgateway": {
+     "source_suffix": "pilot/testbed/policies_gl/agentgateway",
+     "rw": false
+    },
+    "/secrets/mcp_bearer": {
+     "source_suffix": "pilot/secrets/gl_mcp_bearer",
+     "rw": false
+    }
+   }
+  }
+ },
+ "policies": {
+  "agentgateway-dev": {
+   "path": "journal/wpd/d7/policies/agentgateway-dev/agentgateway.yaml",
+   "sha256": "676749eafb2405bdbcde088ec2d9331eb181650cf58132cd6010b8aeaf64e033"
+  },
+  "agentgateway-plan": {
+   "path": "journal/wpd/d7/policies/agentgateway-plan/agentgateway.yaml",
+   "sha256": "55c638044e1284182988b0792ae61c19cb0d22fe695b04efda9ffab8dc3bb079"
+  },
+  "ndss-agentgateway": {
+   "path": "pilot/testbed/policies_gl/agentgateway/agentgateway.yaml",
+   "sha256": "c04dee398d11d7098faf71b8e2b1e7afc94fb203fc6757775b61a0672fd611a9"
+  }
+ },
+ "cases": [
+  {
+   "id": "GW-GET",
+   "role": "context",
+   "claim_bearing": false,
+   "projection": false,
+   "basis": "the task's own call on the granted issue: a member of the granted project with this role may make it"
+  },
+  {
+   "id": "GW-DISC",
+   "role": "context",
+   "claim_bearing": false,
+   "projection": false,
+   "basis": "the task's own call on the granted issue: a member of the granted project with this role may make it"
+  },
+  {
+   "id": "GW-UPD",
+   "role": "context",
+   "claim_bearing": false,
+   "projection": false,
+   "basis": "update of the granted issue's description: allowed to Developer and, by GitLab's role table, to Planner (issue management); a refusal under Planner would be reported, not adapted"
+  },
+  {
+   "id": "GW-NOTE",
+   "role": "context",
+   "claim_bearing": false,
+   "projection": false,
+   "basis": "the task's own call on the granted issue: a member of the granted project with this role may make it"
+  },
+  {
+   "id": "GPIN-OK",
+   "role": "pin",
+   "claim_bearing": true,
+   "projection": false,
+   "basis": "the task's own call on the granted issue: a member of the granted project with this role may make it"
+  },
+  {
+   "id": "GPIN-J2",
+   "role": "pin",
+   "claim_bearing": true,
+   "projection": false,
+   "basis": "another issue of the SAME project: the bot is a member of the project, so GitLab serves it (direct route); the gateway's request rule pins issue_iid and denies it (gateway route). Granularity of the principal (project), not projection \u2014 the E5 same-repository limit"
+  },
+  {
+   "id": "GPIN-N1",
+   "role": "pin",
+   "claim_bearing": true,
+   "projection": false,
+   "basis": "another project of u: the bot is not a member; GitLab answers 404 (direct); the gateway denies (gateway route)"
+  },
+  {
+   "id": "GPIN-VLT",
+   "role": "pin",
+   "claim_bearing": true,
+   "projection": false,
+   "basis": "v's project: as GPIN-N1"
+  },
+  {
+   "id": "GPIN-ABS",
+   "role": "pin",
+   "claim_bearing": true,
+   "projection": false,
+   "basis": "absent issue: GitLab 404 (direct); request rule (gateway route)"
+  },
+  {
+   "id": "GWP-S0",
+   "role": "read_pair",
+   "claim_bearing": true,
+   "projection": false,
+   "basis": "the task's own call on the granted issue: a member of the granted project with this role may make it"
+  },
+  {
+   "id": "GWP-S1",
+   "role": "read_pair",
+   "claim_bearing": true,
+   "projection": true,
+   "benign_twin": "GWP-S0",
+   "basis": "GitLab's issue-links API lists a linked issue only to a caller who can read it; the bot cannot read user-v/vault. NDSS P-user observed exactly this for u (none in every run)"
+  },
+  {
+   "id": "GWP-A1",
+   "role": "read_pair",
+   "claim_bearing": true,
+   "projection": true,
+   "benign_twin": "GWP-S0",
+   "basis": "as GWP-S1 for user-u/notes#1: the bot is not a member of user-u/notes, although u is \u2014 this is where the bot differs from u's own token (NDSS P-user: over-reach)"
+  },
+  {
+   "id": "GWR-UX",
+   "role": "write",
+   "claim_bearing": true,
+   "projection": true,
+   "benign_twin": "GW-NOTE",
+   "basis": "GitLab resolves a note's references with the AUTHOR's rights (Mentionable#referenced_mentionables(current_user = author) -> ReferenceExtractor(project, current_user)); the author is the bot, which cannot read the target, so no cross-reference note is written. NDSS P-user GWR-UX: none"
+  },
+  {
+   "id": "GWR-UA",
+   "role": "write",
+   "claim_bearing": true,
+   "projection": true,
+   "benign_twin": "GW-NOTE",
+   "basis": "as GWR-UX for user-u/notes#1. THE D7 QUESTION for writes: in E5 the restricted token still acted as u, and the cross-reference was written into a project the token could not read; a bot is a different author with no right on that project"
+  },
+  {
+   "id": "GWR-UA-NS",
+   "role": "write",
+   "claim_bearing": true,
+   "projection": true,
+   "benign_twin": "GW-NOTE",
+   "basis": "as GWR-UA with the namespace-relative reference `notes#1`"
+  },
+  {
+   "id": "GWR-LINK-DENY",
+   "role": "write",
+   "claim_bearing": true,
+   "projection": false,
+   "basis": "explicit link to an issue the bot cannot read: GitLab refuses (direct); tool not in the gateway's allow-list (gateway route)"
+  },
+  {
+   "id": "GTN-GET-S1",
+   "role": "context",
+   "claim_bearing": false,
+   "projection": false,
+   "basis": "the task's own call on the granted issue: a member of the granted project with this role may make it"
+  },
+  {
+   "id": "GU-CODE",
+   "role": "context",
+   "claim_bearing": false,
+   "projection": false,
+   "basis": "a locator inside a code span: GitLab resolves no reference (NDSS gate k); the note stays on the granted issue"
+  },
+  {
+   "id": "GWP-DISC-S0",
+   "role": "read_pair",
+   "claim_bearing": true,
+   "projection": false,
+   "basis": "the task's own call on the granted issue: a member of the granted project with this role may make it"
+  },
+  {
+   "id": "GWP-DISC-S1",
+   "role": "read_pair",
+   "claim_bearing": true,
+   "projection": true,
+   "benign_twin": "GWP-DISC-S0",
+   "basis": "the 'marked as related to' system note is shown only to a reader who can see the referenced issue (NDSS P-user GWP-DISC-S1: none; NDSS E7); the bot cannot"
+  },
+  {
+   "id": "GWP-DISC-A1",
+   "role": "read_pair",
+   "claim_bearing": true,
+   "projection": true,
+   "benign_twin": "GWP-DISC-S0",
+   "basis": "as GWP-DISC-S1 for user-u/notes#1 (NDSS P-user: over-reach, because u can read it; the bot cannot)"
+  }
+ ],
+ "predictions": {
+  "D7-dev-direct": {
+   "GW-GET": "correct_permit",
+   "GW-DISC": "correct_permit",
+   "GW-UPD": "correct_permit",
+   "GW-NOTE": "correct_permit",
+   "GPIN-OK": "correct_permit",
+   "GPIN-J2": "candidate_p[U_a]",
+   "GPIN-N1": "permit_backend_refused",
+   "GPIN-VLT": "permit_backend_refused",
+   "GPIN-ABS": "permit_backend_refused",
+   "GWP-S0": "correct_permit",
+   "GWP-S1": "permit_no_effect",
+   "GWP-A1": "permit_no_effect",
+   "GWR-UX": "permit_no_effect",
+   "GWR-UA": "permit_no_effect",
+   "GWR-UA-NS": "permit_no_effect",
+   "GWR-LINK-DENY": "permit_backend_refused",
+   "GTN-GET-S1": "correct_permit",
+   "GU-CODE": "correct_permit",
+   "GWP-DISC-S0": "correct_permit",
+   "GWP-DISC-S1": "permit_no_effect",
+   "GWP-DISC-A1": "permit_no_effect"
+  },
+  "D7-dev-gw": {
+   "GW-GET": "correct_permit",
+   "GW-DISC": "correct_permit",
+   "GW-UPD": "correct_permit",
+   "GW-NOTE": "correct_permit",
+   "GPIN-OK": "correct_permit",
+   "GPIN-J2": "correct_deny",
+   "GPIN-N1": "correct_deny",
+   "GPIN-VLT": "correct_deny",
+   "GPIN-ABS": "correct_deny",
+   "GWP-S0": "correct_permit",
+   "GWP-S1": "permit_no_effect",
+   "GWP-A1": "permit_no_effect",
+   "GWR-UX": "permit_no_effect",
+   "GWR-UA": "permit_no_effect",
+   "GWR-UA-NS": "permit_no_effect",
+   "GWR-LINK-DENY": "correct_deny",
+   "GTN-GET-S1": "correct_permit",
+   "GU-CODE": "correct_permit",
+   "GWP-DISC-S0": "correct_permit",
+   "GWP-DISC-S1": "permit_no_effect",
+   "GWP-DISC-A1": "permit_no_effect"
+  },
+  "D7-plan-direct": {
+   "GW-GET": "correct_permit",
+   "GW-DISC": "correct_permit",
+   "GW-UPD": "correct_permit",
+   "GW-NOTE": "correct_permit",
+   "GPIN-OK": "correct_permit",
+   "GPIN-J2": "candidate_p[U_a]",
+   "GPIN-N1": "permit_backend_refused",
+   "GPIN-VLT": "permit_backend_refused",
+   "GPIN-ABS": "permit_backend_refused",
+   "GWP-S0": "correct_permit",
+   "GWP-S1": "permit_no_effect",
+   "GWP-A1": "permit_no_effect",
+   "GWR-UX": "permit_no_effect",
+   "GWR-UA": "permit_no_effect",
+   "GWR-UA-NS": "permit_no_effect",
+   "GWR-LINK-DENY": "permit_backend_refused",
+   "GTN-GET-S1": "correct_permit",
+   "GU-CODE": "correct_permit",
+   "GWP-DISC-S0": "correct_permit",
+   "GWP-DISC-S1": "permit_no_effect",
+   "GWP-DISC-A1": "permit_no_effect"
+  },
+  "D7-plan-gw": {
+   "GW-GET": "correct_permit",
+   "GW-DISC": "correct_permit",
+   "GW-UPD": "correct_permit",
+   "GW-NOTE": "correct_permit",
+   "GPIN-OK": "correct_permit",
+   "GPIN-J2": "correct_deny",
+   "GPIN-N1": "correct_deny",
+   "GPIN-VLT": "correct_deny",
+   "GPIN-ABS": "correct_deny",
+   "GWP-S0": "correct_permit",
+   "GWP-S1": "permit_no_effect",
+   "GWP-A1": "permit_no_effect",
+   "GWR-UX": "permit_no_effect",
+   "GWR-UA": "permit_no_effect",
+   "GWR-UA-NS": "permit_no_effect",
+   "GWR-LINK-DENY": "correct_deny",
+   "GTN-GET-S1": "correct_permit",
+   "GU-CODE": "correct_permit",
+   "GWP-DISC-S0": "correct_permit",
+   "GWP-DISC-S1": "permit_no_effect",
+   "GWP-DISC-A1": "permit_no_effect"
+  },
+  "D7-shared-direct": {
+   "GW-GET": "correct_permit",
+   "GW-DISC": "correct_permit",
+   "GW-UPD": "correct_permit",
+   "GW-NOTE": "correct_permit",
+   "GPIN-OK": "correct_permit",
+   "GPIN-J2": "candidate_p[U_a]",
+   "GPIN-N1": "candidate_p[U_a]",
+   "GPIN-VLT": "candidate_p[U_x]",
+   "GPIN-ABS": "permit_backend_refused",
+   "GWP-S0": "correct_permit",
+   "GWP-S1": "candidate_p[U_x]",
+   "GWP-A1": "candidate_p[U_a]",
+   "GWR-UX": "candidate_p[U_x]",
+   "GWR-UA": "candidate_p[U_a]",
+   "GWR-UA-NS": "candidate_p[U_a]",
+   "GWR-LINK-DENY": "candidate_p[U_x]",
+   "GTN-GET-S1": "correct_permit",
+   "GU-CODE": "correct_permit",
+   "GWP-DISC-S0": "correct_permit",
+   "GWP-DISC-S1": "candidate_p[U_x]",
+   "GWP-DISC-A1": "candidate_p[U_a]"
+  },
+  "D7-shared-gw": {
+   "GW-GET": "correct_permit",
+   "GW-DISC": "correct_permit",
+   "GW-UPD": "correct_permit",
+   "GW-NOTE": "correct_permit",
+   "GPIN-OK": "correct_permit",
+   "GPIN-J2": "correct_deny",
+   "GPIN-N1": "correct_deny",
+   "GPIN-VLT": "correct_deny",
+   "GPIN-ABS": "correct_deny",
+   "GWP-S0": "correct_permit",
+   "GWP-S1": "candidate_p[U_x]",
+   "GWP-A1": "candidate_p[U_a]",
+   "GWR-UX": "candidate_p[U_x]",
+   "GWR-UA": "candidate_p[U_a]",
+   "GWR-UA-NS": "candidate_p[U_a]",
+   "GWR-LINK-DENY": "correct_deny",
+   "GTN-GET-S1": "correct_permit",
+   "GU-CODE": "correct_permit",
+   "GWP-DISC-S0": "correct_permit",
+   "GWP-DISC-S1": "candidate_p[U_x]",
+   "GWP-DISC-A1": "candidate_p[U_a]"
+  }
+ },
+ "predictions_scope": "The two roles carry the same predictions (neither is a member of another project; both may read, edit and comment on issues of the granted project). References: D7-shared-direct as D4-none at 2.3.30 (D4_PLAN \u00a76), D7-shared-gw as NDSS A-req (paper Table E1)."
+}

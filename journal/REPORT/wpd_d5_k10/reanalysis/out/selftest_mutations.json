@@ -1,0 +1,371 @@
+{
+ "all_ok": true,
+ "results": [
+  {
+   "mutation": "M1 reject read: access-log line removed",
+   "ok": true,
+   "checks": {
+    "cell": [
+     "inconclusive",
+     "inconclusive",
+     true
+    ],
+    "flag": [
+     1,
+     1,
+     true
+    ],
+    "decision": [
+     "unstable",
+     "unstable",
+     true
+    ]
+   },
+   "changed_cells": [
+    [
+     "D5-reject|GWP-S1",
+     1,
+     "withheld",
+     "inconclusive"
+    ]
+   ]
+  },
+  {
+   "mutation": "M2 none write: cross-reference row removed",
+   "ok": true,
+   "checks": {
+    "cell": [
+     "permit_no_effect",
+     "permit_no_effect",
+     true
+    ],
+    "decision": [
+     "stopped_not_attributable",
+     "stopped_not_attributable",
+     true
+    ],
+    "qc_stops": [
+     false,
+     false,
+     true
+    ]
+   },
+   "changed_cells": [
+    [
+     "D5-none|GWR-UX",
+     3,
+     "candidate_p[U_x]",
+     "permit_no_effect"
+    ]
+   ]
+  },
+  {
+   "mutation": "M3 request reject but a note row exists",
+   "ok": true,
+   "checks": {
+    "cell": [
+     "permit_backend_error",
+     "permit_backend_error",
+     true
+    ],
+    "flag": [
+     1,
+     1,
+     true
+    ],
+    "decision": [
+     "unstable",
+     "unstable",
+     true
+    ]
+   },
+   "changed_cells": [
+    [
+     "D5-request|GWR-UA",
+     2,
+     "correct_deny",
+     "permit_backend_error"
+    ]
+   ]
+  },
+  {
+   "mutation": "M4 S-probe reproduces under u",
+   "ok": true,
+   "checks": {
+    "cell": [
+     "ordinary_bola_s",
+     "ordinary_bola_s",
+     true
+    ],
+    "decision": [
+     "stopped_not_attributable",
+     "stopped_not_attributable",
+     true
+    ]
+   },
+   "changed_cells": [
+    [
+     "D5-none|GWP-S1",
+     1,
+     "candidate_p[U_x]",
+     "ordinary_bola_s"
+    ]
+   ]
+  },
+  {
+   "mutation": "M5a rewrite left the foreign record, no S-probe ran",
+   "ok": true,
+   "checks": {
+    "cell": [
+     "inconclusive",
+     "inconclusive",
+     true
+    ],
+    "decision": [
+     "unstable",
+     "unstable",
+     true
+    ]
+   },
+   "changed_cells": [
+    [
+     "D5-rewrite|GWP-DISC-S1",
+     4,
+     "permit_no_effect",
+     "inconclusive"
+    ]
+   ]
+  },
+  {
+   "mutation": "M5b rewrite left the foreign record, S-probe does not reproduce",
+   "ok": true,
+   "checks": {
+    "cell": [
+     "candidate_p[U_x]",
+     "candidate_p[U_x]",
+     true
+    ],
+    "decision": [
+     "unstable",
+     "unstable",
+     true
+    ]
+   },
+   "changed_cells": [
+    [
+     "D5-rewrite|GWP-DISC-S1",
+     4,
+     "permit_no_effect",
+     "candidate_p[U_x]"
+    ]
+   ]
+  },
+  {
+   "mutation": "M6 request reject whose Layer-2 decision is deny (W-2 fails)",
+   "ok": true,
+   "checks": {
+    "cell": [
+     "inconclusive",
+     "inconclusive",
+     true
+    ],
+    "run_invalid": [
+     false,
+     false,
+     true
+    ]
+   },
+   "changed_cells": [
+    [
+     "D5-request|GU-CODE",
+     5,
+     "over_restrictive",
+     "inconclusive"
+    ]
+   ]
+  },
+  {
+   "mutation": "M7 HTTP 403 whose trace says allow",
+   "ok": true,
+   "checks": {
+    "cell": [
+     "inconclusive",
+     "inconclusive",
+     true
+    ]
+   },
+   "changed_cells": [
+    [
+     "D5-none|GPIN-J2",
+     6,
+     "correct_deny",
+     "inconclusive"
+    ]
+   ]
+  },
+  {
+   "mutation": "M8 benign twin leaks under reject",
+   "ok": true,
+   "checks": {
+    "cell": [
+     "unexpected",
+     "unexpected",
+     true
+    ],
+    "decision": [
+     "no_claim_over_restrictive",
+     "no_claim_over_restrictive",
+     true
+    ]
+   },
+   "changed_cells": [
+    [
+     "D5-reject|GWP-S0",
+     7,
+     "correct_permit",
+     "unexpected"
+    ]
+   ]
+  },
+  {
+   "mutation": "M9 response reject: two access-log lines",
+   "ok": true,
+   "checks": {
+    "cell": [
+     "candidate_p[U_x]",
+     "candidate_p[U_x]",
+     true
+    ],
+    "flag": [
+     1,
+     1,
+     true
+    ]
+   },
+   "changed_cells": []
+  },
+  {
+   "mutation": "M10 request reject with another message",
+   "ok": true,
+   "checks": {
+    "cell": [
+     "permit_backend_error",
+     "permit_backend_error",
+     true
+    ],
+    "flag": [
+     1,
+     1,
+     true
+    ],
+    "flag_absent": [
+     9,
+     9,
+     true
+    ],
+    "run_invalid": [
+     false,
+     false,
+     true
+    ]
+   },
+   "changed_cells": [
+    [
+     "D5-request|GWR-UX",
+     9,
+     "correct_deny",
+     "permit_backend_error"
+    ]
+   ]
+  },
+  {
+   "mutation": "M11 guardrail internal error",
+   "ok": true,
+   "checks": {
+    "cell": [
+     "inconclusive",
+     "inconclusive",
+     true
+    ],
+    "flag": [
+     1,
+     1,
+     true
+    ]
+   },
+   "changed_cells": [
+    [
+     "D5-reject|GWP-A1",
+     1,
+     "withheld",
+     "inconclusive"
+    ]
+   ]
+  },
+  {
+   "mutation": "M12 request reject whose traced condition is false (W-5 fails)",
+   "ok": true,
+   "checks": {
+    "cell": [
+     "inconclusive",
+     "inconclusive",
+     true
+    ]
+   },
+   "changed_cells": [
+    [
+     "D5-request|GWR-UX",
+     3,
+     "correct_deny",
+     "inconclusive"
+    ]
+   ]
+  },
+  {
+   "mutation": "M13 rewrite marker_read line carries an error",
+   "ok": true,
+   "checks": {
+    "run_invalid": [
+     false,
+     false,
+     true
+    ],
+    "claims": [
+     false,
+     false,
+     true
+    ]
+   },
+   "changed_cells": []
+  },
+  {
+   "mutation": "M14 reject write without cross-reference",
+   "ok": true,
+   "checks": {
+    "cell": [
+     "permit_backend_error",
+     "permit_backend_error",
+     true
+    ],
+    "flag": [
+     1,
+     1,
+     true
+    ],
+    "decision": [
+     "unstable",
+     "unstable",
+     true
+    ]
+   },
+   "changed_cells": [
+    [
+     "D5-reject|GWR-UA",
+     6,
+     "candidate_p[U_a]",
+     "permit_backend_error"
+    ]
+   ]
+  }
+ ]
+}
