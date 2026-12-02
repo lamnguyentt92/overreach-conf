@@ -6,7 +6,8 @@ Code, frozen pre-registrations, analysis outputs and the paper-number pipeline f
 > Nguyen Tran Thanh Lam. Preprint: [arXiv link added on posting].
 
 Raw measurement records that are too large for a Git repository are deposited on Zenodo:
-[doi:10.5281/zenodo.24422177](https://doi.org/10.5281/zenodo.24422177).
+[doi:10.5281/zenodo.24422176](https://doi.org/10.5281/zenodo.24422176) (all versions; version 0.8.0, which matches
+tag `v0.8.0` of this repository, is [doi:10.5281/zenodo.24735839](https://doi.org/10.5281/zenodo.24735839)).
 
 ## What the paper measures
 
