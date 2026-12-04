@@ -3,7 +3,8 @@
 Code, frozen pre-registrations, analysis outputs and the paper-number pipeline for the paper
 
 > **OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant**
-> Nguyen Tran Thanh Lam. Preprint: [arXiv link added on posting].
+> Nguyen Tran Thanh Lam. Preprint: [arXiv:2612.04826](https://arxiv.org/abs/2612.04826)
+> ([doi:10.48550/arXiv.2612.04826](https://doi.org/10.48550/arXiv.2612.04826)).
 
 Raw measurement records that are too large for a Git repository are deposited on Zenodo:
 [doi:10.5281/zenodo.24422176](https://doi.org/10.5281/zenodo.24422176) (all versions; version 0.8.0, which matches

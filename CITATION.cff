@@ -34,4 +34,6 @@ preferred-citation:
       given-names: Tran Thanh Lam
       orcid: "https://orcid.org/0000-0003-0991-6157"
   year: 2026
-  notes: "Preprint; arXiv identifier added on posting."
+  journal: "arXiv preprint arXiv:2612.04826"
+  doi: 10.48550/arXiv.2612.04826
+  url: "https://arxiv.org/abs/2612.04826"
