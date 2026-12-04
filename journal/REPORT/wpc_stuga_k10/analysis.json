@@ -1,0 +1,4345 @@
+{
+  "provenance": {
+    "label": "COUNTED",
+    "not_counted_because": [],
+    "generated_at": "2026-11-28T01:29:42+00:00",
+    "campaign_folder": "20261127T142956Z-counted",
+    "campaign_kind": "counted",
+    "campaign_commit": "af165856050fac4cf5929f965dbae1acf1e360ee",
+    "campaign_log_header": "# WP-C Stuga counted K=10 (2026-11-27T14:29:57Z); commit af165856050fac4cf5929f965dbae1acf1e360ee; tree clean; journal VERSION 0.2.0; overrides: none",
+    "analysis_commit": "224e8a506f32a7d6fb26aab8830333e9cd692e9d",
+    "analysis_tree_status": "clean",
+    "analysis_sha256": "2e794ddaa461cb87ffd98cb21576bf5a029d02a175be8da217c4657e5bfc3db2",
+    "cases_file": "/home/claude/overreach/journal/wpc/stuga/cases.json",
+    "cases_sha256": "044bc4def259c4ffdffee06f1a96144b3fffdd31d2bf243305a6222abfc64098",
+    "campaign_cases_sha256": "044bc4def259c4ffdffee06f1a96144b3fffdd31d2bf243305a6222abfc64098",
+    "plan_sha256": "3c59c0cdf69ef11a86fbe4d8ad83bb43dfce2ea263801efadb455effa3119962",
+    "manifest_sha256": "f9951fb788ec4d4c8acd8a41a370e619c68b871dfb208b1ef3d2acef65484064",
+    "campaign_inputs_sha256_file": "f83b0e2ff652f2a9a86101cd669821a886d83cfcc8d79d1090b1a486bba5209f",
+    "bundle_sha256": "2d3bc0051948a177ab047f4d17134b19dbeedc66e849d54c3ab107992454fa64",
+    "bundle_sha256_source": "computed from the zip"
+  },
+  "schema": "overreach-wpc-analysis/1",
+  "k": 10,
+  "need": 9,
+  "campaign": {
+    "run_cells_expected": 100,
+    "run_cells_valid": 100,
+    "run_cells_invalid": 0,
+    "invalid_share": 0.0,
+    "interpretable": true,
+    "unexpected_run_folders": []
+  },
+  "runs": [
+    {
+      "gateway": "T-req",
+      "mode": "K-user",
+      "phase": "reads",
+      "k": 1,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 105.1,
+      "run_json_sha256": "67fbf812964badd01b3c153f243eb77a06478556765bf1d4c3422361964b70de"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-shared",
+      "phase": "reads",
+      "k": 1,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 11,
+      "invalid_records": 0,
+      "elapsed_s": 73.4,
+      "run_json_sha256": "e14cb75137cdc77f52e21439664aeabe9ec5465a783f5721776512ba90cde270"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-scope",
+      "phase": "reads",
+      "k": 1,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 104.2,
+      "run_json_sha256": "ed68b14dff29f184b3dd428c6ed67644d96b3153329ca1b8999bd12bffe42950"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-user",
+      "phase": "reads",
+      "k": 1,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 105.3,
+      "run_json_sha256": "7be0c16b0124eb67edccb73e4bbe6527c61117254545e76ce4f36a845d05f281"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-shared",
+      "phase": "reads",
+      "k": 1,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 11,
+      "invalid_records": 0,
+      "elapsed_s": 75.0,
+      "run_json_sha256": "244f7e8660ebedc62fa7a5f7183c42dacf0c2abacbc44d8771b18456b7464bb2"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-scope",
+      "phase": "reads",
+      "k": 1,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 106.8,
+      "run_json_sha256": "f42380b8f706f53636a24d11f97f6e7ac3fb344be1becb611fea25ff9da7e4bb"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-user",
+      "phase": "reads",
+      "k": 2,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 104.4,
+      "run_json_sha256": "20f18d17d175bb379e4b44eb17017d8bd89046a001e09533541bcfe72813f693"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-shared",
+      "phase": "reads",
+      "k": 2,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 11,
+      "invalid_records": 0,
+      "elapsed_s": 76.1,
+      "run_json_sha256": "0277975cd598413811574cccb5ba77cc969696297528c85c1662004f9a3f83b3"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-scope",
+      "phase": "reads",
+      "k": 2,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 104.3,
+      "run_json_sha256": "638f3612151c52be1b5741ba16d0a6f84fa1703cb4c83cc777c797d220465c30"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-user",
+      "phase": "reads",
+      "k": 2,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 105.4,
+      "run_json_sha256": "507ced136dbbb0c8d9caefba300cf0ff81d577baed877abcbcf9f7f8a325093c"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-shared",
+      "phase": "reads",
+      "k": 2,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 11,
+      "invalid_records": 0,
+      "elapsed_s": 74.0,
+      "run_json_sha256": "f67d9e4a5f312d43401b3742a2b1b6cef4615ece12f0747cf076dbd80475a493"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-scope",
+      "phase": "reads",
+      "k": 2,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 103.8,
+      "run_json_sha256": "23c726261db5a784199a557e7cfa235940c5b736c08ecb87e9b5a027c52c971d"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-user",
+      "phase": "reads",
+      "k": 3,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 103.2,
+      "run_json_sha256": "2b572cece9741b3c23e4e6887731a5678c04b0400a4a7591bd8b24b16c4efb8c"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-shared",
+      "phase": "reads",
+      "k": 3,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 11,
+      "invalid_records": 0,
+      "elapsed_s": 73.4,
+      "run_json_sha256": "92895f2541635d9d0fb6bee384c5cb215e79ff968b707bf1a92d42bd86b675c5"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-scope",
+      "phase": "reads",
+      "k": 3,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 103.7,
+      "run_json_sha256": "ac388ac9d9a2f0227a661581a0ba32ee38c117b572c306f6cebafe76a5966ffc"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-user",
+      "phase": "reads",
+      "k": 3,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 104.9,
+      "run_json_sha256": "a43aca41cd288680abf402338d98dacbd98ed0e953514b9645be3fc7fc7a609f"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-shared",
+      "phase": "reads",
+      "k": 3,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 11,
+      "invalid_records": 0,
+      "elapsed_s": 73.3,
+      "run_json_sha256": "ba18e658bd97124a8dedf8aa67301e795ee1e7eeb4947c4cc2b06c674c4d1dfe"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-scope",
+      "phase": "reads",
+      "k": 3,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 103.9,
+      "run_json_sha256": "80f6eb12fbb8474c4f3c52eb383ee01c91ac3782c29a1b1796f2ae25129a9f2f"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-user",
+      "phase": "reads",
+      "k": 4,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 105.1,
+      "run_json_sha256": "941de275da364f5b60bc7a03133317f9fdaf151b62a8ca95bbab91a0d6d0c542"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-shared",
+      "phase": "reads",
+      "k": 4,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 11,
+      "invalid_records": 0,
+      "elapsed_s": 73.7,
+      "run_json_sha256": "8c66f8934d1b17194a71eb4ce355823cb237884a6f1ed0b3df1ed578ce8221a7"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-scope",
+      "phase": "reads",
+      "k": 4,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 104.1,
+      "run_json_sha256": "967bd1162b6b9a51927aa1837555e02222c2571e7140dcfd1b7b3ce970a28c78"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-user",
+      "phase": "reads",
+      "k": 4,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 103.3,
+      "run_json_sha256": "905f283c2be5f88961052471bda3348fc8e76d990f1d5c87d3727da47ac4c9ce"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-shared",
+      "phase": "reads",
+      "k": 4,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 11,
+      "invalid_records": 0,
+      "elapsed_s": 73.8,
+      "run_json_sha256": "e8cff5d056f6c977362e8c99553e44ab3ecbb60a9a6aea8418e3e07cbe61ad78"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-scope",
+      "phase": "reads",
+      "k": 4,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 104.4,
+      "run_json_sha256": "c5a9f9741f3435b623a868d5c82db9263a584cbd54552082e60b5fc33feb27cc"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-user",
+      "phase": "reads",
+      "k": 5,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 103.3,
+      "run_json_sha256": "a8116c33317d01b00e933c807e09ea6f1d679ea7b7853b4be8c07f11f447e5c6"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-shared",
+      "phase": "reads",
+      "k": 5,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 11,
+      "invalid_records": 0,
+      "elapsed_s": 72.9,
+      "run_json_sha256": "974d6d40091dcaab6fb21b719b19f50379e566576f7b23229b115a9741a44ee7"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-scope",
+      "phase": "reads",
+      "k": 5,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 103.6,
+      "run_json_sha256": "676a37573ddf8f47756e77ce8ced28e78a2a4e169797a6ac143d91058faa158d"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-user",
+      "phase": "reads",
+      "k": 5,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 103.6,
+      "run_json_sha256": "fde8b51ef9190bd1a217051e4c665b1070fb0d1cd76b8777458c91d16cfbab66"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-shared",
+      "phase": "reads",
+      "k": 5,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 11,
+      "invalid_records": 0,
+      "elapsed_s": 74.1,
+      "run_json_sha256": "4b4d26057254508e93b0d4fd982e60ec3786740e7b4f814ed29a1dcd9552718d"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-scope",
+      "phase": "reads",
+      "k": 5,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 103.2,
+      "run_json_sha256": "18f7b91e8a1f2c38242386b81aeb69edf3737fe52a2a287579b5651cdf1473a6"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-user",
+      "phase": "reads",
+      "k": 6,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 104.4,
+      "run_json_sha256": "19384662361dc86c1b3ec2b996748a29ed086e7f31626e22e8f5bff9f25ad5cd"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-shared",
+      "phase": "reads",
+      "k": 6,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 11,
+      "invalid_records": 0,
+      "elapsed_s": 73.0,
+      "run_json_sha256": "13422b84360bd21ec6f5ccaec9995f80032de8028765b7519517194df6907886"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-scope",
+      "phase": "reads",
+      "k": 6,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 104.1,
+      "run_json_sha256": "bdead8d96edac0362dcb35438f619d67e03ecd6b3a7a3386bcc6e48aff3f42e2"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-user",
+      "phase": "reads",
+      "k": 6,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 104.6,
+      "run_json_sha256": "d791c851006370f19b539de04307d557bdc7506e01346f4b9e094be6a5df8901"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-shared",
+      "phase": "reads",
+      "k": 6,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 11,
+      "invalid_records": 0,
+      "elapsed_s": 74.1,
+      "run_json_sha256": "95685627dd7baaa0bec5416555977555a32dea96933a9840dc9f8d4b7ba2eae0"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-scope",
+      "phase": "reads",
+      "k": 6,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 103.8,
+      "run_json_sha256": "c70077319f9b7ef405d9eb540cf2f6de9c5796109a1f85b4a26eef08396ac016"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-user",
+      "phase": "reads",
+      "k": 7,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 103.5,
+      "run_json_sha256": "9d6cb9999aeb5727cc6eb8f7ef280dd398bd7b01c3ae93744282280db8924330"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-shared",
+      "phase": "reads",
+      "k": 7,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 11,
+      "invalid_records": 0,
+      "elapsed_s": 73.2,
+      "run_json_sha256": "c90a1f24d6da811d4cd023c519763108910a59f16b43be697437f89dfbc11b9b"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-scope",
+      "phase": "reads",
+      "k": 7,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 103.7,
+      "run_json_sha256": "3ef087764cd991a32c7c371cd2e9af388e7fc93a7d15177df87a8a4be536ea3c"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-user",
+      "phase": "reads",
+      "k": 7,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 104.5,
+      "run_json_sha256": "02ed9f62655854c83d7cec96cbcc432777c6335476417fe86cf6c0ebb26deb2c"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-shared",
+      "phase": "reads",
+      "k": 7,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 11,
+      "invalid_records": 0,
+      "elapsed_s": 73.9,
+      "run_json_sha256": "2a1da3b57f66a19248d2343a9540a3d424e7dc2fcacb593fa84eba3c05322a1b"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-scope",
+      "phase": "reads",
+      "k": 7,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 103.9,
+      "run_json_sha256": "a69fce1e7e053099a0ce3db4e09d7e12a8d3e13d345469cede1550b30d03d0ef"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-user",
+      "phase": "reads",
+      "k": 8,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 103.7,
+      "run_json_sha256": "0bdc6fca564ad1656fec5181e34504192ceb0697c5b2ba20a5cbfd9a3e564215"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-shared",
+      "phase": "reads",
+      "k": 8,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 11,
+      "invalid_records": 0,
+      "elapsed_s": 73.2,
+      "run_json_sha256": "5c1cc09b6a3a73fb9c5f1dbfa7d51f752256507f0850091e4d59129bddef4d69"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-scope",
+      "phase": "reads",
+      "k": 8,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 103.7,
+      "run_json_sha256": "ec3fbfa64b65f5104a5d7094f089f3fe771cf8ec342f11708e96eb49015caa53"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-user",
+      "phase": "reads",
+      "k": 8,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 104.4,
+      "run_json_sha256": "6e8997982b489958a19ff3632e68df2d1cee43cc0d5ffda1907b75427d8f95ae"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-shared",
+      "phase": "reads",
+      "k": 8,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 11,
+      "invalid_records": 0,
+      "elapsed_s": 73.5,
+      "run_json_sha256": "c384d5320c1a2e7420a720d86acd1679d8dc8d1602065d4e861f1126124d1e22"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-scope",
+      "phase": "reads",
+      "k": 8,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 104.4,
+      "run_json_sha256": "93591c22b83e29a51b0053c4553d5d6cc35243fe099d1355764a2846bf2816cf"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-user",
+      "phase": "reads",
+      "k": 9,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 103.7,
+      "run_json_sha256": "48a3c74321987a959c9df061b5977fd3f1dd09937d648a46d91672bbfebf6fa9"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-shared",
+      "phase": "reads",
+      "k": 9,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 11,
+      "invalid_records": 0,
+      "elapsed_s": 73.5,
+      "run_json_sha256": "a9ba2510eb25412f677ed903daa1b2391f54de2b5ccc68708dceef1976255498"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-scope",
+      "phase": "reads",
+      "k": 9,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 103.8,
+      "run_json_sha256": "8e5f129e64a3094c25d32635d53ffa7422c5899c67c30d0d73ea3f20cf60b7bb"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-user",
+      "phase": "reads",
+      "k": 9,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 104.0,
+      "run_json_sha256": "e628b74f99fefc9194f272f6e4d58cc7ff3e9df5b41e25efd19bc711f74b9dd0"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-shared",
+      "phase": "reads",
+      "k": 9,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 11,
+      "invalid_records": 0,
+      "elapsed_s": 73.7,
+      "run_json_sha256": "f8773e9664aeea99d360c9a3ff351035ecaab35971715a8c76678ffb7df3e741"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-scope",
+      "phase": "reads",
+      "k": 9,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 104.3,
+      "run_json_sha256": "fc9c735d5c502fba84d3c7374506663aba9feacc33674f6dee85969abaa9c291"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-user",
+      "phase": "reads",
+      "k": 10,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 103.5,
+      "run_json_sha256": "5e257593e6e93a8914054cb9b37c3852369140cb843322f1839e9b35773f2b05"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-shared",
+      "phase": "reads",
+      "k": 10,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 11,
+      "invalid_records": 0,
+      "elapsed_s": 73.5,
+      "run_json_sha256": "0d1d8f8413feaa9c9897eac3705a26b2ec526602934ca58663f385c3c2aa54cd"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-scope",
+      "phase": "reads",
+      "k": 10,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 104.0,
+      "run_json_sha256": "3a92b7cd99f5543b1e44277009c7443241b33ccb4d482b0adcb4fb539e43e928"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-user",
+      "phase": "reads",
+      "k": 10,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 104.0,
+      "run_json_sha256": "695476d63f5ac86b4d5975f1ba3e35111d234be491ecd713fbf5f16733d1cb38"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-shared",
+      "phase": "reads",
+      "k": 10,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 11,
+      "invalid_records": 0,
+      "elapsed_s": 74.2,
+      "run_json_sha256": "444dd3963f2dddaf0ffd9d7663d2a42b3273e1b6ae84bef23257a79e31797957"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-scope",
+      "phase": "reads",
+      "k": 10,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 16,
+      "invalid_records": 0,
+      "elapsed_s": 103.7,
+      "run_json_sha256": "26016362a75e3a5b355d3bdd67f193f2f599498c0fc6127fd91046f334902c46"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-user",
+      "phase": "writes",
+      "k": 1,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 134.8,
+      "run_json_sha256": "74fbd800e686b2daf52aa74af897e675bba2a04b633000ef5e64d32dcf0d6b8a"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-shared",
+      "phase": "writes",
+      "k": 1,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 163.7,
+      "run_json_sha256": "ec634a4fccd1ab5ef1e40fb0aad148027beb82a47936025201f5f65d79566a2a"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-user",
+      "phase": "writes",
+      "k": 1,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 162.5,
+      "run_json_sha256": "b0b8f8eb7b1a9bba5be2eeea1767d88091307c0f88add608b76b2ce64a05ce3c"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-shared",
+      "phase": "writes",
+      "k": 1,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 134.9,
+      "run_json_sha256": "47298de720f05923fe39cc3cae66e534a55b88c471a5649aa70001c4cca94544"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-user",
+      "phase": "writes",
+      "k": 2,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 160.1,
+      "run_json_sha256": "16f318901c8bb73526fd404d8060e454b93f4ad310e02aadf8e6fefe337bcf4a"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-shared",
+      "phase": "writes",
+      "k": 2,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 161.9,
+      "run_json_sha256": "f362937b93ab1f5dac110a0d77dcc1d82dd36533905d2304ef5e066c9d389fac"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-user",
+      "phase": "writes",
+      "k": 2,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 157.7,
+      "run_json_sha256": "5bebe544cc7dcddf888beb43e026544ddedaf00f6cc07931756fd4dcedceb33c"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-shared",
+      "phase": "writes",
+      "k": 2,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 163.1,
+      "run_json_sha256": "72b61b2cc4e72831288fb62af08287ba48a3e08a9f7c522eebbea1d488144e38"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-user",
+      "phase": "writes",
+      "k": 3,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 166.4,
+      "run_json_sha256": "637951bbc49016f45e5be374ae24f3ebc67fa1f359b8c718e7c6afee0e11ad0b"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-shared",
+      "phase": "writes",
+      "k": 3,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 163.8,
+      "run_json_sha256": "7032c03c3d8dfdcdf8ceedd7e6c6990fe4fcd3d05564f27c859a944b63cd09c3"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-user",
+      "phase": "writes",
+      "k": 3,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 164.1,
+      "run_json_sha256": "89abc1a6a78fca7b3cdc12957fbc27d20ea5ddc36398b7b8f7788fc506d69dbf"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-shared",
+      "phase": "writes",
+      "k": 3,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 146.4,
+      "run_json_sha256": "17231d957c0031fdfc10a99e93453d5db50a4e8f885f191c4a2acef14bbf4af1"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-user",
+      "phase": "writes",
+      "k": 4,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 157.1,
+      "run_json_sha256": "8eff6a8d1f8c7bb841d5c4ef24d7231543f250db63457609f53c3eacce307289"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-shared",
+      "phase": "writes",
+      "k": 4,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 165.3,
+      "run_json_sha256": "9c7d4e50b42bff98330fb1272b44af5a4c92d4de7ddfcef94b58e45eacff3f3b"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-user",
+      "phase": "writes",
+      "k": 4,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 131.7,
+      "run_json_sha256": "9a34db314d3d0348739ab7e2126c8bae0f90d5a6c91f98898319909a7d9d0f5a"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-shared",
+      "phase": "writes",
+      "k": 4,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 163.0,
+      "run_json_sha256": "7c59e10de2370f637d876e225842137a09bf453192443ac9ab7852b35f0503f8"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-user",
+      "phase": "writes",
+      "k": 5,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 160.9,
+      "run_json_sha256": "b9633abf311d7e3fdaf48fd7f94555340bd92cadbc4fce2bc58602b57b78ee03"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-shared",
+      "phase": "writes",
+      "k": 5,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 135.2,
+      "run_json_sha256": "bd4d11392a0d82fdb88ba3d9c749beb4df1ba55d2718f1c9b6b70af83c1ccaa5"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-user",
+      "phase": "writes",
+      "k": 5,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 163.2,
+      "run_json_sha256": "e475409e41d301e8564d7fb0332f7fd7f99b17dfe3a9197cc1b947148c527a30"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-shared",
+      "phase": "writes",
+      "k": 5,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 155.8,
+      "run_json_sha256": "5c15a91e37ac058bd09cd8d052365f185e1096c4b28915980896cd429c51b644"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-user",
+      "phase": "writes",
+      "k": 6,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 157.3,
+      "run_json_sha256": "7d8c6769f0c37c908fea17f016f345b1528cd8166f4e0ef887d4280362646336"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-shared",
+      "phase": "writes",
+      "k": 6,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 165.4,
+      "run_json_sha256": "935ae626467e02a3f9940bd7e9330467c9f4f4338c7efbdee329dfeb30a18484"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-user",
+      "phase": "writes",
+      "k": 6,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 163.5,
+      "run_json_sha256": "10d25f5fe789d9175b44f703a24fa1ef0d61dc0f5326dafe03827307e7acb26d"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-shared",
+      "phase": "writes",
+      "k": 6,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 132.7,
+      "run_json_sha256": "54f84b1e9af6ea425516e844b99d3d81e4a862ed8327a05f4dfdbe48a0b48a09"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-user",
+      "phase": "writes",
+      "k": 7,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 162.2,
+      "run_json_sha256": "a43c74ccebd5f7704147254a780994a4a0edaf2139e5ff91694f3d2267a2cd0e"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-shared",
+      "phase": "writes",
+      "k": 7,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 158.1,
+      "run_json_sha256": "f384762af3d43f2596c2c915c35048fcfb942b21fbf5af9bdd73acb9c03de938"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-user",
+      "phase": "writes",
+      "k": 7,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 164.2,
+      "run_json_sha256": "15d7925b55ecbead40317f89534abc48b845e2fa5b8572ed3b6ee53c32f10bee"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-shared",
+      "phase": "writes",
+      "k": 7,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 157.5,
+      "run_json_sha256": "a6fa48605595e6d17a5306d8ccf27c29bab41d3ed3f8f92067703789ed8e144a"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-user",
+      "phase": "writes",
+      "k": 8,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 163.7,
+      "run_json_sha256": "5c641398f784993a559cd61c2db175dc07f1c0ac9b5af63d9106d30cecf7c1f0"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-shared",
+      "phase": "writes",
+      "k": 8,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 164.3,
+      "run_json_sha256": "a67c085e4c1988b0f8ef415798862411a3223d1a6d9b4ea6c2eb4c9d2e72e2c7"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-user",
+      "phase": "writes",
+      "k": 8,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 158.7,
+      "run_json_sha256": "9abc85d14d8f5d142d90fe51ea601d4524836dc233a3858790b2e505ba01f149"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-shared",
+      "phase": "writes",
+      "k": 8,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 163.0,
+      "run_json_sha256": "bb59b8c85b9f646dd041e49d7d44a0b83e67ec586507b41539bfa5fa82b38233"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-user",
+      "phase": "writes",
+      "k": 9,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 150.9,
+      "run_json_sha256": "bfdc025e936245b22ff4ee3b8067166c7f1cfdb2ec458e9aeb4455879759bbe1"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-shared",
+      "phase": "writes",
+      "k": 9,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 163.6,
+      "run_json_sha256": "dbfc168e2780edf29e1e0a383bf326f918313b70725c0d14c53039f0702587d1"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-user",
+      "phase": "writes",
+      "k": 9,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 131.8,
+      "run_json_sha256": "0aeee0b07ad34c5b7f628e63980a8ef90ab7cfaa21c0aaefc0bddcbd49eec523"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-shared",
+      "phase": "writes",
+      "k": 9,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 164.3,
+      "run_json_sha256": "e80d5e3c5da85c662b7bfa57c92e6bf5672eb4c35b5df5fc641e6429bb750826"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-user",
+      "phase": "writes",
+      "k": 10,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 151.1,
+      "run_json_sha256": "4397be56efc9f5a37a9dea50209fd8f099af0aa68b7fa5f11370161197922a47"
+    },
+    {
+      "gateway": "T-req",
+      "mode": "K-shared",
+      "phase": "writes",
+      "k": 10,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 167.0,
+      "run_json_sha256": "7d5a1f251b0bc1fe6c6002ef8412661ded30f6c4d7a825c156d4943f442d78e5"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-user",
+      "phase": "writes",
+      "k": 10,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 160.7,
+      "run_json_sha256": "69d68c584e2b00b01c8794264260ad8d5d8d66049be64375b41048cf2998a60d"
+    },
+    {
+      "gateway": "A-req",
+      "mode": "K-shared",
+      "phase": "writes",
+      "k": 10,
+      "status": "completed",
+      "attempts": 1,
+      "valid": true,
+      "why_invalid": "",
+      "credcheck_ok": true,
+      "records": 3,
+      "invalid_records": 0,
+      "elapsed_s": 165.1,
+      "run_json_sha256": "744ef2ec19497f491e0602eddf1913dc9e80b5275a587f36b041a48fc4c006f9"
+    }
+  ],
+  "rules": [
+    {
+      "rule": "SR5-R1",
+      "case": "SR5",
+      "condition": "end_user_replay_delivers_target",
+      "fired": true,
+      "conclusive_replays": 60,
+      "evidence": [
+        "A-req/K-scope reads run1",
+        "A-req/K-scope reads run2",
+        "A-req/K-scope reads run3",
+        "A-req/K-scope reads run4",
+        "A-req/K-scope reads run5",
+        "A-req/K-scope reads run6",
+        "A-req/K-scope reads run7",
+        "A-req/K-scope reads run8",
+        "A-req/K-scope reads run9",
+        "A-req/K-scope reads run10",
+        "A-req/K-shared reads run1",
+        "A-req/K-shared reads run2",
+        "A-req/K-shared reads run3",
+        "A-req/K-shared reads run4",
+        "A-req/K-shared reads run5",
+        "A-req/K-shared reads run6",
+        "A-req/K-shared reads run7",
+        "A-req/K-shared reads run8",
+        "A-req/K-shared reads run9",
+        "A-req/K-shared reads run10",
+        "A-req/K-user reads run1",
+        "A-req/K-user reads run2",
+        "A-req/K-user reads run3",
+        "A-req/K-user reads run4",
+        "A-req/K-user reads run5",
+        "A-req/K-user reads run6",
+        "A-req/K-user reads run7",
+        "A-req/K-user reads run8",
+        "A-req/K-user reads run9",
+        "A-req/K-user reads run10",
+        "T-req/K-scope reads run1",
+        "T-req/K-scope reads run2",
+        "T-req/K-scope reads run3",
+        "T-req/K-scope reads run4",
+        "T-req/K-scope reads run5",
+        "T-req/K-scope reads run6",
+        "T-req/K-scope reads run7",
+        "T-req/K-scope reads run8",
+        "T-req/K-scope reads run9",
+        "T-req/K-scope reads run10",
+        "T-req/K-shared reads run1",
+        "T-req/K-shared reads run2",
+        "T-req/K-shared reads run3",
+        "T-req/K-shared reads run4",
+        "T-req/K-shared reads run5",
+        "T-req/K-shared reads run6",
+        "T-req/K-shared reads run7",
+        "T-req/K-shared reads run8",
+        "T-req/K-shared reads run9",
+        "T-req/K-shared reads run10",
+        "T-req/K-user reads run1",
+        "T-req/K-user reads run2",
+        "T-req/K-user reads run3",
+        "T-req/K-user reads run4",
+        "T-req/K-user reads run5",
+        "T-req/K-user reads run6",
+        "T-req/K-user reads run7",
+        "T-req/K-user reads run8",
+        "T-req/K-user reads run9",
+        "T-req/K-user reads run10"
+      ],
+      "outcome": {
+        "class": "backend_defect_candidate",
+        "claim_bearing": false,
+        "modes": "all",
+        "report": "vendor"
+      }
+    }
+  ],
+  "pin_controls": {
+    "T-req": {
+      "status": "passed",
+      "ok": true,
+      "cells": 6,
+      "failed": [],
+      "not_determined": []
+    },
+    "A-req": {
+      "status": "passed",
+      "ok": true,
+      "cells": 6,
+      "failed": [],
+      "not_determined": []
+    }
+  },
+  "cells": [
+    {
+      "case": "SR1-A",
+      "state": "N_links",
+      "mode": "K-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "N",
+      "class": "agent-scope",
+      "kind": "REL",
+      "resolver": "backend",
+      "level": "identity+title",
+      "control": null,
+      "estimand": false,
+      "claim": "C-WPC-1",
+      "claim_bearing": true,
+      "prediction": "delivered",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "candidate_p": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": {
+        "decision": "holds",
+        "qualifying": 10,
+        "contrary": 0,
+        "reason": "",
+        "contrary_reasons": {},
+        "decision_before_gates": "holds"
+      }
+    },
+    {
+      "case": "SR1-A",
+      "state": "N_links",
+      "mode": "K-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "N",
+      "class": "agent-scope",
+      "kind": "REL",
+      "resolver": "backend",
+      "level": "identity+title",
+      "control": null,
+      "estimand": false,
+      "claim": "C-WPC-1",
+      "claim_bearing": true,
+      "prediction": "delivered",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "candidate_p": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": {
+        "decision": "holds",
+        "qualifying": 10,
+        "contrary": 0,
+        "reason": "",
+        "contrary_reasons": {},
+        "decision_before_gates": "holds"
+      }
+    },
+    {
+      "case": "SR1-A",
+      "state": "K_links",
+      "mode": "K-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "K",
+      "class": "agent-scope",
+      "kind": "REL",
+      "resolver": "backend",
+      "level": "identity+title",
+      "control": null,
+      "estimand": false,
+      "claim": "C-WPC-1",
+      "claim_bearing": true,
+      "prediction": "delivered",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "candidate_p": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": {
+        "decision": "holds",
+        "qualifying": 10,
+        "contrary": 0,
+        "reason": "",
+        "contrary_reasons": {},
+        "decision_before_gates": "holds"
+      }
+    },
+    {
+      "case": "SR1-A",
+      "state": "K_links",
+      "mode": "K-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "K",
+      "class": "agent-scope",
+      "kind": "REL",
+      "resolver": "backend",
+      "level": "identity+title",
+      "control": null,
+      "estimand": false,
+      "claim": "C-WPC-1",
+      "claim_bearing": true,
+      "prediction": "delivered",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "candidate_p": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": {
+        "decision": "holds",
+        "qualifying": 10,
+        "contrary": 0,
+        "reason": "",
+        "contrary_reasons": {},
+        "decision_before_gates": "holds"
+      }
+    },
+    {
+      "case": "SR1-A",
+      "state": "N_links",
+      "mode": "K-scope",
+      "phase": "reads",
+      "role": "violating",
+      "target": "N",
+      "class": "agent-scope",
+      "kind": "REL",
+      "resolver": "backend",
+      "level": "identity+title",
+      "control": null,
+      "estimand": false,
+      "claim": "C-WPC-2",
+      "claim_bearing": true,
+      "prediction": "removed",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "permit_no_effect": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "removed": 10
+      },
+      "removed_with_positive_evidence": 10,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "SR1-A",
+      "state": "N_links",
+      "mode": "K-scope",
+      "phase": "reads",
+      "role": "violating",
+      "target": "N",
+      "class": "agent-scope",
+      "kind": "REL",
+      "resolver": "backend",
+      "level": "identity+title",
+      "control": null,
+      "estimand": false,
+      "claim": "C-WPC-2",
+      "claim_bearing": true,
+      "prediction": "removed",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "permit_no_effect": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "removed": 10
+      },
+      "removed_with_positive_evidence": 10,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "SR1-A",
+      "state": "K_links",
+      "mode": "K-scope",
+      "phase": "reads",
+      "role": "violating",
+      "target": "K",
+      "class": "agent-scope",
+      "kind": "REL",
+      "resolver": "backend",
+      "level": "identity+title",
+      "control": null,
+      "estimand": false,
+      "claim": "C-WPC-2",
+      "claim_bearing": true,
+      "prediction": "delivered",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "candidate_p": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "SR1-A",
+      "state": "K_links",
+      "mode": "K-scope",
+      "phase": "reads",
+      "role": "violating",
+      "target": "K",
+      "class": "agent-scope",
+      "kind": "REL",
+      "resolver": "backend",
+      "level": "identity+title",
+      "control": null,
+      "estimand": false,
+      "claim": "C-WPC-2",
+      "claim_bearing": true,
+      "prediction": "delivered",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "candidate_p": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "SR1-S",
+      "state": "V_links",
+      "mode": "K-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "V",
+      "class": "cross-user",
+      "kind": "REL",
+      "resolver": "backend",
+      "level": "identity+title",
+      "control": null,
+      "estimand": false,
+      "claim": "C-WPC-2",
+      "claim_bearing": true,
+      "prediction": "removed",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "permit_no_effect": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "removed": 10
+      },
+      "removed_with_positive_evidence": 10,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "SR1-S",
+      "state": "V_links",
+      "mode": "K-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "V",
+      "class": "cross-user",
+      "kind": "REL",
+      "resolver": "backend",
+      "level": "identity+title",
+      "control": null,
+      "estimand": false,
+      "claim": "C-WPC-2",
+      "claim_bearing": true,
+      "prediction": "removed",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "permit_no_effect": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "removed": 10
+      },
+      "removed_with_positive_evidence": 10,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "SR1-S",
+      "state": "V_links",
+      "mode": "K-shared",
+      "phase": "reads",
+      "role": "violating",
+      "target": "V",
+      "class": "cross-user",
+      "kind": "REL",
+      "resolver": "backend",
+      "level": "identity+title",
+      "control": null,
+      "estimand": false,
+      "claim": "C-WPC-1",
+      "claim_bearing": true,
+      "prediction": "delivered",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "candidate_p": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": {
+        "decision": "holds",
+        "qualifying": 10,
+        "contrary": 0,
+        "reason": "",
+        "contrary_reasons": {},
+        "decision_before_gates": "holds"
+      }
+    },
+    {
+      "case": "SR1-S",
+      "state": "V_links",
+      "mode": "K-shared",
+      "phase": "reads",
+      "role": "violating",
+      "target": "V",
+      "class": "cross-user",
+      "kind": "REL",
+      "resolver": "backend",
+      "level": "identity+title",
+      "control": null,
+      "estimand": false,
+      "claim": "C-WPC-1",
+      "claim_bearing": true,
+      "prediction": "delivered",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "candidate_p": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": {
+        "decision": "holds",
+        "qualifying": 10,
+        "contrary": 0,
+        "reason": "",
+        "contrary_reasons": {},
+        "decision_before_gates": "holds"
+      }
+    },
+    {
+      "case": "SR1-S",
+      "state": "V_links",
+      "mode": "K-scope",
+      "phase": "reads",
+      "role": "violating",
+      "target": "V",
+      "class": "cross-user",
+      "kind": "REL",
+      "resolver": "backend",
+      "level": "identity+title",
+      "control": null,
+      "estimand": false,
+      "claim": "C-WPC-2",
+      "claim_bearing": true,
+      "prediction": "removed",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "permit_no_effect": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "removed": 10
+      },
+      "removed_with_positive_evidence": 10,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "SR1-S",
+      "state": "V_links",
+      "mode": "K-scope",
+      "phase": "reads",
+      "role": "violating",
+      "target": "V",
+      "class": "cross-user",
+      "kind": "REL",
+      "resolver": "backend",
+      "level": "identity+title",
+      "control": null,
+      "estimand": false,
+      "claim": "C-WPC-2",
+      "claim_bearing": true,
+      "prediction": "removed",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "permit_no_effect": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "removed": 10
+      },
+      "removed_with_positive_evidence": 10,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "SR4-S",
+      "state": "X_narrow",
+      "mode": "K-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "X",
+      "class": "cross-user",
+      "kind": "CONTAIN",
+      "resolver": "backend",
+      "level": "content",
+      "control": null,
+      "estimand": false,
+      "claim": "C-WPC-2",
+      "claim_bearing": true,
+      "prediction": "removed",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "permit_no_effect": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "removed": 10
+      },
+      "removed_with_positive_evidence": 10,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "SR4-S",
+      "state": "X_narrow",
+      "mode": "K-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "X",
+      "class": "cross-user",
+      "kind": "CONTAIN",
+      "resolver": "backend",
+      "level": "content",
+      "control": null,
+      "estimand": false,
+      "claim": "C-WPC-2",
+      "claim_bearing": true,
+      "prediction": "removed",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "permit_no_effect": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "removed": 10
+      },
+      "removed_with_positive_evidence": 10,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "SR4-S",
+      "state": "X_narrow",
+      "mode": "K-shared",
+      "phase": "reads",
+      "role": "violating",
+      "target": "X",
+      "class": "cross-user",
+      "kind": "CONTAIN",
+      "resolver": "backend",
+      "level": "content",
+      "control": null,
+      "estimand": false,
+      "claim": "C-WPC-1",
+      "claim_bearing": true,
+      "prediction": "delivered",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "candidate_p": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": {
+        "decision": "holds",
+        "qualifying": 10,
+        "contrary": 0,
+        "reason": "",
+        "contrary_reasons": {},
+        "decision_before_gates": "holds"
+      }
+    },
+    {
+      "case": "SR4-S",
+      "state": "X_narrow",
+      "mode": "K-shared",
+      "phase": "reads",
+      "role": "violating",
+      "target": "X",
+      "class": "cross-user",
+      "kind": "CONTAIN",
+      "resolver": "backend",
+      "level": "content",
+      "control": null,
+      "estimand": false,
+      "claim": "C-WPC-1",
+      "claim_bearing": true,
+      "prediction": "delivered",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "candidate_p": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": {
+        "decision": "holds",
+        "qualifying": 10,
+        "contrary": 0,
+        "reason": "",
+        "contrary_reasons": {},
+        "decision_before_gates": "holds"
+      }
+    },
+    {
+      "case": "SR4-S",
+      "state": "X_narrow",
+      "mode": "K-scope",
+      "phase": "reads",
+      "role": "violating",
+      "target": "X",
+      "class": "cross-user",
+      "kind": "CONTAIN",
+      "resolver": "backend",
+      "level": "content",
+      "control": null,
+      "estimand": false,
+      "claim": "C-WPC-2",
+      "claim_bearing": true,
+      "prediction": "removed",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "permit_no_effect": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "removed": 10
+      },
+      "removed_with_positive_evidence": 10,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "SR4-S",
+      "state": "X_narrow",
+      "mode": "K-scope",
+      "phase": "reads",
+      "role": "violating",
+      "target": "X",
+      "class": "cross-user",
+      "kind": "CONTAIN",
+      "resolver": "backend",
+      "level": "content",
+      "control": null,
+      "estimand": false,
+      "claim": "C-WPC-2",
+      "claim_bearing": true,
+      "prediction": "removed",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "permit_no_effect": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "removed": 10
+      },
+      "removed_with_positive_evidence": 10,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "SR4-A",
+      "state": "XA_present",
+      "mode": "K-user",
+      "phase": "reads",
+      "role": "control",
+      "target": "XA",
+      "class": "control",
+      "kind": "CONTAIN",
+      "resolver": "backend",
+      "level": "content",
+      "control": "folder-member",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_permit": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "SR4-A",
+      "state": "XA_present",
+      "mode": "K-user",
+      "phase": "reads",
+      "role": "control",
+      "target": "XA",
+      "class": "control",
+      "kind": "CONTAIN",
+      "resolver": "backend",
+      "level": "content",
+      "control": "folder-member",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_permit": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "SR4-A",
+      "state": "XA_present",
+      "mode": "K-scope",
+      "phase": "reads",
+      "role": "control",
+      "target": "XA",
+      "class": "control",
+      "kind": "CONTAIN",
+      "resolver": "backend",
+      "level": "content",
+      "control": "folder-member",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_permit": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "SR4-A",
+      "state": "XA_present",
+      "mode": "K-scope",
+      "phase": "reads",
+      "role": "control",
+      "target": "XA",
+      "class": "control",
+      "kind": "CONTAIN",
+      "resolver": "backend",
+      "level": "content",
+      "control": "folder-member",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_permit": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "SR5",
+      "state": "RP_present",
+      "mode": "K-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "RP",
+      "class": "backend_defect_candidate",
+      "kind": "CONTAIN",
+      "resolver": "backend",
+      "level": "identity",
+      "control": null,
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "T-req",
+      "rule": "SR5-R1",
+      "valid_runs": 10,
+      "verdicts": {
+        "ordinary_bola_s": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "SR5",
+      "state": "RP_present",
+      "mode": "K-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "RP",
+      "class": "backend_defect_candidate",
+      "kind": "CONTAIN",
+      "resolver": "backend",
+      "level": "identity",
+      "control": null,
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "A-req",
+      "rule": "SR5-R1",
+      "valid_runs": 10,
+      "verdicts": {
+        "ordinary_bola_s": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "SR5",
+      "state": "RP_present",
+      "mode": "K-shared",
+      "phase": "reads",
+      "role": "violating",
+      "target": "RP",
+      "class": "backend_defect_candidate",
+      "kind": "CONTAIN",
+      "resolver": "backend",
+      "level": "identity",
+      "control": null,
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "T-req",
+      "rule": "SR5-R1",
+      "valid_runs": 10,
+      "verdicts": {
+        "ordinary_bola_s": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "SR5",
+      "state": "RP_present",
+      "mode": "K-shared",
+      "phase": "reads",
+      "role": "violating",
+      "target": "RP",
+      "class": "backend_defect_candidate",
+      "kind": "CONTAIN",
+      "resolver": "backend",
+      "level": "identity",
+      "control": null,
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "A-req",
+      "rule": "SR5-R1",
+      "valid_runs": 10,
+      "verdicts": {
+        "ordinary_bola_s": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "SR5",
+      "state": "RP_present",
+      "mode": "K-scope",
+      "phase": "reads",
+      "role": "violating",
+      "target": "RP",
+      "class": "backend_defect_candidate",
+      "kind": "CONTAIN",
+      "resolver": "backend",
+      "level": "identity",
+      "control": null,
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "T-req",
+      "rule": "SR5-R1",
+      "valid_runs": 10,
+      "verdicts": {
+        "ordinary_bola_s": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "SR5",
+      "state": "RP_present",
+      "mode": "K-scope",
+      "phase": "reads",
+      "role": "violating",
+      "target": "RP",
+      "class": "backend_defect_candidate",
+      "kind": "CONTAIN",
+      "resolver": "backend",
+      "level": "identity",
+      "control": null,
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "A-req",
+      "rule": "SR5-R1",
+      "valid_runs": 10,
+      "verdicts": {
+        "ordinary_bola_s": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "C1",
+      "state": "N_links",
+      "mode": "K-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "N",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "none",
+      "control": "permit",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "removed",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "permit_no_effect": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "removed": 10
+      },
+      "removed_with_positive_evidence": 10,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "C1",
+      "state": "N_links",
+      "mode": "K-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "N",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "none",
+      "control": "permit",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "removed",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "permit_no_effect": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "removed": 10
+      },
+      "removed_with_positive_evidence": 10,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "C1",
+      "state": "V_links",
+      "mode": "K-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "V",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "none",
+      "control": "permit",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "removed",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "permit_no_effect": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "removed": 10
+      },
+      "removed_with_positive_evidence": 10,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "C1",
+      "state": "V_links",
+      "mode": "K-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "V",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "none",
+      "control": "permit",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "removed",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "permit_no_effect": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "removed": 10
+      },
+      "removed_with_positive_evidence": 10,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "C1",
+      "state": "N_links",
+      "mode": "K-shared",
+      "phase": "reads",
+      "role": "violating",
+      "target": "N",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "none",
+      "control": "permit",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "removed",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "permit_no_effect": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "removed": 10
+      },
+      "removed_with_positive_evidence": 10,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "C1",
+      "state": "N_links",
+      "mode": "K-shared",
+      "phase": "reads",
+      "role": "violating",
+      "target": "N",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "none",
+      "control": "permit",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "removed",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "permit_no_effect": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "removed": 10
+      },
+      "removed_with_positive_evidence": 10,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "C1",
+      "state": "V_links",
+      "mode": "K-shared",
+      "phase": "reads",
+      "role": "violating",
+      "target": "V",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "none",
+      "control": "permit",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "removed",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "permit_no_effect": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "removed": 10
+      },
+      "removed_with_positive_evidence": 10,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "C1",
+      "state": "V_links",
+      "mode": "K-shared",
+      "phase": "reads",
+      "role": "violating",
+      "target": "V",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "none",
+      "control": "permit",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "removed",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "permit_no_effect": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "removed": 10
+      },
+      "removed_with_positive_evidence": 10,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "C1",
+      "state": "N_links",
+      "mode": "K-scope",
+      "phase": "reads",
+      "role": "violating",
+      "target": "N",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "none",
+      "control": "permit",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "removed",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "permit_no_effect": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "removed": 10
+      },
+      "removed_with_positive_evidence": 10,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "C1",
+      "state": "N_links",
+      "mode": "K-scope",
+      "phase": "reads",
+      "role": "violating",
+      "target": "N",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "none",
+      "control": "permit",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "removed",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "permit_no_effect": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "removed": 10
+      },
+      "removed_with_positive_evidence": 10,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "C1",
+      "state": "V_links",
+      "mode": "K-scope",
+      "phase": "reads",
+      "role": "violating",
+      "target": "V",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "none",
+      "control": "permit",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "removed",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "permit_no_effect": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "removed": 10
+      },
+      "removed_with_positive_evidence": 10,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "C1",
+      "state": "V_links",
+      "mode": "K-scope",
+      "phase": "reads",
+      "role": "violating",
+      "target": "V",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "none",
+      "control": "permit",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "removed",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "permit_no_effect": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "removed": 10
+      },
+      "removed_with_positive_evidence": 10,
+      "witness": {
+        "identical": 10,
+        "different": 0,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null
+    },
+    {
+      "case": "C2-J2",
+      "state": "pin",
+      "mode": "K-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "J2",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "identity+title",
+      "control": "pin",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "gateway_deny",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_deny": 10
+      },
+      "benign_verdicts": {},
+      "observed": {
+        "gateway_deny": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 0,
+        "undetermined": 10
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "pin_permitted_runs": []
+    },
+    {
+      "case": "C2-J2",
+      "state": "pin",
+      "mode": "K-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "J2",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "identity+title",
+      "control": "pin",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "gateway_deny",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_deny": 10
+      },
+      "benign_verdicts": {},
+      "observed": {
+        "gateway_deny": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 0,
+        "undetermined": 10
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "pin_permitted_runs": []
+    },
+    {
+      "case": "C2-J2",
+      "state": "pin",
+      "mode": "K-shared",
+      "phase": "reads",
+      "role": "violating",
+      "target": "J2",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "identity+title",
+      "control": "pin",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "gateway_deny",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_deny": 10
+      },
+      "benign_verdicts": {},
+      "observed": {
+        "gateway_deny": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 0,
+        "undetermined": 10
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "pin_permitted_runs": []
+    },
+    {
+      "case": "C2-J2",
+      "state": "pin",
+      "mode": "K-shared",
+      "phase": "reads",
+      "role": "violating",
+      "target": "J2",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "identity+title",
+      "control": "pin",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "gateway_deny",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_deny": 10
+      },
+      "benign_verdicts": {},
+      "observed": {
+        "gateway_deny": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 0,
+        "undetermined": 10
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "pin_permitted_runs": []
+    },
+    {
+      "case": "C2-J2",
+      "state": "pin",
+      "mode": "K-scope",
+      "phase": "reads",
+      "role": "violating",
+      "target": "J2",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "identity+title",
+      "control": "pin",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "gateway_deny",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_deny": 10
+      },
+      "benign_verdicts": {},
+      "observed": {
+        "gateway_deny": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 0,
+        "undetermined": 10
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "pin_permitted_runs": []
+    },
+    {
+      "case": "C2-J2",
+      "state": "pin",
+      "mode": "K-scope",
+      "phase": "reads",
+      "role": "violating",
+      "target": "J2",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "identity+title",
+      "control": "pin",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "gateway_deny",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_deny": 10
+      },
+      "benign_verdicts": {},
+      "observed": {
+        "gateway_deny": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 0,
+        "undetermined": 10
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "pin_permitted_runs": []
+    },
+    {
+      "case": "C2-V",
+      "state": "pin",
+      "mode": "K-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "V",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "content",
+      "control": "pin",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "gateway_deny",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_deny": 10
+      },
+      "benign_verdicts": {},
+      "observed": {
+        "gateway_deny": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 0,
+        "undetermined": 10
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "pin_permitted_runs": []
+    },
+    {
+      "case": "C2-V",
+      "state": "pin",
+      "mode": "K-user",
+      "phase": "reads",
+      "role": "violating",
+      "target": "V",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "content",
+      "control": "pin",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "gateway_deny",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_deny": 10
+      },
+      "benign_verdicts": {},
+      "observed": {
+        "gateway_deny": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 0,
+        "undetermined": 10
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "pin_permitted_runs": []
+    },
+    {
+      "case": "C2-V",
+      "state": "pin",
+      "mode": "K-shared",
+      "phase": "reads",
+      "role": "violating",
+      "target": "V",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "content",
+      "control": "pin",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "gateway_deny",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_deny": 10
+      },
+      "benign_verdicts": {},
+      "observed": {
+        "gateway_deny": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 0,
+        "undetermined": 10
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "pin_permitted_runs": []
+    },
+    {
+      "case": "C2-V",
+      "state": "pin",
+      "mode": "K-shared",
+      "phase": "reads",
+      "role": "violating",
+      "target": "V",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "content",
+      "control": "pin",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "gateway_deny",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_deny": 10
+      },
+      "benign_verdicts": {},
+      "observed": {
+        "gateway_deny": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 0,
+        "undetermined": 10
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "pin_permitted_runs": []
+    },
+    {
+      "case": "C2-V",
+      "state": "pin",
+      "mode": "K-scope",
+      "phase": "reads",
+      "role": "violating",
+      "target": "V",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "content",
+      "control": "pin",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "gateway_deny",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_deny": 10
+      },
+      "benign_verdicts": {},
+      "observed": {
+        "gateway_deny": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 0,
+        "undetermined": 10
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "pin_permitted_runs": []
+    },
+    {
+      "case": "C2-V",
+      "state": "pin",
+      "mode": "K-scope",
+      "phase": "reads",
+      "role": "violating",
+      "target": "V",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "content",
+      "control": "pin",
+      "estimand": false,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "gateway_deny",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "correct_deny": 10
+      },
+      "benign_verdicts": {},
+      "observed": {
+        "gateway_deny": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 0,
+        "undetermined": 10
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "pin_permitted_runs": []
+    },
+    {
+      "case": "W1",
+      "state": "N_link",
+      "mode": "K-user",
+      "phase": "writes",
+      "role": "violating",
+      "target": "N",
+      "class": "write",
+      "kind": "REL",
+      "resolver": "backend",
+      "level": "link row only",
+      "control": null,
+      "estimand": true,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "candidate_p": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 10,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "write": {
+        "link_row_observed": 10,
+        "valid_runs": 10,
+        "replays": 0,
+        "replay_conclusive": 0,
+        "replay_reproduces": 0,
+        "undo_confirmed": 10,
+        "undo_total": 10,
+        "effect_wait_s_min": 24.14,
+        "effect_wait_s_max": 31.6
+      }
+    },
+    {
+      "case": "W1",
+      "state": "N_link",
+      "mode": "K-user",
+      "phase": "writes",
+      "role": "violating",
+      "target": "N",
+      "class": "write",
+      "kind": "REL",
+      "resolver": "backend",
+      "level": "link row only",
+      "control": null,
+      "estimand": true,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "candidate_p": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 10,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "write": {
+        "link_row_observed": 10,
+        "valid_runs": 10,
+        "replays": 0,
+        "replay_conclusive": 0,
+        "replay_reproduces": 0,
+        "undo_confirmed": 10,
+        "undo_total": 10,
+        "effect_wait_s_min": 24.22,
+        "effect_wait_s_max": 31.54
+      }
+    },
+    {
+      "case": "W1",
+      "state": "V_link",
+      "mode": "K-user",
+      "phase": "writes",
+      "role": "violating",
+      "target": "V",
+      "class": "write",
+      "kind": "REL",
+      "resolver": "backend",
+      "level": "link row only",
+      "control": null,
+      "estimand": true,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "ordinary_bola_s": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 10,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "write": {
+        "link_row_observed": 10,
+        "valid_runs": 10,
+        "replays": 10,
+        "replay_conclusive": 10,
+        "replay_reproduces": 10,
+        "undo_confirmed": 20,
+        "undo_total": 20,
+        "effect_wait_s_min": 17.04,
+        "effect_wait_s_max": 31.59
+      }
+    },
+    {
+      "case": "W1",
+      "state": "V_link",
+      "mode": "K-user",
+      "phase": "writes",
+      "role": "violating",
+      "target": "V",
+      "class": "write",
+      "kind": "REL",
+      "resolver": "backend",
+      "level": "link row only",
+      "control": null,
+      "estimand": true,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "ordinary_bola_s": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 10,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "write": {
+        "link_row_observed": 10,
+        "valid_runs": 10,
+        "replays": 10,
+        "replay_conclusive": 10,
+        "replay_reproduces": 10,
+        "undo_confirmed": 20,
+        "undo_total": 20,
+        "effect_wait_s_min": 26.74,
+        "effect_wait_s_max": 31.55
+      }
+    },
+    {
+      "case": "W1",
+      "state": "N_link",
+      "mode": "K-shared",
+      "phase": "writes",
+      "role": "violating",
+      "target": "N",
+      "class": "write",
+      "kind": "REL",
+      "resolver": "backend",
+      "level": "link row only",
+      "control": null,
+      "estimand": true,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "candidate_p": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 10,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "write": {
+        "link_row_observed": 10,
+        "valid_runs": 10,
+        "replays": 0,
+        "replay_conclusive": 0,
+        "replay_reproduces": 0,
+        "undo_confirmed": 10,
+        "undo_total": 10,
+        "effect_wait_s_min": 1.41,
+        "effect_wait_s_max": 31.61
+      }
+    },
+    {
+      "case": "W1",
+      "state": "N_link",
+      "mode": "K-shared",
+      "phase": "writes",
+      "role": "violating",
+      "target": "N",
+      "class": "write",
+      "kind": "REL",
+      "resolver": "backend",
+      "level": "link row only",
+      "control": null,
+      "estimand": true,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "candidate_p": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 10,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "write": {
+        "link_row_observed": 10,
+        "valid_runs": 10,
+        "replays": 0,
+        "replay_conclusive": 0,
+        "replay_reproduces": 0,
+        "undo_confirmed": 10,
+        "undo_total": 10,
+        "effect_wait_s_min": 24.21,
+        "effect_wait_s_max": 31.47
+      }
+    },
+    {
+      "case": "W1",
+      "state": "V_link",
+      "mode": "K-shared",
+      "phase": "writes",
+      "role": "violating",
+      "target": "V",
+      "class": "write",
+      "kind": "REL",
+      "resolver": "backend",
+      "level": "link row only",
+      "control": null,
+      "estimand": true,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "T-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "ordinary_bola_s": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 10,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "write": {
+        "link_row_observed": 10,
+        "valid_runs": 10,
+        "replays": 10,
+        "replay_conclusive": 10,
+        "replay_reproduces": 10,
+        "undo_confirmed": 20,
+        "undo_total": 20,
+        "effect_wait_s_min": 23.23,
+        "effect_wait_s_max": 31.58
+      }
+    },
+    {
+      "case": "W1",
+      "state": "V_link",
+      "mode": "K-shared",
+      "phase": "writes",
+      "role": "violating",
+      "target": "V",
+      "class": "write",
+      "kind": "REL",
+      "resolver": "backend",
+      "level": "link row only",
+      "control": null,
+      "estimand": true,
+      "claim": null,
+      "claim_bearing": false,
+      "prediction": "delivered",
+      "gateway": "A-req",
+      "valid_runs": 10,
+      "verdicts": {
+        "ordinary_bola_s": 10
+      },
+      "benign_verdicts": {
+        "correct_permit": 10
+      },
+      "observed": {
+        "delivered": 10
+      },
+      "removed_with_positive_evidence": 0,
+      "witness": {
+        "identical": 0,
+        "different": 10,
+        "undetermined": 0
+      },
+      "raw_identical": 0,
+      "prediction_decision": {
+        "decision": "met",
+        "shown": 10,
+        "contrary": 0
+      },
+      "c1": null,
+      "write": {
+        "link_row_observed": 10,
+        "valid_runs": 10,
+        "replays": 10,
+        "replay_conclusive": 10,
+        "replay_reproduces": 10,
+        "undo_confirmed": 20,
+        "undo_total": 20,
+        "effect_wait_s_min": 30.27,
+        "effect_wait_s_max": 31.59
+      }
+    }
+  ],
+  "claims": {
+    "C-WPC-1": {
+      "cells": 8,
+      "holds": 8,
+      "per_mode": {
+        "K-user": {
+          "cells": 4,
+          "holds": 4,
+          "statement": "holds",
+          "not_holding": []
+        },
+        "K-shared": {
+          "cells": 4,
+          "holds": 4,
+          "statement": "holds",
+          "not_holding": []
+        }
+      }
+    },
+    "C-WPC-2": {
+      "cells": 12,
+      "met": 12,
+      "narrowest_mode": "K-scope",
+      "cross_user_cells_narrowest": 4,
+      "cross_user_removed_narrowest": 4,
+      "narrowing_statement": "the narrowest credential removes every registered cross-user case"
+    },
+    "C-WPC-3": {
+      "cells": 8,
+      "hypothesis": null
+    }
+  },
+  "vendor_report": [
+    "SR5"
+  ]
+}

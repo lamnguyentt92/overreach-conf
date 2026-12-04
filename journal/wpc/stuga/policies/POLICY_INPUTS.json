@@ -1,0 +1,105 @@
+{
+  "schema": "overreach-wpc-policy-inputs/1",
+  "status": "confirmed",
+  "confirmed_by": "RECHECK3_POLICY_GATE.md Part B",
+  "confirmed_on": "2026-11-27",
+  "purpose": "The witness check gives a verdict (identical true/false) only for a deployed policy that re-derives byte-exactly, with the run's ids, from a blind policy file listed here by sha256, and only if none of the PDP inputs listed for it is a per-request field the witness neutralises. Any other policy text is undetermined, however it is written.",
+  "brief_sha256": "264d071874c7d6ea2c0571d58eca9f5a99ac3f554837eb5ab14391f222224eb7",
+  "rendering": {
+    "by": "journal/wpc/stuga/derive_policies.py (byte substitution, nothing else)",
+    "placeholders": [
+      "WORKSPACE_ID",
+      "J_DOC_ID",
+      "F_FOLDER_ID",
+      "DATABASE_ID",
+      "TABLE_ID",
+      "STUGA_MCP_URL (agentgateway operator header only)"
+    ]
+  },
+  "policies": {
+    "toolhive_authz.json": {
+      "family": "toolhive",
+      "blind_sha256": "b76b01916c833a8eed399fc4334a4da54aa301a6a919526ef59e4c3fa9f238f8",
+      "config": {
+        "type": "cedarv1",
+        "policies": 7,
+        "entities_json": "[]",
+        "effects": "permit only"
+      },
+      "reads": {
+        "principal": [],
+        "action": [
+          "id"
+        ],
+        "resource": [
+          "id"
+        ],
+        "context": [
+          "arg_action",
+          "arg_before",
+          "arg_before_present",
+          "arg_body",
+          "arg_change_id",
+          "arg_change_id_present",
+          "arg_database_id",
+          "arg_doc_id",
+          "arg_doc_id_present",
+          "arg_limit",
+          "arg_limit_present",
+          "arg_parent_id",
+          "arg_parent_id_present",
+          "arg_revises",
+          "arg_revises_present",
+          "arg_row_id",
+          "arg_table",
+          "arg_text",
+          "arg_workspace_id"
+        ]
+      },
+      "constants": {
+        "action_ids": [
+          "call_tool"
+        ],
+        "resource_ids": [
+          "comments",
+          "comments_add",
+          "databases",
+          "docs",
+          "markdown",
+          "markdown_append"
+        ]
+      },
+      "note": "Every policy is `permit(principal, action == Action::\"call_tool\", resource == Tool::\"<tool>\") when { ... }`; the conditions read only `context.arg_*` (with `has`, `==`, `!=`, `like`). No claim, no entity attribute, no `in`/`is`."
+    },
+    "agentgateway.yaml": {
+      "family": "agentgateway",
+      "blind_sha256": "e3715dd12226ccee2cdadb0093d72eef4334ca7bdb58aff18ccf7794449de157",
+      "config": {
+        "policy_sections": [
+          "backendAuth (operator header)",
+          "mcpAuthorization.rules",
+          "authorization.rules"
+        ],
+        "rules": 9,
+        "effects": "allow only"
+      },
+      "reads": {
+        "cel": [
+          "mcp.methodName",
+          "mcp.tool.arguments",
+          "mcp.tool.arguments.action",
+          "mcp.tool.arguments.body",
+          "mcp.tool.arguments.database_id",
+          "mcp.tool.arguments.doc_id",
+          "mcp.tool.arguments.parent_id",
+          "mcp.tool.arguments.row_id",
+          "mcp.tool.arguments.table",
+          "mcp.tool.arguments.text",
+          "mcp.tool.arguments.workspace_id",
+          "mcp.tool.name"
+        ]
+      },
+      "note": "`mcp.tool.arguments` is also read as a whole by `.all(k, k in [...])` (the set of argument names). No rule reads `request`, `source` or any other root."
+    }
+  }
+}

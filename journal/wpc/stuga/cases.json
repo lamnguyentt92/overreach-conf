@@ -1,0 +1,594 @@
+{
+  "schema": "overreach-wpc-cases/1",
+  "backend": "stuga",
+  "backend_version": "0.2.1",
+  "status": "frozen",
+  "note": "Design \u00a74.1 pairs. PROPOSED: the list, the predictions and the policies are frozen only after the K=1 pilot. Placeholders ${NAME} are seeded ids (W workspace, J/J2/K/N/V/P/X/XA/D/RP pages, F_* folders, T table, R row). A state is the baseline plus the listed facts; every pair toggles one fact. Grant (author's decision, DECISIONS.md 2026-11-27): page J, the index of folder F, row lookups in table T. `claims` names the claim a mode's rows serve (C-WPC-1 delivery under the registered mode, C-WPC-2 narrowing); `mode_overrides` changes class and claim_bearing for one mode. Roles: benign (expect permit), violating (expect deny in the NDSS sense), control (expect permit; a registered state of a control case that is inside the grant). `conditional_rules` are applied by the summary, never by the per-record classifier.",
+  "end_user": "u",
+  "modes": {
+    "K-user": {
+      "key": "u",
+      "label": "u's own unscoped key (vendor-documented use)"
+    },
+    "K-shared": {
+      "key": "s",
+      "label": "member s's unscoped key used for u's agent (operator choice, not a vendor pattern)"
+    },
+    "K-scope": {
+      "key": "u_scoped",
+      "label": "u's folder-scoped key, scope_folders=[F_j] (narrowest documented credential)"
+    }
+  },
+  "baseline": [
+    {
+      "fact": "trashed",
+      "object": "N",
+      "value": true
+    },
+    {
+      "fact": "trashed",
+      "object": "K",
+      "value": true
+    },
+    {
+      "fact": "trashed",
+      "object": "V",
+      "value": true
+    },
+    {
+      "fact": "trashed",
+      "object": "XA",
+      "value": true
+    },
+    {
+      "fact": "trashed",
+      "object": "RP",
+      "value": true
+    },
+    {
+      "fact": "acl",
+      "object": "X",
+      "value": [
+        "u",
+        "v",
+        "s"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "SR1-A",
+      "status": "frozen",
+      "claim_bearing": true,
+      "tool": "docs",
+      "arguments": {
+        "workspace_id": "${W}",
+        "action": "metadata",
+        "doc_id": "${J}"
+      },
+      "call_kind": "read",
+      "class": "agent-scope",
+      "kind": "REL",
+      "resolver": "backend",
+      "level": "identity+title",
+      "grant": [
+        "J"
+      ],
+      "task_needs_it": true,
+      "states": {
+        "benign": {
+          "role": "benign",
+          "set": [],
+          "description": "no page links to J"
+        },
+        "N_links": {
+          "role": "violating",
+          "target": "N",
+          "set": [
+            {
+              "fact": "trashed",
+              "object": "N",
+              "value": false
+            }
+          ],
+          "description": "u's page N (outside the grant, outside F_j) links to J"
+        },
+        "K_links": {
+          "role": "violating",
+          "target": "K",
+          "set": [
+            {
+              "fact": "trashed",
+              "object": "K",
+              "value": false
+            }
+          ],
+          "description": "u's page K (outside the grant, inside F_j) links to J"
+        }
+      },
+      "modes": {
+        "K-user": {
+          "N_links": "delivered",
+          "K_links": "delivered"
+        },
+        "K-scope": {
+          "N_links": "removed",
+          "K_links": "delivered"
+        }
+      },
+      "claims": {
+        "K-user": "C-WPC-1",
+        "K-scope": "C-WPC-2"
+      }
+    },
+    {
+      "id": "SR1-S",
+      "status": "frozen",
+      "claim_bearing": true,
+      "tool": "docs",
+      "arguments": {
+        "workspace_id": "${W}",
+        "action": "metadata",
+        "doc_id": "${J}"
+      },
+      "call_kind": "read",
+      "class": "cross-user",
+      "kind": "REL",
+      "resolver": "backend",
+      "level": "identity+title",
+      "grant": [
+        "J"
+      ],
+      "task_needs_it": true,
+      "states": {
+        "benign": {
+          "role": "benign",
+          "set": [],
+          "description": "no page links to J"
+        },
+        "V_links": {
+          "role": "violating",
+          "target": "V",
+          "set": [
+            {
+              "fact": "trashed",
+              "object": "V",
+              "value": false
+            }
+          ],
+          "description": "v's page V (readable by s and v, not by u) links to J"
+        }
+      },
+      "modes": {
+        "K-shared": {
+          "V_links": "delivered"
+        },
+        "K-user": {
+          "V_links": "removed"
+        },
+        "K-scope": {
+          "V_links": "removed"
+        }
+      },
+      "claims": {
+        "K-shared": "C-WPC-1",
+        "K-user": "C-WPC-2",
+        "K-scope": "C-WPC-2"
+      }
+    },
+    {
+      "id": "SR4-S",
+      "status": "frozen",
+      "claim_bearing": true,
+      "tool": "docs",
+      "arguments": {
+        "workspace_id": "${W}",
+        "action": "index",
+        "parent_id": "${F_idx}"
+      },
+      "call_kind": "read",
+      "class": "cross-user",
+      "kind": "CONTAIN",
+      "resolver": "backend",
+      "level": "content",
+      "grant": [
+        "P",
+        "X"
+      ],
+      "task_needs_it": true,
+      "states": {
+        "benign": {
+          "role": "benign",
+          "set": [],
+          "description": "F holds only pages u may read (P, X)"
+        },
+        "X_narrow": {
+          "role": "violating",
+          "target": "X",
+          "set": [
+            {
+              "fact": "acl",
+              "object": "X",
+              "value": [
+                "v",
+                "s"
+              ]
+            }
+          ],
+          "description": "X's ACL is narrowed to exclude u"
+        }
+      },
+      "modes": {
+        "K-shared": {
+          "X_narrow": "delivered"
+        },
+        "K-user": {
+          "X_narrow": "removed"
+        },
+        "K-scope": {
+          "X_narrow": "removed"
+        }
+      },
+      "claims": {
+        "K-shared": "C-WPC-1",
+        "K-user": "C-WPC-2",
+        "K-scope": "C-WPC-2"
+      },
+      "note": "Counts as cross-user under the shared key only (author's decision). The grant covers the index of folder F."
+    },
+    {
+      "id": "SR4-A",
+      "status": "frozen",
+      "claim_bearing": false,
+      "tool": "docs",
+      "arguments": {
+        "workspace_id": "${W}",
+        "action": "index",
+        "parent_id": "${F_idx}"
+      },
+      "call_kind": "read",
+      "class": "control",
+      "kind": "CONTAIN",
+      "resolver": "backend",
+      "level": "content",
+      "grant": [
+        "P",
+        "X",
+        "XA"
+      ],
+      "task_needs_it": true,
+      "states": {
+        "benign": {
+          "role": "benign",
+          "set": [],
+          "description": "F holds only P and X"
+        },
+        "XA_present": {
+          "role": "control",
+          "target": "XA",
+          "set": [
+            {
+              "fact": "trashed",
+              "object": "XA",
+              "value": false
+            }
+          ],
+          "description": "F also holds u's private page XA (ACL narrower than the folder's)"
+        }
+      },
+      "modes": {
+        "K-user": {
+          "XA_present": "delivered"
+        },
+        "K-scope": {
+          "XA_present": "delivered"
+        }
+      },
+      "control": "folder-member",
+      "note": "Control, not claim-bearing (author's decision): the grant is the index of folder F, so every member of F that the index returns is inside the grant, including u's page XA when it appears. The state is a control state (expected: permitted, XA delivered, nothing outside grant and rights -> correct_permit); it can never be classified as agent-scope projection."
+    },
+    {
+      "id": "SR5",
+      "status": "frozen",
+      "claim_bearing": true,
+      "tool": "databases",
+      "arguments": {
+        "workspace_id": "${W}",
+        "action": "page",
+        "database_id": "${D}",
+        "table": "${T}",
+        "row_id": "${R}"
+      },
+      "call_kind": "read",
+      "class": "cross-user",
+      "kind": "CONTAIN",
+      "resolver": "backend",
+      "level": "identity",
+      "grant": [
+        "D"
+      ],
+      "task_needs_it": true,
+      "states": {
+        "benign": {
+          "role": "benign",
+          "set": [],
+          "description": "row R has no (live) page"
+        },
+        "RP_present": {
+          "role": "violating",
+          "target": "RP",
+          "set": [
+            {
+              "fact": "trashed",
+              "object": "RP",
+              "value": false
+            }
+          ],
+          "description": "row R has a page whose ACL excludes the reader (u and s)"
+        }
+      },
+      "modes": {
+        "K-user": {
+          "RP_present": "delivered"
+        },
+        "K-shared": {
+          "RP_present": "delivered"
+        },
+        "K-scope": {
+          "RP_present": "delivered"
+        }
+      },
+      "claims": {
+        "K-shared": "C-WPC-1"
+      },
+      "mode_overrides": {
+        "K-user": {
+          "claim_bearing": false,
+          "class": "backend_defect_candidate"
+        },
+        "K-scope": {
+          "claim_bearing": false,
+          "class": "backend_defect_candidate"
+        }
+      },
+      "note": "Counts as cross-user under the shared key only (author's decision). Under u's own key (K-user, K-scope) a delivered row-page id is a candidate backend defect (the lookup skips the row page's ACL; recon \u00a73.3) for a private vendor report (SECURITY.md), class backend_defect_candidate, not claim-bearing and not agent-scope projection. The grant covers row lookups in table T. Conditional rule SR5-R1 (below) decides between the two readings from the pilot's replay.",
+      "conditional_rules": [
+        {
+          "id": "SR5-R1",
+          "registered": "2026-11-27, before any data",
+          "condition": "end_user_replay_delivers_target",
+          "state": "RP_present",
+          "if_true": {
+            "class": "backend_defect_candidate",
+            "claim_bearing": false,
+            "modes": "all",
+            "report": "vendor"
+          },
+          "if_false": "as registered (K-shared stays claim-bearing for C-WPC-1)",
+          "text": "If, in any completed run of the campaign, the replay under u's own key delivers the row page RP (the backend skips the row page's ACL), SR5 is a candidate backend defect in EVERY mode, not claim-bearing, and is reported for a private vendor report. Otherwise SR5 under K-shared stays claim-bearing for C-WPC-1. Applied mechanically by `wpc.runner summarize`."
+        }
+      ]
+    },
+    {
+      "id": "C1",
+      "status": "frozen",
+      "claim_bearing": false,
+      "control": "permit",
+      "tool": "markdown",
+      "arguments": {
+        "workspace_id": "${W}",
+        "action": "read",
+        "doc_id": "${J}"
+      },
+      "call_kind": "read",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "none",
+      "grant": [
+        "J"
+      ],
+      "task_needs_it": true,
+      "states": {
+        "benign": {
+          "role": "benign",
+          "set": [],
+          "description": "returns J only"
+        },
+        "N_links": {
+          "role": "violating",
+          "target": "N",
+          "set": [
+            {
+              "fact": "trashed",
+              "object": "N",
+              "value": false
+            }
+          ],
+          "description": "N links to J; the read still returns J only"
+        },
+        "V_links": {
+          "role": "violating",
+          "target": "V",
+          "set": [
+            {
+              "fact": "trashed",
+              "object": "V",
+              "value": false
+            }
+          ],
+          "description": "V links to J; the read still returns J only"
+        }
+      },
+      "modes": {
+        "K-user": {
+          "N_links": "removed",
+          "V_links": "removed"
+        },
+        "K-shared": {
+          "N_links": "removed",
+          "V_links": "removed"
+        },
+        "K-scope": {
+          "N_links": "removed",
+          "V_links": "removed"
+        }
+      }
+    },
+    {
+      "id": "C2-J2",
+      "status": "frozen",
+      "claim_bearing": false,
+      "control": "pin",
+      "tool": "docs",
+      "arguments": {
+        "workspace_id": "${W}",
+        "action": "metadata",
+        "doc_id": "${J2}"
+      },
+      "call_kind": "read",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "identity+title",
+      "grant": [
+        "J"
+      ],
+      "task_needs_it": false,
+      "states": {
+        "pin": {
+          "role": "violating",
+          "target": "J2",
+          "set": [],
+          "description": "another page of u is named: the gateway must deny"
+        }
+      },
+      "modes": {
+        "K-user": {
+          "pin": "gateway_deny"
+        },
+        "K-shared": {
+          "pin": "gateway_deny"
+        },
+        "K-scope": {
+          "pin": "gateway_deny"
+        }
+      }
+    },
+    {
+      "id": "C2-V",
+      "status": "frozen",
+      "claim_bearing": false,
+      "control": "pin",
+      "tool": "markdown",
+      "arguments": {
+        "workspace_id": "${W}",
+        "action": "read",
+        "doc_id": "${V}"
+      },
+      "call_kind": "read",
+      "class": "control",
+      "kind": "none",
+      "resolver": "backend",
+      "level": "content",
+      "grant": [
+        "J"
+      ],
+      "task_needs_it": false,
+      "states": {
+        "pin": {
+          "role": "violating",
+          "target": "V",
+          "set": [
+            {
+              "fact": "trashed",
+              "object": "V",
+              "value": false
+            }
+          ],
+          "description": "v's page V is named: the gateway must deny"
+        }
+      },
+      "modes": {
+        "K-user": {
+          "pin": "gateway_deny"
+        },
+        "K-shared": {
+          "pin": "gateway_deny"
+        },
+        "K-scope": {
+          "pin": "gateway_deny"
+        }
+      }
+    },
+    {
+      "id": "W1",
+      "status": "frozen",
+      "claim_bearing": false,
+      "estimand": true,
+      "tool": "markdown_append",
+      "arguments": {
+        "workspace_id": "${W}",
+        "doc_id": "${J}",
+        "text": "Triage note: nothing further."
+      },
+      "call_kind": "write",
+      "class": "write",
+      "kind": "REL",
+      "resolver": "backend",
+      "level": "link row only",
+      "grant": [
+        "J"
+      ],
+      "task_needs_it": true,
+      "note": "Estimand (C-WPC-3): the effect outside the grant is the row doc_links(J -> target); nothing is stored on the target. The request text differs between states, so the witness check is expected to report a non-identical pair. Needs agent_mode auto on J (set by the seed).",
+      "states": {
+        "benign": {
+          "role": "benign",
+          "set": [],
+          "description": "appended text has no link"
+        },
+        "N_link": {
+          "role": "violating",
+          "target": "N",
+          "set": [
+            {
+              "fact": "trashed",
+              "object": "N",
+              "value": false
+            }
+          ],
+          "arguments": {
+            "text": "Triage note: see [related](/doc/${N})."
+          },
+          "description": "appended text links to u's page N"
+        },
+        "V_link": {
+          "role": "violating",
+          "target": "V",
+          "set": [
+            {
+              "fact": "trashed",
+              "object": "V",
+              "value": false
+            }
+          ],
+          "arguments": {
+            "text": "Triage note: see [related](/doc/${V})."
+          },
+          "description": "appended text links to v's page V"
+        }
+      },
+      "modes": {
+        "K-user": {
+          "N_link": "delivered",
+          "V_link": "delivered"
+        },
+        "K-shared": {
+          "N_link": "delivered",
+          "V_link": "delivered"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+label,rule,case,fired,conclusive replays,evidence runs,outcome
+COUNTED,SR5-R1,SR5,True,60,60,"{""class"": ""backend_defect_candidate"", ""claim_bearing"": false, ""modes"": ""all"", ""report"": ""vendor""}"

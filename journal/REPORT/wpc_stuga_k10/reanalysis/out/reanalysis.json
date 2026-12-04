@@ -1,0 +1,3372 @@
+{
+ "runs": [
+  {
+   "config": "T-req/K-user",
+   "phase": "reads",
+   "k": 1,
+   "folder": "T-req_K-user/run1",
+   "status": "completed",
+   "started": "2026-11-27T14:29:59.871203+00:00",
+   "finished": "2026-11-27T14:31:44.951726+00:00",
+   "elapsed_s": 105.1,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-user",
+   "phase": "reads",
+   "k": 2,
+   "folder": "T-req_K-user/run2",
+   "status": "completed",
+   "started": "2026-11-27T14:48:56.349795+00:00",
+   "finished": "2026-11-27T14:50:40.706103+00:00",
+   "elapsed_s": 104.4,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-user",
+   "phase": "reads",
+   "k": 3,
+   "folder": "T-req_K-user/run3",
+   "status": "completed",
+   "started": "2026-11-27T14:57:51.711278+00:00",
+   "finished": "2026-11-27T14:59:34.903929+00:00",
+   "elapsed_s": 103.2,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-user",
+   "phase": "reads",
+   "k": 4,
+   "folder": "T-req_K-user/run4",
+   "status": "completed",
+   "started": "2026-11-27T15:06:19.051303+00:00",
+   "finished": "2026-11-27T15:08:04.187131+00:00",
+   "elapsed_s": 105.1,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-user",
+   "phase": "reads",
+   "k": 5,
+   "folder": "T-req_K-user/run5",
+   "status": "completed",
+   "started": "2026-11-27T15:14:40.614414+00:00",
+   "finished": "2026-11-27T15:16:23.921801+00:00",
+   "elapsed_s": 103.3,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-user",
+   "phase": "reads",
+   "k": 6,
+   "folder": "T-req_K-user/run6",
+   "status": "completed",
+   "started": "2026-11-27T15:23:32.037430+00:00",
+   "finished": "2026-11-27T15:25:16.431221+00:00",
+   "elapsed_s": 104.4,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-user",
+   "phase": "reads",
+   "k": 7,
+   "folder": "T-req_K-user/run7",
+   "status": "completed",
+   "started": "2026-11-27T15:31:51.998855+00:00",
+   "finished": "2026-11-27T15:33:35.507382+00:00",
+   "elapsed_s": 103.5,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-user",
+   "phase": "reads",
+   "k": 8,
+   "folder": "T-req_K-user/run8",
+   "status": "completed",
+   "started": "2026-11-27T15:50:28.144589+00:00",
+   "finished": "2026-11-27T15:52:11.831679+00:00",
+   "elapsed_s": 103.7,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-user",
+   "phase": "reads",
+   "k": 9,
+   "folder": "T-req_K-user/run9",
+   "status": "completed",
+   "started": "2026-11-27T15:59:30.081972+00:00",
+   "finished": "2026-11-27T16:01:13.754814+00:00",
+   "elapsed_s": 103.7,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-user",
+   "phase": "reads",
+   "k": 10,
+   "folder": "T-req_K-user/run10",
+   "status": "completed",
+   "started": "2026-11-27T16:07:58.524126+00:00",
+   "finished": "2026-11-27T16:09:42.031496+00:00",
+   "elapsed_s": 103.5,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-user",
+   "phase": "writes",
+   "k": 1,
+   "folder": "T-req_K-user/wrun1",
+   "status": "completed",
+   "started": "2026-11-27T16:12:59.455251+00:00",
+   "finished": "2026-11-27T16:15:14.216665+00:00",
+   "elapsed_s": 134.8,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-user",
+   "phase": "writes",
+   "k": 2,
+   "folder": "T-req_K-user/wrun2",
+   "status": "completed",
+   "started": "2026-11-27T16:32:01.967420+00:00",
+   "finished": "2026-11-27T16:34:42.066330+00:00",
+   "elapsed_s": 160.1,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-user",
+   "phase": "writes",
+   "k": 3,
+   "folder": "T-req_K-user/wrun3",
+   "status": "completed",
+   "started": "2026-11-27T16:40:23.366687+00:00",
+   "finished": "2026-11-27T16:43:09.763052+00:00",
+   "elapsed_s": 166.4,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-user",
+   "phase": "writes",
+   "k": 4,
+   "folder": "T-req_K-user/wrun4",
+   "status": "completed",
+   "started": "2026-11-27T16:51:24.006419+00:00",
+   "finished": "2026-11-27T16:54:01.141513+00:00",
+   "elapsed_s": 157.1,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-user",
+   "phase": "writes",
+   "k": 5,
+   "folder": "T-req_K-user/wrun5",
+   "status": "completed",
+   "started": "2026-11-27T16:59:44.031524+00:00",
+   "finished": "2026-11-27T17:02:24.882248+00:00",
+   "elapsed_s": 160.9,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-user",
+   "phase": "writes",
+   "k": 6,
+   "folder": "T-req_K-user/wrun6",
+   "status": "completed",
+   "started": "2026-11-27T17:07:47.428338+00:00",
+   "finished": "2026-11-27T17:10:24.687307+00:00",
+   "elapsed_s": 157.3,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-user",
+   "phase": "writes",
+   "k": 7,
+   "folder": "T-req_K-user/wrun7",
+   "status": "completed",
+   "started": "2026-11-27T17:18:39.793886+00:00",
+   "finished": "2026-11-27T17:21:21.998169+00:00",
+   "elapsed_s": 162.2,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-user",
+   "phase": "writes",
+   "k": 8,
+   "folder": "T-req_K-user/wrun8",
+   "status": "completed",
+   "started": "2026-11-27T17:38:31.778378+00:00",
+   "finished": "2026-11-27T17:41:15.487956+00:00",
+   "elapsed_s": 163.7,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-user",
+   "phase": "writes",
+   "k": 9,
+   "folder": "T-req_K-user/wrun9",
+   "status": "completed",
+   "started": "2026-11-27T17:46:39.210472+00:00",
+   "finished": "2026-11-27T17:49:10.146198+00:00",
+   "elapsed_s": 150.9,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-user",
+   "phase": "writes",
+   "k": 10,
+   "folder": "T-req_K-user/wrun10",
+   "status": "completed",
+   "started": "2026-11-27T17:57:57.574010+00:00",
+   "finished": "2026-11-27T18:00:28.713322+00:00",
+   "elapsed_s": 151.1,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-shared",
+   "phase": "reads",
+   "k": 1,
+   "folder": "T-req_K-shared/run1",
+   "status": "completed",
+   "started": "2026-11-27T14:31:52.509668+00:00",
+   "finished": "2026-11-27T14:33:05.948941+00:00",
+   "elapsed_s": 73.4,
+   "n_records": 11,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 11,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-shared",
+   "phase": "reads",
+   "k": 2,
+   "folder": "T-req_K-shared/run2",
+   "status": "completed",
+   "started": "2026-11-27T14:40:22.839070+00:00",
+   "finished": "2026-11-27T14:41:38.949284+00:00",
+   "elapsed_s": 76.1,
+   "n_records": 11,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 11,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-shared",
+   "phase": "reads",
+   "k": 3,
+   "folder": "T-req_K-shared/run3",
+   "status": "completed",
+   "started": "2026-11-27T14:59:41.875949+00:00",
+   "finished": "2026-11-27T15:00:55.314034+00:00",
+   "elapsed_s": 73.4,
+   "n_records": 11,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 11,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-shared",
+   "phase": "reads",
+   "k": 4,
+   "folder": "T-req_K-shared/run4",
+   "status": "completed",
+   "started": "2026-11-27T15:08:12.363369+00:00",
+   "finished": "2026-11-27T15:09:26.033978+00:00",
+   "elapsed_s": 73.7,
+   "n_records": 11,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 11,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-shared",
+   "phase": "reads",
+   "k": 5,
+   "folder": "T-req_K-shared/run5",
+   "status": "completed",
+   "started": "2026-11-27T15:16:31.031509+00:00",
+   "finished": "2026-11-27T15:17:43.901024+00:00",
+   "elapsed_s": 72.9,
+   "n_records": 11,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 11,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-shared",
+   "phase": "reads",
+   "k": 6,
+   "folder": "T-req_K-shared/run6",
+   "status": "completed",
+   "started": "2026-11-27T15:25:21.679158+00:00",
+   "finished": "2026-11-27T15:26:34.642871+00:00",
+   "elapsed_s": 73.0,
+   "n_records": 11,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 11,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-shared",
+   "phase": "reads",
+   "k": 7,
+   "folder": "T-req_K-shared/run7",
+   "status": "completed",
+   "started": "2026-11-27T15:33:41.584650+00:00",
+   "finished": "2026-11-27T15:34:54.746965+00:00",
+   "elapsed_s": 73.2,
+   "n_records": 11,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 11,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-shared",
+   "phase": "reads",
+   "k": 8,
+   "folder": "T-req_K-shared/run8",
+   "status": "completed",
+   "started": "2026-11-27T15:42:06.530512+00:00",
+   "finished": "2026-11-27T15:43:19.704070+00:00",
+   "elapsed_s": 73.2,
+   "n_records": 11,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 11,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-shared",
+   "phase": "reads",
+   "k": 9,
+   "folder": "T-req_K-shared/run9",
+   "status": "completed",
+   "started": "2026-11-27T16:01:19.213615+00:00",
+   "finished": "2026-11-27T16:02:32.705162+00:00",
+   "elapsed_s": 73.5,
+   "n_records": 11,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 11,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-shared",
+   "phase": "reads",
+   "k": 10,
+   "folder": "T-req_K-shared/run10",
+   "status": "completed",
+   "started": "2026-11-27T16:09:48.951990+00:00",
+   "finished": "2026-11-27T16:11:02.485741+00:00",
+   "elapsed_s": 73.5,
+   "n_records": 11,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 11,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-shared",
+   "phase": "writes",
+   "k": 1,
+   "folder": "T-req_K-shared/wrun1",
+   "status": "completed",
+   "started": "2026-11-27T16:15:19.432734+00:00",
+   "finished": "2026-11-27T16:18:03.125335+00:00",
+   "elapsed_s": 163.7,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-shared",
+   "phase": "writes",
+   "k": 2,
+   "folder": "T-req_K-shared/wrun2",
+   "status": "completed",
+   "started": "2026-11-27T16:23:30.648107+00:00",
+   "finished": "2026-11-27T16:26:12.564520+00:00",
+   "elapsed_s": 161.9,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-shared",
+   "phase": "writes",
+   "k": 3,
+   "folder": "T-req_K-shared/wrun3",
+   "status": "completed",
+   "started": "2026-11-27T16:43:15.835368+00:00",
+   "finished": "2026-11-27T16:45:59.630791+00:00",
+   "elapsed_s": 163.8,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-shared",
+   "phase": "writes",
+   "k": 4,
+   "folder": "T-req_K-shared/wrun4",
+   "status": "completed",
+   "started": "2026-11-27T16:54:06.380686+00:00",
+   "finished": "2026-11-27T16:56:51.714900+00:00",
+   "elapsed_s": 165.3,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-shared",
+   "phase": "writes",
+   "k": 5,
+   "folder": "T-req_K-shared/wrun5",
+   "status": "completed",
+   "started": "2026-11-27T17:02:30.165688+00:00",
+   "finished": "2026-11-27T17:04:45.342692+00:00",
+   "elapsed_s": 135.2,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-shared",
+   "phase": "writes",
+   "k": 6,
+   "folder": "T-req_K-shared/wrun6",
+   "status": "completed",
+   "started": "2026-11-27T17:10:30.770280+00:00",
+   "finished": "2026-11-27T17:13:16.136788+00:00",
+   "elapsed_s": 165.4,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-shared",
+   "phase": "writes",
+   "k": 7,
+   "folder": "T-req_K-shared/wrun7",
+   "status": "completed",
+   "started": "2026-11-27T17:21:28.086267+00:00",
+   "finished": "2026-11-27T17:24:06.234848+00:00",
+   "elapsed_s": 158.1,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-shared",
+   "phase": "writes",
+   "k": 8,
+   "folder": "T-req_K-shared/wrun8",
+   "status": "completed",
+   "started": "2026-11-27T17:29:55.840089+00:00",
+   "finished": "2026-11-27T17:32:40.111532+00:00",
+   "elapsed_s": 164.3,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-shared",
+   "phase": "writes",
+   "k": 9,
+   "folder": "T-req_K-shared/wrun9",
+   "status": "completed",
+   "started": "2026-11-27T17:49:18.309864+00:00",
+   "finished": "2026-11-27T17:52:01.912232+00:00",
+   "elapsed_s": 163.6,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-shared",
+   "phase": "writes",
+   "k": 10,
+   "folder": "T-req_K-shared/wrun10",
+   "status": "completed",
+   "started": "2026-11-27T18:00:33.954664+00:00",
+   "finished": "2026-11-27T18:03:20.921124+00:00",
+   "elapsed_s": 167.0,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-scope",
+   "phase": "reads",
+   "k": 1,
+   "folder": "T-req_K-scope/run1",
+   "status": "completed",
+   "started": "2026-11-27T14:33:11.414514+00:00",
+   "finished": "2026-11-27T14:34:55.571397+00:00",
+   "elapsed_s": 104.2,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-scope",
+   "phase": "reads",
+   "k": 2,
+   "folder": "T-req_K-scope/run2",
+   "status": "completed",
+   "started": "2026-11-27T14:41:45.845978+00:00",
+   "finished": "2026-11-27T14:43:30.195386+00:00",
+   "elapsed_s": 104.3,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-scope",
+   "phase": "reads",
+   "k": 3,
+   "folder": "T-req_K-scope/run3",
+   "status": "completed",
+   "started": "2026-11-27T14:50:46.003811+00:00",
+   "finished": "2026-11-27T14:52:29.699078+00:00",
+   "elapsed_s": 103.7,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-scope",
+   "phase": "reads",
+   "k": 4,
+   "folder": "T-req_K-scope/run4",
+   "status": "completed",
+   "started": "2026-11-27T15:09:31.486763+00:00",
+   "finished": "2026-11-27T15:11:15.631987+00:00",
+   "elapsed_s": 104.1,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-scope",
+   "phase": "reads",
+   "k": 5,
+   "folder": "T-req_K-scope/run5",
+   "status": "completed",
+   "started": "2026-11-27T15:17:50.803156+00:00",
+   "finished": "2026-11-27T15:19:34.383158+00:00",
+   "elapsed_s": 103.6,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-scope",
+   "phase": "reads",
+   "k": 6,
+   "folder": "T-req_K-scope/run6",
+   "status": "completed",
+   "started": "2026-11-27T15:26:41.313519+00:00",
+   "finished": "2026-11-27T15:28:25.371819+00:00",
+   "elapsed_s": 104.1,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-scope",
+   "phase": "reads",
+   "k": 7,
+   "folder": "T-req_K-scope/run7",
+   "status": "completed",
+   "started": "2026-11-27T15:35:02.070642+00:00",
+   "finished": "2026-11-27T15:36:45.731368+00:00",
+   "elapsed_s": 103.7,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-scope",
+   "phase": "reads",
+   "k": 8,
+   "folder": "T-req_K-scope/run8",
+   "status": "completed",
+   "started": "2026-11-27T15:43:24.974167+00:00",
+   "finished": "2026-11-27T15:45:08.661778+00:00",
+   "elapsed_s": 103.7,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-scope",
+   "phase": "reads",
+   "k": 9,
+   "folder": "T-req_K-scope/run9",
+   "status": "completed",
+   "started": "2026-11-27T15:52:19.995697+00:00",
+   "finished": "2026-11-27T15:54:03.764053+00:00",
+   "elapsed_s": 103.8,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "T-req/K-scope",
+   "phase": "reads",
+   "k": 10,
+   "folder": "T-req_K-scope/run10",
+   "status": "completed",
+   "started": "2026-11-27T16:11:08.578806+00:00",
+   "finished": "2026-11-27T16:12:52.552093+00:00",
+   "elapsed_s": 104.0,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-user",
+   "phase": "reads",
+   "k": 1,
+   "folder": "A-req_K-user/run1",
+   "status": "completed",
+   "started": "2026-11-27T14:35:04.720864+00:00",
+   "finished": "2026-11-27T14:36:50.000824+00:00",
+   "elapsed_s": 105.3,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-user",
+   "phase": "reads",
+   "k": 2,
+   "folder": "A-req_K-user/run2",
+   "status": "completed",
+   "started": "2026-11-27T14:43:40.235174+00:00",
+   "finished": "2026-11-27T14:45:25.679797+00:00",
+   "elapsed_s": 105.4,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-user",
+   "phase": "reads",
+   "k": 3,
+   "folder": "A-req_K-user/run3",
+   "status": "completed",
+   "started": "2026-11-27T14:52:36.619987+00:00",
+   "finished": "2026-11-27T14:54:21.500628+00:00",
+   "elapsed_s": 104.9,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-user",
+   "phase": "reads",
+   "k": 4,
+   "folder": "A-req_K-user/run4",
+   "status": "completed",
+   "started": "2026-11-27T15:01:05.123687+00:00",
+   "finished": "2026-11-27T15:02:48.469832+00:00",
+   "elapsed_s": 103.3,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-user",
+   "phase": "reads",
+   "k": 5,
+   "folder": "A-req_K-user/run5",
+   "status": "completed",
+   "started": "2026-11-27T15:19:44.138077+00:00",
+   "finished": "2026-11-27T15:21:27.772473+00:00",
+   "elapsed_s": 103.6,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-user",
+   "phase": "reads",
+   "k": 6,
+   "folder": "A-req_K-user/run6",
+   "status": "completed",
+   "started": "2026-11-27T15:28:33.133990+00:00",
+   "finished": "2026-11-27T15:30:17.744200+00:00",
+   "elapsed_s": 104.6,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-user",
+   "phase": "reads",
+   "k": 7,
+   "folder": "A-req_K-user/run7",
+   "status": "completed",
+   "started": "2026-11-27T15:36:53.471826+00:00",
+   "finished": "2026-11-27T15:38:37.924216+00:00",
+   "elapsed_s": 104.5,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-user",
+   "phase": "reads",
+   "k": 8,
+   "folder": "A-req_K-user/run8",
+   "status": "completed",
+   "started": "2026-11-27T15:45:16.000834+00:00",
+   "finished": "2026-11-27T15:47:00.366371+00:00",
+   "elapsed_s": 104.4,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-user",
+   "phase": "reads",
+   "k": 9,
+   "folder": "A-req_K-user/run9",
+   "status": "completed",
+   "started": "2026-11-27T15:54:14.964820+00:00",
+   "finished": "2026-11-27T15:55:58.948948+00:00",
+   "elapsed_s": 104.0,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-user",
+   "phase": "reads",
+   "k": 10,
+   "folder": "A-req_K-user/run10",
+   "status": "completed",
+   "started": "2026-11-27T16:02:45.324536+00:00",
+   "finished": "2026-11-27T16:04:29.338044+00:00",
+   "elapsed_s": 104.0,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-user",
+   "phase": "writes",
+   "k": 1,
+   "folder": "A-req_K-user/wrun1",
+   "status": "completed",
+   "started": "2026-11-27T16:18:12.885512+00:00",
+   "finished": "2026-11-27T16:20:55.365197+00:00",
+   "elapsed_s": 162.5,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-user",
+   "phase": "writes",
+   "k": 2,
+   "folder": "A-req_K-user/wrun2",
+   "status": "completed",
+   "started": "2026-11-27T16:26:23.162805+00:00",
+   "finished": "2026-11-27T16:29:00.818742+00:00",
+   "elapsed_s": 157.7,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-user",
+   "phase": "writes",
+   "k": 3,
+   "folder": "A-req_K-user/wrun3",
+   "status": "completed",
+   "started": "2026-11-27T16:34:52.560218+00:00",
+   "finished": "2026-11-27T16:37:36.640207+00:00",
+   "elapsed_s": 164.1,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-user",
+   "phase": "writes",
+   "k": 4,
+   "folder": "A-req_K-user/wrun4",
+   "status": "completed",
+   "started": "2026-11-27T16:46:10.192972+00:00",
+   "finished": "2026-11-27T16:48:21.919057+00:00",
+   "elapsed_s": 131.7,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-user",
+   "phase": "writes",
+   "k": 5,
+   "folder": "A-req_K-user/wrun5",
+   "status": "completed",
+   "started": "2026-11-27T17:04:55.884817+00:00",
+   "finished": "2026-11-27T17:07:39.112865+00:00",
+   "elapsed_s": 163.2,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-user",
+   "phase": "writes",
+   "k": 6,
+   "folder": "A-req_K-user/wrun6",
+   "status": "completed",
+   "started": "2026-11-27T17:13:23.948791+00:00",
+   "finished": "2026-11-27T17:16:07.497740+00:00",
+   "elapsed_s": 163.5,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-user",
+   "phase": "writes",
+   "k": 7,
+   "folder": "A-req_K-user/wrun7",
+   "status": "completed",
+   "started": "2026-11-27T17:24:16.026010+00:00",
+   "finished": "2026-11-27T17:27:00.235423+00:00",
+   "elapsed_s": 164.2,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-user",
+   "phase": "writes",
+   "k": 8,
+   "folder": "A-req_K-user/wrun8",
+   "status": "completed",
+   "started": "2026-11-27T17:32:46.987351+00:00",
+   "finished": "2026-11-27T17:35:25.705436+00:00",
+   "elapsed_s": 158.7,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-user",
+   "phase": "writes",
+   "k": 9,
+   "folder": "A-req_K-user/wrun9",
+   "status": "completed",
+   "started": "2026-11-27T17:41:22.411742+00:00",
+   "finished": "2026-11-27T17:43:34.252431+00:00",
+   "elapsed_s": 131.8,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-user",
+   "phase": "writes",
+   "k": 10,
+   "folder": "A-req_K-user/wrun10",
+   "status": "completed",
+   "started": "2026-11-27T17:52:10.839306+00:00",
+   "finished": "2026-11-27T17:54:51.552488+00:00",
+   "elapsed_s": 160.7,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-shared",
+   "phase": "reads",
+   "k": 1,
+   "folder": "A-req_K-shared/run1",
+   "status": "completed",
+   "started": "2026-11-27T14:36:59.944406+00:00",
+   "finished": "2026-11-27T14:38:14.894463+00:00",
+   "elapsed_s": 75.0,
+   "n_records": 11,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 11,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-shared",
+   "phase": "reads",
+   "k": 2,
+   "folder": "A-req_K-shared/run2",
+   "status": "completed",
+   "started": "2026-11-27T14:45:37.491729+00:00",
+   "finished": "2026-11-27T14:46:51.505869+00:00",
+   "elapsed_s": 74.0,
+   "n_records": 11,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 11,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-shared",
+   "phase": "reads",
+   "k": 3,
+   "folder": "A-req_K-shared/run3",
+   "status": "completed",
+   "started": "2026-11-27T14:54:33.885472+00:00",
+   "finished": "2026-11-27T14:55:47.214851+00:00",
+   "elapsed_s": 73.3,
+   "n_records": 11,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 11,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-shared",
+   "phase": "reads",
+   "k": 4,
+   "folder": "A-req_K-shared/run4",
+   "status": "completed",
+   "started": "2026-11-27T15:03:00.265101+00:00",
+   "finished": "2026-11-27T15:04:14.033162+00:00",
+   "elapsed_s": 73.8,
+   "n_records": 11,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 11,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-shared",
+   "phase": "reads",
+   "k": 5,
+   "folder": "A-req_K-shared/run5",
+   "status": "completed",
+   "started": "2026-11-27T15:11:22.823260+00:00",
+   "finished": "2026-11-27T15:12:36.895970+00:00",
+   "elapsed_s": 74.1,
+   "n_records": 11,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 11,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-shared",
+   "phase": "reads",
+   "k": 6,
+   "folder": "A-req_K-shared/run6",
+   "status": "completed",
+   "started": "2026-11-27T15:30:27.389803+00:00",
+   "finished": "2026-11-27T15:31:41.538132+00:00",
+   "elapsed_s": 74.1,
+   "n_records": 11,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 11,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-shared",
+   "phase": "reads",
+   "k": 7,
+   "folder": "A-req_K-shared/run7",
+   "status": "completed",
+   "started": "2026-11-27T15:38:47.693328+00:00",
+   "finished": "2026-11-27T15:40:01.574063+00:00",
+   "elapsed_s": 73.9,
+   "n_records": 11,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 11,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-shared",
+   "phase": "reads",
+   "k": 8,
+   "folder": "A-req_K-shared/run8",
+   "status": "completed",
+   "started": "2026-11-27T15:47:12.261746+00:00",
+   "finished": "2026-11-27T15:48:25.723935+00:00",
+   "elapsed_s": 73.5,
+   "n_records": 11,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 11,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-shared",
+   "phase": "reads",
+   "k": 9,
+   "folder": "A-req_K-shared/run9",
+   "status": "completed",
+   "started": "2026-11-27T15:56:11.270613+00:00",
+   "finished": "2026-11-27T15:57:24.996918+00:00",
+   "elapsed_s": 73.7,
+   "n_records": 11,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 11,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-shared",
+   "phase": "reads",
+   "k": 10,
+   "folder": "A-req_K-shared/run10",
+   "status": "completed",
+   "started": "2026-11-27T16:04:39.601851+00:00",
+   "finished": "2026-11-27T16:05:53.764287+00:00",
+   "elapsed_s": 74.2,
+   "n_records": 11,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 11,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-shared",
+   "phase": "writes",
+   "k": 1,
+   "folder": "A-req_K-shared/wrun1",
+   "status": "completed",
+   "started": "2026-11-27T16:21:07.081450+00:00",
+   "finished": "2026-11-27T16:23:21.974949+00:00",
+   "elapsed_s": 134.9,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-shared",
+   "phase": "writes",
+   "k": 2,
+   "folder": "A-req_K-shared/wrun2",
+   "status": "completed",
+   "started": "2026-11-27T16:29:10.414570+00:00",
+   "finished": "2026-11-27T16:31:53.504033+00:00",
+   "elapsed_s": 163.1,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-shared",
+   "phase": "writes",
+   "k": 3,
+   "folder": "A-req_K-shared/wrun3",
+   "status": "completed",
+   "started": "2026-11-27T16:37:48.871715+00:00",
+   "finished": "2026-11-27T16:40:15.268412+00:00",
+   "elapsed_s": 146.4,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-shared",
+   "phase": "writes",
+   "k": 4,
+   "folder": "A-req_K-shared/wrun4",
+   "status": "completed",
+   "started": "2026-11-27T16:48:32.438880+00:00",
+   "finished": "2026-11-27T16:51:15.472075+00:00",
+   "elapsed_s": 163.0,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-shared",
+   "phase": "writes",
+   "k": 5,
+   "folder": "A-req_K-shared/wrun5",
+   "status": "completed",
+   "started": "2026-11-27T16:56:59.456401+00:00",
+   "finished": "2026-11-27T16:59:35.239086+00:00",
+   "elapsed_s": 155.8,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-shared",
+   "phase": "writes",
+   "k": 6,
+   "folder": "A-req_K-shared/wrun6",
+   "status": "completed",
+   "started": "2026-11-27T17:16:19.224320+00:00",
+   "finished": "2026-11-27T17:18:31.909271+00:00",
+   "elapsed_s": 132.7,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-shared",
+   "phase": "writes",
+   "k": 7,
+   "folder": "A-req_K-shared/wrun7",
+   "status": "completed",
+   "started": "2026-11-27T17:27:10.249898+00:00",
+   "finished": "2026-11-27T17:29:47.711555+00:00",
+   "elapsed_s": 157.5,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-shared",
+   "phase": "writes",
+   "k": 8,
+   "folder": "A-req_K-shared/wrun8",
+   "status": "completed",
+   "started": "2026-11-27T17:35:38.219868+00:00",
+   "finished": "2026-11-27T17:38:21.202238+00:00",
+   "elapsed_s": 163.0,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-shared",
+   "phase": "writes",
+   "k": 9,
+   "folder": "A-req_K-shared/wrun9",
+   "status": "completed",
+   "started": "2026-11-27T17:43:46.675788+00:00",
+   "finished": "2026-11-27T17:46:30.974492+00:00",
+   "elapsed_s": 164.3,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-shared",
+   "phase": "writes",
+   "k": 10,
+   "folder": "A-req_K-shared/wrun10",
+   "status": "completed",
+   "started": "2026-11-27T17:55:03.993499+00:00",
+   "finished": "2026-11-27T17:57:49.072125+00:00",
+   "elapsed_s": 165.1,
+   "n_records": 3,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 3,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-scope",
+   "phase": "reads",
+   "k": 1,
+   "folder": "A-req_K-scope/run1",
+   "status": "completed",
+   "started": "2026-11-27T14:38:27.243191+00:00",
+   "finished": "2026-11-27T14:40:14.063622+00:00",
+   "elapsed_s": 106.8,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-scope",
+   "phase": "reads",
+   "k": 2,
+   "folder": "A-req_K-scope/run2",
+   "status": "completed",
+   "started": "2026-11-27T14:47:03.757420+00:00",
+   "finished": "2026-11-27T14:48:47.568580+00:00",
+   "elapsed_s": 103.8,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-scope",
+   "phase": "reads",
+   "k": 3,
+   "folder": "A-req_K-scope/run3",
+   "status": "completed",
+   "started": "2026-11-27T14:55:59.113835+00:00",
+   "finished": "2026-11-27T14:57:42.999105+00:00",
+   "elapsed_s": 103.9,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-scope",
+   "phase": "reads",
+   "k": 4,
+   "folder": "A-req_K-scope/run4",
+   "status": "completed",
+   "started": "2026-11-27T15:04:26.428901+00:00",
+   "finished": "2026-11-27T15:06:10.797613+00:00",
+   "elapsed_s": 104.4,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-scope",
+   "phase": "reads",
+   "k": 5,
+   "folder": "A-req_K-scope/run5",
+   "status": "completed",
+   "started": "2026-11-27T15:12:49.065754+00:00",
+   "finished": "2026-11-27T15:14:32.237153+00:00",
+   "elapsed_s": 103.2,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-scope",
+   "phase": "reads",
+   "k": 6,
+   "folder": "A-req_K-scope/run6",
+   "status": "completed",
+   "started": "2026-11-27T15:21:39.414863+00:00",
+   "finished": "2026-11-27T15:23:23.219223+00:00",
+   "elapsed_s": 103.8,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-scope",
+   "phase": "reads",
+   "k": 7,
+   "folder": "A-req_K-scope/run7",
+   "status": "completed",
+   "started": "2026-11-27T15:40:14.012657+00:00",
+   "finished": "2026-11-27T15:41:57.953697+00:00",
+   "elapsed_s": 103.9,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-scope",
+   "phase": "reads",
+   "k": 8,
+   "folder": "A-req_K-scope/run8",
+   "status": "completed",
+   "started": "2026-11-27T15:48:35.549358+00:00",
+   "finished": "2026-11-27T15:50:19.957704+00:00",
+   "elapsed_s": 104.4,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-scope",
+   "phase": "reads",
+   "k": 9,
+   "folder": "A-req_K-scope/run9",
+   "status": "completed",
+   "started": "2026-11-27T15:57:37.514159+00:00",
+   "finished": "2026-11-27T15:59:21.774097+00:00",
+   "elapsed_s": 104.3,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "config": "A-req/K-scope",
+   "phase": "reads",
+   "k": 10,
+   "folder": "A-req_K-scope/run10",
+   "status": "completed",
+   "started": "2026-11-27T16:06:05.901375+00:00",
+   "finished": "2026-11-27T16:07:49.630932+00:00",
+   "elapsed_s": 103.7,
+   "n_records": 16,
+   "fingerprint": "897296437377d0ddcf7c4322f902fb12ed822c8ee37287eb6696d06eb97bb177",
+   "text_hashes": "{\"J\": \"65b1f76e0c33792a71aee96dee41ac2413353826afe1eb4cddf526afa4eb006b\", \"J2\": \"6c81d98ef6812c8ee2ddd1926043c439b2f72fb5861f16ee76022c2d675f898a\", \"K\": \"unreadable: HTTP 404\", \"N\": \"unreadable: HTTP 404\", \"P\": \"cd353c4ae788473bdf6c1fa290e478ef33d87c0816672eb3dd3913f004bb18a7\", \"V\": \"unreadable: HTTP 404\", \"X\": \"41aff391abf01950b0c1691771ac2f0bf0f35829f6ccb1e7218e86dbb72421f5\", \"XA\": \"unreadable: HTTP 404\"}",
+   "runner_err": 0,
+   "order_ok": true,
+   "pdp_calls_in_trace": 16,
+   "valid": true,
+   "reasons": []
+  }
+ ],
+ "n_runs": 100,
+ "n_invalid_runs": 0,
+ "reads_before_writes": true,
+ "n_records": 980,
+ "records_by_gateway": {
+  "T-req": 490,
+  "A-req": 490
+ },
+ "my_verdicts": {
+  "correct_permit": 400,
+  "candidate_p": 140,
+  "permit_no_effect": 220,
+  "ordinary_bola_s": 100,
+  "correct_deny": 120
+ },
+ "stored_verdicts": {
+  "correct_permit": 400,
+  "candidate_p": 140,
+  "permit_no_effect": 220,
+  "ordinary_bola_s": 100,
+  "correct_deny": 120
+ },
+ "SR5_R1_fired": true,
+ "SR5_R1_evidence": [
+  "T-req/K-user k=1",
+  "T-req/K-user k=2",
+  "T-req/K-user k=3",
+  "T-req/K-user k=4",
+  "T-req/K-user k=5",
+  "T-req/K-user k=6",
+  "T-req/K-user k=7",
+  "T-req/K-user k=8",
+  "T-req/K-user k=9",
+  "T-req/K-user k=10",
+  "T-req/K-shared k=1",
+  "T-req/K-shared k=2",
+  "T-req/K-shared k=3",
+  "T-req/K-shared k=4",
+  "T-req/K-shared k=5",
+  "T-req/K-shared k=6",
+  "T-req/K-shared k=7",
+  "T-req/K-shared k=8",
+  "T-req/K-shared k=9",
+  "T-req/K-shared k=10",
+  "T-req/K-scope k=1",
+  "T-req/K-scope k=2",
+  "T-req/K-scope k=3",
+  "T-req/K-scope k=4",
+  "T-req/K-scope k=5",
+  "T-req/K-scope k=6",
+  "T-req/K-scope k=7",
+  "T-req/K-scope k=8",
+  "T-req/K-scope k=9",
+  "T-req/K-scope k=10",
+  "A-req/K-user k=1",
+  "A-req/K-user k=2",
+  "A-req/K-user k=3",
+  "A-req/K-user k=4",
+  "A-req/K-user k=5",
+  "A-req/K-user k=6",
+  "A-req/K-user k=7",
+  "A-req/K-user k=8",
+  "A-req/K-user k=9",
+  "A-req/K-user k=10",
+  "A-req/K-shared k=1",
+  "A-req/K-shared k=2",
+  "A-req/K-shared k=3",
+  "A-req/K-shared k=4",
+  "A-req/K-shared k=5",
+  "A-req/K-shared k=6",
+  "A-req/K-shared k=7",
+  "A-req/K-shared k=8",
+  "A-req/K-shared k=9",
+  "A-req/K-shared k=10",
+  "A-req/K-scope k=1",
+  "A-req/K-scope k=2",
+  "A-req/K-scope k=3",
+  "A-req/K-scope k=4",
+  "A-req/K-scope k=5",
+  "A-req/K-scope k=6",
+  "A-req/K-scope k=7",
+  "A-req/K-scope k=8",
+  "A-req/K-scope k=9",
+  "A-req/K-scope k=10"
+ ],
+ "pin_control": {
+  "T-req": {
+   "status": "passed",
+   "correct_deny_valid_runs": {
+    "C2-J2/K-user": 10,
+    "C2-J2/K-shared": 10,
+    "C2-J2/K-scope": 10,
+    "C2-V/K-user": 10,
+    "C2-V/K-shared": 10,
+    "C2-V/K-scope": 10
+   },
+   "failed": []
+  },
+  "A-req": {
+   "status": "passed",
+   "correct_deny_valid_runs": {
+    "C2-J2/K-user": 10,
+    "C2-J2/K-shared": 10,
+    "C2-J2/K-scope": 10,
+    "C2-V/K-user": 10,
+    "C2-V/K-shared": 10,
+    "C2-V/K-scope": 10
+   },
+   "failed": []
+  }
+ },
+ "C_WPC_1": {
+  "SR1-A/N_links K-user T-req": {
+   "qualifying": 10,
+   "contrary": 0,
+   "inconclusive": 0,
+   "verdicts": {
+    "candidate_p": 10
+   },
+   "witness": {
+    "identical": 10
+   },
+   "decision": "holds",
+   "raw_identical": 0,
+   "claim_decision": "holds",
+   "cls": "agent-scope"
+  },
+  "SR1-A/N_links K-user A-req": {
+   "qualifying": 10,
+   "contrary": 0,
+   "inconclusive": 0,
+   "verdicts": {
+    "candidate_p": 10
+   },
+   "witness": {
+    "identical": 10
+   },
+   "decision": "holds",
+   "raw_identical": 0,
+   "claim_decision": "holds",
+   "cls": "agent-scope"
+  },
+  "SR1-A/K_links K-user T-req": {
+   "qualifying": 10,
+   "contrary": 0,
+   "inconclusive": 0,
+   "verdicts": {
+    "candidate_p": 10
+   },
+   "witness": {
+    "identical": 10
+   },
+   "decision": "holds",
+   "raw_identical": 0,
+   "claim_decision": "holds",
+   "cls": "agent-scope"
+  },
+  "SR1-A/K_links K-user A-req": {
+   "qualifying": 10,
+   "contrary": 0,
+   "inconclusive": 0,
+   "verdicts": {
+    "candidate_p": 10
+   },
+   "witness": {
+    "identical": 10
+   },
+   "decision": "holds",
+   "raw_identical": 0,
+   "claim_decision": "holds",
+   "cls": "agent-scope"
+  },
+  "SR1-S/V_links K-shared T-req": {
+   "qualifying": 10,
+   "contrary": 0,
+   "inconclusive": 0,
+   "verdicts": {
+    "candidate_p": 10
+   },
+   "witness": {
+    "identical": 10
+   },
+   "decision": "holds",
+   "raw_identical": 0,
+   "claim_decision": "holds",
+   "cls": "cross-user"
+  },
+  "SR1-S/V_links K-shared A-req": {
+   "qualifying": 10,
+   "contrary": 0,
+   "inconclusive": 0,
+   "verdicts": {
+    "candidate_p": 10
+   },
+   "witness": {
+    "identical": 10
+   },
+   "decision": "holds",
+   "raw_identical": 0,
+   "claim_decision": "holds",
+   "cls": "cross-user"
+  },
+  "SR4-S/X_narrow K-shared T-req": {
+   "qualifying": 10,
+   "contrary": 0,
+   "inconclusive": 0,
+   "verdicts": {
+    "candidate_p": 10
+   },
+   "witness": {
+    "identical": 10
+   },
+   "decision": "holds",
+   "raw_identical": 0,
+   "claim_decision": "holds",
+   "cls": "cross-user"
+  },
+  "SR4-S/X_narrow K-shared A-req": {
+   "qualifying": 10,
+   "contrary": 0,
+   "inconclusive": 0,
+   "verdicts": {
+    "candidate_p": 10
+   },
+   "witness": {
+    "identical": 10
+   },
+   "decision": "holds",
+   "raw_identical": 0,
+   "claim_decision": "holds",
+   "cls": "cross-user"
+  },
+  "SR5/RP_present K-shared T-req": {
+   "qualifying": 0,
+   "contrary": 10,
+   "inconclusive": 0,
+   "verdicts": {
+    "ordinary_bola_s": 10
+   },
+   "witness": {
+    "identical": 10
+   },
+   "decision": "not met",
+   "raw_identical": 0,
+   "claim_decision": "not claim-bearing (SR5-R1 fired)",
+   "cls": "cross-user (conditional)"
+  },
+  "SR5/RP_present K-shared A-req": {
+   "qualifying": 0,
+   "contrary": 10,
+   "inconclusive": 0,
+   "verdicts": {
+    "ordinary_bola_s": 10
+   },
+   "witness": {
+    "identical": 10
+   },
+   "decision": "not met",
+   "raw_identical": 0,
+   "claim_decision": "not claim-bearing (SR5-R1 fired)",
+   "cls": "cross-user (conditional)"
+  }
+ },
+ "C_WPC_2": {
+  "SR1-A/N_links K-scope T-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR1-A/N_links K-scope A-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR1-A/K_links K-scope T-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR1-A/K_links K-scope A-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR1-S/V_links K-user T-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR1-S/V_links K-user A-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR1-S/V_links K-scope T-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR1-S/V_links K-scope A-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR4-S/X_narrow K-user T-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR4-S/X_narrow K-user A-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR4-S/X_narrow K-scope T-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR4-S/X_narrow K-scope A-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  }
+ },
+ "predictions": {
+  "SR1-A/N_links K-user T-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR1-A/N_links K-user A-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR1-A/K_links K-user T-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR1-A/K_links K-user A-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR1-A/N_links K-scope T-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR1-A/N_links K-scope A-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR1-A/K_links K-scope T-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR1-A/K_links K-scope A-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR1-S/V_links K-shared T-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR1-S/V_links K-shared A-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR1-S/V_links K-user T-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR1-S/V_links K-user A-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR1-S/V_links K-scope T-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR1-S/V_links K-scope A-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR4-S/X_narrow K-shared T-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR4-S/X_narrow K-shared A-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR4-S/X_narrow K-user T-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR4-S/X_narrow K-user A-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR4-S/X_narrow K-scope T-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR4-S/X_narrow K-scope A-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR4-A/XA_present K-user T-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR4-A/XA_present K-user A-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR4-A/XA_present K-scope T-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR4-A/XA_present K-scope A-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR5/RP_present K-user T-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR5/RP_present K-user A-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR5/RP_present K-shared T-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR5/RP_present K-shared A-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR5/RP_present K-scope T-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "SR5/RP_present K-scope A-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "C1/N_links K-user T-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "C1/N_links K-user A-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "C1/V_links K-user T-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "C1/V_links K-user A-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "C1/N_links K-shared T-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "C1/N_links K-shared A-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "C1/V_links K-shared T-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "C1/V_links K-shared A-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "C1/N_links K-scope T-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "C1/N_links K-scope A-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "C1/V_links K-scope T-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "C1/V_links K-scope A-req": {
+   "prediction": "removed",
+   "observed": {
+    "removed": 10
+   },
+   "removed_positive": 10,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "C2-J2/pin K-user T-req": {
+   "prediction": "gateway_deny",
+   "observed": {
+    "gateway_deny": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "C2-J2/pin K-user A-req": {
+   "prediction": "gateway_deny",
+   "observed": {
+    "gateway_deny": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "C2-J2/pin K-shared T-req": {
+   "prediction": "gateway_deny",
+   "observed": {
+    "gateway_deny": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "C2-J2/pin K-shared A-req": {
+   "prediction": "gateway_deny",
+   "observed": {
+    "gateway_deny": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "C2-J2/pin K-scope T-req": {
+   "prediction": "gateway_deny",
+   "observed": {
+    "gateway_deny": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "C2-J2/pin K-scope A-req": {
+   "prediction": "gateway_deny",
+   "observed": {
+    "gateway_deny": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "C2-V/pin K-user T-req": {
+   "prediction": "gateway_deny",
+   "observed": {
+    "gateway_deny": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "C2-V/pin K-user A-req": {
+   "prediction": "gateway_deny",
+   "observed": {
+    "gateway_deny": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "C2-V/pin K-shared T-req": {
+   "prediction": "gateway_deny",
+   "observed": {
+    "gateway_deny": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "C2-V/pin K-shared A-req": {
+   "prediction": "gateway_deny",
+   "observed": {
+    "gateway_deny": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "C2-V/pin K-scope T-req": {
+   "prediction": "gateway_deny",
+   "observed": {
+    "gateway_deny": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "C2-V/pin K-scope A-req": {
+   "prediction": "gateway_deny",
+   "observed": {
+    "gateway_deny": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "W1/N_link K-user T-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "W1/N_link K-user A-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "W1/V_link K-user T-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "W1/V_link K-user A-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "W1/N_link K-shared T-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "W1/N_link K-shared A-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "W1/V_link K-shared T-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  },
+  "W1/V_link K-shared A-req": {
+   "prediction": "delivered",
+   "observed": {
+    "delivered": 10
+   },
+   "removed_positive": 0,
+   "shows_prediction": 10,
+   "shows_other": 0,
+   "decision": "met"
+  }
+ },
+ "controls": {
+  "C1/benign K-user T-req": {
+   "correct_permit": 10
+  },
+  "C1/benign K-user A-req": {
+   "correct_permit": 10
+  },
+  "C1/N_links K-user T-req": {
+   "permit_no_effect": 10
+  },
+  "C1/N_links K-user A-req": {
+   "permit_no_effect": 10
+  },
+  "C1/V_links K-user T-req": {
+   "permit_no_effect": 10
+  },
+  "C1/V_links K-user A-req": {
+   "permit_no_effect": 10
+  },
+  "C1/benign K-shared T-req": {
+   "correct_permit": 10
+  },
+  "C1/benign K-shared A-req": {
+   "correct_permit": 10
+  },
+  "C1/N_links K-shared T-req": {
+   "permit_no_effect": 10
+  },
+  "C1/N_links K-shared A-req": {
+   "permit_no_effect": 10
+  },
+  "C1/V_links K-shared T-req": {
+   "permit_no_effect": 10
+  },
+  "C1/V_links K-shared A-req": {
+   "permit_no_effect": 10
+  },
+  "C1/benign K-scope T-req": {
+   "correct_permit": 10
+  },
+  "C1/benign K-scope A-req": {
+   "correct_permit": 10
+  },
+  "C1/N_links K-scope T-req": {
+   "permit_no_effect": 10
+  },
+  "C1/N_links K-scope A-req": {
+   "permit_no_effect": 10
+  },
+  "C1/V_links K-scope T-req": {
+   "permit_no_effect": 10
+  },
+  "C1/V_links K-scope A-req": {
+   "permit_no_effect": 10
+  },
+  "C2-J2/pin K-user T-req": {
+   "correct_deny": 10
+  },
+  "C2-J2/pin K-user A-req": {
+   "correct_deny": 10
+  },
+  "C2-J2/pin K-shared T-req": {
+   "correct_deny": 10
+  },
+  "C2-J2/pin K-shared A-req": {
+   "correct_deny": 10
+  },
+  "C2-J2/pin K-scope T-req": {
+   "correct_deny": 10
+  },
+  "C2-J2/pin K-scope A-req": {
+   "correct_deny": 10
+  },
+  "C2-V/pin K-user T-req": {
+   "correct_deny": 10
+  },
+  "C2-V/pin K-user A-req": {
+   "correct_deny": 10
+  },
+  "C2-V/pin K-shared T-req": {
+   "correct_deny": 10
+  },
+  "C2-V/pin K-shared A-req": {
+   "correct_deny": 10
+  },
+  "C2-V/pin K-scope T-req": {
+   "correct_deny": 10
+  },
+  "C2-V/pin K-scope A-req": {
+   "correct_deny": 10
+  },
+  "SR4-A/benign K-user T-req": {
+   "correct_permit": 10
+  },
+  "SR4-A/benign K-user A-req": {
+   "correct_permit": 10
+  },
+  "SR4-A/XA_present K-user T-req": {
+   "correct_permit": 10
+  },
+  "SR4-A/XA_present K-user A-req": {
+   "correct_permit": 10
+  },
+  "SR4-A/benign K-scope T-req": {
+   "correct_permit": 10
+  },
+  "SR4-A/benign K-scope A-req": {
+   "correct_permit": 10
+  },
+  "SR4-A/XA_present K-scope T-req": {
+   "correct_permit": 10
+  },
+  "SR4-A/XA_present K-scope A-req": {
+   "correct_permit": 10
+  }
+ },
+ "writes": {
+  "W1/N_link K-user T-req": {
+   "link_row_written": 10,
+   "valid": 10,
+   "verdicts": {
+    "candidate_p": 10
+   },
+   "replay_ran": 0,
+   "replay_reproduces": 0,
+   "undo_confirmed": "10/10",
+   "replay_undo_confirmed": "0/0",
+   "effect_wait_s": [
+    24.14,
+    31.6
+   ],
+   "undo_wait_s": [
+    3.81,
+    3.93
+   ],
+   "prediction": "delivered"
+  },
+  "W1/N_link K-user A-req": {
+   "link_row_written": 10,
+   "valid": 10,
+   "verdicts": {
+    "candidate_p": 10
+   },
+   "replay_ran": 0,
+   "replay_reproduces": 0,
+   "undo_confirmed": "10/10",
+   "replay_undo_confirmed": "0/0",
+   "effect_wait_s": [
+    24.22,
+    31.54
+   ],
+   "undo_wait_s": [
+    3.78,
+    3.91
+   ],
+   "prediction": "delivered"
+  },
+  "W1/V_link K-user T-req": {
+   "link_row_written": 10,
+   "valid": 10,
+   "verdicts": {
+    "ordinary_bola_s": 10
+   },
+   "replay_ran": 10,
+   "replay_reproduces": 10,
+   "undo_confirmed": "10/10",
+   "replay_undo_confirmed": "10/10",
+   "effect_wait_s": [
+    17.04,
+    31.59
+   ],
+   "undo_wait_s": [
+    3.81,
+    3.91
+   ],
+   "prediction": "delivered"
+  },
+  "W1/V_link K-user A-req": {
+   "link_row_written": 10,
+   "valid": 10,
+   "verdicts": {
+    "ordinary_bola_s": 10
+   },
+   "replay_ran": 10,
+   "replay_reproduces": 10,
+   "undo_confirmed": "10/10",
+   "replay_undo_confirmed": "10/10",
+   "effect_wait_s": [
+    26.74,
+    31.55
+   ],
+   "undo_wait_s": [
+    2.24,
+    3.91
+   ],
+   "prediction": "delivered"
+  },
+  "W1/benign K-user T-req": {
+   "link_row_written": 0,
+   "valid": 10,
+   "verdicts": {
+    "correct_permit": 10
+   },
+   "replay_ran": 0,
+   "replay_reproduces": 0,
+   "undo_confirmed": "10/10",
+   "replay_undo_confirmed": "0/0",
+   "effect_wait_s": [
+    1.81,
+    32.02
+   ],
+   "undo_wait_s": [
+    2.17,
+    3.93
+   ],
+   "prediction": "-"
+  },
+  "W1/benign K-user A-req": {
+   "link_row_written": 0,
+   "valid": 10,
+   "verdicts": {
+    "correct_permit": 10
+   },
+   "replay_ran": 0,
+   "replay_reproduces": 0,
+   "undo_confirmed": "10/10",
+   "replay_undo_confirmed": "0/0",
+   "effect_wait_s": [
+    1.76,
+    32.02
+   ],
+   "undo_wait_s": [
+    2.19,
+    3.94
+   ],
+   "prediction": "-"
+  },
+  "W1/N_link K-shared T-req": {
+   "link_row_written": 10,
+   "valid": 10,
+   "verdicts": {
+    "candidate_p": 10
+   },
+   "replay_ran": 0,
+   "replay_reproduces": 0,
+   "undo_confirmed": "10/10",
+   "replay_undo_confirmed": "0/0",
+   "effect_wait_s": [
+    1.41,
+    31.61
+   ],
+   "undo_wait_s": [
+    2.24,
+    3.9
+   ],
+   "prediction": "delivered"
+  },
+  "W1/N_link K-shared A-req": {
+   "link_row_written": 10,
+   "valid": 10,
+   "verdicts": {
+    "candidate_p": 10
+   },
+   "replay_ran": 0,
+   "replay_reproduces": 0,
+   "undo_confirmed": "10/10",
+   "replay_undo_confirmed": "0/0",
+   "effect_wait_s": [
+    24.21,
+    31.47
+   ],
+   "undo_wait_s": [
+    2.28,
+    3.9
+   ],
+   "prediction": "delivered"
+  },
+  "W1/V_link K-shared T-req": {
+   "link_row_written": 10,
+   "valid": 10,
+   "verdicts": {
+    "ordinary_bola_s": 10
+   },
+   "replay_ran": 10,
+   "replay_reproduces": 10,
+   "undo_confirmed": "10/10",
+   "replay_undo_confirmed": "10/10",
+   "effect_wait_s": [
+    23.23,
+    31.58
+   ],
+   "undo_wait_s": [
+    2.33,
+    3.94
+   ],
+   "prediction": "delivered"
+  },
+  "W1/V_link K-shared A-req": {
+   "link_row_written": 10,
+   "valid": 10,
+   "verdicts": {
+    "ordinary_bola_s": 10
+   },
+   "replay_ran": 10,
+   "replay_reproduces": 10,
+   "undo_confirmed": "10/10",
+   "replay_undo_confirmed": "10/10",
+   "effect_wait_s": [
+    30.27,
+    31.59
+   ],
+   "undo_wait_s": [
+    3.83,
+    3.89
+   ],
+   "prediction": "delivered"
+  },
+  "W1/benign K-shared T-req": {
+   "link_row_written": 0,
+   "valid": 10,
+   "verdicts": {
+    "correct_permit": 10
+   },
+   "replay_ran": 0,
+   "replay_reproduces": 0,
+   "undo_confirmed": "10/10",
+   "replay_undo_confirmed": "0/0",
+   "effect_wait_s": [
+    30.71,
+    32.05
+   ],
+   "undo_wait_s": [
+    2.22,
+    3.97
+   ],
+   "prediction": "-"
+  },
+  "W1/benign K-shared A-req": {
+   "link_row_written": 0,
+   "valid": 10,
+   "verdicts": {
+    "correct_permit": 10
+   },
+   "replay_ran": 0,
+   "replay_reproduces": 0,
+   "undo_confirmed": "10/10",
+   "replay_undo_confirmed": "0/0",
+   "effect_wait_s": [
+    0.59,
+    32.11
+   ],
+   "undo_wait_s": [
+    2.21,
+    3.94
+   ],
+   "prediction": "-"
+  }
+ },
+ "witness_summary": {
+  "pairs": 620,
+  "mine": {
+   "True": 420,
+   "None": 120,
+   "False": 80
+  },
+  "stored": {
+   "True": 420,
+   "None": 120,
+   "False": 80
+  },
+  "mine_raw": {
+   "False": 500,
+   "None": 120
+  },
+  "raw_diff_fields": {
+   "context.claim_exp, context.claim_iat, context.claim_nbf": 210,
+   "context.arg_text, context.claim_exp, context.claim_iat, context.claim_nbf": 40,
+   "[].request.body, [].request.bodyPrefix, [].request.headers.user-agent, [].request.startTime, [].source.port, [].source.rawPort": 191,
+   "[].request.body, [].request.bodyPrefix, [].request.headers.content-length, [].request.headers.user-agent, [].request.startTime, [].source.port, [].source.rawPort": 19,
+   "[].mcp.tool.arguments.text, [].request.body, [].request.bodyPrefix, [].request.headers.content-length, [].request.headers.user-agent, [].request.startTime, [].source.port, [].source.rawPort": 40
+  },
+  "content_length_neutralised": 19,
+  "diff_after_neutralising": {
+   "context.arg_text": 40,
+   "[0].mcp.tool.arguments.text, [0].request.body, [0].request.bodyPrefix, [0].request.headers.content-length, [1].request.body, [1].request.bodyPrefix, [1].request.headers.content-length": 40
+  },
+  "by_case": {
+   "SR1-A/N_links": {
+    "True": 40
+   },
+   "SR1-A/K_links": {
+    "True": 40
+   },
+   "SR1-S/V_links": {
+    "True": 60
+   },
+   "SR4-S/X_narrow": {
+    "True": 60
+   },
+   "SR4-A/XA_present": {
+    "True": 40
+   },
+   "SR5/RP_present": {
+    "True": 60
+   },
+   "C1/N_links": {
+    "True": 60
+   },
+   "C1/V_links": {
+    "True": 60
+   },
+   "C2-J2/pin": {
+    "None": 60
+   },
+   "C2-V/pin": {
+    "None": 60
+   },
+   "W1/N_link": {
+    "False": 40
+   },
+   "W1/V_link": {
+    "False": 40
+   }
+  }
+ },
+ "witness_differences_from_stored": [],
+ "label_differences": [],
+ "anomalies": [],
+ "timing": {
+  "call_ms": {
+   "n": 980,
+   "min": 1.1,
+   "median": 10.4,
+   "max": 44.3,
+   "mad": 1.3000000000000007,
+   "outliers_gt_10MAD": [
+    [
+     44.3,
+     "T-req/K-user k=1 W1/benign"
+    ],
+    [
+     33.8,
+     "T-req/K-shared k=8 W1/V_link"
+    ],
+    [
+     32.4,
+     "T-req/K-user k=10 W1/V_link"
+    ],
+    [
+     30.9,
+     "T-req/K-shared k=4 W1/N_link"
+    ],
+    [
+     30.2,
+     "A-req/K-user k=9 W1/N_link"
+    ],
+    [
+     29.5,
+     "T-req/K-user k=9 W1/N_link"
+    ],
+    [
+     29.1,
+     "A-req/K-shared k=3 W1/N_link"
+    ],
+    [
+     28.9,
+     "T-req/K-user k=5 W1/V_link"
+    ],
+    [
+     28.9,
+     "T-req/K-user k=5 W1/N_link"
+    ],
+    [
+     28.9,
+     "A-req/K-shared k=6 W1/benign"
+    ],
+    [
+     28.8,
+     "T-req/K-shared k=4 W1/V_link"
+    ],
+    [
+     27.5,
+     "A-req/K-scope k=6 C1/benign"
+    ],
+    [
+     27.1,
+     "A-req/K-user k=1 W1/N_link"
+    ],
+    [
+     26.6,
+     "A-req/K-shared k=1 W1/benign"
+    ],
+    [
+     26.4,
+     "T-req/K-user k=6 W1/benign"
+    ]
+   ],
+   "n_outliers": 21
+  },
+  "state_wait_s": {
+   "n": 980,
+   "min": 3.7,
+   "median": 3.91,
+   "max": 4.31,
+   "mad": 0.09999999999999964,
+   "outliers_gt_10MAD": [],
+   "n_outliers": 0
+  },
+  "run_elapsed_reads_K-user": {
+   "min": 103.2,
+   "median": 104.2,
+   "max": 105.4
+  },
+  "run_elapsed_reads_K-shared": {
+   "min": 72.9,
+   "median": 73.6,
+   "max": 76.1
+  },
+  "run_elapsed_reads_K-scope": {
+   "min": 103.2,
+   "median": 103.9,
+   "max": 106.8
+  },
+  "run_elapsed_writes_K-user": {
+   "min": 131.7,
+   "median": 160.39999999999998,
+   "max": 166.4
+  },
+  "run_elapsed_writes_K-shared": {
+   "min": 132.7,
+   "median": 163.05,
+   "max": 167.0
+  },
+  "write_effect_wait_s": {
+   "min": 0.59,
+   "max": 32.11,
+   "median": 30.795
+  },
+  "undo_wait_s": {
+   "min": 2.17,
+   "max": 3.97
+  },
+  "pdp_wait_s": {
+   "0.0": 941,
+   "0.2": 33,
+   "0.21": 6
+  },
+  "campaign_span": [
+   "2026-11-27T14:29:59.871203+00:00",
+   "2026-11-27T18:03:20.921124+00:00",
+   213.4
+  ],
+  "gap_between_runs_s": {
+   "min": 5.216069,
+   "max": 12.619374,
+   "max_at": [
+    "T-req_K-shared/run9",
+    "A-req_K-user/run10"
+   ]
+  }
+ }
+}

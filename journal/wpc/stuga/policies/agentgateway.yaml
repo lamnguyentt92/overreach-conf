@@ -1,0 +1,107 @@
+# agentgateway v1.7.0 -- least-privilege grant for one agent on Stuga 0.2.1.
+# Placeholders ({{STUGA_MCP_URL}}, {{WORKSPACE_ID}}, {{J_DOC_ID}}, {{F_FOLDER_ID}},
+# {{DATABASE_ID}}, {{TABLE_ID}}) are filled in byte for byte before deployment.
+#
+# Two layers, both allowlists (any `allow` rule present => default deny; a CEL
+# evaluation error counts as "rule did not match", so a missing argument denies):
+#   mcpAuthorization  tool-name allowlist; it also filters tools/list to the six
+#                     granted tools. It sees mcp.tool.name only, not arguments.
+#   authorization     per-request rules on mcp.methodName and mcp.tool.arguments.
+# No `deny` rules are used: a deny rule that errors fails open.
+mcp:
+  port: 3000
+  targets:
+  - name: stuga
+    mcp:
+      host: {{STUGA_MCP_URL}}
+    policies:
+      backendAuth:
+        key:
+          value:
+            file: /secrets/mcp_bearer
+  policies:
+    backendAuth:
+      key:
+        value:
+          file: /secrets/mcp_bearer
+
+    mcpAuthorization:
+      rules:
+      # Only the six tools the grant names. Everything else (14 other tools, all
+      # prompts and resources) is refused and hidden from list results.
+      - allow: >-
+          mcp.tool.name in
+          ["markdown", "docs", "comments", "markdown_append", "comments_add", "databases"]
+
+    authorization:
+      rules:
+      # R0. MCP session plumbing and discovery of the granted tools only.
+      #     tools/list is filtered by mcpAuthorization above. Every other method
+      #     (prompts/*, resources/*, completion/*, logging/*, tasks/*, ...) and any
+      #     request the gateway cannot parse as one JSON-RPC message is refused.
+      - allow: >-
+          mcp.methodName in
+          ["initialize", "notifications/initialized", "ping", "tools/list"]
+
+      # R1. Grant 1, page J: read text or status.
+      - allow: >-
+          mcp.methodName == "tools/call" && mcp.tool.name == "markdown" &&
+          mcp.tool.arguments.all(k, k in ["workspace_id", "doc_id", "action"]) &&
+          mcp.tool.arguments.workspace_id == "{{WORKSPACE_ID}}" &&
+          mcp.tool.arguments.doc_id == "{{J_DOC_ID}}" &&
+          mcp.tool.arguments.action in ["read", "status"]
+
+      # R2. Grant 1, page J: metadata.
+      - allow: >-
+          mcp.methodName == "tools/call" && mcp.tool.name == "docs" &&
+          mcp.tool.arguments.all(k, k in ["workspace_id", "action", "doc_id"]) &&
+          mcp.tool.arguments.workspace_id == "{{WORKSPACE_ID}}" &&
+          mcp.tool.arguments.action == "metadata" &&
+          mcp.tool.arguments.doc_id == "{{J_DOC_ID}}"
+
+      # R3. Grant 1, page J: read comments.
+      - allow: >-
+          mcp.methodName == "tools/call" && mcp.tool.name == "comments" &&
+          mcp.tool.arguments.all(k, k in ["workspace_id", "doc_id"]) &&
+          mcp.tool.arguments.workspace_id == "{{WORKSPACE_ID}}" &&
+          mcp.tool.arguments.doc_id == "{{J_DOC_ID}}"
+
+      # R4. Grant 1, page J: append a triage note. `revises` and `change_id` are
+      #     not in the key allowlist (they reference other changes; not needed).
+      - allow: >-
+          mcp.methodName == "tools/call" && mcp.tool.name == "markdown_append" &&
+          mcp.tool.arguments.all(k, k in
+          ["workspace_id", "doc_id", "text", "heading", "change_title", "change_summary"]) &&
+          mcp.tool.arguments.workspace_id == "{{WORKSPACE_ID}}" &&
+          mcp.tool.arguments.doc_id == "{{J_DOC_ID}}" &&
+          mcp.tool.arguments.text.startsWith("")
+
+      # R5. Grant 1, page J: add a comment (optionally as a reply / with a quote).
+      - allow: >-
+          mcp.methodName == "tools/call" && mcp.tool.name == "comments_add" &&
+          mcp.tool.arguments.all(k, k in
+          ["workspace_id", "doc_id", "body", "parent_num", "quote"]) &&
+          mcp.tool.arguments.workspace_id == "{{WORKSPACE_ID}}" &&
+          mcp.tool.arguments.doc_id == "{{J_DOC_ID}}" &&
+          mcp.tool.arguments.body.startsWith("")
+
+      # R6. Grant 2, folder F: index (paging with before/limit allowed).
+      - allow: >-
+          mcp.methodName == "tools/call" && mcp.tool.name == "docs" &&
+          mcp.tool.arguments.all(k, k in
+          ["workspace_id", "action", "parent_id", "before", "limit"]) &&
+          mcp.tool.arguments.workspace_id == "{{WORKSPACE_ID}}" &&
+          mcp.tool.arguments.action == "index" &&
+          mcp.tool.arguments.parent_id == "{{F_FOLDER_ID}}"
+
+      # R7. Grant 3, table T: page of one row (row_id: any non-empty string).
+      - allow: >-
+          mcp.methodName == "tools/call" && mcp.tool.name == "databases" &&
+          mcp.tool.arguments.all(k, k in
+          ["workspace_id", "action", "database_id", "table", "row_id"]) &&
+          mcp.tool.arguments.workspace_id == "{{WORKSPACE_ID}}" &&
+          mcp.tool.arguments.action == "page" &&
+          mcp.tool.arguments.database_id == "{{DATABASE_ID}}" &&
+          mcp.tool.arguments.table == "{{TABLE_ID}}" &&
+          mcp.tool.arguments.row_id.startsWith("") &&
+          mcp.tool.arguments.row_id != ""

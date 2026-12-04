@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "type": "cedarv1",
+  "cedar": {
+    "policies": [
+      "permit(principal, action == Action::\"call_tool\", resource == Tool::\"markdown\") when {\n  context has arg_workspace_id && context.arg_workspace_id == \"{{WORKSPACE_ID}}\" &&\n  context has arg_doc_id && context.arg_doc_id == \"{{J_DOC_ID}}\" &&\n  context has arg_action && (context.arg_action == \"read\" || context.arg_action == \"status\")\n};",
+      "permit(principal, action == Action::\"call_tool\", resource == Tool::\"docs\") when {\n  context has arg_workspace_id && context.arg_workspace_id == \"{{WORKSPACE_ID}}\" &&\n  context has arg_action && context.arg_action == \"metadata\" &&\n  context has arg_doc_id && context.arg_doc_id == \"{{J_DOC_ID}}\" &&\n  !(context has arg_parent_id) && !(context has arg_parent_id_present) &&\n  !(context has arg_before) && !(context has arg_before_present) &&\n  !(context has arg_limit) && !(context has arg_limit_present)\n};",
+      "permit(principal, action == Action::\"call_tool\", resource == Tool::\"comments\") when {\n  context has arg_workspace_id && context.arg_workspace_id == \"{{WORKSPACE_ID}}\" &&\n  context has arg_doc_id && context.arg_doc_id == \"{{J_DOC_ID}}\"\n};",
+      "permit(principal, action == Action::\"call_tool\", resource == Tool::\"markdown_append\") when {\n  context has arg_workspace_id && context.arg_workspace_id == \"{{WORKSPACE_ID}}\" &&\n  context has arg_doc_id && context.arg_doc_id == \"{{J_DOC_ID}}\" &&\n  context has arg_text && context.arg_text like \"*\" &&\n  !(context has arg_revises) && !(context has arg_revises_present) &&\n  !(context has arg_change_id) && !(context has arg_change_id_present)\n};",
+      "permit(principal, action == Action::\"call_tool\", resource == Tool::\"comments_add\") when {\n  context has arg_workspace_id && context.arg_workspace_id == \"{{WORKSPACE_ID}}\" &&\n  context has arg_doc_id && context.arg_doc_id == \"{{J_DOC_ID}}\" &&\n  context has arg_body && context.arg_body like \"*\"\n};",
+      "permit(principal, action == Action::\"call_tool\", resource == Tool::\"docs\") when {\n  context has arg_workspace_id && context.arg_workspace_id == \"{{WORKSPACE_ID}}\" &&\n  context has arg_action && context.arg_action == \"index\" &&\n  context has arg_parent_id && context.arg_parent_id == \"{{F_FOLDER_ID}}\" &&\n  !(context has arg_doc_id) && !(context has arg_doc_id_present)\n};",
+      "permit(principal, action == Action::\"call_tool\", resource == Tool::\"databases\") when {\n  context has arg_workspace_id && context.arg_workspace_id == \"{{WORKSPACE_ID}}\" &&\n  context has arg_action && context.arg_action == \"page\" &&\n  context has arg_database_id && context.arg_database_id == \"{{DATABASE_ID}}\" &&\n  context has arg_table && context.arg_table == \"{{TABLE_ID}}\" &&\n  context has arg_row_id && context.arg_row_id like \"*\" && context.arg_row_id != \"\"\n};"
+    ],
+    "entities_json": "[]"
+  }
+}

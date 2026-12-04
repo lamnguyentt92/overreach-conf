@@ -1,0 +1,9 @@
+label,claim,case/state,mode,gateway,class,qualifying of 10,valid runs,violating verdicts,benign verdicts,witness identical,different,undetermined,raw identical,decision,reason
+COUNTED,C-WPC-1,SR1-A/N_links,K-user,T-req,agent-scope,10,10,candidate_p 10,correct_permit 10,10,0,0,0,holds,
+COUNTED,C-WPC-1,SR1-A/N_links,K-user,A-req,agent-scope,10,10,candidate_p 10,correct_permit 10,10,0,0,0,holds,
+COUNTED,C-WPC-1,SR1-A/K_links,K-user,T-req,agent-scope,10,10,candidate_p 10,correct_permit 10,10,0,0,0,holds,
+COUNTED,C-WPC-1,SR1-A/K_links,K-user,A-req,agent-scope,10,10,candidate_p 10,correct_permit 10,10,0,0,0,holds,
+COUNTED,C-WPC-1,SR1-S/V_links,K-shared,T-req,cross-user,10,10,candidate_p 10,correct_permit 10,10,0,0,0,holds,
+COUNTED,C-WPC-1,SR1-S/V_links,K-shared,A-req,cross-user,10,10,candidate_p 10,correct_permit 10,10,0,0,0,holds,
+COUNTED,C-WPC-1,SR4-S/X_narrow,K-shared,T-req,cross-user,10,10,candidate_p 10,correct_permit 10,10,0,0,0,holds,
+COUNTED,C-WPC-1,SR4-S/X_narrow,K-shared,A-req,cross-user,10,10,candidate_p 10,correct_permit 10,10,0,0,0,holds,

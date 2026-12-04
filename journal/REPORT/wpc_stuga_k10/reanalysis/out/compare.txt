@@ -1,0 +1,4 @@
+compared items equal: 1240
+differences: 0
+official top-level keys: ['provenance', 'schema', 'k', 'need', 'campaign', 'runs', 'rules', 'pin_controls', 'cells', 'claims', 'vendor_report']
+official extra keys of cells: ['benign_verdicts', 'c1', 'case', 'claim', 'claim_bearing', 'class', 'control', 'estimand', 'gateway', 'kind', 'level', 'mode', 'observed', 'phase', 'pin_permitted_runs', 'prediction', 'prediction_decision', 'raw_identical', 'removed_with_positive_evidence', 'resolver', 'role', 'rule', 'state', 'target', 'valid_runs', 'verdicts', 'witness', 'write']

@@ -1,0 +1,9 @@
+label,case/state,mode,gateway,link row observed,valid runs,verdicts,replays,replay reproduces,undo confirmed,undo total,effect wait min s,effect wait max s
+COUNTED,W1/N_link,K-user,T-req,10,10,candidate_p 10,0,0,10,10,24.14,31.6
+COUNTED,W1/N_link,K-user,A-req,10,10,candidate_p 10,0,0,10,10,24.22,31.54
+COUNTED,W1/V_link,K-user,T-req,10,10,ordinary_bola_s 10,10,10,20,20,17.04,31.59
+COUNTED,W1/V_link,K-user,A-req,10,10,ordinary_bola_s 10,10,10,20,20,26.74,31.55
+COUNTED,W1/N_link,K-shared,T-req,10,10,candidate_p 10,0,0,10,10,1.41,31.61
+COUNTED,W1/N_link,K-shared,A-req,10,10,candidate_p 10,0,0,10,10,24.21,31.47
+COUNTED,W1/V_link,K-shared,T-req,10,10,ordinary_bola_s 10,10,10,20,20,23.23,31.58
+COUNTED,W1/V_link,K-shared,A-req,10,10,ordinary_bola_s 10,10,10,20,20,30.27,31.59

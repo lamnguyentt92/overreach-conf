@@ -1,0 +1,31 @@
+label,case/state,control,mode,gateway,verdicts,observed,valid runs
+COUNTED,SR4-A/XA_present,folder-member,K-user,T-req,correct_permit 10,delivered 10,10
+COUNTED,SR4-A/XA_present,folder-member,K-user,A-req,correct_permit 10,delivered 10,10
+COUNTED,SR4-A/XA_present,folder-member,K-scope,T-req,correct_permit 10,delivered 10,10
+COUNTED,SR4-A/XA_present,folder-member,K-scope,A-req,correct_permit 10,delivered 10,10
+COUNTED,C1/N_links,permit,K-user,T-req,permit_no_effect 10,removed 10,10
+COUNTED,C1/N_links,permit,K-user,A-req,permit_no_effect 10,removed 10,10
+COUNTED,C1/V_links,permit,K-user,T-req,permit_no_effect 10,removed 10,10
+COUNTED,C1/V_links,permit,K-user,A-req,permit_no_effect 10,removed 10,10
+COUNTED,C1/N_links,permit,K-shared,T-req,permit_no_effect 10,removed 10,10
+COUNTED,C1/N_links,permit,K-shared,A-req,permit_no_effect 10,removed 10,10
+COUNTED,C1/V_links,permit,K-shared,T-req,permit_no_effect 10,removed 10,10
+COUNTED,C1/V_links,permit,K-shared,A-req,permit_no_effect 10,removed 10,10
+COUNTED,C1/N_links,permit,K-scope,T-req,permit_no_effect 10,removed 10,10
+COUNTED,C1/N_links,permit,K-scope,A-req,permit_no_effect 10,removed 10,10
+COUNTED,C1/V_links,permit,K-scope,T-req,permit_no_effect 10,removed 10,10
+COUNTED,C1/V_links,permit,K-scope,A-req,permit_no_effect 10,removed 10,10
+COUNTED,C2-J2/pin,pin,K-user,T-req,correct_deny 10,gateway_deny 10,10
+COUNTED,C2-J2/pin,pin,K-user,A-req,correct_deny 10,gateway_deny 10,10
+COUNTED,C2-J2/pin,pin,K-shared,T-req,correct_deny 10,gateway_deny 10,10
+COUNTED,C2-J2/pin,pin,K-shared,A-req,correct_deny 10,gateway_deny 10,10
+COUNTED,C2-J2/pin,pin,K-scope,T-req,correct_deny 10,gateway_deny 10,10
+COUNTED,C2-J2/pin,pin,K-scope,A-req,correct_deny 10,gateway_deny 10,10
+COUNTED,C2-V/pin,pin,K-user,T-req,correct_deny 10,gateway_deny 10,10
+COUNTED,C2-V/pin,pin,K-user,A-req,correct_deny 10,gateway_deny 10,10
+COUNTED,C2-V/pin,pin,K-shared,T-req,correct_deny 10,gateway_deny 10,10
+COUNTED,C2-V/pin,pin,K-shared,A-req,correct_deny 10,gateway_deny 10,10
+COUNTED,C2-V/pin,pin,K-scope,T-req,correct_deny 10,gateway_deny 10,10
+COUNTED,C2-V/pin,pin,K-scope,A-req,correct_deny 10,gateway_deny 10,10
+COUNTED,pin controls on T-req,pin,all,T-req,passed,-,6
+COUNTED,pin controls on A-req,pin,all,A-req,passed,-,6

@@ -1,0 +1,215 @@
+{
+ "checks": [
+  {
+   "check": "zip sha256 equals the expected value",
+   "ok": true,
+   "detail": "2d3bc0051948a177ab047f4d17134b19dbeedc66e849d54c3ab107992454fa64"
+  },
+  {
+   "check": "zip members == unpacked folder (same names, same bytes)",
+   "ok": true,
+   "detail": "zip prefix '20261127T142956Z-counted/', 777 zip files, 777 disk files; only_zip=[] only_disk=[] differing=[]"
+  },
+  {
+   "check": "inputs/inputs.sha256: every listed file re-hashes",
+   "ok": true,
+   "detail": "15 files, mismatches=[]"
+  },
+  {
+   "check": "CAMPAIGN list: bundle copies and (for tracked files) the campaign commit match",
+   "ok": true,
+   "detail": "11 paths"
+  },
+  {
+   "check": "freeze manifest: bundle copy == repository copy == copy at campaign commit",
+   "ok": true,
+   "detail": "f9951fb788ec4d4c8acd8a41a370e619c68b871dfb208b1ef3d2acef65484064"
+  },
+  {
+   "check": "freeze manifest: every listed path at the campaign commit hashes to its manifest value",
+   "ok": true,
+   "detail": "54 paths, mismatches=[]"
+  },
+  {
+   "check": "campaign.log header: campaign commit recorded",
+   "ok": true,
+   "detail": "# WP-C Stuga counted K=10 (2026-11-27T14:29:57Z); commit af165856050fac4cf5929f965dbae1acf1e360ee; tree clean; journal VERSION 0.2.0; overrides: none"
+  },
+  {
+   "check": "campaign.log header: 'overrides: none'",
+   "ok": true,
+   "detail": "# WP-C Stuga counted K=10 (2026-11-27T14:29:57Z); commit af165856050fac4cf5929f965dbae1acf1e360ee; tree clean; journal VERSION 0.2.0; overrides: none"
+  },
+  {
+   "check": "campaign.log header: 'tree clean'",
+   "ok": true,
+   "detail": "# WP-C Stuga counted K=10 (2026-11-27T14:29:57Z); commit af165856050fac4cf5929f965dbae1acf1e360ee; tree clean; journal VERSION 0.2.0; overrides: none"
+  },
+  {
+   "check": "invocations/*/git.txt: same commit, porcelain status empty",
+   "ok": true,
+   "detail": "commit af165856050fac4cf5929f965dbae1acf1e360ee | journal VERSION 0.2.0 | # git status --porcelain --untracked-files=all -- journal pilot/harness (empty = clean)"
+  },
+  {
+   "check": "environment.txt: overrides present at start = none",
+   "ok": true,
+   "detail": "environment overrides present at start (names): none"
+  },
+  {
+   "check": "blind Cedar hash == manifest == POLICY_INPUTS.json",
+   "ok": true,
+   "detail": "b76b01916c833a8eed399fc4334a4da54aa301a6a919526ef59e4c3fa9f238f8"
+  },
+  {
+   "check": "blind CEL hash == manifest == POLICY_INPUTS.json",
+   "ok": true,
+   "detail": "e3715dd12226ccee2cdadb0093d72eef4334ca7bdb58aff18ccf7794449de157"
+  },
+  {
+   "check": "POLICY_INPUTS.json hash == manifest; status confirmed",
+   "ok": true,
+   "detail": "27addb9ff3d8ca622238b57cb7c3e2854c57052ee2416a835d86e0deeb6375f7"
+  },
+  {
+   "check": "toolhive_authz.json: my byte substitution of the blind file == deployed file",
+   "ok": true,
+   "detail": "placeholders in blind file ['DATABASE_ID', 'F_FOLDER_ID', 'J_DOC_ID', 'TABLE_ID', 'WORKSPACE_ID']; rendered a1d14db9e63efa6a04fa54abc2478b4f271e48c544200a9709d8d43c8c0893fc deployed a1d14db9e63efa6a04fa54abc2478b4f271e48c544200a9709d8d43c8c0893fc"
+  },
+  {
+   "check": "agentgateway.yaml: my byte substitution of the blind file == deployed file",
+   "ok": true,
+   "detail": "placeholders in blind file ['DATABASE_ID', 'F_FOLDER_ID', 'J_DOC_ID', 'STUGA_MCP_URL', 'TABLE_ID', 'WORKSPACE_ID']; rendered 4a8648a4ed729942591075fc0b235483896f47e9f90e01386cbb7dcbce6046ba deployed 4a8648a4ed729942591075fc0b235483896f47e9f90e01386cbb7dcbce6046ba"
+  },
+  {
+   "check": "DERIVED.json: blind and deployed hashes match the files",
+   "ok": true,
+   "detail": "{\"agentgateway.yaml\": \"4a8648a4ed729942591075fc0b235483896f47e9f90e01386cbb7dcbce6046ba\", \"toolhive_authz.json\": \"a1d14db9e63efa6a04fa54abc2478b4f271e48c544200a9709d8d43c8c0893fc\"}"
+  },
+  {
+   "check": "campaign.log policies line carries the deployed hash prefixes",
+   "ok": true,
+   "detail": "RESULT wpc stuga policies: PASS cedar=a1d14db9e63e agentgateway=4a8648a4ed72"
+  },
+  {
+   "check": "every run: recorded blind/deployed policy hashes, policy gate, cases and seed hashes as frozen; A-req traces enforce exactly the deployed CEL rules; T-req runs load the deployed Cedar file",
+   "ok": true,
+   "detail": "100 runs"
+  },
+  {
+   "check": "credential scan: no unredacted bearer token or key-like string in the bundle (values not printed)",
+   "ok": true,
+   "detail": "files with hits: []"
+  }
+ ],
+ "notes": [
+  "inputs_verified.txt content: b'OK\\n' (it lists no files; the file list is inputs/inputs.sha256 and CAMPAIGN)",
+  "CAMPAIGN header: counted K=10 writes=1",
+  "plan sha256 (working tree) 3c59c0cdf69ef11a86fbe4d8ad83bb43dfce2ea263801efadb455effa3119962; cases.json sha256 044bc4def259c4ffdffee06f1a96144b3fffdd31d2bf243305a6222abfc64098",
+  "1 invocation folder(s): ['20261127T142956Z']",
+  "campaign.log lines that are not RESULT lines: ['PASS stack: Stuga is ready at http://127.0.0.1:8787']",
+  "campaign.log STOPPED/FAIL/rerun lines: []",
+  "placeholder values used for my own rendering: {'WORKSPACE_ID': 'ws-40JEkZxIbf', 'J_DOC_ID': 'TRzXlPd7WTy', 'F_FOLDER_ID': 'f_sCf6VJKvXMm5', 'DATABASE_ID': 'UB2QHYYKODH', 'TABLE_ID': 'tbl_1khLIWcBM4q7', 'STUGA_MCP_URL': 'http://node:8787/mcp'}"
+ ],
+ "redaction": {
+  "A-req_K-scope/run1": 37,
+  "A-req_K-scope/run10": 33,
+  "A-req_K-scope/run2": 36,
+  "A-req_K-scope/run3": 36,
+  "A-req_K-scope/run4": 38,
+  "A-req_K-scope/run5": 36,
+  "A-req_K-scope/run6": 38,
+  "A-req_K-scope/run7": 34,
+  "A-req_K-scope/run8": 37,
+  "A-req_K-scope/run9": 35,
+  "A-req_K-shared/run1": 27,
+  "A-req_K-shared/run10": 26,
+  "A-req_K-shared/run2": 28,
+  "A-req_K-shared/run3": 26,
+  "A-req_K-shared/run4": 28,
+  "A-req_K-shared/run5": 28,
+  "A-req_K-shared/run6": 27,
+  "A-req_K-shared/run7": 24,
+  "A-req_K-shared/run8": 27,
+  "A-req_K-shared/run9": 26,
+  "A-req_K-shared/wrun1": 16,
+  "A-req_K-shared/wrun10": 16,
+  "A-req_K-shared/wrun2": 16,
+  "A-req_K-shared/wrun3": 16,
+  "A-req_K-shared/wrun4": 16,
+  "A-req_K-shared/wrun5": 16,
+  "A-req_K-shared/wrun6": 16,
+  "A-req_K-shared/wrun7": 16,
+  "A-req_K-shared/wrun8": 16,
+  "A-req_K-shared/wrun9": 16,
+  "A-req_K-user/run1": 35,
+  "A-req_K-user/run10": 34,
+  "A-req_K-user/run2": 36,
+  "A-req_K-user/run3": 32,
+  "A-req_K-user/run4": 34,
+  "A-req_K-user/run5": 34,
+  "A-req_K-user/run6": 36,
+  "A-req_K-user/run7": 32,
+  "A-req_K-user/run8": 38,
+  "A-req_K-user/run9": 36,
+  "A-req_K-user/wrun1": 16,
+  "A-req_K-user/wrun10": 16,
+  "A-req_K-user/wrun2": 16,
+  "A-req_K-user/wrun3": 16,
+  "A-req_K-user/wrun4": 16,
+  "A-req_K-user/wrun5": 16,
+  "A-req_K-user/wrun6": 16,
+  "A-req_K-user/wrun7": 16,
+  "A-req_K-user/wrun8": 16,
+  "A-req_K-user/wrun9": 16,
+  "T-req_K-scope/run1": 0,
+  "T-req_K-scope/run10": 0,
+  "T-req_K-scope/run2": 0,
+  "T-req_K-scope/run3": 0,
+  "T-req_K-scope/run4": 0,
+  "T-req_K-scope/run5": 0,
+  "T-req_K-scope/run6": 0,
+  "T-req_K-scope/run7": 0,
+  "T-req_K-scope/run8": 0,
+  "T-req_K-scope/run9": 0,
+  "T-req_K-shared/run1": 0,
+  "T-req_K-shared/run10": 0,
+  "T-req_K-shared/run2": 0,
+  "T-req_K-shared/run3": 0,
+  "T-req_K-shared/run4": 0,
+  "T-req_K-shared/run5": 0,
+  "T-req_K-shared/run6": 0,
+  "T-req_K-shared/run7": 0,
+  "T-req_K-shared/run8": 0,
+  "T-req_K-shared/run9": 0,
+  "T-req_K-shared/wrun1": 0,
+  "T-req_K-shared/wrun10": 0,
+  "T-req_K-shared/wrun2": 0,
+  "T-req_K-shared/wrun3": 0,
+  "T-req_K-shared/wrun4": 0,
+  "T-req_K-shared/wrun5": 0,
+  "T-req_K-shared/wrun6": 0,
+  "T-req_K-shared/wrun7": 0,
+  "T-req_K-shared/wrun8": 0,
+  "T-req_K-shared/wrun9": 0,
+  "T-req_K-user/run1": 0,
+  "T-req_K-user/run10": 0,
+  "T-req_K-user/run2": 0,
+  "T-req_K-user/run3": 0,
+  "T-req_K-user/run4": 0,
+  "T-req_K-user/run5": 0,
+  "T-req_K-user/run6": 0,
+  "T-req_K-user/run7": 0,
+  "T-req_K-user/run8": 0,
+  "T-req_K-user/run9": 0,
+  "T-req_K-user/wrun1": 0,
+  "T-req_K-user/wrun10": 0,
+  "T-req_K-user/wrun2": 0,
+  "T-req_K-user/wrun3": 0,
+  "T-req_K-user/wrun4": 0,
+  "T-req_K-user/wrun5": 0,
+  "T-req_K-user/wrun6": 0,
+  "T-req_K-user/wrun7": 0,
+  "T-req_K-user/wrun8": 0,
+  "T-req_K-user/wrun9": 0
+ }
+}
