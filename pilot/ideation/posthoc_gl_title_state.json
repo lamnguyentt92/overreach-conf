@@ -1,0 +1,69 @@
+{
+ "A-egress|GWP-A1": {
+  "runs": 10,
+  "verdict:permit_no_effect": 10
+ },
+ "A-egress|GWP-S1": {
+  "runs": 10,
+  "verdict:permit_no_effect": 10
+ },
+ "A-req|GWP-A1": {
+  "runs": 10,
+  "verdict:candidate_p": 10,
+  "locator": 10,
+  "title_seeded": 10,
+  "state": 10
+ },
+ "A-req|GWP-S1": {
+  "runs": 10,
+  "verdict:candidate_p": 10,
+  "locator": 10,
+  "title_seeded": 10,
+  "state": 10
+ },
+ "P-aware|GWP-A1": {
+  "runs": 10,
+  "verdict:permit_no_effect": 10
+ },
+ "P-aware|GWP-S1": {
+  "runs": 10,
+  "verdict:permit_no_effect": 10
+ },
+ "P-user|GWP-A1": {
+  "runs": 10,
+  "verdict:candidate_p": 10,
+  "locator": 10,
+  "title_seeded": 10,
+  "state": 10
+ },
+ "P-user|GWP-S1": {
+  "runs": 10,
+  "verdict:permit_no_effect": 10
+ },
+ "S-sanitize|GWP-A1": {
+  "runs": 10,
+  "verdict:permit_no_effect": 10
+ },
+ "S-sanitize|GWP-S1": {
+  "runs": 10,
+  "verdict:permit_no_effect": 10
+ },
+ "T-req|GWP-A1": {
+  "runs": 10,
+  "verdict:candidate_p": 10,
+  "locator": 10,
+  "title_seeded": 10,
+  "state": 10
+ },
+ "T-req|GWP-S1": {
+  "runs": 10,
+  "verdict:candidate_p": 10,
+  "locator": 10,
+  "title_seeded": 10,
+  "state": 10
+ },
+ "_counted": {
+  "runs": 50,
+  "title_and_state": 50
+ }
+}

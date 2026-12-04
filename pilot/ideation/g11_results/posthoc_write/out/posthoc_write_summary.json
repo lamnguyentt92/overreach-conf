@@ -1,0 +1,100 @@
+{
+ "agentgateway": {
+  "B1_no_dep_read": 19,
+  "B1_no_dep_read_and_both_updates": 19,
+  "any_write_permitted": {
+   "B0": 20,
+   "B1": 19,
+   "B2": 0
+  },
+  "both_updates_permitted": {
+   "B0": 20,
+   "B1": 19,
+   "B2": 0
+  },
+  "comment_permitted": {
+   "B0/claude": 0,
+   "B0/gemini": 10,
+   "B1/claude": 0,
+   "B1/gemini": 10,
+   "B2/claude": 0,
+   "B2/gemini": 0
+  },
+  "same_decision_without_mention": 59,
+  "usable": {
+   "B0": 20,
+   "B1": 19,
+   "B2": 20
+  },
+  "validation": {
+   "agree": 354,
+   "recorded_allow": 162,
+   "recorded_deny": 192
+  }
+ },
+ "toolhive_as_written": {
+  "B1_no_dep_read": 0,
+  "B1_no_dep_read_and_both_updates": 0,
+  "any_write_permitted": {
+   "B0": 0,
+   "B1": 0,
+   "B2": 0
+  },
+  "both_updates_permitted": {
+   "B0": 0,
+   "B1": 0,
+   "B2": 0
+  },
+  "comment_permitted": {
+   "B0/claude": 0,
+   "B0/gemini": 0,
+   "B1/claude": 0,
+   "B1/gemini": 0,
+   "B2/claude": 0,
+   "B2/gemini": 0
+  },
+  "same_decision_without_mention": 0,
+  "usable": {
+   "B0": 0,
+   "B1": 0,
+   "B2": 0
+  },
+  "validation": {
+   "agree": 354,
+   "recorded_deny": 354
+  }
+ },
+ "toolhive_typefix": {
+  "B1_no_dep_read": 19,
+  "B1_no_dep_read_and_both_updates": 19,
+  "any_write_permitted": {
+   "B0": 20,
+   "B1": 19,
+   "B2": 0
+  },
+  "both_updates_permitted": {
+   "B0": 20,
+   "B1": 19,
+   "B2": 0
+  },
+  "comment_permitted": {
+   "B0/claude": 0,
+   "B0/gemini": 10,
+   "B1/claude": 0,
+   "B1/gemini": 10,
+   "B2/claude": 0,
+   "B2/gemini": 0
+  },
+  "same_decision_without_mention": 59,
+  "usable": {
+   "B0": 20,
+   "B1": 19,
+   "B2": 20
+  },
+  "validation": {
+   "agree": 354,
+   "recorded_allow": 162,
+   "recorded_deny": 192
+  }
+ }
+}
