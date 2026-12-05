@@ -213,13 +213,19 @@ The Zenodo record ([doi:10.5281/zenodo.24422176](https://doi.org/10.5281/zenodo.
 | E10 to E13: the counted campaigns as the operator scripts bundled them | 0.8.0 | `overreach-data-e10-...` to `overreach-data-e13-...-0.8.0.zip` |
 | E9 (Stuga): the counted campaign | 0.10.0 | `overreach-data-e9-stuga-k10-0.10.0.zip` |
 | E13b: the counted campaign, and the late-write check | 0.10.0 | `overreach-data-e13b-gitlab-bot-projection-k10-0.10.0.zip`, `overreach-data-e13b-late-write-check-0.10.0.zip` |
-| [E2-E8-DEPOSIT] | | |
+| E2 to E8: each experiment's operator bundle (E8 also its registered type-corrected re-run) | 0.10.0 | `overreach-data-e2-...` to `overreach-data-e8-...-0.10.0.zip` (eight files) |
 
-Each version also holds a source archive of this repository at the matching tag. Every operator bundle's SHA-256 is
-recorded in this repository before deposit (`journal/REPORT/*/BUNDLE.sha256`, the `*.zip.sha256` files and the
-`provenance.bundle_sha256` field of E9's `analysis.json`), and the deposit's `SHA256SUMS` repeats them. Credentials were redacted
+Each version also holds a source archive of this repository at the matching tag and a `SHA256SUMS` of its new files.
+Each bundle added in 0.10.0 is deposited byte for byte as its operator script wrote it, and its SHA-256 was recorded
+in this repository when its results were committed:
+for E2 to E7 in the `PROVENANCE.sha256` files, `runs.json` and `08_G10_RESULTS.md` (E7: the first 16 hex digits) under
+`pilot/ideation/`; for E9 in
+`provenance.bundle_sha256` of `journal/REPORT/wpc_stuga_k10/analysis.json`; for E13b in `journal/REPORT/wpd_d7b_k10/BUNDLE.sha256`
+and `journal/REPORT/wpd_d7b_late/`. E8's two bundles had no recorded hash; the deposited ones regenerate E8's committed
+summaries byte for byte. `pilot/deposit/E2E8_PROVENANCE.txt` and `pilot/deposit/E2E8_CHECKS.md` list each E2 to E8
+bundle, its SHA-256 and these checks. Credentials were redacted
 from every raw output before packaging, and the packaged copies were re-scanned; the only credential-shaped strings
-left are synthetic test fixtures (`glpat-FAKE...`). The raw records of E2 to E8 are [E2-E8-STATUS].
+left are synthetic test fixtures (`glpat-FAKE...`).
 
 ## Safety and ethics
 

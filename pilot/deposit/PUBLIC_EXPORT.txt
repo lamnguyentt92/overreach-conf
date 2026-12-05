@@ -13,6 +13,8 @@
 - pilot/runs
 - pilot/ideation/runs
 - pilot/deposit/ZENODO_GUIDE_vi.md
+# prepared commits for the artifact repository itself (a git bundle of that repository)
+- pilot/deposit/conf_v0100
 - pilot/exp2/RUN_GUIDE_exp2_vi.md
 - pilot/exp2/RUN_GUIDE_step3_vi.md
 - pilot/exp3/RUN_GUIDE_exp3_vi.md

@@ -2,7 +2,8 @@
 
 Author: Nguyen Tran Thanh Lam (Faculty of Information Technology, Ho Chi Minh City University of Technology
 and Engineering, HCMUTE), ORCID 0000-0003-0991-6157. Code repository: https://github.com/lamnguyentt92/overreach-conf
-(version 0.8.0). Version 0.7.0 of this record is DOI 10.5281/zenodo.24422177.
+(version 0.10.0, tag `v0.10.0`). All versions of this record: DOI 10.5281/zenodo.24422176; version 0.8.0 is
+DOI 10.5281/zenodo.24735839 and version 0.7.0 is DOI 10.5281/zenodo.24422177. Preprint: arXiv:2612.04826.
 
 This deposit accompanies a study of authorization in Model Context Protocol (MCP) deployments: a gateway
 that authorizes each tool call by pinning the tool and the object it names does not confine objects that
@@ -11,7 +12,21 @@ check the reported numbers is here: the frozen pre-registrations and their hash 
 analysis code, the raw per-run records with the policy decision points' own decision logs, and the census
 coding sheets.
 
-## What is new in version 0.8.0
+## What is new in version 0.10.0
+
+- E9 (Stuga): the raw records of the counted campaign. The repository released E9's files in its version 0.9.0, after
+  a private report to Stuga's maintainers (28 November 2026) and two follow-ups; see the paper's Ethical Considerations.
+- E13b (projection inside the granted project under a GitLab project bot, and the bot composed with a gateway pin and
+  E12's guardrails): the raw records of the counted campaign, and of the late-write check that re-sent E13's bot notes
+  and watched each target for ten minutes.
+- E2 to E8: the raw records of each experiment as its operator script bundled them (eight files). Their SHA-256 values
+  are those the repository recorded when the results were committed, except E8's two bundles, for which no hash was
+  recorded; the deposited E8 bundles regenerate E8's committed summaries byte for byte. See
+  `pilot/deposit/E2E8_PROVENANCE.txt` and `pilot/deposit/E2E8_CHECKS.md` in the source.
+- A source archive of the repository at version 0.10.0. The data files of versions 0.7.0 and 0.8.0 are carried over
+  unchanged.
+
+## What was new in version 0.8.0
 
 Experiments E9 to E13, added for the USENIX Security version of the paper. The raw records of E10 to E13 are new
 files (below); their analysis outputs and independent re-analyses are in the source zip, under `journal/REPORT/`.
@@ -24,7 +39,7 @@ unchanged.
 
 | File | Content |
 |---|---|
-| `overreach-source-0.8.0.zip` | The repository at version 0.8.0, the same tree as https://github.com/lamnguyentt92/overreach-conf: harness, testbeds (compose files pinned by image digest, seeds, ground-truth oracle SQL), blind policies and their briefs, suites, analysis code and tests, operator scripts, every frozen plan with its freeze manifest and deviations, result reports and analysis outputs of E1 to E8 and E10 to E13, the census (codebook, draw, coding sheets, outputs, compressed frame), and the paper-number generators. |
+| `overreach-source-0.10.0.zip` | The repository at version 0.10.0 (`git archive` of tag `v0.10.0` of https://github.com/lamnguyentt92/overreach-conf): harness, testbeds (compose files pinned by image digest, seeds, ground-truth oracle SQL), blind policies and their briefs, suites, analysis code and tests, operator scripts, every frozen plan with its freeze manifest and deviations, result reports and analysis outputs of E1 to E8 and E10 to E13, the census (codebook, draw, coding sheets, outputs, compressed frame), and the paper-number generators. |
 | `overreach-census-thirdparty-0.7.0.zip` | Third-party census material kept out of the code repository: the registry evidence extracted per unit, the packets given to the LLM coders and their raw responses, the validation packets, and the voided first draw. |
 | `overreach-data-backend1-gitea-k10-0.7.0.zip` | E1 on Gitea: every K=10 primary run (and any registered re-run) of each configuration, with raw tool responses, reconciled verdicts, PDP decision logs, sanitizer logs, state fingerprints and the analysis outputs. |
 | `overreach-data-backend2-gitlab-k10-0.7.0.zip` | E1 on GitLab CE: the same for its six configurations, plus the pre-freeze preflight gate artifacts. |
@@ -32,11 +47,22 @@ unchanged.
 | `overreach-data-e11-gitlab-allowlist-k10-0.8.0.zip` | E11 (the GitLab MCP server's allow-list, two server versions): the counted campaign `20261127T142550Z-counted`. |
 | `overreach-data-e12-agentgateway-guardrails-k10-0.8.0.zip` | E12 (agentgateway's guardrails): the counted campaign `20261130T114359Z-counted`. |
 | `overreach-data-e13-gitlab-project-tokens-k10-0.8.0.zip` | E13 (GitLab project access tokens, direct and through agentgateway): the counted campaign `20261130T021535Z-counted`. |
-| `SHA256SUMS` | Checksums of the files added or replaced in 0.8.0. The three 0.7.0 data zips are unchanged; their checksums are in the `SHA256SUMS` of version 0.7.0 and in the `MANIFEST.sha256` inside each. |
+| `overreach-data-e9-stuga-k10-0.10.0.zip` | E9 (Stuga): the counted campaign, unchanged as the operator script bundled it; its SHA-256 is the `provenance.bundle_sha256` of `journal/REPORT/wpc_stuga_k10/analysis.json` in the source. |
+| `overreach-data-e13b-gitlab-bot-projection-k10-0.10.0.zip` | E13b: the counted campaign `20261205T074122Z-counted` (8 configurations × 10 runs × 13 cases); SHA-256 in `journal/REPORT/wpd_d7b_k10/BUNDLE.sha256`. |
+| `overreach-data-e13b-late-write-check-0.10.0.zip` | The late-write check `20261205T123045Z` (both bots, four windows of 600 s); SHA-256 in `journal/REPORT/wpd_d7b_late/`. |
+| `overreach-data-e2-exp2-k10-0.10.0.zip` | E2: E2a (Gitea 28.4.0) and E2b (the official GitLab MCP stack), as bundled (`exp2_bundle_20261123T140346Z`). |
+| `overreach-data-e3-agents-0.10.0.zip` | E3: the agent runs with their ledger and transcripts (`exp3_bundle_20261124T062740Z`). Model outputs are third-party content. |
+| `overreach-data-e4-g3-0.10.0.zip` | E4: both Gitea versions (`g3_bundle_20261125T082310Z`). |
+| `overreach-data-e5-g4-0.10.0.zip` | E5: Gitea and the official GitLab stack (`g4_bundle_20261125T082315Z`). |
+| `overreach-data-e6-g7-0.10.0.zip` | E6: the counted runs and their ledger (`g7_bundle_20261125T165125Z`). Model outputs are third-party content. |
+| `overreach-data-e7-g10-0.10.0.zip` | E7: the observer iterations (`g10_bundle_20261126T145650Z`). |
+| `overreach-data-e8-g11-0.10.0.zip` | E8: every authored policy's decisions in both PDPs, as authored (`g11_bundle_20261126T135003Z`). |
+| `overreach-data-e8-g11-typefix-0.10.0.zip` | E8: the registered type-corrected ToolHive re-run (`g11_typefix_bundle_20261126T151526Z`). |
+| `SHA256SUMS` | Checksums of the files added or replaced in 0.10.0. The 0.7.0 and 0.8.0 data zips are unchanged; their checksums are in the `SHA256SUMS` of those versions (and, for 0.7.0, in the `MANIFEST.sha256` inside each). |
 | `LICENSE-CODE`, `LICENSE-DATA.md`, `CITATION.cff` | Licences and citation metadata. |
 
 ## Evaluation types (claim ceilings)
-- E1 to E13: `real_system` — self-hosted testbeds, ground truth from each backend's own database, K=10
+- E1 to E13b: `real_system` — self-hosted testbeds, ground truth from each backend's own database, K=10
   repeated runs per cell (E3, E6 and E8 also call LLM APIs; their outputs vary across model versions).
   Existence claims within the tested deployments and pinned versions; no prevalence or exploitability claim
   about any third-party deployment.
@@ -50,15 +76,17 @@ unchanged.
    G-plan manifests, and the manifests in `journal/prereg/`).
 3. E1: re-run the analyses on a copy of the raw runs with the frozen code (Python 3.10+, standard library only;
    commands in each E1 data zip's `VERIFY.txt`).
-4. E10 to E13: each campaign folder in `journal/REPORT/` of the source zip holds the official analysis outputs and an
-   independent re-analysis (`reanalysis/`) whose `REANALYSIS.md` gives the commands that read an unpacked bundle.
+4. E9 to E13b: each campaign folder in `journal/REPORT/` of the source zip holds the official analysis outputs and a
+   re-analysis with separate code (`reanalysis/`) whose `REANALYSIS.md` gives the commands that read an unpacked
+   bundle. E13b's folder also holds the cross-family check (`xmodel/`); the late-write check is in
+   `journal/REPORT/wpd_d7b_late/`.
 5. Census: `pilot/census3/scripts/run_results.sh` regenerates the results document from the coding sheets;
    `pilot/census3/tests/` holds the tests.
 
 ## Safety and privacy
 All probing ran against self-hosted testbeds with synthetic users and data. Credentials were redacted from
 every raw output before packaging and the packaged copies were re-scanned. The only credential-shaped strings in the
-E11 to E13 bundles are synthetic fixtures in the copied test files (for example `glpat-FAKE...`). No third-party
+E11 to E13b bundles are synthetic fixtures in the copied test files (for example `glpat-FAKE...`). No third-party
 software is redistributed: images are referenced by digest.
 
 ## Third-party content

@@ -1,0 +1,9 @@
+# E2-E8 raw-record bundles in Zenodo version 0.10.0: deposit name, original bundle, SHA-256, registration
+overreach-data-e2-exp2-k10-0.10.0.zip  <-  exp2_bundle_20261123T140346Z.zip  503835bdd109acba6fb8556389119ffc741a6eea908e18eb263371509f4cd64d  [ideation/exp2_results/PROVENANCE.sha256]  internal SHA256SUMS: verifies
+overreach-data-e3-agents-0.10.0.zip  <-  exp3_bundle_20261124T062740Z.zip  8a24478b66cc3b664e8bdc988322be598d2c16cfc7f2ac6f10d92d23d1f4fa90  [ideation/exp3_results/PROVENANCE.sha256]  internal SHA256SUMS: verifies
+overreach-data-e4-g3-0.10.0.zip  <-  g3_bundle_20261125T082310Z.zip  8ea7c2949dd685c9908a568ef1248ac71c84f5062eb60421c0cf416bc053df76  [ideation/g3g4_results/PROVENANCE.sha256]  internal SHA256SUMS: verifies
+overreach-data-e5-g4-0.10.0.zip  <-  g4_bundle_20261125T082315Z.zip  23f884b4cdaddcbe7129ee525582fce7b0510c89417cef3801a0d00fa0fa4dfa  [ideation/g3g4_results/PROVENANCE.sha256]  internal SHA256SUMS: verifies
+overreach-data-e6-g7-0.10.0.zip  <-  g7_bundle_20261125T165125Z.zip  40532533a9a496a0c53778223d3bb6bb981f5aea987928dcdcf8f32fe12cab2f  [ideation/g7_results/runs.json bundle_sha256sums]  internal SHA256SUMS: verifies
+overreach-data-e7-g10-0.10.0.zip  <-  g10_bundle_20261126T145650Z.zip  0b81eebc496a11487d0f1d35a17aee85d65475ec22ebc7cf75535d5fe051c1c7  [ideation/08_G10_RESULTS.md (first 16 hex digits recorded)]  internal SHA256SUMS: verifies
+overreach-data-e8-g11-0.10.0.zip  <-  g11_bundle_20261126T135003Z.zip  6a898b8f9baa1a4c1236c8c12a0398fd21275b1c0470010fc115a44b7967a058  [recorded at deposit (only g11 bundle; returned before results commit 4e672d1)]  internal SHA256SUMS: verifies
+overreach-data-e8-g11-typefix-0.10.0.zip  <-  g11_typefix_bundle_20261126T151526Z.zip  35640e267e2948a07ca9f8f6d6311a5c2be85d0c34d101b3439c2aefd32b0d93  [recorded at deposit (only typefix bundle; returned before results commit 6b52de5)]  internal SHA256SUMS: verifies
