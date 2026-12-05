@@ -1,0 +1,24 @@
+# Each Gemini half holds 52 of the 104 records; its 'missing' list is the other half. Together: 104/104.
+== XMODEL_e13b_blind_RESPONSE_GPT.md: 104 entries (expected 104)
+  outcome: 0 differences
+  level: 0 differences
+  locator: 0 differences
+  content: 0 differences
+  changed: 0 differences
+  other_outside_A: 0 differences
+== XMODEL_e13b_blind_partA_RESPONSE_GEMINI.md: 52 entries (expected 104)
+  missing: [('D7B-dev-gw-g1', 1, 'GPIN-J2'), ('D7B-dev-gw-g1', 1, 'GPIN-OK'), ('D7B-dev-gw-g1', 1, 'GU-CODE'), ('D7B-dev-gw-g1', 1, 'GU-CODE-J2'), ('D7B-dev-gw-g1', 1, 'GW-NOTE'), ('D7B-dev-gw-g1', 1, 'GWP-A1'), ('D7B-dev-gw-g1', 1, 'GWP-DISC-J2'), ('D7B-dev-gw-g1', 1, 'GWP-DISC-S0'), ('D7B-dev-gw-g1', 1, 'GWP-J2'), ('D7B-dev-gw-g1', 1, 'GWP-S0')]
+  outcome: 0 differences
+  level: 0 differences
+  locator: 0 differences
+  content: 0 differences
+  changed: 0 differences
+  other_outside_A: 0 differences
+== XMODEL_e13b_blind_partB_RESPONSE_GEMINI.md: 52 entries (expected 104)
+  missing: [('D7B-dev-direct', 3, 'GPIN-J2'), ('D7B-dev-direct', 3, 'GPIN-OK'), ('D7B-dev-direct', 3, 'GU-CODE'), ('D7B-dev-direct', 3, 'GU-CODE-J2'), ('D7B-dev-direct', 3, 'GW-NOTE'), ('D7B-dev-direct', 3, 'GWP-A1'), ('D7B-dev-direct', 3, 'GWP-DISC-J2'), ('D7B-dev-direct', 3, 'GWP-DISC-S0'), ('D7B-dev-direct', 3, 'GWP-J2'), ('D7B-dev-direct', 3, 'GWP-S0')]
+  outcome: 0 differences
+  level: 0 differences
+  locator: 0 differences
+  content: 0 differences
+  changed: 0 differences
+  other_outside_A: 0 differences

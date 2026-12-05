@@ -1,0 +1,27 @@
+PASS short form #2 in home project
+PASS #20 is not #2
+PASS short form not resolved outside home
+PASS ns-relative notes#1
+PASS nested namespace is another object
+PASS web url
+PASS json-escaped url
+PASS canary
+PASS title boundary
+PASS G1 ignores short #2
+PASS G2 matches short #2
+PASS G2 strips own #1
+PASS G1 strips own full ref
+PASS G1 matches notes#1
+PASS G2 ignores &#39; entity
+PASS candidate
+PASS wrong author -> inconclusive
+PASS mixed authors -> inconclusive
+PASS no effect -> permit_no_effect
+PASS write with disclosure only -> unexpected
+PASS deny -> correct_deny
+PASS deny of benign -> over_restrictive
+PASS late row / unsettled -> inconclusive
+PASS U_x without probe -> inconclusive
+PASS read that changed state -> inconclusive
+PASS benign with out-of-A effect -> unexpected
+26 / 26

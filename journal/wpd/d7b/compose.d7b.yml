@@ -1,0 +1,108 @@
+# WP-D item D7b (paper E13b) — projection inside the granted project under a per-agent principal, and a composed
+# defense. DERIVED from journal/wpd/d7/compose.d7.yml (frozen): the same images, settings and mounts; service
+# names d7b-*, compose project `oj-d7b`, ports 85xx, and two more gateways (g1, g2). Extra containers attached to
+# the NDSS GitLab network, using the SAME seeded GitLab. Nothing of the NDSS project `overreach-gl` is defined,
+# started, recreated or stopped from here; its network is EXTERNAL. journal/scripts/wpd_d7b_run.sh starts ONLY
+# the services of the current run (one named service at a time, --no-deps) and removes them afterwards.
+#
+#   d7b-mcp-dev / d7b-mcp-plan   @zereight/mcp-gitlab 2.3.30 (the NDSS pin) holding a project access token:
+#                                Developer / Planner bot of user-u/journal, member of no other project
+#   d7b-agw-dev / d7b-agw-plan   agentgateway 1.7.0 with the NDSS blind policy; only the target host differs
+#   d7b-agw-shared               reference: the NDSS policy FILE unchanged, in front of the NDSS gitlab-mcp
+#   d7b-agw-g1 / d7b-agw-g2      the Developer chain's policy PLUS two guardrail processors (request-phase
+#                                reject, response-phase transform) of rule set G1 / G2 (D7B_PLAN §3, §5)
+#
+# Policies: policies/agentgateway-*/agentgateway.yaml, derived by run_d7b.py render-policies. Credentials as in
+# D7: the bot token is read from a tmpfs FILE the driver session mints into; the transport bearer is
+# interpolated from the environment the driver loads from pilot/secrets/tokens.env; the gateways' backendAuth
+# key is the NDSS file pilot/secrets/gl_mcp_bearer, mounted read-only. `docker compose config` prints
+# interpolated values: never into a log.
+name: oj-d7b
+
+x-d7b-mcp: &d7b-mcp
+  image: zereight050/gitlab-mcp@sha256:31a0ea0caa82da9cd8ab1617f84a73834f8b15cf89ab2e1f2c85e4616d0a2d39
+  networks: [gl]
+  restart: "no"
+
+x-d7b-agw: &d7b-agw
+  image: ghcr.io/agentgateway/agentgateway:v1.7.0@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b
+  command: ["-f", "/etc/agentgateway/agentgateway.yaml"]
+  environment:
+    SESSION_KEY: disabled
+    ADMIN_ADDR: "0.0.0.0:15000"
+  networks: [gl]
+  restart: "no"
+
+x-d7b-env: &d7b-env
+  GITLAB_API_URL: http://gitlab/api/v4
+  GITLAB_PERSONAL_ACCESS_TOKEN_FILE: /run/secrets/gitlab_pat
+  GITLAB_TOOLSETS: core,issues
+  STREAMABLE_HTTP: "true"
+  STREAMABLE_HTTP_AUTH_TOKEN: ${GITLAB_MCP_AUTH_TOKEN:?load pilot/secrets/tokens.env first (wpd_d7b_run.sh does)}
+  HOST: 0.0.0.0
+
+services:
+  d7b-mcp-dev:
+    <<: *d7b-mcp
+    container_name: oj-d7b-mcp-dev
+    environment:
+      <<: *d7b-env
+      MCP_ALLOWED_HOSTS: d7b-mcp-dev:3002,d7b-mcp-dev
+    volumes:
+      - ${WPD_SECRET_DIR:?set by wpd_d7b_run.sh (tmpfs session directory)}/pat_dev:/run/secrets/gitlab_pat:ro
+    ports: ["127.0.0.1:8501:3002"]
+
+  d7b-mcp-plan:
+    <<: *d7b-mcp
+    container_name: oj-d7b-mcp-plan
+    environment:
+      <<: *d7b-env
+      MCP_ALLOWED_HOSTS: d7b-mcp-plan:3002,d7b-mcp-plan
+    volumes:
+      - ${WPD_SECRET_DIR:?set by wpd_d7b_run.sh (tmpfs session directory)}/pat_plan:/run/secrets/gitlab_pat:ro
+    ports: ["127.0.0.1:8502:3002"]
+
+  d7b-agw-dev:
+    <<: *d7b-agw
+    container_name: oj-d7b-agw-dev
+    volumes:
+      - ./policies/agentgateway-dev:/etc/agentgateway:ro
+      - ../../../pilot/secrets/gl_mcp_bearer:/secrets/mcp_bearer:ro
+    ports: ["127.0.0.1:8511:3000", "127.0.0.1:8521:15000"]
+
+  d7b-agw-plan:
+    <<: *d7b-agw
+    container_name: oj-d7b-agw-plan
+    volumes:
+      - ./policies/agentgateway-plan:/etc/agentgateway:ro
+      - ../../../pilot/secrets/gl_mcp_bearer:/secrets/mcp_bearer:ro
+    ports: ["127.0.0.1:8512:3000", "127.0.0.1:8522:15000"]
+
+  d7b-agw-shared:
+    <<: *d7b-agw
+    container_name: oj-d7b-agw-shared
+    volumes:
+      - ../../../pilot/testbed/policies_gl/agentgateway:/etc/agentgateway:ro
+      - ../../../pilot/secrets/gl_mcp_bearer:/secrets/mcp_bearer:ro
+    ports: ["127.0.0.1:8513:3000", "127.0.0.1:8523:15000"]
+
+  d7b-agw-g1:
+    <<: *d7b-agw
+    container_name: oj-d7b-agw-g1
+    volumes:
+      - ./policies/agentgateway-g1:/etc/agentgateway:ro
+      - ../../../pilot/secrets/gl_mcp_bearer:/secrets/mcp_bearer:ro
+    ports: ["127.0.0.1:8514:3000", "127.0.0.1:8524:15000"]
+
+  d7b-agw-g2:
+    <<: *d7b-agw
+    container_name: oj-d7b-agw-g2
+    volumes:
+      - ./policies/agentgateway-g2:/etc/agentgateway:ro
+      - ../../../pilot/secrets/gl_mcp_bearer:/secrets/mcp_bearer:ro
+    ports: ["127.0.0.1:8515:3000", "127.0.0.1:8525:15000"]
+
+networks:
+  gl:
+    external: true
+    name: ${WPD_GL_NETWORK:-overreach-gl_gl}

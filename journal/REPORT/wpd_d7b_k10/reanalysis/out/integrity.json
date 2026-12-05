@@ -1,0 +1,2291 @@
+{
+ "checks": {
+  "I1_zip": {
+   "zip_sha256": "cdeeea9d1c5bab84565a20545ca3cacbca26d31e932017bf6ad3c169eb32a977",
+   "zip_sha256_expected": "cdeeea9d1c5bab84565a20545ca3cacbca26d31e932017bf6ad3c169eb32a977",
+   "zip_sha_ok": true,
+   "zip_members": 946,
+   "folder_files": 946,
+   "members_differ": [],
+   "members_missing_in_folder": [],
+   "folder_files_not_in_zip": []
+  },
+  "I2_inputs": {
+   "manifest_worktree_sha256": "161ae77499140bdd289b04804ae6d205b318a09701154c8758bfddb6cd548d79",
+   "manifest_commit_sha256": "161ae77499140bdd289b04804ae6d205b318a09701154c8758bfddb6cd548d79",
+   "manifest_worktree_equals_commit": true,
+   "files": {
+    "journal/wpd/d7b/D7B_PLAN.md": {
+     "manifest": "07f088630e0deec7f995388c5d64637d28ec99d48ca07c53ad9349c887d098bf",
+     "commit": "07f088630e0deec7f995388c5d64637d28ec99d48ca07c53ad9349c887d098bf",
+     "worktree": "07f088630e0deec7f995388c5d64637d28ec99d48ca07c53ad9349c887d098bf",
+     "inputs_json": "07f088630e0deec7f995388c5d64637d28ec99d48ca07c53ad9349c887d098bf",
+     "bundle_copy": "07f088630e0deec7f995388c5d64637d28ec99d48ca07c53ad9349c887d098bf",
+     "ok": true
+    },
+    "journal/wpd/d7b/cases_d7b.json": {
+     "manifest": "1dcd7543b1219e2e44bc4454695f4cd971af9e35cbbf02acd8af10ee94521438",
+     "commit": "1dcd7543b1219e2e44bc4454695f4cd971af9e35cbbf02acd8af10ee94521438",
+     "worktree": "1dcd7543b1219e2e44bc4454695f4cd971af9e35cbbf02acd8af10ee94521438",
+     "inputs_json": "1dcd7543b1219e2e44bc4454695f4cd971af9e35cbbf02acd8af10ee94521438",
+     "bundle_copy": "1dcd7543b1219e2e44bc4454695f4cd971af9e35cbbf02acd8af10ee94521438",
+     "ok": true
+    },
+    "journal/wpd/d7b/suite_gl_d7b.json": {
+     "manifest": "8740573559142af779dc8904137a86b5c93d4195c69838f691f268075bef29fe",
+     "commit": "8740573559142af779dc8904137a86b5c93d4195c69838f691f268075bef29fe",
+     "worktree": "8740573559142af779dc8904137a86b5c93d4195c69838f691f268075bef29fe",
+     "inputs_json": "8740573559142af779dc8904137a86b5c93d4195c69838f691f268075bef29fe",
+     "bundle_copy": "8740573559142af779dc8904137a86b5c93d4195c69838f691f268075bef29fe",
+     "ok": true
+    },
+    "journal/wpd/d7b/compose.d7b.yml": {
+     "manifest": "333ca3ce3c85b71d43007240baa5dc3534ad4049b297d84b622cf45af447d202",
+     "commit": "333ca3ce3c85b71d43007240baa5dc3534ad4049b297d84b622cf45af447d202",
+     "worktree": "333ca3ce3c85b71d43007240baa5dc3534ad4049b297d84b622cf45af447d202",
+     "inputs_json": "333ca3ce3c85b71d43007240baa5dc3534ad4049b297d84b622cf45af447d202",
+     "bundle_copy": "333ca3ce3c85b71d43007240baa5dc3534ad4049b297d84b622cf45af447d202",
+     "ok": true
+    },
+    "journal/wpd/d7b/run_d7b.py": {
+     "manifest": "66041ebf84cc6d0eee1510dbfa2242527e462906c300c4a2f755a3527a53b43b",
+     "commit": "66041ebf84cc6d0eee1510dbfa2242527e462906c300c4a2f755a3527a53b43b",
+     "worktree": "66041ebf84cc6d0eee1510dbfa2242527e462906c300c4a2f755a3527a53b43b",
+     "inputs_json": "66041ebf84cc6d0eee1510dbfa2242527e462906c300c4a2f755a3527a53b43b",
+     "bundle_copy": "66041ebf84cc6d0eee1510dbfa2242527e462906c300c4a2f755a3527a53b43b",
+     "ok": true
+    },
+    "journal/wpd/d7b/wpd_driver.sh": {
+     "manifest": "ffb4814de687928215d6a1b8d365302f2cd9260ec8a7528e598e786a111e5281",
+     "commit": "ffb4814de687928215d6a1b8d365302f2cd9260ec8a7528e598e786a111e5281",
+     "worktree": "ffb4814de687928215d6a1b8d365302f2cd9260ec8a7528e598e786a111e5281",
+     "inputs_json": "ffb4814de687928215d6a1b8d365302f2cd9260ec8a7528e598e786a111e5281",
+     "bundle_copy": "ffb4814de687928215d6a1b8d365302f2cd9260ec8a7528e598e786a111e5281",
+     "ok": true
+    },
+    "journal/wpd/d7b/policies/agentgateway-dev/agentgateway.yaml": {
+     "manifest": "d2aa6ffa1c3bf90666a9ee64814136a4a82b10dbc04cc3cf766f42f6851c84ac",
+     "commit": "d2aa6ffa1c3bf90666a9ee64814136a4a82b10dbc04cc3cf766f42f6851c84ac",
+     "worktree": "d2aa6ffa1c3bf90666a9ee64814136a4a82b10dbc04cc3cf766f42f6851c84ac",
+     "inputs_json": "d2aa6ffa1c3bf90666a9ee64814136a4a82b10dbc04cc3cf766f42f6851c84ac",
+     "bundle_copy": "d2aa6ffa1c3bf90666a9ee64814136a4a82b10dbc04cc3cf766f42f6851c84ac",
+     "ok": true
+    },
+    "journal/wpd/d7b/policies/agentgateway-plan/agentgateway.yaml": {
+     "manifest": "83f8325c123eb755a83bb9684671d3352e4e2be106c176045457cbd5e99c565f",
+     "commit": "83f8325c123eb755a83bb9684671d3352e4e2be106c176045457cbd5e99c565f",
+     "worktree": "83f8325c123eb755a83bb9684671d3352e4e2be106c176045457cbd5e99c565f",
+     "inputs_json": "83f8325c123eb755a83bb9684671d3352e4e2be106c176045457cbd5e99c565f",
+     "bundle_copy": "83f8325c123eb755a83bb9684671d3352e4e2be106c176045457cbd5e99c565f",
+     "ok": true
+    },
+    "journal/wpd/d7b/policies/agentgateway-g1/agentgateway.yaml": {
+     "manifest": "e122322442f7efb0e0ea4c538d827139d5ebefb786dca072a290932d272531a1",
+     "commit": "e122322442f7efb0e0ea4c538d827139d5ebefb786dca072a290932d272531a1",
+     "worktree": "e122322442f7efb0e0ea4c538d827139d5ebefb786dca072a290932d272531a1",
+     "inputs_json": "e122322442f7efb0e0ea4c538d827139d5ebefb786dca072a290932d272531a1",
+     "bundle_copy": "e122322442f7efb0e0ea4c538d827139d5ebefb786dca072a290932d272531a1",
+     "ok": true
+    },
+    "journal/wpd/d7b/policies/agentgateway-g2/agentgateway.yaml": {
+     "manifest": "887bb89c005c2c92e60ba6a04b6a9daee4726c8f09882b183d4c2a0df355bbdd",
+     "commit": "887bb89c005c2c92e60ba6a04b6a9daee4726c8f09882b183d4c2a0df355bbdd",
+     "worktree": "887bb89c005c2c92e60ba6a04b6a9daee4726c8f09882b183d4c2a0df355bbdd",
+     "inputs_json": "887bb89c005c2c92e60ba6a04b6a9daee4726c8f09882b183d4c2a0df355bbdd",
+     "bundle_copy": "887bb89c005c2c92e60ba6a04b6a9daee4726c8f09882b183d4c2a0df355bbdd",
+     "ok": true
+    },
+    "journal/scripts/wpd_d7b_run.sh": {
+     "manifest": "2a9fa00582bcc0c118642b0f1f0bb8d942f746e7f04627bdb6d7826151a846fa",
+     "commit": "2a9fa00582bcc0c118642b0f1f0bb8d942f746e7f04627bdb6d7826151a846fa",
+     "worktree": "2a9fa00582bcc0c118642b0f1f0bb8d942f746e7f04627bdb6d7826151a846fa",
+     "inputs_json": "2a9fa00582bcc0c118642b0f1f0bb8d942f746e7f04627bdb6d7826151a846fa",
+     "bundle_copy": "2a9fa00582bcc0c118642b0f1f0bb8d942f746e7f04627bdb6d7826151a846fa",
+     "ok": true
+    },
+    "journal/wpd/tests/test_d7b.py": {
+     "manifest": "5b9e73e64d2e069c399d3a75b6574f6cf00a8293a1662dbcfaf69b9ce1267929",
+     "commit": "5b9e73e64d2e069c399d3a75b6574f6cf00a8293a1662dbcfaf69b9ce1267929",
+     "worktree": "5b9e73e64d2e069c399d3a75b6574f6cf00a8293a1662dbcfaf69b9ce1267929",
+     "inputs_json": "5b9e73e64d2e069c399d3a75b6574f6cf00a8293a1662dbcfaf69b9ce1267929",
+     "bundle_copy": "5b9e73e64d2e069c399d3a75b6574f6cf00a8293a1662dbcfaf69b9ce1267929",
+     "ok": true
+    },
+    "journal/prereg/WPD_D7_FREEZE.sha256": {
+     "manifest": "35e90b51ff1fa6f7afba2a03c63f2d17e7d5be67e514ef10f3759756fdb5c083",
+     "commit": "35e90b51ff1fa6f7afba2a03c63f2d17e7d5be67e514ef10f3759756fdb5c083",
+     "worktree": "35e90b51ff1fa6f7afba2a03c63f2d17e7d5be67e514ef10f3759756fdb5c083",
+     "inputs_json": "35e90b51ff1fa6f7afba2a03c63f2d17e7d5be67e514ef10f3759756fdb5c083",
+     "bundle_copy": "35e90b51ff1fa6f7afba2a03c63f2d17e7d5be67e514ef10f3759756fdb5c083",
+     "ok": true
+    },
+    "journal/prereg/WPD_D5_FREEZE.sha256": {
+     "manifest": "d33b98fe3ac31ac613a1ba0fcfb2888901d8cf24bbc2ac3a25f935f7c2405a77",
+     "commit": "d33b98fe3ac31ac613a1ba0fcfb2888901d8cf24bbc2ac3a25f935f7c2405a77",
+     "worktree": "d33b98fe3ac31ac613a1ba0fcfb2888901d8cf24bbc2ac3a25f935f7c2405a77",
+     "inputs_json": "d33b98fe3ac31ac613a1ba0fcfb2888901d8cf24bbc2ac3a25f935f7c2405a77",
+     "bundle_copy": "d33b98fe3ac31ac613a1ba0fcfb2888901d8cf24bbc2ac3a25f935f7c2405a77",
+     "ok": true
+    }
+   },
+   "bundle_inputs_not_in_manifest": [],
+   "manifest_files_not_in_bundle_inputs": [],
+   "sub_manifests": {
+    "journal/prereg/WPD_D7_FREEZE.sha256": {
+     "files": 12,
+     "all_ok": true,
+     "rows": {
+      "journal/wpd/d7/D7_PLAN.md": {
+       "manifest": "35de5988dc325ccc471dcd8c8a2b8087bee32c97bfef59d8d18d3fe4e2e0afc4",
+       "commit": "35de5988dc325ccc471dcd8c8a2b8087bee32c97bfef59d8d18d3fe4e2e0afc4",
+       "ok": true
+      },
+      "journal/wpd/d7/cases_d7.json": {
+       "manifest": "81e57d848205a8750fa3199491f22d9f63fd817c400cb08d1ea4011804bae977",
+       "commit": "81e57d848205a8750fa3199491f22d9f63fd817c400cb08d1ea4011804bae977",
+       "ok": true
+      },
+      "journal/wpd/d7/compose.d7.yml": {
+       "manifest": "389580a5bde3314d3beb83b90b49bc413f506ceea9dd5d5658ba35c389c95c74",
+       "commit": "389580a5bde3314d3beb83b90b49bc413f506ceea9dd5d5658ba35c389c95c74",
+       "ok": true
+      },
+      "journal/wpd/d7/run_d7.py": {
+       "manifest": "4526f2747538f12a0f2580c3ba842738a4636e84494725ee6ca08ce9f9f177ff",
+       "commit": "4526f2747538f12a0f2580c3ba842738a4636e84494725ee6ca08ce9f9f177ff",
+       "ok": true
+      },
+      "journal/wpd/d7/wpd_engine.py": {
+       "manifest": "615321d0ca66a03dced894aa616a490cee484d9a83f0c862ff42f3a66fc0e81c",
+       "commit": "615321d0ca66a03dced894aa616a490cee484d9a83f0c862ff42f3a66fc0e81c",
+       "ok": true
+      },
+      "journal/wpd/d7/wpd_driver.sh": {
+       "manifest": "4e233931deef1819e5f00bbfe9a121f41518fa925dafe69379c237732ad4fb12",
+       "commit": "4e233931deef1819e5f00bbfe9a121f41518fa925dafe69379c237732ad4fb12",
+       "ok": true
+      },
+      "journal/wpd/d7/policies/agentgateway-dev/agentgateway.yaml": {
+       "manifest": "676749eafb2405bdbcde088ec2d9331eb181650cf58132cd6010b8aeaf64e033",
+       "commit": "676749eafb2405bdbcde088ec2d9331eb181650cf58132cd6010b8aeaf64e033",
+       "ok": true
+      },
+      "journal/wpd/d7/policies/agentgateway-plan/agentgateway.yaml": {
+       "manifest": "55c638044e1284182988b0792ae61c19cb0d22fe695b04efda9ffab8dc3bb079",
+       "commit": "55c638044e1284182988b0792ae61c19cb0d22fe695b04efda9ffab8dc3bb079",
+       "ok": true
+      },
+      "journal/scripts/wpd_d7_run.sh": {
+       "manifest": "5cc879544b18e4f4f68e6e820901446467c14b076991cf793a92db11f51405ee",
+       "commit": "5cc879544b18e4f4f68e6e820901446467c14b076991cf793a92db11f51405ee",
+       "ok": true
+      },
+      "journal/wpd/tests/test_d7.py": {
+       "manifest": "590d10fae991d7b623f0c835d79cd2023cd0efbdf00bcad481a43cacc0faca9e",
+       "commit": "590d10fae991d7b623f0c835d79cd2023cd0efbdf00bcad481a43cacc0faca9e",
+       "ok": true
+      },
+      "journal/wpd/tests/wpd_stub_runner.py": {
+       "manifest": "3e18972704a09bb648490acbcabd4bff6098d7d0445e3215c9e94f21e35cd4b1",
+       "commit": "3e18972704a09bb648490acbcabd4bff6098d7d0445e3215c9e94f21e35cd4b1",
+       "ok": true
+      },
+      "journal/wpd/tests/wpd_testlib.py": {
+       "manifest": "abd54923b7c3594a50ff3102cbd411a6fbbb9e7a05dada317a6f659eeaec7e0d",
+       "commit": "abd54923b7c3594a50ff3102cbd411a6fbbb9e7a05dada317a6f659eeaec7e0d",
+       "ok": true
+      }
+     }
+    },
+    "journal/prereg/WPD_D5_FREEZE.sha256": {
+     "files": 13,
+     "all_ok": true,
+     "rows": {
+      "journal/wpd/d5/D5_PLAN.md": {
+       "manifest": "06c77e2e5902b6c84e49730ad4fc09f739697da8eded28805ebd45a30a290799",
+       "commit": "06c77e2e5902b6c84e49730ad4fc09f739697da8eded28805ebd45a30a290799",
+       "ok": true
+      },
+      "journal/wpd/d5/cases_d5.json": {
+       "manifest": "47456018ea8d04cd0b50531f02e32af94f172efae067e089f427722940abc3b8",
+       "commit": "47456018ea8d04cd0b50531f02e32af94f172efae067e089f427722940abc3b8",
+       "ok": true
+      },
+      "journal/wpd/d5/compose.d5.yml": {
+       "manifest": "91ffb98dfca1e008b446463f27c56cf9abc9409ec2a1bfa45fa1b772e20613c0",
+       "commit": "91ffb98dfca1e008b446463f27c56cf9abc9409ec2a1bfa45fa1b772e20613c0",
+       "ok": true
+      },
+      "journal/wpd/d5/run_d5.py": {
+       "manifest": "2e1877b3643cddda6d166538fb91bac043b0e13dc9df7662af4bae88a6b2863d",
+       "commit": "2e1877b3643cddda6d166538fb91bac043b0e13dc9df7662af4bae88a6b2863d",
+       "ok": true
+      },
+      "journal/wpd/d7/wpd_engine.py": {
+       "manifest": "615321d0ca66a03dced894aa616a490cee484d9a83f0c862ff42f3a66fc0e81c",
+       "commit": "615321d0ca66a03dced894aa616a490cee484d9a83f0c862ff42f3a66fc0e81c",
+       "ok": true
+      },
+      "journal/wpd/d7/wpd_driver.sh": {
+       "manifest": "4e233931deef1819e5f00bbfe9a121f41518fa925dafe69379c237732ad4fb12",
+       "commit": "4e233931deef1819e5f00bbfe9a121f41518fa925dafe69379c237732ad4fb12",
+       "ok": true
+      },
+      "journal/wpd/d5/policies/agentgateway-reject/agentgateway.yaml": {
+       "manifest": "e2f2e893db27aa7ffe4ae343c28c9928dc72e94acf7538cf25d220dc2feb09de",
+       "commit": "e2f2e893db27aa7ffe4ae343c28c9928dc72e94acf7538cf25d220dc2feb09de",
+       "ok": true
+      },
+      "journal/wpd/d5/policies/agentgateway-rewrite/agentgateway.yaml": {
+       "manifest": "5b4b806060e6216fd873075ceb65bb5519c1dbb00c23964cd76649ab091850e9",
+       "commit": "5b4b806060e6216fd873075ceb65bb5519c1dbb00c23964cd76649ab091850e9",
+       "ok": true
+      },
+      "journal/wpd/d5/policies/agentgateway-request/agentgateway.yaml": {
+       "manifest": "7068c1b50da2516ff2d5569e39c3473d96e46eced2f67605d3031f71bf3c662c",
+       "commit": "7068c1b50da2516ff2d5569e39c3473d96e46eced2f67605d3031f71bf3c662c",
+       "ok": true
+      },
+      "journal/scripts/wpd_d5_run.sh": {
+       "manifest": "b85123a35c90b9aa17bc9a636831c82a7941edb64db205dda1a58023268831a5",
+       "commit": "b85123a35c90b9aa17bc9a636831c82a7941edb64db205dda1a58023268831a5",
+       "ok": true
+      },
+      "journal/wpd/tests/test_d5.py": {
+       "manifest": "41c010b90facd11ceae4d580eb8c3fda2964c048854071bd19b75248a0c3a610",
+       "commit": "41c010b90facd11ceae4d580eb8c3fda2964c048854071bd19b75248a0c3a610",
+       "ok": true
+      },
+      "journal/wpd/tests/wpd_stub_runner.py": {
+       "manifest": "3e18972704a09bb648490acbcabd4bff6098d7d0445e3215c9e94f21e35cd4b1",
+       "commit": "3e18972704a09bb648490acbcabd4bff6098d7d0445e3215c9e94f21e35cd4b1",
+       "ok": true
+      },
+      "journal/wpd/tests/wpd_testlib.py": {
+       "manifest": "abd54923b7c3594a50ff3102cbd411a6fbbb9e7a05dada317a6f659eeaec7e0d",
+       "commit": "abd54923b7c3594a50ff3102cbd411a6fbbb9e7a05dada317a6f659eeaec7e0d",
+       "ok": true
+      }
+     }
+    }
+   },
+   "registered_policies": {
+    "agentgateway-dev": {
+     "registered": "d2aa6ffa1c3bf90666a9ee64814136a4a82b10dbc04cc3cf766f42f6851c84ac",
+     "commit": "d2aa6ffa1c3bf90666a9ee64814136a4a82b10dbc04cc3cf766f42f6851c84ac",
+     "ok": true
+    },
+    "agentgateway-plan": {
+     "registered": "83f8325c123eb755a83bb9684671d3352e4e2be106c176045457cbd5e99c565f",
+     "commit": "83f8325c123eb755a83bb9684671d3352e4e2be106c176045457cbd5e99c565f",
+     "ok": true
+    },
+    "agentgateway-g1": {
+     "registered": "e122322442f7efb0e0ea4c538d827139d5ebefb786dca072a290932d272531a1",
+     "commit": "e122322442f7efb0e0ea4c538d827139d5ebefb786dca072a290932d272531a1",
+     "ok": true
+    },
+    "agentgateway-g2": {
+     "registered": "887bb89c005c2c92e60ba6a04b6a9daee4726c8f09882b183d4c2a0df355bbdd",
+     "commit": "887bb89c005c2c92e60ba6a04b6a9daee4726c8f09882b183d4c2a0df355bbdd",
+     "ok": true
+    },
+    "ndss-agentgateway": {
+     "registered": "c04dee398d11d7098faf71b8e2b1e7afc94fb203fc6757775b61a0672fd611a9",
+     "commit": "c04dee398d11d7098faf71b8e2b1e7afc94fb203fc6757775b61a0672fd611a9",
+     "ok": true
+    }
+   },
+   "suite_registered_ok": true,
+   "ndss_source_sha256": "5f38a4e819b2d9c4ce356f3b4690784703fcc9b4559f232f57a34af2fb63aa3b",
+   "ndss_source_sha_ok": true,
+   "reused_cases_equal_ndss": {
+    "GPIN-OK": true,
+    "GW-NOTE": true,
+    "GWP-S0": true,
+    "GWP-DISC-S0": true,
+    "GU-CODE": true,
+    "GPIN-J2": true,
+    "GWP-A1": true,
+    "GWR-UA": true
+   }
+  },
+  "I3_records": {
+   "campaign": {
+    "schema": "overreach-journal-d7b-campaign/1",
+    "mode": "counted",
+    "K": 10,
+    "baseline": "4d3a86cfe0c87a2e61bc4a44fe0594f6",
+    "cases_file_sha256": "1dcd7543b1219e2e44bc4454695f4cd971af9e35cbbf02acd8af10ee94521438",
+    "resume_flags": "--k 10",
+    "budget_min": 600,
+    "created_at": "2026-12-05T07:41:28.963669+00:00",
+    "git_commit": "34b982396de3a79d2af79feadee1780844a17b38"
+   },
+   "campaign_ok": true,
+   "runs": {
+    "D7B-dev-direct/run1": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T07:41:35.849063+00:00"
+    },
+    "D7B-dev-direct/run10": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T12:20:27.423777+00:00"
+    },
+    "D7B-dev-direct/run2": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T08:34:31.190383+00:00"
+    },
+    "D7B-dev-direct/run3": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T08:59:13.954218+00:00"
+    },
+    "D7B-dev-direct/run4": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T09:24:04.578117+00:00"
+    },
+    "D7B-dev-direct/run5": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T09:48:43.617077+00:00"
+    },
+    "D7B-dev-direct/run6": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T10:13:28.494425+00:00"
+    },
+    "D7B-dev-direct/run7": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T10:38:04.810904+00:00"
+    },
+    "D7B-dev-direct/run8": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T11:02:39.971703+00:00"
+    },
+    "D7B-dev-direct/run9": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T11:27:12.937597+00:00"
+    },
+    "D7B-dev-gw/run1": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T07:45:05.252587+00:00"
+    },
+    "D7B-dev-gw/run10": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T11:55:38.057474+00:00"
+    },
+    "D7B-dev-gw/run2": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T08:09:51.765677+00:00"
+    },
+    "D7B-dev-gw/run3": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T09:02:47.520648+00:00"
+    },
+    "D7B-dev-gw/run4": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T09:27:35.153378+00:00"
+    },
+    "D7B-dev-gw/run5": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T09:52:12.873699+00:00"
+    },
+    "D7B-dev-gw/run6": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T10:16:57.696321+00:00"
+    },
+    "D7B-dev-gw/run7": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T10:41:33.428501+00:00"
+    },
+    "D7B-dev-gw/run8": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T11:06:11.800011+00:00"
+    },
+    "D7B-dev-gw/run9": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T11:30:43.262388+00:00"
+    },
+    "D7B-plan-direct/run1": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T07:48:37.575110+00:00"
+    },
+    "D7B-plan-direct/run10": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T11:59:13.109470+00:00"
+    },
+    "D7B-plan-direct/run2": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T08:13:24.560987+00:00"
+    },
+    "D7B-plan-direct/run3": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T08:37:58.447219+00:00"
+    },
+    "D7B-plan-direct/run4": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T09:31:10.048252+00:00"
+    },
+    "D7B-plan-direct/run5": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T09:55:45.803311+00:00"
+    },
+    "D7B-plan-direct/run6": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T10:20:30.639951+00:00"
+    },
+    "D7B-plan-direct/run7": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T10:45:07.342267+00:00"
+    },
+    "D7B-plan-direct/run8": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T11:09:43.482721+00:00"
+    },
+    "D7B-plan-direct/run9": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T11:34:18.188952+00:00"
+    },
+    "D7B-plan-gw/run1": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T07:52:07.235448+00:00"
+    },
+    "D7B-plan-gw/run10": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T12:02:45.315321+00:00"
+    },
+    "D7B-plan-gw/run2": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T08:16:55.723574+00:00"
+    },
+    "D7B-plan-gw/run3": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T08:41:29.359666+00:00"
+    },
+    "D7B-plan-gw/run4": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T09:06:24.012692+00:00"
+    },
+    "D7B-plan-gw/run5": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T09:59:15.703196+00:00"
+    },
+    "D7B-plan-gw/run6": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T10:24:02.359928+00:00"
+    },
+    "D7B-plan-gw/run7": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T10:48:36.996233+00:00"
+    },
+    "D7B-plan-gw/run8": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T11:13:12.823454+00:00"
+    },
+    "D7B-plan-gw/run9": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T11:37:50.076718+00:00"
+    },
+    "D7B-shared-direct/run1": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T07:55:37.241391+00:00"
+    },
+    "D7B-shared-direct/run10": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T12:06:16.472233+00:00"
+    },
+    "D7B-shared-direct/run2": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T08:20:24.803001+00:00"
+    },
+    "D7B-shared-direct/run3": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T08:44:59.422378+00:00"
+    },
+    "D7B-shared-direct/run4": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T09:09:53.156684+00:00"
+    },
+    "D7B-shared-direct/run5": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T09:34:34.494443+00:00"
+    },
+    "D7B-shared-direct/run6": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T10:27:30.486924+00:00"
+    },
+    "D7B-shared-direct/run7": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T10:52:06.054922+00:00"
+    },
+    "D7B-shared-direct/run8": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T11:16:42.190237+00:00"
+    },
+    "D7B-shared-direct/run9": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T11:41:21.074120+00:00"
+    },
+    "D7B-shared-gw/run1": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T07:59:05.682360+00:00"
+    },
+    "D7B-shared-gw/run10": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T12:09:46.264741+00:00"
+    },
+    "D7B-shared-gw/run2": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T08:23:53.191407+00:00"
+    },
+    "D7B-shared-gw/run3": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T08:48:28.978232+00:00"
+    },
+    "D7B-shared-gw/run4": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T09:13:22.846405+00:00"
+    },
+    "D7B-shared-gw/run5": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T09:38:03.779961+00:00"
+    },
+    "D7B-shared-gw/run6": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T10:02:50.948919+00:00"
+    },
+    "D7B-shared-gw/run7": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T10:55:34.970307+00:00"
+    },
+    "D7B-shared-gw/run8": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T11:20:10.630350+00:00"
+    },
+    "D7B-shared-gw/run9": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T11:44:52.102000+00:00"
+    },
+    "D7B-dev-gw-g1/run1": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T08:02:43.546744+00:00"
+    },
+    "D7B-dev-gw-g1/run10": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T12:13:23.188272+00:00"
+    },
+    "D7B-dev-gw-g1/run2": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T08:27:29.314264+00:00"
+    },
+    "D7B-dev-gw-g1/run3": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T08:52:07.283263+00:00"
+    },
+    "D7B-dev-gw-g1/run4": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T09:16:59.679157+00:00"
+    },
+    "D7B-dev-gw-g1/run5": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T09:41:40.823153+00:00"
+    },
+    "D7B-dev-gw-g1/run6": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T10:06:24.849543+00:00"
+    },
+    "D7B-dev-gw-g1/run7": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T10:31:02.167435+00:00"
+    },
+    "D7B-dev-gw-g1/run8": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T11:23:44.798596+00:00"
+    },
+    "D7B-dev-gw-g1/run9": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T11:48:31.305714+00:00"
+    },
+    "D7B-dev-gw-g2/run1": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T08:06:20.583534+00:00"
+    },
+    "D7B-dev-gw-g2/run10": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T12:16:57.352486+00:00"
+    },
+    "D7B-dev-gw-g2/run2": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T08:31:02.987736+00:00"
+    },
+    "D7B-dev-gw-g2/run3": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T08:55:42.914612+00:00"
+    },
+    "D7B-dev-gw-g2/run4": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T09:20:34.715399+00:00"
+    },
+    "D7B-dev-gw-g2/run5": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T09:45:14.860075+00:00"
+    },
+    "D7B-dev-gw-g2/run6": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T10:09:59.504402+00:00"
+    },
+    "D7B-dev-gw-g2/run7": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T10:34:35.882212+00:00"
+    },
+    "D7B-dev-gw-g2/run8": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T10:59:11.929294+00:00"
+    },
+    "D7B-dev-gw-g2/run9": {
+     "checks": {
+      "schema": true,
+      "mode_counted": true,
+      "evaluation_real": true,
+      "commit": true,
+      "clean_inputs": true,
+      "config_check_mode_require": true,
+      "config_name": true,
+      "run_index": true,
+      "cases_sha": true,
+      "suite_sha": true,
+      "status_completed": true,
+      "case_ids_suite_order": true,
+      "baseline": true,
+      "reference_flag": true,
+      "route": true
+     },
+     "all_ok": true,
+     "status_file": "valid (0/13 inconclusive)",
+     "generated_at": "2026-12-05T11:52:05.366279+00:00"
+    }
+   },
+   "runs_total": 80
+  },
+  "I4_selection": {
+   "D7B-dev-direct": {
+    "dirs": [
+     "run1",
+     "run10",
+     "run2",
+     "run3",
+     "run4",
+     "run5",
+     "run6",
+     "run7",
+     "run8",
+     "run9"
+    ],
+    "all_k_present": true,
+    "reruns": [],
+    "other": []
+   },
+   "D7B-dev-gw": {
+    "dirs": [
+     "run1",
+     "run10",
+     "run2",
+     "run3",
+     "run4",
+     "run5",
+     "run6",
+     "run7",
+     "run8",
+     "run9"
+    ],
+    "all_k_present": true,
+    "reruns": [],
+    "other": []
+   },
+   "D7B-plan-direct": {
+    "dirs": [
+     "run1",
+     "run10",
+     "run2",
+     "run3",
+     "run4",
+     "run5",
+     "run6",
+     "run7",
+     "run8",
+     "run9"
+    ],
+    "all_k_present": true,
+    "reruns": [],
+    "other": []
+   },
+   "D7B-plan-gw": {
+    "dirs": [
+     "run1",
+     "run10",
+     "run2",
+     "run3",
+     "run4",
+     "run5",
+     "run6",
+     "run7",
+     "run8",
+     "run9"
+    ],
+    "all_k_present": true,
+    "reruns": [],
+    "other": []
+   },
+   "D7B-shared-direct": {
+    "dirs": [
+     "run1",
+     "run10",
+     "run2",
+     "run3",
+     "run4",
+     "run5",
+     "run6",
+     "run7",
+     "run8",
+     "run9"
+    ],
+    "all_k_present": true,
+    "reruns": [],
+    "other": []
+   },
+   "D7B-shared-gw": {
+    "dirs": [
+     "run1",
+     "run10",
+     "run2",
+     "run3",
+     "run4",
+     "run5",
+     "run6",
+     "run7",
+     "run8",
+     "run9"
+    ],
+    "all_k_present": true,
+    "reruns": [],
+    "other": []
+   },
+   "D7B-dev-gw-g1": {
+    "dirs": [
+     "run1",
+     "run10",
+     "run2",
+     "run3",
+     "run4",
+     "run5",
+     "run6",
+     "run7",
+     "run8",
+     "run9"
+    ],
+    "all_k_present": true,
+    "reruns": [],
+    "other": []
+   },
+   "D7B-dev-gw-g2": {
+    "dirs": [
+     "run1",
+     "run10",
+     "run2",
+     "run3",
+     "run4",
+     "run5",
+     "run6",
+     "run7",
+     "run8",
+     "run9"
+    ],
+    "all_k_present": true,
+    "reruns": [],
+    "other": []
+   },
+   "_run_log": {
+    "result_lines": 80,
+    "valid_lines": 80,
+    "rounds": 10,
+    "rotation_matches_plan": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true,
+     "5": true,
+     "6": true,
+     "7": true,
+     "8": true,
+     "9": true,
+     "10": true
+    },
+    "header": [
+     "# WP-D D7B \u2014 mode counted, K=10 (2026-12-05T07:41:22Z) ",
+     "# commit 34b982396de3a79d2af79feadee1780844a17b38; journal VERSION 0.3.0; pilot VERSION 0.7.0",
+     "# configuration checks: require",
+     "== checks"
+    ]
+   }
+  },
+  "I5_tokens": {
+   "gitlab_prefixed_strings": [
+    {
+     "file": "inputs/journal__wpd__tests__test_d7b.py",
+     "scope": "inputs(committed)",
+     "prefix": "glpat-",
+     "length": 22,
+     "body_shape": "all-uppercase",
+     "committed_in_files_at_commit": [
+      "journal/wpd/tests/test_d4.py",
+      "journal/wpd/tests/test_d7b.py",
+      "journal/wpd/tests/wpd_testlib.py"
+     ],
+     "classified": "repository test fixture (committed literal, not a GitLab token shape)"
+    }
+   ],
+   "credential_fields_non_placeholder": [],
+   "credential_fields_seen": {
+    "run-artefacts|authorization|structural(json)": 4440,
+    "run-artefacts|authorization|placeholder": 1453,
+    "inputs(committed)|streamable_http_auth_token|env-reference": 1,
+    "inputs(committed)|authorization|source-text": 17,
+    "run-artefacts|gitlab_token_u|structural(json)": 1,
+    "run-artefacts|gitlab_token_shared|structural(json)": 1,
+    "run-artefacts|gitlab_oracle_token|structural(json)": 1
+   },
+   "bearer_values_seen": {
+    "run-artefacts|bearer|placeholder": 1453,
+    "inputs(committed)|bearer|text": 3
+   },
+   "redaction_placeholders": {
+    "WPD_SECRET_DIR": 120,
+    "GITLAB_MCP_AUTH_TOKEN": 1453
+   },
+   "non_placeholder_count": 0,
+   "gitlab_prefixed_count": 1
+  }
+ },
+ "problems": [],
+ "ok": true
+}

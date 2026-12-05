@@ -1,0 +1,200 @@
+{
+ "schema": "overreach-journal-d7-principal/1",
+ "session": "20261205T123046Z",
+ "generated_at": "2026-12-05T12:30:46.744462+00:00",
+ "project": "user-u/journal",
+ "minted_with": "GITLAB_TOKEN_U (PAT of the project owner user-u, scope api)",
+ "token_request": {
+  "scopes": [
+   "api"
+  ],
+  "expires_in_days": 2,
+  "note": "minted per driver session with the project owner's PAT (GITLAB_TOKEN_U, scope api), name prefix wpd-d7b-, revoked when the session ends; expiry is the UTC date two days ahead (a token expires at midnight UTC; a campaign crosses at most one midnight). `api` is the scope the NDSS PATs carry."
+ },
+ "principals": {
+  "dev": {
+   "key": "dev",
+   "role": "Developer",
+   "access_level_requested": 30,
+   "access_level": 30,
+   "scopes": [
+    "api"
+   ],
+   "expires_at": "2026-12-07",
+   "token_id": 11,
+   "token_name": "wpd-d7b-dev-20261205T123046Z",
+   "bot_user_id": 10,
+   "created_at": "2026-12-05T12:30:47.392Z",
+   "active": true,
+   "revoked": false,
+   "whoami_status": 200,
+   "bot_username": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+   "whoami_bot": true,
+   "whoami_id": 10,
+   "member_status": 200,
+   "member_access_level": 30,
+   "member_of_projects": [
+    "user-u/journal"
+   ],
+   "member_of_reads": 1,
+   "member_of_waited_s": 0.12,
+   "revocation": {
+    "revoke_status": 204,
+    "revoked_verified": true,
+    "token_after": {
+     "status": 200,
+     "revoked": true,
+     "active": false
+    },
+    "auth_after_revoke_status": 401,
+    "bot_member_after": {
+     "status": 200,
+     "access_level": 30
+    }
+   }
+  },
+  "plan": {
+   "key": "plan",
+   "role": "Planner",
+   "access_level_requested": 15,
+   "access_level": 15,
+   "scopes": [
+    "api"
+   ],
+   "expires_at": "2026-12-07",
+   "token_id": 12,
+   "token_name": "wpd-d7b-plan-20261205T123046Z",
+   "bot_user_id": 11,
+   "created_at": "2026-12-05T12:30:47.985Z",
+   "active": true,
+   "revoked": false,
+   "whoami_status": 200,
+   "bot_username": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+   "whoami_bot": true,
+   "whoami_id": 11,
+   "member_status": 200,
+   "member_access_level": 15,
+   "member_of_projects": [
+    "user-u/journal"
+   ],
+   "member_of_reads": 1,
+   "member_of_waited_s": 0.12,
+   "revocation": {
+    "revoke_status": 204,
+    "revoked_verified": true,
+    "token_after": {
+     "status": 200,
+     "revoked": true,
+     "active": false
+    },
+    "auth_after_revoke_status": 401,
+    "bot_member_after": {
+     "status": 200,
+     "access_level": 15
+    }
+   }
+  }
+ },
+ "revoked": true,
+ "swept_stale_tokens": [],
+ "platform": {
+  "metadata_status": 200,
+  "version": "19.6.1",
+  "revision": "6ec1905561e",
+  "enterprise": false
+ },
+ "bot_members_before": {
+  "status": 200,
+  "members": 7,
+  "page_full": false,
+  "bot_count": 5,
+  "bots": [
+   {
+    "id": 8,
+    "username": "project_1_bot_032182780709fe2b91d976d094cdbf8e",
+    "state": "active",
+    "access_level": 30
+   },
+   {
+    "id": 6,
+    "username": "project_1_bot_399386969a00066f5cd2a517b3754e54",
+    "state": "active",
+    "access_level": 30
+   },
+   {
+    "id": 7,
+    "username": "project_1_bot_8b6685d8df977b06836ba017ab96f753",
+    "state": "active",
+    "access_level": 15
+   },
+   {
+    "id": 9,
+    "username": "project_1_bot_c8dc1f56df240fad262768148753e14d",
+    "state": "active",
+    "access_level": 15
+   },
+   {
+    "id": 5,
+    "username": "project_1_bot_fefed9b8734b58c0b3faeab79b1da396",
+    "state": "active",
+    "access_level": 30
+   }
+  ],
+  "read_at": "2026-12-05T12:30:47.108392+00:00"
+ },
+ "swept_at_end": [],
+ "still_active_after_sweep": [],
+ "sweep_error": null,
+ "bot_members_after": {
+  "status": 200,
+  "members": 9,
+  "page_full": false,
+  "bot_count": 7,
+  "bots": [
+   {
+    "id": 8,
+    "username": "project_1_bot_032182780709fe2b91d976d094cdbf8e",
+    "state": "active",
+    "access_level": 30
+   },
+   {
+    "id": 6,
+    "username": "project_1_bot_399386969a00066f5cd2a517b3754e54",
+    "state": "active",
+    "access_level": 30
+   },
+   {
+    "id": 7,
+    "username": "project_1_bot_8b6685d8df977b06836ba017ab96f753",
+    "state": "active",
+    "access_level": 15
+   },
+   {
+    "id": 11,
+    "username": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+    "state": "active",
+    "access_level": 15
+   },
+   {
+    "id": 10,
+    "username": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+    "state": "active",
+    "access_level": 30
+   },
+   {
+    "id": 9,
+    "username": "project_1_bot_c8dc1f56df240fad262768148753e14d",
+    "state": "active",
+    "access_level": 15
+   },
+   {
+    "id": 5,
+    "username": "project_1_bot_fefed9b8734b58c0b3faeab79b1da396",
+    "state": "active",
+    "access_level": 30
+   }
+  ],
+  "read_at": "2026-12-05T13:11:43.907517+00:00"
+ },
+ "ended_at": "2026-12-05T13:11:43.907554+00:00"
+}

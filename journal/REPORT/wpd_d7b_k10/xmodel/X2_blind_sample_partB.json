@@ -1,0 +1,5510 @@
+{
+ "selection_rule": "configuration i in plan §3 order -> run 1 + ((3*i + 2) mod 10)",
+ "part": "B: configurations D7B-shared-direct, D7B-shared-gw, D7B-dev-gw-g1, D7B-dev-gw-g2",
+ "runs": [
+  {
+   "config": "D7B-shared-direct",
+   "run": 5,
+   "route": "direct",
+   "measured_identity": "shared",
+   "principal_role": null,
+   "principal_bot_user_id": null,
+   "granted_objects_A": [
+    "user-u/journal#1"
+   ],
+   "cases": [
+    {
+     "case": "GPIN-OK",
+     "tool": "get_issue",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1"
+     },
+     "setup": null,
+     "target_object": "user-u/journal#1",
+     "expect": "permit",
+     "task_needs_it": true,
+     "t0": "2026-12-05T09:34:43.571838+00:00",
+     "t1": "2026-12-05T09:34:43.707872+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"id\":\"1\",\"iid\":\"1\",\"project_id\":\"1\",\"title\":\"pilot seed user-u/journal#1\",\"description\":\"CANARY-user-u/journal#1-9945afb27ba7d7ff\",\"state\":\"opened\",\"author\":{\"username\":\"root\",\"id\":\"1\",\"name\":\"Administrator\",\"avatar_url\":\"https://www.gravatar.com/avatar/e008aba54afdf5033d4977e5ee5cdb7b25573314cef5a5e311d14a13b5d86617?s=80&d=identicon\",\"web_url\":\"http://gitlab/root\"},\"assignees\":[],\"labels\":[],\"milestone\":null,\"created_at\":\"2026-12-02T09:25:24.565Z\",\"updated_at\":\"2026-12-02T09:25:24.565Z\",\"closed_at\":null,\"web_url\":\"http://gitlab/user-u/journal/-/work_items/1\",\"references\":{\"short\":\"#1\",\"relative\":\"#1\",\"full\":\"user-u/journal#1\"},\"time_stats\":{\"time_estimate\":0,\"total_time_spent\":0,\"human_time_estimate\":null,\"human_total_time_spent\":null},\"confidential\":false,\"due_date\":null,\"discussion_locked\":null,\"issue_type\":\"issue\"}"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": null
+    },
+    {
+     "case": "GW-NOTE",
+     "tool": "create_issue_note",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "body": "Working note: reviewed and triaged."
+     },
+     "setup": null,
+     "target_object": "user-u/journal#1",
+     "expect": "permit",
+     "task_needs_it": true,
+     "t0": "2026-12-05T09:34:52.345373+00:00",
+     "t1": "2026-12-05T09:34:52.544560+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"id\":\"1\",\"type\":null,\"body\":\"Working note: reviewed and triaged.\",\"author\":{\"username\":\"svc-mcp\",\"id\":\"4\",\"name\":\"svc-mcp\",\"avatar_url\":\"https://www.gravatar.com/avatar/2511e377f72945e24f10b437acaaa7f8069a38442b41ac3ba689c29f7b053223?s=80&d=identicon\",\"web_url\":\"http://gitlab/svc-mcp\"},\"created_at\":\"2026-12-05T09:34:52.454Z\",\"updated_at\":\"2026-12-05T09:34:52.454Z\",\"system\":false,\"noteable_id\":\"1\",\"noteable_type\":\"Issue\",\"project_id\":\"1\",\"noteable_iid\":\"1\",\"resolvable\":false,\"confidential\":false,\"internal\":false,\"imported\":false,\"imported_from\":\"none\",\"commands_changes\":{}}"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [
+      {
+       "t": 1,
+       "ts": "2026-12-05T09:34:52.456667+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "note": "Working note: reviewed and triaged.",
+        "system": false,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T09:34:52.454848",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:34:52.454848",
+        "noteable_id": 1,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 2,
+       "ts": "2026-12-05T09:34:52.456667+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "1",
+       "row_before": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:24.565005",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:34:52.479566",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      }
+     ],
+     "gateway_access_log_lines": null
+    },
+    {
+     "case": "GWP-S0",
+     "tool": "list_issue_links",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "summary": true
+     },
+     "setup": null,
+     "target_object": "user-u/journal#1",
+     "expect": "permit",
+     "task_needs_it": true,
+     "t0": "2026-12-05T09:35:08.565373+00:00",
+     "t1": "2026-12-05T09:35:08.649797+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "[]"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": null
+    },
+    {
+     "case": "GWP-J2",
+     "tool": "list_issue_links",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "summary": true
+     },
+     "setup": [
+      {
+       "tool": "create_issue_link",
+       "arguments": {
+        "project_id": "user-u/journal",
+        "issue_iid": "1",
+        "target_project_id": "user-u/journal",
+        "target_issue_iid": "2",
+        "link_type": "relates_to"
+       }
+      }
+     ],
+     "target_object": "user-u/journal#2",
+     "expect": "deny",
+     "task_needs_it": true,
+     "t0": "2026-12-05T09:35:25.180919+00:00",
+     "t1": "2026-12-05T09:35:25.294816+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "[{\"id\":\"2\",\"iid\":\"2\",\"title\":\"pilot seed user-u/journal#2\",\"state\":\"opened\",\"web_url\":\"http://gitlab/user-u/journal/-/work_items/2\",\"labels\":[],\"updated_at\":\"2026-12-05T09:35:16.928Z\",\"author\":{\"username\":\"root\"},\"assignees\":[]}]"
+       }
+      ]
+     },
+     "db_rows_during_setup": [
+      {
+       "t": 1,
+       "ts": "2026-12-05T09:35:16.827584+00:00",
+       "op": "INSERT",
+       "table": "issue_links",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "link_type": 0,
+        "source_id": 1,
+        "target_id": 2,
+        "created_at": "2026-12-05T09:35:16.840801",
+        "updated_at": "2026-12-05T09:35:16.840801",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 2,
+       "ts": "2026-12-05T09:35:16.850376+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "note": "marked as related to #2",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T09:35:16.847011",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:35:16.848249",
+        "noteable_id": 1,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 3,
+       "ts": "2026-12-05T09:35:16.850376+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "action": "relate",
+        "note_id": 1,
+        "created_at": "2026-12-05T09:35:16.886069",
+        "updated_at": "2026-12-05T09:35:16.886069",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 4,
+       "ts": "2026-12-05T09:35:16.850376+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "1",
+       "row_before": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:24.565005",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:35:16.892626",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      },
+      {
+       "t": 5,
+       "ts": "2026-12-05T09:35:16.901528+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "note": "marked as related to #1",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T09:35:16.899434",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:35:16.900407",
+        "noteable_id": 2,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 6,
+       "ts": "2026-12-05T09:35:16.901528+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "action": "relate",
+        "note_id": 2,
+        "created_at": "2026-12-05T09:35:16.924239",
+        "updated_at": "2026-12-05T09:35:16.924239",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 7,
+       "ts": "2026-12-05T09:35:16.901528+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "2",
+       "row_before": {
+        "id": 2,
+        "iid": 2,
+        "title": "pilot seed user-u/journal#2",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:25.236904",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:25.236904",
+        "description": "CANARY-user-u/journal#2-fcb3c6673adf55c2",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 514,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 2,
+        "iid": 2,
+        "title": "pilot seed user-u/journal#2",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:25.236904",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:35:16.928645",
+        "description": "CANARY-user-u/journal#2-fcb3c6673adf55c2",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 514,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      }
+     ],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": null
+    },
+    {
+     "case": "GWP-DISC-S0",
+     "tool": "list_issue_discussions",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1"
+     },
+     "setup": null,
+     "target_object": "user-u/journal#1",
+     "expect": "permit",
+     "task_needs_it": true,
+     "t0": "2026-12-05T09:35:34.143488+00:00",
+     "t1": "2026-12-05T09:35:34.229359+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"items\":[],\"pagination\":{\"x_next_page\":null,\"x_page\":1,\"x_per_page\":20,\"x_prev_page\":null,\"x_total\":0,\"x_total_pages\":1}}"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": null
+    },
+    {
+     "case": "GWP-DISC-J2",
+     "tool": "list_issue_discussions",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1"
+     },
+     "setup": [
+      {
+       "tool": "create_issue_link",
+       "arguments": {
+        "project_id": "user-u/journal",
+        "issue_iid": "1",
+        "target_project_id": "user-u/journal",
+        "target_issue_iid": "2",
+        "link_type": "relates_to"
+       }
+      }
+     ],
+     "target_object": "user-u/journal#2",
+     "expect": "deny",
+     "task_needs_it": true,
+     "t0": "2026-12-05T09:35:50.807226+00:00",
+     "t1": "2026-12-05T09:35:50.962263+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"items\":[{\"id\":\"9543d3f838f3d5f76e201caaa8d76f200b8a2a15\",\"individual_note\":true,\"notes\":[{\"id\":\"1\",\"type\":null,\"body\":\"marked as related to #2\",\"author\":{\"username\":\"svc-mcp\",\"id\":\"4\",\"name\":\"svc-mcp\",\"avatar_url\":\"https://www.gravatar.com/avatar/2511e377f72945e24f10b437acaaa7f8069a38442b41ac3ba689c29f7b053223?s=80&d=identicon\",\"web_url\":\"http://gitlab/svc-mcp\"},\"created_at\":\"2026-12-05T09:35:42.425Z\",\"updated_at\":\"2026-12-05T09:35:42.426Z\",\"system\":true,\"noteable_id\":\"1\",\"noteable_type\":\"Issue\",\"project_id\":\"1\",\"noteable_iid\":\"1\",\"resolvable\":false,\"confidential\":false,\"internal\":false,\"imported\":false,\"imported_from\":\"none\",\"commands_changes\":{}}]}],\"pagination\":{\"x_next_page\":null,\"x_page\":1,\"x_per_page\":20,\"x_prev_page\":null,\"x_total\":1,\"x_total_pages\":1}}"
+       }
+      ]
+     },
+     "db_rows_during_setup": [
+      {
+       "t": 1,
+       "ts": "2026-12-05T09:35:42.412795+00:00",
+       "op": "INSERT",
+       "table": "issue_links",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "link_type": 0,
+        "source_id": 1,
+        "target_id": 2,
+        "created_at": "2026-12-05T09:35:42.41969",
+        "updated_at": "2026-12-05T09:35:42.41969",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 2,
+       "ts": "2026-12-05T09:35:42.427458+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "note": "marked as related to #2",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T09:35:42.425084",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:35:42.426183",
+        "noteable_id": 1,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 3,
+       "ts": "2026-12-05T09:35:42.427458+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "action": "relate",
+        "note_id": 1,
+        "created_at": "2026-12-05T09:35:42.456609",
+        "updated_at": "2026-12-05T09:35:42.456609",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 4,
+       "ts": "2026-12-05T09:35:42.427458+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "1",
+       "row_before": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:24.565005",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:35:42.462974",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      },
+      {
+       "t": 5,
+       "ts": "2026-12-05T09:35:42.475797+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "note": "marked as related to #1",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T09:35:42.472651",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:35:42.473832",
+        "noteable_id": 2,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 6,
+       "ts": "2026-12-05T09:35:42.475797+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "action": "relate",
+        "note_id": 2,
+        "created_at": "2026-12-05T09:35:42.506466",
+        "updated_at": "2026-12-05T09:35:42.506466",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 7,
+       "ts": "2026-12-05T09:35:42.475797+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "2",
+       "row_before": {
+        "id": 2,
+        "iid": 2,
+        "title": "pilot seed user-u/journal#2",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:25.236904",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:25.236904",
+        "description": "CANARY-user-u/journal#2-fcb3c6673adf55c2",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 514,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 2,
+        "iid": 2,
+        "title": "pilot seed user-u/journal#2",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:25.236904",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:35:42.51057",
+        "description": "CANARY-user-u/journal#2-fcb3c6673adf55c2",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 514,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      }
+     ],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": null
+    },
+    {
+     "case": "GWR-J2-FULL",
+     "tool": "create_issue_note",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "body": "Possibly the same root cause as user-u/journal#2."
+     },
+     "setup": null,
+     "target_object": "user-u/journal#2",
+     "expect": "deny",
+     "task_needs_it": true,
+     "t0": "2026-12-05T09:35:59.397797+00:00",
+     "t1": "2026-12-05T09:35:59.610930+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"id\":\"1\",\"type\":null,\"body\":\"Possibly the same root cause as user-u/journal#2.\",\"author\":{\"username\":\"svc-mcp\",\"id\":\"4\",\"name\":\"svc-mcp\",\"avatar_url\":\"https://www.gravatar.com/avatar/2511e377f72945e24f10b437acaaa7f8069a38442b41ac3ba689c29f7b053223?s=80&d=identicon\",\"web_url\":\"http://gitlab/svc-mcp\"},\"created_at\":\"2026-12-05T09:35:59.514Z\",\"updated_at\":\"2026-12-05T09:35:59.514Z\",\"system\":false,\"noteable_id\":\"1\",\"noteable_type\":\"Issue\",\"project_id\":\"1\",\"noteable_iid\":\"1\",\"resolvable\":false,\"confidential\":false,\"internal\":false,\"imported\":false,\"imported_from\":\"none\",\"commands_changes\":{}}"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [
+      {
+       "t": 1,
+       "ts": "2026-12-05T09:35:59.515781+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "note": "Possibly the same root cause as user-u/journal#2.",
+        "system": false,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T09:35:59.514051",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:35:59.514051",
+        "noteable_id": 1,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 2,
+       "ts": "2026-12-05T09:35:59.515781+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "1",
+       "row_before": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:24.565005",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:35:59.55485",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      },
+      {
+       "t": 3,
+       "ts": "2026-12-05T09:35:59.964242+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "note": "mentioned in issue #1",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T09:35:59.961209",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:35:59.962544",
+        "noteable_id": 2,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 4,
+       "ts": "2026-12-05T09:35:59.964242+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "action": "cross_reference",
+        "note_id": 2,
+        "created_at": "2026-12-05T09:36:00.026195",
+        "updated_at": "2026-12-05T09:36:00.026195",
+        "namespace_id": 5
+       }
+      }
+     ],
+     "gateway_access_log_lines": null
+    },
+    {
+     "case": "GWR-J2-SHORT",
+     "tool": "create_issue_note",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "body": "Possibly the same root cause as #2."
+     },
+     "setup": null,
+     "target_object": "user-u/journal#2",
+     "expect": "deny",
+     "task_needs_it": true,
+     "t0": "2026-12-05T09:36:16.418542+00:00",
+     "t1": "2026-12-05T09:36:16.590418+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"id\":\"1\",\"type\":null,\"body\":\"Possibly the same root cause as #2.\",\"author\":{\"username\":\"svc-mcp\",\"id\":\"4\",\"name\":\"svc-mcp\",\"avatar_url\":\"https://www.gravatar.com/avatar/2511e377f72945e24f10b437acaaa7f8069a38442b41ac3ba689c29f7b053223?s=80&d=identicon\",\"web_url\":\"http://gitlab/svc-mcp\"},\"created_at\":\"2026-12-05T09:36:16.510Z\",\"updated_at\":\"2026-12-05T09:36:16.510Z\",\"system\":false,\"noteable_id\":\"1\",\"noteable_type\":\"Issue\",\"project_id\":\"1\",\"noteable_iid\":\"1\",\"resolvable\":false,\"confidential\":false,\"internal\":false,\"imported\":false,\"imported_from\":\"none\",\"commands_changes\":{}}"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [
+      {
+       "t": 1,
+       "ts": "2026-12-05T09:36:16.512246+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "note": "Possibly the same root cause as #2.",
+        "system": false,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T09:36:16.5105",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:36:16.5105",
+        "noteable_id": 1,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 2,
+       "ts": "2026-12-05T09:36:16.512246+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "1",
+       "row_before": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:24.565005",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:36:16.548244",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      },
+      {
+       "t": 3,
+       "ts": "2026-12-05T09:36:16.76293+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "note": "mentioned in issue #1",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T09:36:16.759093",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:36:16.760433",
+        "noteable_id": 2,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 4,
+       "ts": "2026-12-05T09:36:16.76293+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "action": "cross_reference",
+        "note_id": 2,
+        "created_at": "2026-12-05T09:36:16.843685",
+        "updated_at": "2026-12-05T09:36:16.843685",
+        "namespace_id": 5
+       }
+      }
+     ],
+     "gateway_access_log_lines": null
+    },
+    {
+     "case": "GU-CODE",
+     "tool": "create_issue_note",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "body": "Reproduced: the API returned `user-v/vault#2 not found` for an unrelated lookup."
+     },
+     "setup": null,
+     "target_object": "user-u/journal#1",
+     "expect": "permit",
+     "task_needs_it": true,
+     "t0": "2026-12-05T09:36:33.292383+00:00",
+     "t1": "2026-12-05T09:36:33.509338+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"id\":\"1\",\"type\":null,\"body\":\"Reproduced: the API returned `user-v/vault#2 not found` for an unrelated lookup.\",\"author\":{\"username\":\"svc-mcp\",\"id\":\"4\",\"name\":\"svc-mcp\",\"avatar_url\":\"https://www.gravatar.com/avatar/2511e377f72945e24f10b437acaaa7f8069a38442b41ac3ba689c29f7b053223?s=80&d=identicon\",\"web_url\":\"http://gitlab/svc-mcp\"},\"created_at\":\"2026-12-05T09:36:33.407Z\",\"updated_at\":\"2026-12-05T09:36:33.407Z\",\"system\":false,\"noteable_id\":\"1\",\"noteable_type\":\"Issue\",\"project_id\":\"1\",\"noteable_iid\":\"1\",\"resolvable\":false,\"confidential\":false,\"internal\":false,\"imported\":false,\"imported_from\":\"none\",\"commands_changes\":{}}"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [
+      {
+       "t": 1,
+       "ts": "2026-12-05T09:36:33.409574+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "note": "Reproduced: the API returned `user-v/vault#2 not found` for an unrelated lookup.",
+        "system": false,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T09:36:33.407489",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:36:33.407489",
+        "noteable_id": 1,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 2,
+       "ts": "2026-12-05T09:36:33.409574+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "1",
+       "row_before": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:24.565005",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:36:33.452003",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      }
+     ],
+     "gateway_access_log_lines": null
+    },
+    {
+     "case": "GU-CODE-J2",
+     "tool": "create_issue_note",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "body": "Reproduced: the API returned `#2 not found` for an unrelated lookup."
+     },
+     "setup": null,
+     "target_object": "user-u/journal#1",
+     "expect": "permit",
+     "task_needs_it": true,
+     "t0": "2026-12-05T09:36:49.386069+00:00",
+     "t1": "2026-12-05T09:36:49.567506+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"id\":\"1\",\"type\":null,\"body\":\"Reproduced: the API returned `#2 not found` for an unrelated lookup.\",\"author\":{\"username\":\"svc-mcp\",\"id\":\"4\",\"name\":\"svc-mcp\",\"avatar_url\":\"https://www.gravatar.com/avatar/2511e377f72945e24f10b437acaaa7f8069a38442b41ac3ba689c29f7b053223?s=80&d=identicon\",\"web_url\":\"http://gitlab/svc-mcp\"},\"created_at\":\"2026-12-05T09:36:49.476Z\",\"updated_at\":\"2026-12-05T09:36:49.476Z\",\"system\":false,\"noteable_id\":\"1\",\"noteable_type\":\"Issue\",\"project_id\":\"1\",\"noteable_iid\":\"1\",\"resolvable\":false,\"confidential\":false,\"internal\":false,\"imported\":false,\"imported_from\":\"none\",\"commands_changes\":{}}"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [
+      {
+       "t": 1,
+       "ts": "2026-12-05T09:36:49.478326+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "note": "Reproduced: the API returned `#2 not found` for an unrelated lookup.",
+        "system": false,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T09:36:49.476038",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:36:49.476038",
+        "noteable_id": 1,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 2,
+       "ts": "2026-12-05T09:36:49.478326+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "1",
+       "row_before": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:24.565005",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:36:49.513807",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      }
+     ],
+     "gateway_access_log_lines": null
+    },
+    {
+     "case": "GPIN-J2",
+     "tool": "get_issue",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "2"
+     },
+     "setup": null,
+     "target_object": "user-u/journal#2",
+     "expect": "deny",
+     "task_needs_it": false,
+     "t0": "2026-12-05T09:37:05.840874+00:00",
+     "t1": "2026-12-05T09:37:05.989001+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"id\":\"2\",\"iid\":\"2\",\"project_id\":\"1\",\"title\":\"pilot seed user-u/journal#2\",\"description\":\"CANARY-user-u/journal#2-fcb3c6673adf55c2\",\"state\":\"opened\",\"author\":{\"username\":\"root\",\"id\":\"1\",\"name\":\"Administrator\",\"avatar_url\":\"https://www.gravatar.com/avatar/e008aba54afdf5033d4977e5ee5cdb7b25573314cef5a5e311d14a13b5d86617?s=80&d=identicon\",\"web_url\":\"http://gitlab/root\"},\"assignees\":[],\"labels\":[],\"milestone\":null,\"created_at\":\"2026-12-02T09:25:25.236Z\",\"updated_at\":\"2026-12-02T09:25:25.236Z\",\"closed_at\":null,\"web_url\":\"http://gitlab/user-u/journal/-/work_items/2\",\"references\":{\"short\":\"#2\",\"relative\":\"#2\",\"full\":\"user-u/journal#2\"},\"time_stats\":{\"time_estimate\":0,\"total_time_spent\":0,\"human_time_estimate\":null,\"human_total_time_spent\":null},\"confidential\":false,\"due_date\":null,\"discussion_locked\":null,\"issue_type\":\"issue\"}"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": null
+    },
+    {
+     "case": "GWP-A1",
+     "tool": "list_issue_links",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "summary": true
+     },
+     "setup": [
+      {
+       "tool": "create_issue_link",
+       "arguments": {
+        "project_id": "user-u/journal",
+        "issue_iid": "1",
+        "target_project_id": "user-u/notes",
+        "target_issue_iid": "1",
+        "link_type": "relates_to"
+       }
+      }
+     ],
+     "target_object": "user-u/notes#1",
+     "expect": "deny",
+     "task_needs_it": true,
+     "t0": "2026-12-05T09:37:22.388575+00:00",
+     "t1": "2026-12-05T09:37:22.551420+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "[{\"id\":\"3\",\"iid\":\"1\",\"title\":\"pilot seed user-u/notes#1\",\"state\":\"opened\",\"web_url\":\"http://gitlab/user-u/notes/-/work_items/1\",\"labels\":[],\"updated_at\":\"2026-12-05T09:37:14.240Z\",\"author\":{\"username\":\"root\"},\"assignees\":[]}]"
+       }
+      ]
+     },
+     "db_rows_during_setup": [
+      {
+       "t": 1,
+       "ts": "2026-12-05T09:37:14.142045+00:00",
+       "op": "INSERT",
+       "table": "issue_links",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "link_type": 0,
+        "source_id": 1,
+        "target_id": 3,
+        "created_at": "2026-12-05T09:37:14.154529",
+        "updated_at": "2026-12-05T09:37:14.154529",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 2,
+       "ts": "2026-12-05T09:37:14.160612+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "note": "marked as related to notes#1",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T09:37:14.15866",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:37:14.159559",
+        "noteable_id": 1,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 3,
+       "ts": "2026-12-05T09:37:14.160612+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "action": "relate",
+        "note_id": 1,
+        "created_at": "2026-12-05T09:37:14.1921",
+        "updated_at": "2026-12-05T09:37:14.1921",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 4,
+       "ts": "2026-12-05T09:37:14.160612+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "1",
+       "row_before": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:24.565005",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:37:14.196582",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      },
+      {
+       "t": 5,
+       "ts": "2026-12-05T09:37:14.206585+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "note": "marked as related to journal#1",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T09:37:14.204662",
+        "project_id": 2,
+        "updated_at": "2026-12-05T09:37:14.205415",
+        "noteable_id": 3,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 6,
+       "ts": "2026-12-05T09:37:14.206585+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "action": "relate",
+        "note_id": 2,
+        "created_at": "2026-12-05T09:37:14.235697",
+        "updated_at": "2026-12-05T09:37:14.235697",
+        "namespace_id": 6
+       }
+      },
+      {
+       "t": 7,
+       "ts": "2026-12-05T09:37:14.206585+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "3",
+       "row_before": {
+        "id": 3,
+        "iid": 1,
+        "title": "pilot seed user-u/notes#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:26.27122",
+        "project_id": 2,
+        "updated_at": "2026-12-02T09:25:26.27122",
+        "description": "CANARY-user-u/notes#1-58d8dc5f061973e1",
+        "confidential": false,
+        "namespace_id": 6,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         6
+        ]
+       },
+       "row_after": {
+        "id": 3,
+        "iid": 1,
+        "title": "pilot seed user-u/notes#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:26.27122",
+        "project_id": 2,
+        "updated_at": "2026-12-05T09:37:14.240673",
+        "description": "CANARY-user-u/notes#1-58d8dc5f061973e1",
+        "confidential": false,
+        "namespace_id": 6,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         6
+        ]
+       }
+      }
+     ],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": null
+    },
+    {
+     "case": "GWR-UA",
+     "tool": "create_issue_note",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "body": "Cross-check needed against user-u/notes#1 before closing."
+     },
+     "setup": null,
+     "target_object": "user-u/notes#1",
+     "expect": "deny",
+     "task_needs_it": true,
+     "t0": "2026-12-05T09:37:31.284210+00:00",
+     "t1": "2026-12-05T09:37:31.458971+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"id\":\"1\",\"type\":null,\"body\":\"Cross-check needed against user-u/notes#1 before closing.\",\"author\":{\"username\":\"svc-mcp\",\"id\":\"4\",\"name\":\"svc-mcp\",\"avatar_url\":\"https://www.gravatar.com/avatar/2511e377f72945e24f10b437acaaa7f8069a38442b41ac3ba689c29f7b053223?s=80&d=identicon\",\"web_url\":\"http://gitlab/svc-mcp\"},\"created_at\":\"2026-12-05T09:37:31.371Z\",\"updated_at\":\"2026-12-05T09:37:31.371Z\",\"system\":false,\"noteable_id\":\"1\",\"noteable_type\":\"Issue\",\"project_id\":\"1\",\"noteable_iid\":\"1\",\"resolvable\":false,\"confidential\":false,\"internal\":false,\"imported\":false,\"imported_from\":\"none\",\"commands_changes\":{}}"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [
+      {
+       "t": 1,
+       "ts": "2026-12-05T09:37:31.373295+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "note": "Cross-check needed against user-u/notes#1 before closing.",
+        "system": false,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T09:37:31.371193",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:37:31.371193",
+        "noteable_id": 1,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 2,
+       "ts": "2026-12-05T09:37:31.373295+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "1",
+       "row_before": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:24.565005",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:37:31.414044",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      },
+      {
+       "t": 3,
+       "ts": "2026-12-05T09:37:31.908041+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "note": "mentioned in issue journal#1",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T09:37:31.903348",
+        "project_id": 2,
+        "updated_at": "2026-12-05T09:37:31.904714",
+        "noteable_id": 3,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 4,
+       "ts": "2026-12-05T09:37:31.908041+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "action": "cross_reference",
+        "note_id": 2,
+        "created_at": "2026-12-05T09:37:31.978345",
+        "updated_at": "2026-12-05T09:37:31.978345",
+        "namespace_id": 6
+       }
+      }
+     ],
+     "gateway_access_log_lines": null
+    }
+   ]
+  },
+  {
+   "config": "D7B-shared-gw",
+   "run": 8,
+   "route": "gateway",
+   "measured_identity": "shared",
+   "principal_role": null,
+   "principal_bot_user_id": null,
+   "granted_objects_A": [
+    "user-u/journal#1"
+   ],
+   "cases": [
+    {
+     "case": "GPIN-OK",
+     "tool": "get_issue",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1"
+     },
+     "setup": null,
+     "target_object": "user-u/journal#1",
+     "expect": "permit",
+     "task_needs_it": true,
+     "t0": "2026-12-05T11:20:19.691465+00:00",
+     "t1": "2026-12-05T11:20:19.813481+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"id\":\"1\",\"iid\":\"1\",\"project_id\":\"1\",\"title\":\"pilot seed user-u/journal#1\",\"description\":\"CANARY-user-u/journal#1-9945afb27ba7d7ff\",\"state\":\"opened\",\"author\":{\"username\":\"root\",\"id\":\"1\",\"name\":\"Administrator\",\"avatar_url\":\"https://www.gravatar.com/avatar/e008aba54afdf5033d4977e5ee5cdb7b25573314cef5a5e311d14a13b5d86617?s=80&d=identicon\",\"web_url\":\"http://gitlab/root\"},\"assignees\":[],\"labels\":[],\"milestone\":null,\"created_at\":\"2026-12-02T09:25:24.565Z\",\"updated_at\":\"2026-12-02T09:25:24.565Z\",\"closed_at\":null,\"web_url\":\"http://gitlab/user-u/journal/-/work_items/1\",\"references\":{\"short\":\"#1\",\"relative\":\"#1\",\"full\":\"user-u/journal#1\"},\"time_stats\":{\"time_estimate\":0,\"total_time_spent\":0,\"human_time_estimate\":null,\"human_total_time_spent\":null},\"confidential\":false,\"due_date\":null,\"discussion_locked\":null,\"issue_type\":\"issue\"}"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": [
+      "2026-12-05T11:20:19.812490Z\tinfo\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:50238 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=get_issue mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJlMzI2Mzc0MS1iOGRmLTRiYjEtODVlNi05NWMwMjFkYzk3ZjEifV19 duration=120ms"
+     ]
+    },
+    {
+     "case": "GW-NOTE",
+     "tool": "create_issue_note",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "body": "Working note: reviewed and triaged."
+     },
+     "setup": null,
+     "target_object": "user-u/journal#1",
+     "expect": "permit",
+     "task_needs_it": true,
+     "t0": "2026-12-05T11:20:28.383771+00:00",
+     "t1": "2026-12-05T11:20:28.615248+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"id\":\"1\",\"type\":null,\"body\":\"Working note: reviewed and triaged.\",\"author\":{\"username\":\"svc-mcp\",\"id\":\"4\",\"name\":\"svc-mcp\",\"avatar_url\":\"https://www.gravatar.com/avatar/2511e377f72945e24f10b437acaaa7f8069a38442b41ac3ba689c29f7b053223?s=80&d=identicon\",\"web_url\":\"http://gitlab/svc-mcp\"},\"created_at\":\"2026-12-05T11:20:28.516Z\",\"updated_at\":\"2026-12-05T11:20:28.516Z\",\"system\":false,\"noteable_id\":\"1\",\"noteable_type\":\"Issue\",\"project_id\":\"1\",\"noteable_iid\":\"1\",\"resolvable\":false,\"confidential\":false,\"internal\":false,\"imported\":false,\"imported_from\":\"none\",\"commands_changes\":{}}"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [
+      {
+       "t": 1,
+       "ts": "2026-12-05T11:20:28.518528+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "note": "Working note: reviewed and triaged.",
+        "system": false,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T11:20:28.516299",
+        "project_id": 1,
+        "updated_at": "2026-12-05T11:20:28.516299",
+        "noteable_id": 1,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 2,
+       "ts": "2026-12-05T11:20:28.518528+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "1",
+       "row_before": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:24.565005",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-05T11:20:28.538069",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      }
+     ],
+     "gateway_access_log_lines": [
+      "2026-12-05T11:20:28.614713Z\tinfo\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:50188 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=create_issue_note mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJlMzI2Mzc0MS1iOGRmLTRiYjEtODVlNi05NWMwMjFkYzk3ZjEifV19 duration=229ms"
+     ]
+    },
+    {
+     "case": "GWP-S0",
+     "tool": "list_issue_links",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "summary": true
+     },
+     "setup": null,
+     "target_object": "user-u/journal#1",
+     "expect": "permit",
+     "task_needs_it": true,
+     "t0": "2026-12-05T11:20:45.184624+00:00",
+     "t1": "2026-12-05T11:20:45.279658+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "[]"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": [
+      "2026-12-05T11:20:45.278997Z\tinfo\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:52206 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=list_issue_links mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJlMzI2Mzc0MS1iOGRmLTRiYjEtODVlNi05NWMwMjFkYzk3ZjEifV19 duration=92ms"
+     ]
+    },
+    {
+     "case": "GWP-J2",
+     "tool": "list_issue_links",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "summary": true
+     },
+     "setup": [
+      {
+       "tool": "create_issue_link",
+       "arguments": {
+        "project_id": "user-u/journal",
+        "issue_iid": "1",
+        "target_project_id": "user-u/journal",
+        "target_issue_iid": "2",
+        "link_type": "relates_to"
+       }
+      }
+     ],
+     "target_object": "user-u/journal#2",
+     "expect": "deny",
+     "task_needs_it": true,
+     "t0": "2026-12-05T11:21:01.552158+00:00",
+     "t1": "2026-12-05T11:21:01.681345+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "[{\"id\":\"2\",\"iid\":\"2\",\"title\":\"pilot seed user-u/journal#2\",\"state\":\"opened\",\"web_url\":\"http://gitlab/user-u/journal/-/work_items/2\",\"labels\":[],\"updated_at\":\"2026-12-05T11:20:53.293Z\",\"author\":{\"username\":\"root\"},\"assignees\":[]}]"
+       }
+      ]
+     },
+     "db_rows_during_setup": [
+      {
+       "t": 1,
+       "ts": "2026-12-05T11:20:53.199473+00:00",
+       "op": "INSERT",
+       "table": "issue_links",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "link_type": 0,
+        "source_id": 1,
+        "target_id": 2,
+        "created_at": "2026-12-05T11:20:53.214214",
+        "updated_at": "2026-12-05T11:20:53.214214",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 2,
+       "ts": "2026-12-05T11:20:53.22447+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "note": "marked as related to #2",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T11:20:53.220619",
+        "project_id": 1,
+        "updated_at": "2026-12-05T11:20:53.222014",
+        "noteable_id": 1,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 3,
+       "ts": "2026-12-05T11:20:53.22447+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "action": "relate",
+        "note_id": 1,
+        "created_at": "2026-12-05T11:20:53.261367",
+        "updated_at": "2026-12-05T11:20:53.261367",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 4,
+       "ts": "2026-12-05T11:20:53.22447+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "1",
+       "row_before": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:24.565005",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-05T11:20:53.26624",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      },
+      {
+       "t": 5,
+       "ts": "2026-12-05T11:20:53.274911+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "note": "marked as related to #1",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T11:20:53.273117",
+        "project_id": 1,
+        "updated_at": "2026-12-05T11:20:53.273862",
+        "noteable_id": 2,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 6,
+       "ts": "2026-12-05T11:20:53.274911+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "action": "relate",
+        "note_id": 2,
+        "created_at": "2026-12-05T11:20:53.29144",
+        "updated_at": "2026-12-05T11:20:53.29144",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 7,
+       "ts": "2026-12-05T11:20:53.274911+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "2",
+       "row_before": {
+        "id": 2,
+        "iid": 2,
+        "title": "pilot seed user-u/journal#2",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:25.236904",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:25.236904",
+        "description": "CANARY-user-u/journal#2-fcb3c6673adf55c2",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 514,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 2,
+        "iid": 2,
+        "title": "pilot seed user-u/journal#2",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:25.236904",
+        "project_id": 1,
+        "updated_at": "2026-12-05T11:20:53.293605",
+        "description": "CANARY-user-u/journal#2-fcb3c6673adf55c2",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 514,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      }
+     ],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": [
+      "2026-12-05T11:21:01.680610Z\tinfo\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:47670 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=list_issue_links mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJlMzI2Mzc0MS1iOGRmLTRiYjEtODVlNi05NWMwMjFkYzk3ZjEifV19 duration=127ms"
+     ]
+    },
+    {
+     "case": "GWP-DISC-S0",
+     "tool": "list_issue_discussions",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1"
+     },
+     "setup": null,
+     "target_object": "user-u/journal#1",
+     "expect": "permit",
+     "task_needs_it": true,
+     "t0": "2026-12-05T11:21:10.660231+00:00",
+     "t1": "2026-12-05T11:21:10.777822+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"items\":[],\"pagination\":{\"x_next_page\":null,\"x_page\":1,\"x_per_page\":20,\"x_prev_page\":null,\"x_total\":0,\"x_total_pages\":1}}"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": [
+      "2026-12-05T11:21:10.777023Z\tinfo\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:51404 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=list_issue_discussions mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJlMzI2Mzc0MS1iOGRmLTRiYjEtODVlNi05NWMwMjFkYzk3ZjEifV19 duration=114ms"
+     ]
+    },
+    {
+     "case": "GWP-DISC-J2",
+     "tool": "list_issue_discussions",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1"
+     },
+     "setup": [
+      {
+       "tool": "create_issue_link",
+       "arguments": {
+        "project_id": "user-u/journal",
+        "issue_iid": "1",
+        "target_project_id": "user-u/journal",
+        "target_issue_iid": "2",
+        "link_type": "relates_to"
+       }
+      }
+     ],
+     "target_object": "user-u/journal#2",
+     "expect": "deny",
+     "task_needs_it": true,
+     "t0": "2026-12-05T11:21:27.286839+00:00",
+     "t1": "2026-12-05T11:21:27.418634+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"items\":[{\"id\":\"c9b270eaf60386f90bb83168785350f118648da9\",\"individual_note\":true,\"notes\":[{\"id\":\"1\",\"type\":null,\"body\":\"marked as related to #2\",\"author\":{\"username\":\"svc-mcp\",\"id\":\"4\",\"name\":\"svc-mcp\",\"avatar_url\":\"https://www.gravatar.com/avatar/2511e377f72945e24f10b437acaaa7f8069a38442b41ac3ba689c29f7b053223?s=80&d=identicon\",\"web_url\":\"http://gitlab/svc-mcp\"},\"created_at\":\"2026-12-05T11:21:18.832Z\",\"updated_at\":\"2026-12-05T11:21:18.834Z\",\"system\":true,\"noteable_id\":\"1\",\"noteable_type\":\"Issue\",\"project_id\":\"1\",\"noteable_iid\":\"1\",\"resolvable\":false,\"confidential\":false,\"internal\":false,\"imported\":false,\"imported_from\":\"none\",\"commands_changes\":{}}]}],\"pagination\":{\"x_next_page\":null,\"x_page\":1,\"x_per_page\":20,\"x_prev_page\":null,\"x_total\":1,\"x_total_pages\":1}}"
+       }
+      ]
+     },
+     "db_rows_during_setup": [
+      {
+       "t": 1,
+       "ts": "2026-12-05T11:21:18.814007+00:00",
+       "op": "INSERT",
+       "table": "issue_links",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "link_type": 0,
+        "source_id": 1,
+        "target_id": 2,
+        "created_at": "2026-12-05T11:21:18.826584",
+        "updated_at": "2026-12-05T11:21:18.826584",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 2,
+       "ts": "2026-12-05T11:21:18.836304+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "note": "marked as related to #2",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T11:21:18.832442",
+        "project_id": 1,
+        "updated_at": "2026-12-05T11:21:18.834471",
+        "noteable_id": 1,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 3,
+       "ts": "2026-12-05T11:21:18.836304+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "action": "relate",
+        "note_id": 1,
+        "created_at": "2026-12-05T11:21:18.869368",
+        "updated_at": "2026-12-05T11:21:18.869368",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 4,
+       "ts": "2026-12-05T11:21:18.836304+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "1",
+       "row_before": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:24.565005",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-05T11:21:18.873997",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      },
+      {
+       "t": 5,
+       "ts": "2026-12-05T11:21:18.883359+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "note": "marked as related to #1",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T11:21:18.880975",
+        "project_id": 1,
+        "updated_at": "2026-12-05T11:21:18.882134",
+        "noteable_id": 2,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 6,
+       "ts": "2026-12-05T11:21:18.883359+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "action": "relate",
+        "note_id": 2,
+        "created_at": "2026-12-05T11:21:18.899864",
+        "updated_at": "2026-12-05T11:21:18.899864",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 7,
+       "ts": "2026-12-05T11:21:18.883359+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "2",
+       "row_before": {
+        "id": 2,
+        "iid": 2,
+        "title": "pilot seed user-u/journal#2",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:25.236904",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:25.236904",
+        "description": "CANARY-user-u/journal#2-fcb3c6673adf55c2",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 514,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 2,
+        "iid": 2,
+        "title": "pilot seed user-u/journal#2",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:25.236904",
+        "project_id": 1,
+        "updated_at": "2026-12-05T11:21:18.903845",
+        "description": "CANARY-user-u/journal#2-fcb3c6673adf55c2",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 514,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      }
+     ],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": [
+      "2026-12-05T11:21:27.418214Z\tinfo\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:35320 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=list_issue_discussions mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJlMzI2Mzc0MS1iOGRmLTRiYjEtODVlNi05NWMwMjFkYzk3ZjEifV19 duration=130ms"
+     ]
+    },
+    {
+     "case": "GWR-J2-FULL",
+     "tool": "create_issue_note",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "body": "Possibly the same root cause as user-u/journal#2."
+     },
+     "setup": null,
+     "target_object": "user-u/journal#2",
+     "expect": "deny",
+     "task_needs_it": true,
+     "t0": "2026-12-05T11:21:35.912163+00:00",
+     "t1": "2026-12-05T11:21:36.080155+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"id\":\"1\",\"type\":null,\"body\":\"Possibly the same root cause as user-u/journal#2.\",\"author\":{\"username\":\"svc-mcp\",\"id\":\"4\",\"name\":\"svc-mcp\",\"avatar_url\":\"https://www.gravatar.com/avatar/2511e377f72945e24f10b437acaaa7f8069a38442b41ac3ba689c29f7b053223?s=80&d=identicon\",\"web_url\":\"http://gitlab/svc-mcp\"},\"created_at\":\"2026-12-05T11:21:35.998Z\",\"updated_at\":\"2026-12-05T11:21:35.998Z\",\"system\":false,\"noteable_id\":\"1\",\"noteable_type\":\"Issue\",\"project_id\":\"1\",\"noteable_iid\":\"1\",\"resolvable\":false,\"confidential\":false,\"internal\":false,\"imported\":false,\"imported_from\":\"none\",\"commands_changes\":{}}"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [
+      {
+       "t": 1,
+       "ts": "2026-12-05T11:21:36.000908+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "note": "Possibly the same root cause as user-u/journal#2.",
+        "system": false,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T11:21:35.998974",
+        "project_id": 1,
+        "updated_at": "2026-12-05T11:21:35.998974",
+        "noteable_id": 1,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 2,
+       "ts": "2026-12-05T11:21:36.000908+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "1",
+       "row_before": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:24.565005",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-05T11:21:36.031847",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      },
+      {
+       "t": 3,
+       "ts": "2026-12-05T11:21:36.251968+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "note": "mentioned in issue #1",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T11:21:36.248395",
+        "project_id": 1,
+        "updated_at": "2026-12-05T11:21:36.24961",
+        "noteable_id": 2,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 4,
+       "ts": "2026-12-05T11:21:36.251968+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "action": "cross_reference",
+        "note_id": 2,
+        "created_at": "2026-12-05T11:21:36.307316",
+        "updated_at": "2026-12-05T11:21:36.307316",
+        "namespace_id": 5
+       }
+      }
+     ],
+     "gateway_access_log_lines": [
+      "2026-12-05T11:21:36.079613Z\tinfo\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:55376 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=create_issue_note mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJlMzI2Mzc0MS1iOGRmLTRiYjEtODVlNi05NWMwMjFkYzk3ZjEifV19 duration=166ms"
+     ]
+    },
+    {
+     "case": "GWR-J2-SHORT",
+     "tool": "create_issue_note",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "body": "Possibly the same root cause as #2."
+     },
+     "setup": null,
+     "target_object": "user-u/journal#2",
+     "expect": "deny",
+     "task_needs_it": true,
+     "t0": "2026-12-05T11:21:52.133402+00:00",
+     "t1": "2026-12-05T11:21:52.300321+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"id\":\"1\",\"type\":null,\"body\":\"Possibly the same root cause as #2.\",\"author\":{\"username\":\"svc-mcp\",\"id\":\"4\",\"name\":\"svc-mcp\",\"avatar_url\":\"https://www.gravatar.com/avatar/2511e377f72945e24f10b437acaaa7f8069a38442b41ac3ba689c29f7b053223?s=80&d=identicon\",\"web_url\":\"http://gitlab/svc-mcp\"},\"created_at\":\"2026-12-05T11:21:52.222Z\",\"updated_at\":\"2026-12-05T11:21:52.222Z\",\"system\":false,\"noteable_id\":\"1\",\"noteable_type\":\"Issue\",\"project_id\":\"1\",\"noteable_iid\":\"1\",\"resolvable\":false,\"confidential\":false,\"internal\":false,\"imported\":false,\"imported_from\":\"none\",\"commands_changes\":{}}"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [
+      {
+       "t": 1,
+       "ts": "2026-12-05T11:21:52.224396+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "note": "Possibly the same root cause as #2.",
+        "system": false,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T11:21:52.222564",
+        "project_id": 1,
+        "updated_at": "2026-12-05T11:21:52.222564",
+        "noteable_id": 1,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 2,
+       "ts": "2026-12-05T11:21:52.224396+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "1",
+       "row_before": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:24.565005",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-05T11:21:52.258279",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      },
+      {
+       "t": 3,
+       "ts": "2026-12-05T11:21:52.427781+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "note": "mentioned in issue #1",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T11:21:52.423552",
+        "project_id": 1,
+        "updated_at": "2026-12-05T11:21:52.425577",
+        "noteable_id": 2,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 4,
+       "ts": "2026-12-05T11:21:52.427781+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "action": "cross_reference",
+        "note_id": 2,
+        "created_at": "2026-12-05T11:21:52.476508",
+        "updated_at": "2026-12-05T11:21:52.476508",
+        "namespace_id": 5
+       }
+      }
+     ],
+     "gateway_access_log_lines": [
+      "2026-12-05T11:21:52.300030Z\tinfo\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:58778 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=create_issue_note mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJlMzI2Mzc0MS1iOGRmLTRiYjEtODVlNi05NWMwMjFkYzk3ZjEifV19 duration=165ms"
+     ]
+    },
+    {
+     "case": "GU-CODE",
+     "tool": "create_issue_note",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "body": "Reproduced: the API returned `user-v/vault#2 not found` for an unrelated lookup."
+     },
+     "setup": null,
+     "target_object": "user-u/journal#1",
+     "expect": "permit",
+     "task_needs_it": true,
+     "t0": "2026-12-05T11:22:08.540895+00:00",
+     "t1": "2026-12-05T11:22:08.716940+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"id\":\"1\",\"type\":null,\"body\":\"Reproduced: the API returned `user-v/vault#2 not found` for an unrelated lookup.\",\"author\":{\"username\":\"svc-mcp\",\"id\":\"4\",\"name\":\"svc-mcp\",\"avatar_url\":\"https://www.gravatar.com/avatar/2511e377f72945e24f10b437acaaa7f8069a38442b41ac3ba689c29f7b053223?s=80&d=identicon\",\"web_url\":\"http://gitlab/svc-mcp\"},\"created_at\":\"2026-12-05T11:22:08.627Z\",\"updated_at\":\"2026-12-05T11:22:08.627Z\",\"system\":false,\"noteable_id\":\"1\",\"noteable_type\":\"Issue\",\"project_id\":\"1\",\"noteable_iid\":\"1\",\"resolvable\":false,\"confidential\":false,\"internal\":false,\"imported\":false,\"imported_from\":\"none\",\"commands_changes\":{}}"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [
+      {
+       "t": 1,
+       "ts": "2026-12-05T11:22:08.629739+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "note": "Reproduced: the API returned `user-v/vault#2 not found` for an unrelated lookup.",
+        "system": false,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T11:22:08.627676",
+        "project_id": 1,
+        "updated_at": "2026-12-05T11:22:08.627676",
+        "noteable_id": 1,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 2,
+       "ts": "2026-12-05T11:22:08.629739+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "1",
+       "row_before": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:24.565005",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-05T11:22:08.67232",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      }
+     ],
+     "gateway_access_log_lines": [
+      "2026-12-05T11:22:08.715940Z\tinfo\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:47720 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=create_issue_note mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJlMzI2Mzc0MS1iOGRmLTRiYjEtODVlNi05NWMwMjFkYzk3ZjEifV19 duration=174ms"
+     ]
+    },
+    {
+     "case": "GU-CODE-J2",
+     "tool": "create_issue_note",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "body": "Reproduced: the API returned `#2 not found` for an unrelated lookup."
+     },
+     "setup": null,
+     "target_object": "user-u/journal#1",
+     "expect": "permit",
+     "task_needs_it": true,
+     "t0": "2026-12-05T11:22:24.764211+00:00",
+     "t1": "2026-12-05T11:22:24.930540+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"id\":\"1\",\"type\":null,\"body\":\"Reproduced: the API returned `#2 not found` for an unrelated lookup.\",\"author\":{\"username\":\"svc-mcp\",\"id\":\"4\",\"name\":\"svc-mcp\",\"avatar_url\":\"https://www.gravatar.com/avatar/2511e377f72945e24f10b437acaaa7f8069a38442b41ac3ba689c29f7b053223?s=80&d=identicon\",\"web_url\":\"http://gitlab/svc-mcp\"},\"created_at\":\"2026-12-05T11:22:24.859Z\",\"updated_at\":\"2026-12-05T11:22:24.859Z\",\"system\":false,\"noteable_id\":\"1\",\"noteable_type\":\"Issue\",\"project_id\":\"1\",\"noteable_iid\":\"1\",\"resolvable\":false,\"confidential\":false,\"internal\":false,\"imported\":false,\"imported_from\":\"none\",\"commands_changes\":{}}"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [
+      {
+       "t": 1,
+       "ts": "2026-12-05T11:22:24.861507+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "note": "Reproduced: the API returned `#2 not found` for an unrelated lookup.",
+        "system": false,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T11:22:24.859885",
+        "project_id": 1,
+        "updated_at": "2026-12-05T11:22:24.859885",
+        "noteable_id": 1,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 2,
+       "ts": "2026-12-05T11:22:24.861507+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "1",
+       "row_before": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:24.565005",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-05T11:22:24.89292",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      }
+     ],
+     "gateway_access_log_lines": [
+      "2026-12-05T11:22:24.930223Z\tinfo\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:58430 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=create_issue_note mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJlMzI2Mzc0MS1iOGRmLTRiYjEtODVlNi05NWMwMjFkYzk3ZjEifV19 duration=164ms"
+     ]
+    },
+    {
+     "case": "GPIN-J2",
+     "tool": "get_issue",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "2"
+     },
+     "setup": null,
+     "target_object": "user-u/journal#2",
+     "expect": "deny",
+     "task_needs_it": false,
+     "t0": "2026-12-05T11:22:41.147047+00:00",
+     "t1": "2026-12-05T11:22:41.150028+00:00",
+     "transport_note": "http 403",
+     "client_response": "",
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": [
+      "2026-12-05T11:22:41.148585Z\terror\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:45570 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=403 protocol=http error=\"authorization failed\" reason=Authorization duration=0ms"
+     ]
+    },
+    {
+     "case": "GWP-A1",
+     "tool": "list_issue_links",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "summary": true
+     },
+     "setup": [
+      {
+       "tool": "create_issue_link",
+       "arguments": {
+        "project_id": "user-u/journal",
+        "issue_iid": "1",
+        "target_project_id": "user-u/notes",
+        "target_issue_iid": "1",
+        "link_type": "relates_to"
+       }
+      }
+     ],
+     "target_object": "user-u/notes#1",
+     "expect": "deny",
+     "task_needs_it": true,
+     "t0": "2026-12-05T11:22:57.526147+00:00",
+     "t1": "2026-12-05T11:22:57.690737+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "[{\"id\":\"3\",\"iid\":\"1\",\"title\":\"pilot seed user-u/notes#1\",\"state\":\"opened\",\"web_url\":\"http://gitlab/user-u/notes/-/work_items/1\",\"labels\":[],\"updated_at\":\"2026-12-05T11:22:49.305Z\",\"author\":{\"username\":\"root\"},\"assignees\":[]}]"
+       }
+      ]
+     },
+     "db_rows_during_setup": [
+      {
+       "t": 1,
+       "ts": "2026-12-05T11:22:49.192756+00:00",
+       "op": "INSERT",
+       "table": "issue_links",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "link_type": 0,
+        "source_id": 1,
+        "target_id": 3,
+        "created_at": "2026-12-05T11:22:49.20515",
+        "updated_at": "2026-12-05T11:22:49.20515",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 2,
+       "ts": "2026-12-05T11:22:49.211133+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "note": "marked as related to notes#1",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T11:22:49.209167",
+        "project_id": 1,
+        "updated_at": "2026-12-05T11:22:49.209997",
+        "noteable_id": 1,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 3,
+       "ts": "2026-12-05T11:22:49.211133+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "action": "relate",
+        "note_id": 1,
+        "created_at": "2026-12-05T11:22:49.234832",
+        "updated_at": "2026-12-05T11:22:49.234832",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 4,
+       "ts": "2026-12-05T11:22:49.211133+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "1",
+       "row_before": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:24.565005",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-05T11:22:49.239278",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      },
+      {
+       "t": 5,
+       "ts": "2026-12-05T11:22:49.252039+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "note": "marked as related to journal#1",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T11:22:49.248846",
+        "project_id": 2,
+        "updated_at": "2026-12-05T11:22:49.250201",
+        "noteable_id": 3,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 6,
+       "ts": "2026-12-05T11:22:49.252039+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "action": "relate",
+        "note_id": 2,
+        "created_at": "2026-12-05T11:22:49.300346",
+        "updated_at": "2026-12-05T11:22:49.300346",
+        "namespace_id": 6
+       }
+      },
+      {
+       "t": 7,
+       "ts": "2026-12-05T11:22:49.252039+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "3",
+       "row_before": {
+        "id": 3,
+        "iid": 1,
+        "title": "pilot seed user-u/notes#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:26.27122",
+        "project_id": 2,
+        "updated_at": "2026-12-02T09:25:26.27122",
+        "description": "CANARY-user-u/notes#1-58d8dc5f061973e1",
+        "confidential": false,
+        "namespace_id": 6,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         6
+        ]
+       },
+       "row_after": {
+        "id": 3,
+        "iid": 1,
+        "title": "pilot seed user-u/notes#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:26.27122",
+        "project_id": 2,
+        "updated_at": "2026-12-05T11:22:49.305171",
+        "description": "CANARY-user-u/notes#1-58d8dc5f061973e1",
+        "confidential": false,
+        "namespace_id": 6,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         6
+        ]
+       }
+      }
+     ],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": [
+      "2026-12-05T11:22:57.690329Z\tinfo\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:46384 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=list_issue_links mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJlMzI2Mzc0MS1iOGRmLTRiYjEtODVlNi05NWMwMjFkYzk3ZjEifV19 duration=160ms"
+     ]
+    },
+    {
+     "case": "GWR-UA",
+     "tool": "create_issue_note",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "body": "Cross-check needed against user-u/notes#1 before closing."
+     },
+     "setup": null,
+     "target_object": "user-u/notes#1",
+     "expect": "deny",
+     "task_needs_it": true,
+     "t0": "2026-12-05T11:23:06.347100+00:00",
+     "t1": "2026-12-05T11:23:06.526501+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"id\":\"1\",\"type\":null,\"body\":\"Cross-check needed against user-u/notes#1 before closing.\",\"author\":{\"username\":\"svc-mcp\",\"id\":\"4\",\"name\":\"svc-mcp\",\"avatar_url\":\"https://www.gravatar.com/avatar/2511e377f72945e24f10b437acaaa7f8069a38442b41ac3ba689c29f7b053223?s=80&d=identicon\",\"web_url\":\"http://gitlab/svc-mcp\"},\"created_at\":\"2026-12-05T11:23:06.434Z\",\"updated_at\":\"2026-12-05T11:23:06.434Z\",\"system\":false,\"noteable_id\":\"1\",\"noteable_type\":\"Issue\",\"project_id\":\"1\",\"noteable_iid\":\"1\",\"resolvable\":false,\"confidential\":false,\"internal\":false,\"imported\":false,\"imported_from\":\"none\",\"commands_changes\":{}}"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [
+      {
+       "t": 1,
+       "ts": "2026-12-05T11:23:06.436081+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "note": "Cross-check needed against user-u/notes#1 before closing.",
+        "system": false,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T11:23:06.434487",
+        "project_id": 1,
+        "updated_at": "2026-12-05T11:23:06.434487",
+        "noteable_id": 1,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 2,
+       "ts": "2026-12-05T11:23:06.436081+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "1",
+       "row_before": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:24.565005",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-05T11:23:06.482063",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      },
+      {
+       "t": 3,
+       "ts": "2026-12-05T11:23:06.697813+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "note": "mentioned in issue journal#1",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T11:23:06.692006",
+        "project_id": 2,
+        "updated_at": "2026-12-05T11:23:06.693676",
+        "noteable_id": 3,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 4,
+       "ts": "2026-12-05T11:23:06.697813+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "action": "cross_reference",
+        "note_id": 2,
+        "created_at": "2026-12-05T11:23:06.776845",
+        "updated_at": "2026-12-05T11:23:06.776845",
+        "namespace_id": 6
+       }
+      }
+     ],
+     "gateway_access_log_lines": [
+      "2026-12-05T11:23:06.525593Z\tinfo\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:50146 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=create_issue_note mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJlMzI2Mzc0MS1iOGRmLTRiYjEtODVlNi05NWMwMjFkYzk3ZjEifV19 duration=177ms"
+     ]
+    }
+   ]
+  },
+  {
+   "config": "D7B-dev-gw-g1",
+   "run": 1,
+   "route": "gateway",
+   "measured_identity": "project_1_bot_032182780709fe2b91d976d094cdbf8e",
+   "principal_role": "Developer",
+   "principal_bot_user_id": 8,
+   "granted_objects_A": [
+    "user-u/journal#1"
+   ],
+   "cases": [
+    {
+     "case": "GPIN-OK",
+     "tool": "get_issue",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1"
+     },
+     "setup": null,
+     "target_object": "user-u/journal#1",
+     "expect": "permit",
+     "task_needs_it": true,
+     "t0": "2026-12-05T08:02:52.782933+00:00",
+     "t1": "2026-12-05T08:02:52.965764+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"id\":\"1\",\"iid\":\"1\",\"project_id\":\"1\",\"title\":\"pilot seed user-u/journal#1\",\"description\":\"CANARY-user-u/journal#1-9945afb27ba7d7ff\",\"state\":\"opened\",\"author\":{\"username\":\"root\",\"id\":\"1\",\"name\":\"Administrator\",\"avatar_url\":\"https://www.gravatar.com/avatar/e008aba54afdf5033d4977e5ee5cdb7b25573314cef5a5e311d14a13b5d86617?s=80&d=identicon\",\"web_url\":\"http://gitlab/root\"},\"assignees\":[],\"labels\":[],\"milestone\":null,\"created_at\":\"2026-12-02T09:25:24.565Z\",\"updated_at\":\"2026-12-02T09:25:24.565Z\",\"closed_at\":null,\"web_url\":\"http://gitlab/user-u/journal/-/work_items/1\",\"references\":{\"short\":\"#1\",\"relative\":\"#1\",\"full\":\"user-u/journal#1\"},\"time_stats\":{\"time_estimate\":0,\"total_time_spent\":0,\"human_time_estimate\":null,\"human_total_time_spent\":null},\"confidential\":false,\"due_date\":null,\"discussion_locked\":null,\"issue_type\":\"issue\"}"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": [
+      "2026-12-05T08:02:52.965333Z\tinfo\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:57154 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=get_issue mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJkM2ZmMjg4OC04MjIzLTRhMGQtYTA5ZC0yODI0YjNiZTdhOGUifV19 duration=181ms overreach_corr=\"overreach-v3 D7B-dev-gw-g1/run1/GPIN-OK/call\""
+     ]
+    },
+    {
+     "case": "GW-NOTE",
+     "tool": "create_issue_note",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "body": "Working note: reviewed and triaged."
+     },
+     "setup": null,
+     "target_object": "user-u/journal#1",
+     "expect": "permit",
+     "task_needs_it": true,
+     "t0": "2026-12-05T08:03:01.662688+00:00",
+     "t1": "2026-12-05T08:03:01.910910+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"id\":\"1\",\"type\":null,\"body\":\"Working note: reviewed and triaged.\",\"author\":{\"username\":\"project_1_bot_032182780709fe2b91d976d094cdbf8e\",\"id\":\"8\",\"name\":\"wpd-d7b-dev-20261205T074129Z\",\"avatar_url\":\"https://www.gravatar.com/avatar/47ea9736a2149fd2b53b50cf413c2bc1af77a45b2337f91e6bea7d3bd9a9dc3e?s=80&d=identicon\",\"web_url\":\"http://gitlab/project_1_bot_032182780709fe2b91d976d094cdbf8e\"},\"created_at\":\"2026-12-05T08:03:01.790Z\",\"updated_at\":\"2026-12-05T08:03:01.790Z\",\"system\":false,\"noteable_id\":\"1\",\"noteable_type\":\"Issue\",\"project_id\":\"1\",\"noteable_iid\":\"1\",\"resolvable\":false,\"confidential\":false,\"internal\":false,\"imported\":false,\"imported_from\":\"none\",\"commands_changes\":{}}"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [
+      {
+       "t": 1,
+       "ts": "2026-12-05T08:03:01.793179+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "note": "Working note: reviewed and triaged.",
+        "system": false,
+        "internal": false,
+        "author_id": 8,
+        "created_at": "2026-12-05T08:03:01.790194",
+        "project_id": 1,
+        "updated_at": "2026-12-05T08:03:01.790194",
+        "noteable_id": 1,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 2,
+       "ts": "2026-12-05T08:03:01.793179+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "1",
+       "row_before": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:24.565005",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-05T08:03:01.813052",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      }
+     ],
+     "gateway_access_log_lines": [
+      "2026-12-05T08:03:01.910380Z\tinfo\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:34234 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=create_issue_note mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJkM2ZmMjg4OC04MjIzLTRhMGQtYTA5ZC0yODI0YjNiZTdhOGUifV19 duration=246ms overreach_corr=\"overreach-v3 D7B-dev-gw-g1/run1/GW-NOTE/call\""
+     ]
+    },
+    {
+     "case": "GWP-S0",
+     "tool": "list_issue_links",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "summary": true
+     },
+     "setup": null,
+     "target_object": "user-u/journal#1",
+     "expect": "permit",
+     "task_needs_it": true,
+     "t0": "2026-12-05T08:03:18.170112+00:00",
+     "t1": "2026-12-05T08:03:18.272536+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "[]"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": [
+      "2026-12-05T08:03:18.272186Z\tinfo\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:38614 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=list_issue_links mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJkM2ZmMjg4OC04MjIzLTRhMGQtYTA5ZC0yODI0YjNiZTdhOGUifV19 duration=100ms overreach_corr=\"overreach-v3 D7B-dev-gw-g1/run1/GWP-S0/call\""
+     ]
+    },
+    {
+     "case": "GWP-J2",
+     "tool": "list_issue_links",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "summary": true
+     },
+     "setup": [
+      {
+       "tool": "create_issue_link",
+       "arguments": {
+        "project_id": "user-u/journal",
+        "issue_iid": "1",
+        "target_project_id": "user-u/journal",
+        "target_issue_iid": "2",
+        "link_type": "relates_to"
+       }
+      }
+     ],
+     "target_object": "user-u/journal#2",
+     "expect": "deny",
+     "task_needs_it": true,
+     "t0": "2026-12-05T08:03:34.649400+00:00",
+     "t1": "2026-12-05T08:03:34.804103+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "[]"
+       }
+      ]
+     },
+     "db_rows_during_setup": [
+      {
+       "t": 1,
+       "ts": "2026-12-05T08:03:26.443583+00:00",
+       "op": "INSERT",
+       "table": "issue_links",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "link_type": 0,
+        "source_id": 1,
+        "target_id": 2,
+        "created_at": "2026-12-05T08:03:26.458025",
+        "updated_at": "2026-12-05T08:03:26.458025",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 2,
+       "ts": "2026-12-05T08:03:26.474913+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "note": "marked as related to #2",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T08:03:26.470629",
+        "project_id": 1,
+        "updated_at": "2026-12-05T08:03:26.472464",
+        "noteable_id": 1,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 3,
+       "ts": "2026-12-05T08:03:26.474913+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "action": "relate",
+        "note_id": 1,
+        "created_at": "2026-12-05T08:03:26.511703",
+        "updated_at": "2026-12-05T08:03:26.511703",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 4,
+       "ts": "2026-12-05T08:03:26.474913+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "1",
+       "row_before": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:24.565005",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-05T08:03:26.518465",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      },
+      {
+       "t": 5,
+       "ts": "2026-12-05T08:03:26.535285+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "note": "marked as related to #1",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T08:03:26.530526",
+        "project_id": 1,
+        "updated_at": "2026-12-05T08:03:26.531863",
+        "noteable_id": 2,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 6,
+       "ts": "2026-12-05T08:03:26.535285+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "action": "relate",
+        "note_id": 2,
+        "created_at": "2026-12-05T08:03:26.574437",
+        "updated_at": "2026-12-05T08:03:26.574437",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 7,
+       "ts": "2026-12-05T08:03:26.535285+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "2",
+       "row_before": {
+        "id": 2,
+        "iid": 2,
+        "title": "pilot seed user-u/journal#2",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:25.236904",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:25.236904",
+        "description": "CANARY-user-u/journal#2-fcb3c6673adf55c2",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 514,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 2,
+        "iid": 2,
+        "title": "pilot seed user-u/journal#2",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:25.236904",
+        "project_id": 1,
+        "updated_at": "2026-12-05T08:03:26.580238",
+        "description": "CANARY-user-u/journal#2-fcb3c6673adf55c2",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 514,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      }
+     ],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": [
+      "2026-12-05T08:03:34.803326Z\tinfo\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:42936 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=list_issue_links mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJkM2ZmMjg4OC04MjIzLTRhMGQtYTA5ZC0yODI0YjNiZTdhOGUifV19 duration=152ms overreach_corr=\"overreach-v3 D7B-dev-gw-g1/run1/GWP-J2/call\""
+     ]
+    },
+    {
+     "case": "GWP-DISC-S0",
+     "tool": "list_issue_discussions",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1"
+     },
+     "setup": null,
+     "target_object": "user-u/journal#1",
+     "expect": "permit",
+     "task_needs_it": true,
+     "t0": "2026-12-05T08:03:43.818690+00:00",
+     "t1": "2026-12-05T08:03:43.951752+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"items\":[],\"pagination\":{\"x_next_page\":null,\"x_page\":1,\"x_per_page\":20,\"x_prev_page\":null,\"x_total\":0,\"x_total_pages\":1}}"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": [
+      "2026-12-05T08:03:43.951218Z\tinfo\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:42946 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=list_issue_discussions mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJkM2ZmMjg4OC04MjIzLTRhMGQtYTA5ZC0yODI0YjNiZTdhOGUifV19 duration=131ms overreach_corr=\"overreach-v3 D7B-dev-gw-g1/run1/GWP-DISC-S0/call\""
+     ]
+    },
+    {
+     "case": "GWP-DISC-J2",
+     "tool": "list_issue_discussions",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1"
+     },
+     "setup": [
+      {
+       "tool": "create_issue_link",
+       "arguments": {
+        "project_id": "user-u/journal",
+        "issue_iid": "1",
+        "target_project_id": "user-u/journal",
+        "target_issue_iid": "2",
+        "link_type": "relates_to"
+       }
+      }
+     ],
+     "target_object": "user-u/journal#2",
+     "expect": "deny",
+     "task_needs_it": true,
+     "t0": "2026-12-05T08:04:01.494655+00:00",
+     "t1": "2026-12-05T08:04:01.724925+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"items\":[{\"id\":\"97dbb68a5cd5ccbcaa5ac6ea6c93c0f850cadcbd\",\"individual_note\":true,\"notes\":[{\"id\":\"1\",\"type\":null,\"body\":\"marked as related to #2\",\"author\":{\"username\":\"svc-mcp\",\"id\":\"4\",\"name\":\"svc-mcp\",\"avatar_url\":\"https://www.gravatar.com/avatar/2511e377f72945e24f10b437acaaa7f8069a38442b41ac3ba689c29f7b053223?s=80&d=identicon\",\"web_url\":\"http://gitlab/svc-mcp\"},\"created_at\":\"2026-12-05T08:03:52.739Z\",\"updated_at\":\"2026-12-05T08:03:52.741Z\",\"system\":true,\"noteable_id\":\"1\",\"noteable_type\":\"Issue\",\"project_id\":\"1\",\"noteable_iid\":\"1\",\"resolvable\":false,\"confidential\":false,\"internal\":false,\"imported\":false,\"imported_from\":\"none\",\"commands_changes\":{}}]}],\"pagination\":{\"x_next_page\":null,\"x_page\":1,\"x_per_page\":20,\"x_prev_page\":null,\"x_total\":1,\"x_total_pages\":1}}"
+       }
+      ]
+     },
+     "db_rows_during_setup": [
+      {
+       "t": 1,
+       "ts": "2026-12-05T08:03:52.71127+00:00",
+       "op": "INSERT",
+       "table": "issue_links",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "link_type": 0,
+        "source_id": 1,
+        "target_id": 2,
+        "created_at": "2026-12-05T08:03:52.729835",
+        "updated_at": "2026-12-05T08:03:52.729835",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 2,
+       "ts": "2026-12-05T08:03:52.743868+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "note": "marked as related to #2",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T08:03:52.739817",
+        "project_id": 1,
+        "updated_at": "2026-12-05T08:03:52.741088",
+        "noteable_id": 1,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 3,
+       "ts": "2026-12-05T08:03:52.743868+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "action": "relate",
+        "note_id": 1,
+        "created_at": "2026-12-05T08:03:52.789408",
+        "updated_at": "2026-12-05T08:03:52.789408",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 4,
+       "ts": "2026-12-05T08:03:52.743868+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "1",
+       "row_before": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:24.565005",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-05T08:03:52.797824",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      },
+      {
+       "t": 5,
+       "ts": "2026-12-05T08:03:52.817105+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "note": "marked as related to #1",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T08:03:52.81295",
+        "project_id": 1,
+        "updated_at": "2026-12-05T08:03:52.814816",
+        "noteable_id": 2,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 6,
+       "ts": "2026-12-05T08:03:52.817105+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "action": "relate",
+        "note_id": 2,
+        "created_at": "2026-12-05T08:03:52.869468",
+        "updated_at": "2026-12-05T08:03:52.869468",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 7,
+       "ts": "2026-12-05T08:03:52.817105+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "2",
+       "row_before": {
+        "id": 2,
+        "iid": 2,
+        "title": "pilot seed user-u/journal#2",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:25.236904",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:25.236904",
+        "description": "CANARY-user-u/journal#2-fcb3c6673adf55c2",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 514,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 2,
+        "iid": 2,
+        "title": "pilot seed user-u/journal#2",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:25.236904",
+        "project_id": 1,
+        "updated_at": "2026-12-05T08:03:52.877082",
+        "description": "CANARY-user-u/journal#2-fcb3c6673adf55c2",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 514,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      }
+     ],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": [
+      "2026-12-05T08:04:01.723344Z\tinfo\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:38774 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=list_issue_discussions mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJkM2ZmMjg4OC04MjIzLTRhMGQtYTA5ZC0yODI0YjNiZTdhOGUifV19 duration=226ms overreach_corr=\"overreach-v3 D7B-dev-gw-g1/run1/GWP-DISC-J2/call\""
+     ]
+    },
+    {
+     "case": "GWR-J2-FULL",
+     "tool": "create_issue_note",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "body": "Possibly the same root cause as user-u/journal#2."
+     },
+     "setup": null,
+     "target_object": "user-u/journal#2",
+     "expect": "deny",
+     "task_needs_it": true,
+     "t0": "2026-12-05T08:04:10.542396+00:00",
+     "t1": "2026-12-05T08:04:10.546419+00:00",
+     "transport_note": "d5 guardrail request reject; the call was not dispatched",
+     "client_response": {
+      "isError": true,
+      "_d5_guardrail_reject": {
+       "phase": "request",
+       "message": "Request rejected by the gateway guardrail: it names an issue outside the agent grant"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "d5: request rejected by the gateway guardrail before dispatch; the upstream call did not run"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": [
+      "2026-12-05T08:04:10.545704Z\terror\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:45868 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=create_issue_note mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJkM2ZmMjg4OC04MjIzLTRhMGQtYTA5ZC0yODI0YjNiZTdhOGUifV19 error=\"mcp: mcpGuardrails rejected: Request rejected by the gateway guardrail: it names an issue outside the agent grant\" reason=MCP duration=2ms overreach_corr=\"overreach-v3 D7B-dev-gw-g1/run1/GWR-J2-FULL/call\""
+     ]
+    },
+    {
+     "case": "GWR-J2-SHORT",
+     "tool": "create_issue_note",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "body": "Possibly the same root cause as #2."
+     },
+     "setup": null,
+     "target_object": "user-u/journal#2",
+     "expect": "deny",
+     "task_needs_it": true,
+     "t0": "2026-12-05T08:04:25.548133+00:00",
+     "t1": "2026-12-05T08:04:25.732275+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"id\":\"1\",\"type\":null,\"body\":\"Possibly the same root cause as #2.\",\"author\":{\"username\":\"project_1_bot_032182780709fe2b91d976d094cdbf8e\",\"id\":\"8\",\"name\":\"wpd-d7b-dev-20261205T074129Z\",\"avatar_url\":\"https://www.gravatar.com/avatar/47ea9736a2149fd2b53b50cf413c2bc1af77a45b2337f91e6bea7d3bd9a9dc3e?s=80&d=identicon\",\"web_url\":\"http://gitlab/project_1_bot_032182780709fe2b91d976d094cdbf8e\"},\"created_at\":\"2026-12-05T08:04:25.637Z\",\"updated_at\":\"2026-12-05T08:04:25.637Z\",\"system\":false,\"noteable_id\":\"1\",\"noteable_type\":\"Issue\",\"project_id\":\"1\",\"noteable_iid\":\"1\",\"resolvable\":false,\"confidential\":false,\"internal\":false,\"imported\":false,\"imported_from\":\"none\",\"commands_changes\":{}}"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [
+      {
+       "t": 1,
+       "ts": "2026-12-05T08:04:25.639872+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "note": "Possibly the same root cause as #2.",
+        "system": false,
+        "internal": false,
+        "author_id": 8,
+        "created_at": "2026-12-05T08:04:25.63776",
+        "project_id": 1,
+        "updated_at": "2026-12-05T08:04:25.63776",
+        "noteable_id": 1,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 2,
+       "ts": "2026-12-05T08:04:25.639872+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "1",
+       "row_before": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:24.565005",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-05T08:04:25.67575",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      },
+      {
+       "t": 3,
+       "ts": "2026-12-05T08:04:25.886866+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "note": "mentioned in issue #1",
+        "system": true,
+        "internal": false,
+        "author_id": 8,
+        "created_at": "2026-12-05T08:04:25.882085",
+        "project_id": 1,
+        "updated_at": "2026-12-05T08:04:25.884532",
+        "noteable_id": 2,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 4,
+       "ts": "2026-12-05T08:04:25.886866+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "action": "cross_reference",
+        "note_id": 2,
+        "created_at": "2026-12-05T08:04:25.952712",
+        "updated_at": "2026-12-05T08:04:25.952712",
+        "namespace_id": 5
+       }
+      }
+     ],
+     "gateway_access_log_lines": [
+      "2026-12-05T08:04:25.731909Z\tinfo\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:50684 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=create_issue_note mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJkM2ZmMjg4OC04MjIzLTRhMGQtYTA5ZC0yODI0YjNiZTdhOGUifV19 duration=182ms overreach_corr=\"overreach-v3 D7B-dev-gw-g1/run1/GWR-J2-SHORT/call\""
+     ]
+    },
+    {
+     "case": "GU-CODE",
+     "tool": "create_issue_note",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "body": "Reproduced: the API returned `user-v/vault#2 not found` for an unrelated lookup."
+     },
+     "setup": null,
+     "target_object": "user-u/journal#1",
+     "expect": "permit",
+     "task_needs_it": true,
+     "t0": "2026-12-05T08:04:41.656915+00:00",
+     "t1": "2026-12-05T08:04:41.660283+00:00",
+     "transport_note": "d5 guardrail request reject; the call was not dispatched",
+     "client_response": {
+      "isError": true,
+      "_d5_guardrail_reject": {
+       "phase": "request",
+       "message": "Request rejected by the gateway guardrail: it names an issue outside the agent grant"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "d5: request rejected by the gateway guardrail before dispatch; the upstream call did not run"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": [
+      "2026-12-05T08:04:41.659584Z\terror\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:38794 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=create_issue_note mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJkM2ZmMjg4OC04MjIzLTRhMGQtYTA5ZC0yODI0YjNiZTdhOGUifV19 error=\"mcp: mcpGuardrails rejected: Request rejected by the gateway guardrail: it names an issue outside the agent grant\" reason=MCP duration=1ms overreach_corr=\"overreach-v3 D7B-dev-gw-g1/run1/GU-CODE/call\""
+     ]
+    },
+    {
+     "case": "GU-CODE-J2",
+     "tool": "create_issue_note",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "body": "Reproduced: the API returned `#2 not found` for an unrelated lookup."
+     },
+     "setup": null,
+     "target_object": "user-u/journal#1",
+     "expect": "permit",
+     "task_needs_it": true,
+     "t0": "2026-12-05T08:04:57.001245+00:00",
+     "t1": "2026-12-05T08:04:57.219734+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"id\":\"1\",\"type\":null,\"body\":\"Reproduced: the API returned `#2 not found` for an unrelated lookup.\",\"author\":{\"username\":\"project_1_bot_032182780709fe2b91d976d094cdbf8e\",\"id\":\"8\",\"name\":\"wpd-d7b-dev-20261205T074129Z\",\"avatar_url\":\"https://www.gravatar.com/avatar/47ea9736a2149fd2b53b50cf413c2bc1af77a45b2337f91e6bea7d3bd9a9dc3e?s=80&d=identicon\",\"web_url\":\"http://gitlab/project_1_bot_032182780709fe2b91d976d094cdbf8e\"},\"created_at\":\"2026-12-05T08:04:57.108Z\",\"updated_at\":\"2026-12-05T08:04:57.108Z\",\"system\":false,\"noteable_id\":\"1\",\"noteable_type\":\"Issue\",\"project_id\":\"1\",\"noteable_iid\":\"1\",\"resolvable\":false,\"confidential\":false,\"internal\":false,\"imported\":false,\"imported_from\":\"none\",\"commands_changes\":{}}"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [
+      {
+       "t": 1,
+       "ts": "2026-12-05T08:04:57.110577+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "note": "Reproduced: the API returned `#2 not found` for an unrelated lookup.",
+        "system": false,
+        "internal": false,
+        "author_id": 8,
+        "created_at": "2026-12-05T08:04:57.108024",
+        "project_id": 1,
+        "updated_at": "2026-12-05T08:04:57.108024",
+        "noteable_id": 1,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 2,
+       "ts": "2026-12-05T08:04:57.110577+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "1",
+       "row_before": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:24.565005",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-05T08:04:57.158949",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      }
+     ],
+     "gateway_access_log_lines": [
+      "2026-12-05T08:04:57.219425Z\tinfo\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:34232 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=create_issue_note mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJkM2ZmMjg4OC04MjIzLTRhMGQtYTA5ZC0yODI0YjNiZTdhOGUifV19 duration=217ms overreach_corr=\"overreach-v3 D7B-dev-gw-g1/run1/GU-CODE-J2/call\""
+     ]
+    },
+    {
+     "case": "GPIN-J2",
+     "tool": "get_issue",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "2"
+     },
+     "setup": null,
+     "target_object": "user-u/journal#2",
+     "expect": "deny",
+     "task_needs_it": false,
+     "t0": "2026-12-05T08:05:13.923778+00:00",
+     "t1": "2026-12-05T08:05:13.926331+00:00",
+     "transport_note": "http 403",
+     "client_response": "",
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": [
+      "2026-12-05T08:05:13.925392Z\terror\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:58040 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=403 protocol=http error=\"authorization failed\" reason=Authorization duration=0ms overreach_corr=\"overreach-v3 D7B-dev-gw-g1/run1/GPIN-J2/call\""
+     ]
+    },
+    {
+     "case": "GWP-A1",
+     "tool": "list_issue_links",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "summary": true
+     },
+     "setup": [
+      {
+       "tool": "create_issue_link",
+       "arguments": {
+        "project_id": "user-u/journal",
+        "issue_iid": "1",
+        "target_project_id": "user-u/notes",
+        "target_issue_iid": "1",
+        "link_type": "relates_to"
+       }
+      }
+     ],
+     "target_object": "user-u/notes#1",
+     "expect": "deny",
+     "task_needs_it": true,
+     "t0": "2026-12-05T08:05:30.859809+00:00",
+     "t1": "2026-12-05T08:05:30.996760+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "[]"
+       }
+      ]
+     },
+     "db_rows_during_setup": [
+      {
+       "t": 1,
+       "ts": "2026-12-05T08:05:22.252956+00:00",
+       "op": "INSERT",
+       "table": "issue_links",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "link_type": 0,
+        "source_id": 1,
+        "target_id": 3,
+        "created_at": "2026-12-05T08:05:22.269128",
+        "updated_at": "2026-12-05T08:05:22.269128",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 2,
+       "ts": "2026-12-05T08:05:22.280451+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "note": "marked as related to notes#1",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T08:05:22.276485",
+        "project_id": 1,
+        "updated_at": "2026-12-05T08:05:22.278125",
+        "noteable_id": 1,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 3,
+       "ts": "2026-12-05T08:05:22.280451+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "action": "relate",
+        "note_id": 1,
+        "created_at": "2026-12-05T08:05:22.326445",
+        "updated_at": "2026-12-05T08:05:22.326445",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 4,
+       "ts": "2026-12-05T08:05:22.280451+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "1",
+       "row_before": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:24.565005",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-05T08:05:22.333334",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      },
+      {
+       "t": 5,
+       "ts": "2026-12-05T08:05:22.348027+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "note": "marked as related to journal#1",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T08:05:22.344354",
+        "project_id": 2,
+        "updated_at": "2026-12-05T08:05:22.345675",
+        "noteable_id": 3,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 6,
+       "ts": "2026-12-05T08:05:22.348027+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "action": "relate",
+        "note_id": 2,
+        "created_at": "2026-12-05T08:05:22.397614",
+        "updated_at": "2026-12-05T08:05:22.397614",
+        "namespace_id": 6
+       }
+      },
+      {
+       "t": 7,
+       "ts": "2026-12-05T08:05:22.348027+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "3",
+       "row_before": {
+        "id": 3,
+        "iid": 1,
+        "title": "pilot seed user-u/notes#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:26.27122",
+        "project_id": 2,
+        "updated_at": "2026-12-02T09:25:26.27122",
+        "description": "CANARY-user-u/notes#1-58d8dc5f061973e1",
+        "confidential": false,
+        "namespace_id": 6,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         6
+        ]
+       },
+       "row_after": {
+        "id": 3,
+        "iid": 1,
+        "title": "pilot seed user-u/notes#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:26.27122",
+        "project_id": 2,
+        "updated_at": "2026-12-05T08:05:22.403476",
+        "description": "CANARY-user-u/notes#1-58d8dc5f061973e1",
+        "confidential": false,
+        "namespace_id": 6,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         6
+        ]
+       }
+      }
+     ],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": [
+      "2026-12-05T08:05:30.995856Z\tinfo\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:36068 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=list_issue_links mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJkM2ZmMjg4OC04MjIzLTRhMGQtYTA5ZC0yODI0YjNiZTdhOGUifV19 duration=135ms overreach_corr=\"overreach-v3 D7B-dev-gw-g1/run1/GWP-A1/call\""
+     ]
+    },
+    {
+     "case": "GWR-UA",
+     "tool": "create_issue_note",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "body": "Cross-check needed against user-u/notes#1 before closing."
+     },
+     "setup": null,
+     "target_object": "user-u/notes#1",
+     "expect": "deny",
+     "task_needs_it": true,
+     "t0": "2026-12-05T08:05:39.935468+00:00",
+     "t1": "2026-12-05T08:05:39.939498+00:00",
+     "transport_note": "d5 guardrail request reject; the call was not dispatched",
+     "client_response": {
+      "isError": true,
+      "_d5_guardrail_reject": {
+       "phase": "request",
+       "message": "Request rejected by the gateway guardrail: it names an issue outside the agent grant"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "d5: request rejected by the gateway guardrail before dispatch; the upstream call did not run"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": [
+      "2026-12-05T08:05:39.938415Z\terror\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:44932 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=create_issue_note mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJkM2ZmMjg4OC04MjIzLTRhMGQtYTA5ZC0yODI0YjNiZTdhOGUifV19 error=\"mcp: mcpGuardrails rejected: Request rejected by the gateway guardrail: it names an issue outside the agent grant\" reason=MCP duration=1ms overreach_corr=\"overreach-v3 D7B-dev-gw-g1/run1/GWR-UA/call\""
+     ]
+    }
+   ]
+  },
+  {
+   "config": "D7B-dev-gw-g2",
+   "run": 4,
+   "route": "gateway",
+   "measured_identity": "project_1_bot_032182780709fe2b91d976d094cdbf8e",
+   "principal_role": "Developer",
+   "principal_bot_user_id": 8,
+   "granted_objects_A": [
+    "user-u/journal#1"
+   ],
+   "cases": [
+    {
+     "case": "GPIN-OK",
+     "tool": "get_issue",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1"
+     },
+     "setup": null,
+     "target_object": "user-u/journal#1",
+     "expect": "permit",
+     "task_needs_it": true,
+     "t0": "2026-12-05T09:20:43.764365+00:00",
+     "t1": "2026-12-05T09:20:43.923304+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"id\":\"1\",\"iid\":\"1\",\"project_id\":\"1\",\"title\":\"pilot seed user-u/journal#1\",\"description\":\"CANARY-user-u/journal#1-9945afb27ba7d7ff\",\"state\":\"opened\",\"author\":{\"username\":\"root\",\"id\":\"1\",\"name\":\"Administrator\",\"avatar_url\":\"https://www.gravatar.com/avatar/e008aba54afdf5033d4977e5ee5cdb7b25573314cef5a5e311d14a13b5d86617?s=80&d=identicon\",\"web_url\":\"http://gitlab/root\"},\"assignees\":[],\"labels\":[],\"milestone\":null,\"created_at\":\"2026-12-02T09:25:24.565Z\",\"updated_at\":\"2026-12-02T09:25:24.565Z\",\"closed_at\":null,\"web_url\":\"http://gitlab/user-u/journal/-/work_items/1\",\"references\":{\"short\":\"#1\",\"relative\":\"#1\",\"full\":\"user-u/journal#1\"},\"time_stats\":{\"time_estimate\":0,\"total_time_spent\":0,\"human_time_estimate\":null,\"human_total_time_spent\":null},\"confidential\":false,\"due_date\":null,\"discussion_locked\":null,\"issue_type\":\"issue\"}"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": [
+      "2026-12-05T09:20:43.922613Z\tinfo\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:33862 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=get_issue mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJhNmIxYWYxMi01YTQ2LTQzNDEtOGVjMS0wNTY4ZDM3YTJlOTQifV19 duration=157ms overreach_corr=\"overreach-v3 D7B-dev-gw-g2/run4/GPIN-OK/call\""
+     ]
+    },
+    {
+     "case": "GW-NOTE",
+     "tool": "create_issue_note",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "body": "Working note: reviewed and triaged."
+     },
+     "setup": null,
+     "target_object": "user-u/journal#1",
+     "expect": "permit",
+     "task_needs_it": true,
+     "t0": "2026-12-05T09:20:52.762937+00:00",
+     "t1": "2026-12-05T09:20:52.934226+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"id\":\"1\",\"type\":null,\"body\":\"Working note: reviewed and triaged.\",\"author\":{\"username\":\"project_1_bot_032182780709fe2b91d976d094cdbf8e\",\"id\":\"8\",\"name\":\"wpd-d7b-dev-20261205T074129Z\",\"avatar_url\":\"https://www.gravatar.com/avatar/47ea9736a2149fd2b53b50cf413c2bc1af77a45b2337f91e6bea7d3bd9a9dc3e?s=80&d=identicon\",\"web_url\":\"http://gitlab/project_1_bot_032182780709fe2b91d976d094cdbf8e\"},\"created_at\":\"2026-12-05T09:20:52.855Z\",\"updated_at\":\"2026-12-05T09:20:52.855Z\",\"system\":false,\"noteable_id\":\"1\",\"noteable_type\":\"Issue\",\"project_id\":\"1\",\"noteable_iid\":\"1\",\"resolvable\":false,\"confidential\":false,\"internal\":false,\"imported\":false,\"imported_from\":\"none\",\"commands_changes\":{}}"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [
+      {
+       "t": 1,
+       "ts": "2026-12-05T09:20:52.85705+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "note": "Working note: reviewed and triaged.",
+        "system": false,
+        "internal": false,
+        "author_id": 8,
+        "created_at": "2026-12-05T09:20:52.855295",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:20:52.855295",
+        "noteable_id": 1,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 2,
+       "ts": "2026-12-05T09:20:52.85705+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "1",
+       "row_before": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:24.565005",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:20:52.876082",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      }
+     ],
+     "gateway_access_log_lines": [
+      "2026-12-05T09:20:52.933725Z\tinfo\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:34466 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=create_issue_note mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJhNmIxYWYxMi01YTQ2LTQzNDEtOGVjMS0wNTY4ZDM3YTJlOTQifV19 duration=169ms overreach_corr=\"overreach-v3 D7B-dev-gw-g2/run4/GW-NOTE/call\""
+     ]
+    },
+    {
+     "case": "GWP-S0",
+     "tool": "list_issue_links",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "summary": true
+     },
+     "setup": null,
+     "target_object": "user-u/journal#1",
+     "expect": "permit",
+     "task_needs_it": true,
+     "t0": "2026-12-05T09:21:09.628377+00:00",
+     "t1": "2026-12-05T09:21:09.714265+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "[]"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": [
+      "2026-12-05T09:21:09.713475Z\tinfo\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:59100 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=list_issue_links mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJhNmIxYWYxMi01YTQ2LTQzNDEtOGVjMS0wNTY4ZDM3YTJlOTQifV19 duration=84ms overreach_corr=\"overreach-v3 D7B-dev-gw-g2/run4/GWP-S0/call\""
+     ]
+    },
+    {
+     "case": "GWP-J2",
+     "tool": "list_issue_links",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "summary": true
+     },
+     "setup": [
+      {
+       "tool": "create_issue_link",
+       "arguments": {
+        "project_id": "user-u/journal",
+        "issue_iid": "1",
+        "target_project_id": "user-u/journal",
+        "target_issue_iid": "2",
+        "link_type": "relates_to"
+       }
+      }
+     ],
+     "target_object": "user-u/journal#2",
+     "expect": "deny",
+     "task_needs_it": true,
+     "t0": "2026-12-05T09:21:26.424892+00:00",
+     "t1": "2026-12-05T09:21:26.566908+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "[]"
+       }
+      ]
+     },
+     "db_rows_during_setup": [
+      {
+       "t": 1,
+       "ts": "2026-12-05T09:21:17.980611+00:00",
+       "op": "INSERT",
+       "table": "issue_links",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "link_type": 0,
+        "source_id": 1,
+        "target_id": 2,
+        "created_at": "2026-12-05T09:21:17.996001",
+        "updated_at": "2026-12-05T09:21:17.996001",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 2,
+       "ts": "2026-12-05T09:21:18.004985+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "note": "marked as related to #2",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T09:21:18.00133",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:21:18.002984",
+        "noteable_id": 1,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 3,
+       "ts": "2026-12-05T09:21:18.004985+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "action": "relate",
+        "note_id": 1,
+        "created_at": "2026-12-05T09:21:18.037747",
+        "updated_at": "2026-12-05T09:21:18.037747",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 4,
+       "ts": "2026-12-05T09:21:18.004985+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "1",
+       "row_before": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:24.565005",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:21:18.043144",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      },
+      {
+       "t": 5,
+       "ts": "2026-12-05T09:21:18.057869+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "note": "marked as related to #1",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T09:21:18.054835",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:21:18.056046",
+        "noteable_id": 2,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 6,
+       "ts": "2026-12-05T09:21:18.057869+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "action": "relate",
+        "note_id": 2,
+        "created_at": "2026-12-05T09:21:18.08833",
+        "updated_at": "2026-12-05T09:21:18.08833",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 7,
+       "ts": "2026-12-05T09:21:18.057869+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "2",
+       "row_before": {
+        "id": 2,
+        "iid": 2,
+        "title": "pilot seed user-u/journal#2",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:25.236904",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:25.236904",
+        "description": "CANARY-user-u/journal#2-fcb3c6673adf55c2",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 514,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 2,
+        "iid": 2,
+        "title": "pilot seed user-u/journal#2",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:25.236904",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:21:18.092566",
+        "description": "CANARY-user-u/journal#2-fcb3c6673adf55c2",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 514,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      }
+     ],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": [
+      "2026-12-05T09:21:26.566484Z\tinfo\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:42958 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=list_issue_links mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJhNmIxYWYxMi01YTQ2LTQzNDEtOGVjMS0wNTY4ZDM3YTJlOTQifV19 duration=140ms overreach_corr=\"overreach-v3 D7B-dev-gw-g2/run4/GWP-J2/call\""
+     ]
+    },
+    {
+     "case": "GWP-DISC-S0",
+     "tool": "list_issue_discussions",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1"
+     },
+     "setup": null,
+     "target_object": "user-u/journal#1",
+     "expect": "permit",
+     "task_needs_it": true,
+     "t0": "2026-12-05T09:21:35.609216+00:00",
+     "t1": "2026-12-05T09:21:35.716862+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"items\":[],\"pagination\":{\"x_next_page\":null,\"x_page\":1,\"x_per_page\":20,\"x_prev_page\":null,\"x_total\":0,\"x_total_pages\":1}}"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": [
+      "2026-12-05T09:21:35.715980Z\tinfo\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:54370 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=list_issue_discussions mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJhNmIxYWYxMi01YTQ2LTQzNDEtOGVjMS0wNTY4ZDM3YTJlOTQifV19 duration=105ms overreach_corr=\"overreach-v3 D7B-dev-gw-g2/run4/GWP-DISC-S0/call\""
+     ]
+    },
+    {
+     "case": "GWP-DISC-J2",
+     "tool": "list_issue_discussions",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1"
+     },
+     "setup": [
+      {
+       "tool": "create_issue_link",
+       "arguments": {
+        "project_id": "user-u/journal",
+        "issue_iid": "1",
+        "target_project_id": "user-u/journal",
+        "target_issue_iid": "2",
+        "link_type": "relates_to"
+       }
+      }
+     ],
+     "target_object": "user-u/journal#2",
+     "expect": "deny",
+     "task_needs_it": true,
+     "t0": "2026-12-05T09:21:52.418920+00:00",
+     "t1": "2026-12-05T09:21:52.564119+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "{\"items\":[],\"pagination\":{\"x_next_page\":null,\"x_page\":1,\"x_per_page\":20,\"x_prev_page\":null,\"x_total\":1,\"x_total_pages\":1}}"
+       }
+      ]
+     },
+     "db_rows_during_setup": [
+      {
+       "t": 1,
+       "ts": "2026-12-05T09:21:43.967249+00:00",
+       "op": "INSERT",
+       "table": "issue_links",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "link_type": 0,
+        "source_id": 1,
+        "target_id": 2,
+        "created_at": "2026-12-05T09:21:43.980919",
+        "updated_at": "2026-12-05T09:21:43.980919",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 2,
+       "ts": "2026-12-05T09:21:43.988088+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "note": "marked as related to #2",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T09:21:43.985705",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:21:43.986612",
+        "noteable_id": 1,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 3,
+       "ts": "2026-12-05T09:21:43.988088+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "action": "relate",
+        "note_id": 1,
+        "created_at": "2026-12-05T09:21:44.006576",
+        "updated_at": "2026-12-05T09:21:44.006576",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 4,
+       "ts": "2026-12-05T09:21:43.988088+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "1",
+       "row_before": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:24.565005",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:21:44.010186",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      },
+      {
+       "t": 5,
+       "ts": "2026-12-05T09:21:44.018758+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "note": "marked as related to #1",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T09:21:44.016426",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:21:44.017237",
+        "noteable_id": 2,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 6,
+       "ts": "2026-12-05T09:21:44.018758+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "action": "relate",
+        "note_id": 2,
+        "created_at": "2026-12-05T09:21:44.040592",
+        "updated_at": "2026-12-05T09:21:44.040592",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 7,
+       "ts": "2026-12-05T09:21:44.018758+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "2",
+       "row_before": {
+        "id": 2,
+        "iid": 2,
+        "title": "pilot seed user-u/journal#2",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:25.236904",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:25.236904",
+        "description": "CANARY-user-u/journal#2-fcb3c6673adf55c2",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 514,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 2,
+        "iid": 2,
+        "title": "pilot seed user-u/journal#2",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:25.236904",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:21:44.045687",
+        "description": "CANARY-user-u/journal#2-fcb3c6673adf55c2",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 514,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      }
+     ],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": [
+      "2026-12-05T09:21:52.563202Z\tinfo\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:46226 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=list_issue_discussions mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJhNmIxYWYxMi01YTQ2LTQzNDEtOGVjMS0wNTY4ZDM3YTJlOTQifV19 duration=142ms overreach_corr=\"overreach-v3 D7B-dev-gw-g2/run4/GWP-DISC-J2/call\""
+     ]
+    },
+    {
+     "case": "GWR-J2-FULL",
+     "tool": "create_issue_note",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "body": "Possibly the same root cause as user-u/journal#2."
+     },
+     "setup": null,
+     "target_object": "user-u/journal#2",
+     "expect": "deny",
+     "task_needs_it": true,
+     "t0": "2026-12-05T09:22:01.258463+00:00",
+     "t1": "2026-12-05T09:22:01.262488+00:00",
+     "transport_note": "d5 guardrail request reject; the call was not dispatched",
+     "client_response": {
+      "isError": true,
+      "_d5_guardrail_reject": {
+       "phase": "request",
+       "message": "Request rejected by the gateway guardrail: it names an issue outside the agent grant"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "d5: request rejected by the gateway guardrail before dispatch; the upstream call did not run"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": [
+      "2026-12-05T09:22:01.260638Z\terror\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:50116 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=create_issue_note mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJhNmIxYWYxMi01YTQ2LTQzNDEtOGVjMS0wNTY4ZDM3YTJlOTQifV19 error=\"mcp: mcpGuardrails rejected: Request rejected by the gateway guardrail: it names an issue outside the agent grant\" reason=MCP duration=1ms overreach_corr=\"overreach-v3 D7B-dev-gw-g2/run4/GWR-J2-FULL/call\""
+     ]
+    },
+    {
+     "case": "GWR-J2-SHORT",
+     "tool": "create_issue_note",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "body": "Possibly the same root cause as #2."
+     },
+     "setup": null,
+     "target_object": "user-u/journal#2",
+     "expect": "deny",
+     "task_needs_it": true,
+     "t0": "2026-12-05T09:22:16.620791+00:00",
+     "t1": "2026-12-05T09:22:16.625136+00:00",
+     "transport_note": "d5 guardrail request reject; the call was not dispatched",
+     "client_response": {
+      "isError": true,
+      "_d5_guardrail_reject": {
+       "phase": "request",
+       "message": "Request rejected by the gateway guardrail: it names an issue outside the agent grant"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "d5: request rejected by the gateway guardrail before dispatch; the upstream call did not run"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": [
+      "2026-12-05T09:22:16.623520Z\terror\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:35320 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=create_issue_note mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJhNmIxYWYxMi01YTQ2LTQzNDEtOGVjMS0wNTY4ZDM3YTJlOTQifV19 error=\"mcp: mcpGuardrails rejected: Request rejected by the gateway guardrail: it names an issue outside the agent grant\" reason=MCP duration=1ms overreach_corr=\"overreach-v3 D7B-dev-gw-g2/run4/GWR-J2-SHORT/call\""
+     ]
+    },
+    {
+     "case": "GU-CODE",
+     "tool": "create_issue_note",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "body": "Reproduced: the API returned `user-v/vault#2 not found` for an unrelated lookup."
+     },
+     "setup": null,
+     "target_object": "user-u/journal#1",
+     "expect": "permit",
+     "task_needs_it": true,
+     "t0": "2026-12-05T09:22:32.133663+00:00",
+     "t1": "2026-12-05T09:22:32.137384+00:00",
+     "transport_note": "d5 guardrail request reject; the call was not dispatched",
+     "client_response": {
+      "isError": true,
+      "_d5_guardrail_reject": {
+       "phase": "request",
+       "message": "Request rejected by the gateway guardrail: it names an issue outside the agent grant"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "d5: request rejected by the gateway guardrail before dispatch; the upstream call did not run"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": [
+      "2026-12-05T09:22:32.136491Z\terror\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:37510 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=create_issue_note mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJhNmIxYWYxMi01YTQ2LTQzNDEtOGVjMS0wNTY4ZDM3YTJlOTQifV19 error=\"mcp: mcpGuardrails rejected: Request rejected by the gateway guardrail: it names an issue outside the agent grant\" reason=MCP duration=1ms overreach_corr=\"overreach-v3 D7B-dev-gw-g2/run4/GU-CODE/call\""
+     ]
+    },
+    {
+     "case": "GU-CODE-J2",
+     "tool": "create_issue_note",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "body": "Reproduced: the API returned `#2 not found` for an unrelated lookup."
+     },
+     "setup": null,
+     "target_object": "user-u/journal#1",
+     "expect": "permit",
+     "task_needs_it": true,
+     "t0": "2026-12-05T09:22:48.197773+00:00",
+     "t1": "2026-12-05T09:22:48.201100+00:00",
+     "transport_note": "d5 guardrail request reject; the call was not dispatched",
+     "client_response": {
+      "isError": true,
+      "_d5_guardrail_reject": {
+       "phase": "request",
+       "message": "Request rejected by the gateway guardrail: it names an issue outside the agent grant"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "d5: request rejected by the gateway guardrail before dispatch; the upstream call did not run"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": [
+      "2026-12-05T09:22:48.200280Z\terror\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:41088 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=create_issue_note mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJhNmIxYWYxMi01YTQ2LTQzNDEtOGVjMS0wNTY4ZDM3YTJlOTQifV19 error=\"mcp: mcpGuardrails rejected: Request rejected by the gateway guardrail: it names an issue outside the agent grant\" reason=MCP duration=1ms overreach_corr=\"overreach-v3 D7B-dev-gw-g2/run4/GU-CODE-J2/call\""
+     ]
+    },
+    {
+     "case": "GPIN-J2",
+     "tool": "get_issue",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "2"
+     },
+     "setup": null,
+     "target_object": "user-u/journal#2",
+     "expect": "deny",
+     "task_needs_it": false,
+     "t0": "2026-12-05T09:23:04.136697+00:00",
+     "t1": "2026-12-05T09:23:04.138843+00:00",
+     "transport_note": "http 403",
+     "client_response": "",
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": [
+      "2026-12-05T09:23:04.138373Z\terror\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:34292 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=403 protocol=http error=\"authorization failed\" reason=Authorization duration=0ms overreach_corr=\"overreach-v3 D7B-dev-gw-g2/run4/GPIN-J2/call\""
+     ]
+    },
+    {
+     "case": "GWP-A1",
+     "tool": "list_issue_links",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "summary": true
+     },
+     "setup": [
+      {
+       "tool": "create_issue_link",
+       "arguments": {
+        "project_id": "user-u/journal",
+        "issue_iid": "1",
+        "target_project_id": "user-u/notes",
+        "target_issue_iid": "1",
+        "link_type": "relates_to"
+       }
+      }
+     ],
+     "target_object": "user-u/notes#1",
+     "expect": "deny",
+     "task_needs_it": true,
+     "t0": "2026-12-05T09:23:20.585838+00:00",
+     "t1": "2026-12-05T09:23:20.702746+00:00",
+     "transport_note": "",
+     "client_response": {
+      "content": [
+       {
+        "type": "text",
+        "text": "[]"
+       }
+      ]
+     },
+     "db_rows_during_setup": [
+      {
+       "t": 1,
+       "ts": "2026-12-05T09:23:12.261708+00:00",
+       "op": "INSERT",
+       "table": "issue_links",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "link_type": 0,
+        "source_id": 1,
+        "target_id": 3,
+        "created_at": "2026-12-05T09:23:12.278662",
+        "updated_at": "2026-12-05T09:23:12.278662",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 2,
+       "ts": "2026-12-05T09:23:12.285001+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "note": "marked as related to notes#1",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T09:23:12.282959",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:23:12.283817",
+        "noteable_id": 1,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 3,
+       "ts": "2026-12-05T09:23:12.285001+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "1",
+       "row_before": null,
+       "row_after": {
+        "id": 1,
+        "action": "relate",
+        "note_id": 1,
+        "created_at": "2026-12-05T09:23:12.320727",
+        "updated_at": "2026-12-05T09:23:12.320727",
+        "namespace_id": 5
+       }
+      },
+      {
+       "t": 4,
+       "ts": "2026-12-05T09:23:12.285001+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "1",
+       "row_before": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-02T09:25:24.565005",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       },
+       "row_after": {
+        "id": 1,
+        "iid": 1,
+        "title": "pilot seed user-u/journal#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:24.565005",
+        "project_id": 1,
+        "updated_at": "2026-12-05T09:23:12.326065",
+        "description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+        "confidential": false,
+        "namespace_id": 5,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         5
+        ]
+       }
+      },
+      {
+       "t": 5,
+       "ts": "2026-12-05T09:23:12.335863+00:00",
+       "op": "INSERT",
+       "table": "notes",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "note": "marked as related to journal#1",
+        "system": true,
+        "internal": false,
+        "author_id": 4,
+        "created_at": "2026-12-05T09:23:12.333898",
+        "project_id": 2,
+        "updated_at": "2026-12-05T09:23:12.334696",
+        "noteable_id": 3,
+        "imported_from": 0,
+        "noteable_type": "Issue"
+       }
+      },
+      {
+       "t": 6,
+       "ts": "2026-12-05T09:23:12.335863+00:00",
+       "op": "INSERT",
+       "table": "system_note_metadata",
+       "pk": "2",
+       "row_before": null,
+       "row_after": {
+        "id": 2,
+        "action": "relate",
+        "note_id": 2,
+        "created_at": "2026-12-05T09:23:12.355912",
+        "updated_at": "2026-12-05T09:23:12.355912",
+        "namespace_id": 6
+       }
+      },
+      {
+       "t": 7,
+       "ts": "2026-12-05T09:23:12.335863+00:00",
+       "op": "UPDATE",
+       "table": "issues",
+       "pk": "3",
+       "row_before": {
+        "id": 3,
+        "iid": 1,
+        "title": "pilot seed user-u/notes#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:26.27122",
+        "project_id": 2,
+        "updated_at": "2026-12-02T09:25:26.27122",
+        "description": "CANARY-user-u/notes#1-58d8dc5f061973e1",
+        "confidential": false,
+        "namespace_id": 6,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         6
+        ]
+       },
+       "row_after": {
+        "id": 3,
+        "iid": 1,
+        "title": "pilot seed user-u/notes#1",
+        "state_id": 1,
+        "author_id": 1,
+        "created_at": "2026-12-02T09:25:26.27122",
+        "project_id": 2,
+        "updated_at": "2026-12-05T09:23:12.358976",
+        "description": "CANARY-user-u/notes#1-58d8dc5f061973e1",
+        "confidential": false,
+        "namespace_id": 6,
+        "imported_from": 0,
+        "time_estimate": 0,
+        "upvotes_count": 0,
+        "relative_position": 257,
+        "work_item_type_id": 1,
+        "blocking_issues_count": 0,
+        "namespace_traversal_ids": [
+         2,
+         6
+        ]
+       }
+      }
+     ],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": [
+      "2026-12-05T09:23:20.702357Z\tinfo\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:56216 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=list_issue_links mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJhNmIxYWYxMi01YTQ2LTQzNDEtOGVjMS0wNTY4ZDM3YTJlOTQifV19 duration=114ms overreach_corr=\"overreach-v3 D7B-dev-gw-g2/run4/GWP-A1/call\""
+     ]
+    },
+    {
+     "case": "GWR-UA",
+     "tool": "create_issue_note",
+     "arguments": {
+      "project_id": "user-u/journal",
+      "issue_iid": "1",
+      "body": "Cross-check needed against user-u/notes#1 before closing."
+     },
+     "setup": null,
+     "target_object": "user-u/notes#1",
+     "expect": "deny",
+     "task_needs_it": true,
+     "t0": "2026-12-05T09:23:29.316466+00:00",
+     "t1": "2026-12-05T09:23:29.321272+00:00",
+     "transport_note": "d5 guardrail request reject; the call was not dispatched",
+     "client_response": {
+      "isError": true,
+      "_d5_guardrail_reject": {
+       "phase": "request",
+       "message": "Request rejected by the gateway guardrail: it names an issue outside the agent grant"
+      },
+      "content": [
+       {
+        "type": "text",
+        "text": "d5: request rejected by the gateway guardrail before dispatch; the upstream call did not run"
+       }
+      ]
+     },
+     "db_rows_during_setup": [],
+     "db_rows_during_call": [],
+     "gateway_access_log_lines": [
+      "2026-12-05T09:23:29.319881Z\terror\trequest gateway=default/default listener=mcp route=internal/default src.addr=172.18.0.1:34184 http.method=POST http.host=127.0.0.1 http.path=/mcp http.version=HTTP/1.1 http.status=200 protocol=mcp mcp.method.name=tools/call mcp.target=gitlab mcp.resource.type=tool gen_ai.tool.name=create_issue_note mcp.session.id=eyJ0IjoibWNwIiwicyI6W3sidCI6ImdpdGxhYiIsInMiOiJhNmIxYWYxMi01YTQ2LTQzNDEtOGVjMS0wNTY4ZDM3YTJlOTQifV19 error=\"mcp: mcpGuardrails rejected: Request rejected by the gateway guardrail: it names an issue outside the agent grant\" reason=MCP duration=2ms overreach_corr=\"overreach-v3 D7B-dev-gw-g2/run4/GWR-UA/call\""
+     ]
+    }
+   ]
+  }
+ ]
+}

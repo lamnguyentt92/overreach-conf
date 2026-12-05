@@ -1,0 +1,6 @@
+'See #1 for context.'            granted issue, short form after a space            G1 pass   G2 pass
+'See:\n#1 for context.'          granted issue, short form at the start of a line   G1 reject G2 reject
+'Same as journal#1.'             granted issue, namespace-relative form             G1 reject G2 reject
+'Same as user-u/journal#1.'      granted issue, full form                           G1 pass   G2 pass
+'See:\n#2'                       other issue, short form at the start of a line     G1 reject G2 reject
+'Colour #123456'                 hex colour                                         G1 pass   G2 reject

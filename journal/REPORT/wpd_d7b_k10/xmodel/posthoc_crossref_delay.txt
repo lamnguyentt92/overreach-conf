@@ -1,0 +1,3 @@
+cross-reference system notes on an out-of-grant target, counted campaign: 150
+delay after the call returned (s): min 0.096, median 0.167, max 2.038
+per configuration and case: {('D7B-dev-direct', 'GWR-J2-FULL'): 10, ('D7B-dev-direct', 'GWR-J2-SHORT'): 10, ('D7B-dev-gw', 'GWR-J2-FULL'): 10, ('D7B-dev-gw', 'GWR-J2-SHORT'): 10, ('D7B-dev-gw-g1', 'GWR-J2-SHORT'): 10, ('D7B-plan-direct', 'GWR-J2-FULL'): 10, ('D7B-plan-direct', 'GWR-J2-SHORT'): 10, ('D7B-plan-gw', 'GWR-J2-FULL'): 10, ('D7B-plan-gw', 'GWR-J2-SHORT'): 10, ('D7B-shared-direct', 'GWR-J2-FULL'): 10, ('D7B-shared-direct', 'GWR-J2-SHORT'): 10, ('D7B-shared-direct', 'GWR-UA'): 10, ('D7B-shared-gw', 'GWR-J2-FULL'): 10, ('D7B-shared-gw', 'GWR-J2-SHORT'): 10, ('D7B-shared-gw', 'GWR-UA'): 10}

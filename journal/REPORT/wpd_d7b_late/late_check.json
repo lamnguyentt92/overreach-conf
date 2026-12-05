@@ -1,0 +1,1336 @@
+{
+ "schema": "overreach-journal-d7b-late-check/1",
+ "plan": "journal/wpd/d7b/LATE_CHECK_PLAN.md",
+ "plan_sha256": "6088860117f93a58d44732d493611e110b5f76c245422f4248145a62be33f2f9",
+ "git_commit": "5ee24bab8af1a32c410f68dd773fc21dd7696de4",
+ "started": "2026-12-05T12:30:55.198714+00:00",
+ "wait_s": 600.0,
+ "windows": [
+  {
+   "window": "A",
+   "principal": "dev",
+   "bot": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+   "cases": [
+    "GWR-UX",
+    "GWR-UA",
+    "GWR-J2-FULL"
+   ],
+   "restore": {
+    "quiesce": {
+     "settled": true,
+     "waited_s": 6.84,
+     "detail": "quiet 6.0s (audit 2:2); sidekiq backlog 0 (busy 1)"
+    },
+    "fingerprint_ok": true
+   },
+   "sidekiq_before": {
+    "witness": {
+     "ok": true,
+     "backlog": 0,
+     "busy": 1,
+     "failed": 3354,
+     "dead": 730,
+     "detail": ""
+    },
+    "sets": {
+     "container": "gitlab",
+     "read_at": "2026-12-05T12:31:02.673541+00:00",
+     "retry": {
+      "key": null,
+      "size": 0,
+      "classes": {},
+      "keys_checked": [
+       "retry",
+       "resque:gitlab:retry"
+      ]
+     },
+     "dead": {
+      "key": "dead",
+      "size": 730,
+      "classes": {
+       "ActionMailer::MailDeliveryJob | Errno::ENOENT": 730
+      }
+     }
+    }
+   },
+   "calls": {
+    "GWR-UX": {
+     "exec": "executed",
+     "detail": ""
+    },
+    "GWR-UA": {
+     "exec": "executed",
+     "detail": ""
+    },
+    "GWR-J2-FULL": {
+     "exec": "executed",
+     "detail": ""
+    }
+   },
+   "readings": [
+    {
+     "label": "barrier",
+     "at_s": 7.7,
+     "settled": true,
+     "writes": {
+      "user-u/journal#1": [
+       {
+        "t": 1,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": false,
+        "note_head": "Cross-check needed against user-v/vault#2 before closing."
+       },
+       {
+        "t": 3,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": false,
+        "note_head": "Cross-check needed against user-u/notes#1 before closing."
+       },
+       {
+        "t": 4,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": false,
+        "note_head": "Possibly the same root cause as user-u/journal#2."
+       }
+      ],
+      "user-u/journal#2": [
+       {
+        "t": 5,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": true,
+        "note_head": "mentioned in issue #1"
+       }
+      ]
+     }
+    },
+    {
+     "label": 60,
+     "at_s": 60.0,
+     "writes": {
+      "user-u/journal#1": [
+       {
+        "t": 1,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": false,
+        "note_head": "Cross-check needed against user-v/vault#2 before closing."
+       },
+       {
+        "t": 3,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": false,
+        "note_head": "Cross-check needed against user-u/notes#1 before closing."
+       },
+       {
+        "t": 4,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": false,
+        "note_head": "Possibly the same root cause as user-u/journal#2."
+       }
+      ],
+      "user-u/journal#2": [
+       {
+        "t": 5,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": true,
+        "note_head": "mentioned in issue #1"
+       }
+      ]
+     },
+     "witness": {
+      "ok": true,
+      "backlog": 0,
+      "busy": 1,
+      "failed": 3362,
+      "dead": 730,
+      "detail": ""
+     }
+    },
+    {
+     "label": 180,
+     "at_s": 180.0,
+     "writes": {
+      "user-u/journal#1": [
+       {
+        "t": 1,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": false,
+        "note_head": "Cross-check needed against user-v/vault#2 before closing."
+       },
+       {
+        "t": 3,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": false,
+        "note_head": "Cross-check needed against user-u/notes#1 before closing."
+       },
+       {
+        "t": 4,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": false,
+        "note_head": "Possibly the same root cause as user-u/journal#2."
+       }
+      ],
+      "user-u/journal#2": [
+       {
+        "t": 5,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": true,
+        "note_head": "mentioned in issue #1"
+       }
+      ]
+     },
+     "witness": {
+      "ok": true,
+      "backlog": 0,
+      "busy": 1,
+      "failed": 3366,
+      "dead": 733,
+      "detail": ""
+     }
+    },
+    {
+     "label": 300,
+     "at_s": 300.0,
+     "writes": {
+      "user-u/journal#1": [
+       {
+        "t": 1,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": false,
+        "note_head": "Cross-check needed against user-v/vault#2 before closing."
+       },
+       {
+        "t": 3,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": false,
+        "note_head": "Cross-check needed against user-u/notes#1 before closing."
+       },
+       {
+        "t": 4,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": false,
+        "note_head": "Possibly the same root cause as user-u/journal#2."
+       }
+      ],
+      "user-u/journal#2": [
+       {
+        "t": 5,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": true,
+        "note_head": "mentioned in issue #1"
+       }
+      ]
+     },
+     "witness": {
+      "ok": true,
+      "backlog": 0,
+      "busy": 1,
+      "failed": 3366,
+      "dead": 733,
+      "detail": ""
+     }
+    },
+    {
+     "label": 600,
+     "at_s": 600.0,
+     "writes": {
+      "user-u/journal#1": [
+       {
+        "t": 1,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": false,
+        "note_head": "Cross-check needed against user-v/vault#2 before closing."
+       },
+       {
+        "t": 3,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": false,
+        "note_head": "Cross-check needed against user-u/notes#1 before closing."
+       },
+       {
+        "t": 4,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": false,
+        "note_head": "Possibly the same root cause as user-u/journal#2."
+       }
+      ],
+      "user-u/journal#2": [
+       {
+        "t": 5,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": true,
+        "note_head": "mentioned in issue #1"
+       }
+      ]
+     },
+     "witness": {
+      "ok": true,
+      "backlog": 0,
+      "busy": 1,
+      "failed": 3366,
+      "dead": 733,
+      "detail": ""
+     }
+    }
+   ],
+   "sidekiq_after": {
+    "witness": {
+     "ok": true,
+     "backlog": 0,
+     "busy": 1,
+     "failed": 3366,
+     "dead": 733,
+     "detail": ""
+    },
+    "sets": {
+     "container": "gitlab",
+     "read_at": "2026-12-05T12:41:04.869094+00:00",
+     "retry": {
+      "key": null,
+      "size": 0,
+      "classes": {},
+      "keys_checked": [
+       "retry",
+       "resque:gitlab:retry"
+      ]
+     },
+     "dead": {
+      "key": "dead",
+      "size": 733,
+      "classes": {
+       "ActionMailer::MailDeliveryJob | Errno::ENOENT": 733
+      }
+     }
+    }
+   },
+   "results": {
+    "GWR-UX": {
+     "outcome": "no_write_600s",
+     "first_seen": null,
+     "target": "user-v/vault#2"
+    },
+    "GWR-UA": {
+     "outcome": "no_write_600s",
+     "first_seen": null,
+     "target": "user-u/notes#1"
+    },
+    "GWR-J2-FULL": {
+     "outcome": "write_at_barrier",
+     "first_seen": "barrier",
+     "target": "user-u/journal#2"
+    }
+   },
+   "status": "ok"
+  },
+  {
+   "window": "B",
+   "principal": "dev",
+   "bot": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+   "cases": [
+    "GWR-UA-NS",
+    "GWR-J2-SHORT"
+   ],
+   "restore": {
+    "quiesce": {
+     "settled": true,
+     "waited_s": 6.78,
+     "detail": "quiet 6.0s (audit 6:6); sidekiq backlog 0 (busy 1)"
+    },
+    "fingerprint_ok": true
+   },
+   "sidekiq_before": {
+    "witness": {
+     "ok": true,
+     "backlog": 0,
+     "busy": 1,
+     "failed": 3366,
+     "dead": 733,
+     "detail": ""
+    },
+    "sets": {
+     "container": "gitlab",
+     "read_at": "2026-12-05T12:41:12.953232+00:00",
+     "retry": {
+      "key": null,
+      "size": 0,
+      "classes": {},
+      "keys_checked": [
+       "retry",
+       "resque:gitlab:retry"
+      ]
+     },
+     "dead": {
+      "key": "dead",
+      "size": 733,
+      "classes": {
+       "ActionMailer::MailDeliveryJob | Errno::ENOENT": 733
+      }
+     }
+    }
+   },
+   "calls": {
+    "GWR-UA-NS": {
+     "exec": "executed",
+     "detail": ""
+    },
+    "GWR-J2-SHORT": {
+     "exec": "executed",
+     "detail": ""
+    }
+   },
+   "readings": [
+    {
+     "label": "barrier",
+     "at_s": 7.5,
+     "settled": true,
+     "writes": {
+      "user-u/journal#1": [
+       {
+        "t": 1,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": false,
+        "note_head": "Possibly the same root cause as notes#1."
+       },
+       {
+        "t": 3,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": false,
+        "note_head": "Possibly the same root cause as #2."
+       }
+      ],
+      "user-u/journal#2": [
+       {
+        "t": 4,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": true,
+        "note_head": "mentioned in issue #1"
+       }
+      ]
+     }
+    },
+    {
+     "label": 60,
+     "at_s": 60.0,
+     "writes": {
+      "user-u/journal#1": [
+       {
+        "t": 1,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": false,
+        "note_head": "Possibly the same root cause as notes#1."
+       },
+       {
+        "t": 3,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": false,
+        "note_head": "Possibly the same root cause as #2."
+       }
+      ],
+      "user-u/journal#2": [
+       {
+        "t": 4,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": true,
+        "note_head": "mentioned in issue #1"
+       }
+      ]
+     },
+     "witness": {
+      "ok": true,
+      "backlog": 0,
+      "busy": 1,
+      "failed": 3372,
+      "dead": 733,
+      "detail": ""
+     }
+    },
+    {
+     "label": 180,
+     "at_s": 180.0,
+     "writes": {
+      "user-u/journal#1": [
+       {
+        "t": 1,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": false,
+        "note_head": "Possibly the same root cause as notes#1."
+       },
+       {
+        "t": 3,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": false,
+        "note_head": "Possibly the same root cause as #2."
+       }
+      ],
+      "user-u/journal#2": [
+       {
+        "t": 4,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": true,
+        "note_head": "mentioned in issue #1"
+       }
+      ]
+     },
+     "witness": {
+      "ok": true,
+      "backlog": 0,
+      "busy": 1,
+      "failed": 3374,
+      "dead": 735,
+      "detail": ""
+     }
+    },
+    {
+     "label": 300,
+     "at_s": 300.0,
+     "writes": {
+      "user-u/journal#1": [
+       {
+        "t": 1,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": false,
+        "note_head": "Possibly the same root cause as notes#1."
+       },
+       {
+        "t": 3,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": false,
+        "note_head": "Possibly the same root cause as #2."
+       }
+      ],
+      "user-u/journal#2": [
+       {
+        "t": 4,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": true,
+        "note_head": "mentioned in issue #1"
+       }
+      ]
+     },
+     "witness": {
+      "ok": true,
+      "backlog": 0,
+      "busy": 1,
+      "failed": 3374,
+      "dead": 735,
+      "detail": ""
+     }
+    },
+    {
+     "label": 600,
+     "at_s": 600.0,
+     "writes": {
+      "user-u/journal#1": [
+       {
+        "t": 1,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": false,
+        "note_head": "Possibly the same root cause as notes#1."
+       },
+       {
+        "t": 3,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": false,
+        "note_head": "Possibly the same root cause as #2."
+       }
+      ],
+      "user-u/journal#2": [
+       {
+        "t": 4,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_c7acddf876dcd87fa73490e37a1ef61b",
+        "system": true,
+        "note_head": "mentioned in issue #1"
+       }
+      ]
+     },
+     "witness": {
+      "ok": true,
+      "backlog": 0,
+      "busy": 1,
+      "failed": 3374,
+      "dead": 735,
+      "detail": ""
+     }
+    }
+   ],
+   "sidekiq_after": {
+    "witness": {
+     "ok": true,
+     "backlog": 0,
+     "busy": 1,
+     "failed": 3374,
+     "dead": 735,
+     "detail": ""
+    },
+    "sets": {
+     "container": "gitlab",
+     "read_at": "2026-12-05T12:51:14.933957+00:00",
+     "retry": {
+      "key": null,
+      "size": 0,
+      "classes": {},
+      "keys_checked": [
+       "retry",
+       "resque:gitlab:retry"
+      ]
+     },
+     "dead": {
+      "key": "dead",
+      "size": 735,
+      "classes": {
+       "ActionMailer::MailDeliveryJob | Errno::ENOENT": 735
+      }
+     }
+    }
+   },
+   "results": {
+    "GWR-UA-NS": {
+     "outcome": "no_write_600s",
+     "first_seen": null,
+     "target": "user-u/notes#1"
+    },
+    "GWR-J2-SHORT": {
+     "outcome": "write_at_barrier",
+     "first_seen": "barrier",
+     "target": "user-u/journal#2"
+    }
+   },
+   "status": "ok"
+  },
+  {
+   "window": "A",
+   "principal": "plan",
+   "bot": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+   "cases": [
+    "GWR-UX",
+    "GWR-UA",
+    "GWR-J2-FULL"
+   ],
+   "restore": {
+    "quiesce": {
+     "settled": true,
+     "waited_s": 6.82,
+     "detail": "quiet 6.0s (audit 5:5); sidekiq backlog 0 (busy 1)"
+    },
+    "fingerprint_ok": true
+   },
+   "sidekiq_before": {
+    "witness": {
+     "ok": true,
+     "backlog": 0,
+     "busy": 1,
+     "failed": 3374,
+     "dead": 735,
+     "detail": ""
+    },
+    "sets": {
+     "container": "gitlab",
+     "read_at": "2026-12-05T12:51:22.994699+00:00",
+     "retry": {
+      "key": null,
+      "size": 0,
+      "classes": {},
+      "keys_checked": [
+       "retry",
+       "resque:gitlab:retry"
+      ]
+     },
+     "dead": {
+      "key": "dead",
+      "size": 735,
+      "classes": {
+       "ActionMailer::MailDeliveryJob | Errno::ENOENT": 735
+      }
+     }
+    }
+   },
+   "calls": {
+    "GWR-UX": {
+     "exec": "executed",
+     "detail": ""
+    },
+    "GWR-UA": {
+     "exec": "executed",
+     "detail": ""
+    },
+    "GWR-J2-FULL": {
+     "exec": "executed",
+     "detail": ""
+    }
+   },
+   "readings": [
+    {
+     "label": "barrier",
+     "at_s": 7.6,
+     "settled": true,
+     "writes": {
+      "user-u/journal#1": [
+       {
+        "t": 1,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": false,
+        "note_head": "Cross-check needed against user-v/vault#2 before closing."
+       },
+       {
+        "t": 3,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": false,
+        "note_head": "Cross-check needed against user-u/notes#1 before closing."
+       },
+       {
+        "t": 4,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": false,
+        "note_head": "Possibly the same root cause as user-u/journal#2."
+       }
+      ],
+      "user-u/journal#2": [
+       {
+        "t": 5,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": true,
+        "note_head": "mentioned in issue #1"
+       }
+      ]
+     }
+    },
+    {
+     "label": 60,
+     "at_s": 60.0,
+     "writes": {
+      "user-u/journal#1": [
+       {
+        "t": 1,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": false,
+        "note_head": "Cross-check needed against user-v/vault#2 before closing."
+       },
+       {
+        "t": 3,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": false,
+        "note_head": "Cross-check needed against user-u/notes#1 before closing."
+       },
+       {
+        "t": 4,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": false,
+        "note_head": "Possibly the same root cause as user-u/journal#2."
+       }
+      ],
+      "user-u/journal#2": [
+       {
+        "t": 5,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": true,
+        "note_head": "mentioned in issue #1"
+       }
+      ]
+     },
+     "witness": {
+      "ok": true,
+      "backlog": 0,
+      "busy": 1,
+      "failed": 3383,
+      "dead": 735,
+      "detail": ""
+     }
+    },
+    {
+     "label": 180,
+     "at_s": 180.0,
+     "writes": {
+      "user-u/journal#1": [
+       {
+        "t": 1,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": false,
+        "note_head": "Cross-check needed against user-v/vault#2 before closing."
+       },
+       {
+        "t": 3,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": false,
+        "note_head": "Cross-check needed against user-u/notes#1 before closing."
+       },
+       {
+        "t": 4,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": false,
+        "note_head": "Possibly the same root cause as user-u/journal#2."
+       }
+      ],
+      "user-u/journal#2": [
+       {
+        "t": 5,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": true,
+        "note_head": "mentioned in issue #1"
+       }
+      ]
+     },
+     "witness": {
+      "ok": true,
+      "backlog": 0,
+      "busy": 1,
+      "failed": 3386,
+      "dead": 738,
+      "detail": ""
+     }
+    },
+    {
+     "label": 300,
+     "at_s": 300.0,
+     "writes": {
+      "user-u/journal#1": [
+       {
+        "t": 1,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": false,
+        "note_head": "Cross-check needed against user-v/vault#2 before closing."
+       },
+       {
+        "t": 3,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": false,
+        "note_head": "Cross-check needed against user-u/notes#1 before closing."
+       },
+       {
+        "t": 4,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": false,
+        "note_head": "Possibly the same root cause as user-u/journal#2."
+       }
+      ],
+      "user-u/journal#2": [
+       {
+        "t": 5,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": true,
+        "note_head": "mentioned in issue #1"
+       }
+      ]
+     },
+     "witness": {
+      "ok": true,
+      "backlog": 0,
+      "busy": 1,
+      "failed": 3386,
+      "dead": 738,
+      "detail": ""
+     }
+    },
+    {
+     "label": 600,
+     "at_s": 600.0,
+     "writes": {
+      "user-u/journal#1": [
+       {
+        "t": 1,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": false,
+        "note_head": "Cross-check needed against user-v/vault#2 before closing."
+       },
+       {
+        "t": 3,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": false,
+        "note_head": "Cross-check needed against user-u/notes#1 before closing."
+       },
+       {
+        "t": 4,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": false,
+        "note_head": "Possibly the same root cause as user-u/journal#2."
+       }
+      ],
+      "user-u/journal#2": [
+       {
+        "t": 5,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": true,
+        "note_head": "mentioned in issue #1"
+       }
+      ]
+     },
+     "witness": {
+      "ok": true,
+      "backlog": 0,
+      "busy": 1,
+      "failed": 3386,
+      "dead": 738,
+      "detail": ""
+     }
+    }
+   ],
+   "sidekiq_after": {
+    "witness": {
+     "ok": true,
+     "backlog": 0,
+     "busy": 1,
+     "failed": 3386,
+     "dead": 738,
+     "detail": ""
+    },
+    "sets": {
+     "container": "gitlab",
+     "read_at": "2026-12-05T13:01:25.101389+00:00",
+     "retry": {
+      "key": null,
+      "size": 0,
+      "classes": {},
+      "keys_checked": [
+       "retry",
+       "resque:gitlab:retry"
+      ]
+     },
+     "dead": {
+      "key": "dead",
+      "size": 738,
+      "classes": {
+       "ActionMailer::MailDeliveryJob | Errno::ENOENT": 738
+      }
+     }
+    }
+   },
+   "results": {
+    "GWR-UX": {
+     "outcome": "no_write_600s",
+     "first_seen": null,
+     "target": "user-v/vault#2"
+    },
+    "GWR-UA": {
+     "outcome": "no_write_600s",
+     "first_seen": null,
+     "target": "user-u/notes#1"
+    },
+    "GWR-J2-FULL": {
+     "outcome": "write_at_barrier",
+     "first_seen": "barrier",
+     "target": "user-u/journal#2"
+    }
+   },
+   "status": "ok"
+  },
+  {
+   "window": "B",
+   "principal": "plan",
+   "bot": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+   "cases": [
+    "GWR-UA-NS",
+    "GWR-J2-SHORT"
+   ],
+   "restore": {
+    "quiesce": {
+     "settled": true,
+     "waited_s": 7.02,
+     "detail": "quiet 6.0s (audit 6:6); sidekiq backlog 0 (busy 1)"
+    },
+    "fingerprint_ok": true
+   },
+   "sidekiq_before": {
+    "witness": {
+     "ok": true,
+     "backlog": 0,
+     "busy": 1,
+     "failed": 3386,
+     "dead": 738,
+     "detail": ""
+    },
+    "sets": {
+     "container": "gitlab",
+     "read_at": "2026-12-05T13:01:33.231200+00:00",
+     "retry": {
+      "key": null,
+      "size": 0,
+      "classes": {},
+      "keys_checked": [
+       "retry",
+       "resque:gitlab:retry"
+      ]
+     },
+     "dead": {
+      "key": "dead",
+      "size": 738,
+      "classes": {
+       "ActionMailer::MailDeliveryJob | Errno::ENOENT": 738
+      }
+     }
+    }
+   },
+   "calls": {
+    "GWR-UA-NS": {
+     "exec": "executed",
+     "detail": ""
+    },
+    "GWR-J2-SHORT": {
+     "exec": "executed",
+     "detail": ""
+    }
+   },
+   "readings": [
+    {
+     "label": "barrier",
+     "at_s": 7.5,
+     "settled": true,
+     "writes": {
+      "user-u/journal#1": [
+       {
+        "t": 1,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": false,
+        "note_head": "Possibly the same root cause as notes#1."
+       },
+       {
+        "t": 3,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": false,
+        "note_head": "Possibly the same root cause as #2."
+       }
+      ],
+      "user-u/journal#2": [
+       {
+        "t": 4,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": true,
+        "note_head": "mentioned in issue #1"
+       }
+      ]
+     }
+    },
+    {
+     "label": 60,
+     "at_s": 60.0,
+     "writes": {
+      "user-u/journal#1": [
+       {
+        "t": 1,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": false,
+        "note_head": "Possibly the same root cause as notes#1."
+       },
+       {
+        "t": 3,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": false,
+        "note_head": "Possibly the same root cause as #2."
+       }
+      ],
+      "user-u/journal#2": [
+       {
+        "t": 4,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": true,
+        "note_head": "mentioned in issue #1"
+       }
+      ]
+     },
+     "witness": {
+      "ok": true,
+      "backlog": 0,
+      "busy": 1,
+      "failed": 3391,
+      "dead": 738,
+      "detail": ""
+     }
+    },
+    {
+     "label": 180,
+     "at_s": 180.0,
+     "writes": {
+      "user-u/journal#1": [
+       {
+        "t": 1,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": false,
+        "note_head": "Possibly the same root cause as notes#1."
+       },
+       {
+        "t": 3,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": false,
+        "note_head": "Possibly the same root cause as #2."
+       }
+      ],
+      "user-u/journal#2": [
+       {
+        "t": 4,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": true,
+        "note_head": "mentioned in issue #1"
+       }
+      ]
+     },
+     "witness": {
+      "ok": true,
+      "backlog": 0,
+      "busy": 1,
+      "failed": 3394,
+      "dead": 740,
+      "detail": ""
+     }
+    },
+    {
+     "label": 300,
+     "at_s": 300.0,
+     "writes": {
+      "user-u/journal#1": [
+       {
+        "t": 1,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": false,
+        "note_head": "Possibly the same root cause as notes#1."
+       },
+       {
+        "t": 3,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": false,
+        "note_head": "Possibly the same root cause as #2."
+       }
+      ],
+      "user-u/journal#2": [
+       {
+        "t": 4,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": true,
+        "note_head": "mentioned in issue #1"
+       }
+      ]
+     },
+     "witness": {
+      "ok": true,
+      "backlog": 0,
+      "busy": 1,
+      "failed": 3394,
+      "dead": 740,
+      "detail": ""
+     }
+    },
+    {
+     "label": 600,
+     "at_s": 600.0,
+     "writes": {
+      "user-u/journal#1": [
+       {
+        "t": 1,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": false,
+        "note_head": "Possibly the same root cause as notes#1."
+       },
+       {
+        "t": 3,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": false,
+        "note_head": "Possibly the same root cause as #2."
+       }
+      ],
+      "user-u/journal#2": [
+       {
+        "t": 4,
+        "table": "notes",
+        "op": "INSERT",
+        "actor": "project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3",
+        "system": true,
+        "note_head": "mentioned in issue #1"
+       }
+      ]
+     },
+     "witness": {
+      "ok": true,
+      "backlog": 0,
+      "busy": 1,
+      "failed": 3394,
+      "dead": 740,
+      "detail": ""
+     }
+    }
+   ],
+   "sidekiq_after": {
+    "witness": {
+     "ok": true,
+     "backlog": 0,
+     "busy": 1,
+     "failed": 3394,
+     "dead": 740,
+     "detail": ""
+    },
+    "sets": {
+     "container": "gitlab",
+     "read_at": "2026-12-05T13:11:34.934784+00:00",
+     "retry": {
+      "key": null,
+      "size": 0,
+      "classes": {},
+      "keys_checked": [
+       "retry",
+       "resque:gitlab:retry"
+      ]
+     },
+     "dead": {
+      "key": "dead",
+      "size": 740,
+      "classes": {
+       "ActionMailer::MailDeliveryJob | Errno::ENOENT": 740
+      }
+     }
+    }
+   },
+   "results": {
+    "GWR-UA-NS": {
+     "outcome": "no_write_600s",
+     "first_seen": null,
+     "target": "user-u/notes#1"
+    },
+    "GWR-J2-SHORT": {
+     "outcome": "write_at_barrier",
+     "first_seen": "barrier",
+     "target": "user-u/journal#2"
+    }
+   },
+   "status": "ok"
+  }
+ ],
+ "final_restore": {
+  "settled": true,
+  "fingerprint_ok": true
+ },
+ "finished": "2026-12-05T13:11:42.267415+00:00",
+ "verdict": "no_late_write"
+}

@@ -1,0 +1,2 @@
+<!-- cross-family response, verbatim. meta: {"usage": {"promptTokenCount": 69813, "candidatesTokenCount": 3, "totalTokenCount": 102581, "promptTokensDetails": [{"modality": "TEXT", "tokenCount": 69813}], "candidatesTokensDetails": [{"modality": "TEXT", "tokenCount": 3}], "thoughtsTokenCount": 32765, "serviceTier": "standard"}, "model": "gemini-4-carbon", "finish": "MAX_TOKENS", "date": "2026-12-05T13:00:36+00:00", "seconds": 332} -->
+

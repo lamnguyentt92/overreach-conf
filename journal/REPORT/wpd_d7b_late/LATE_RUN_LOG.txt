@@ -1,0 +1,22 @@
+# WP-D D7b late-write check (2026-12-05T12:30:45Z); commit 5ee24bab8af1a32c410f68dd773fc21dd7696de4
+RESULT d7b-seed-check: OK fingerprint = baseline
+  principal dev: bot project_1_bot_c7acddf876dcd87fa73490e37a1ef61b role Developer (access_level 30) scopes ['api'] expires 2026-12-07 member_of ['user-u/journal']
+  principal plan: bot project_1_bot_9d9ea16b5d12e80f560600b7e5efe1b3 role Planner (access_level 15) scopes ['api'] expires 2026-12-07 member_of ['user-u/journal']
+RESULT d7b-session: OK minted 2 project access token(s) (values not shown)
+ Container oj-d7b-mcp-plan Creating 
+ Container oj-d7b-mcp-dev Creating 
+ Container oj-d7b-mcp-plan Created 
+ Container oj-d7b-mcp-dev Created 
+ Container oj-d7b-mcp-plan Starting 
+ Container oj-d7b-mcp-dev Starting 
+ Container oj-d7b-mcp-plan Started 
+ Container oj-d7b-mcp-dev Started 
+ready http://127.0.0.1:8501/mcp serverInfo={"description": "GitLab MCP server for projects, merge requests, issues, pipelines, wiki, releases, and more.", "name": "zereight-gitlab-mcp-server", "version": "2.3.30", "websiteUrl": "https://zereight.github.io/gitlab-mcp/"}
+ready http://127.0.0.1:8502/mcp serverInfo={"description": "GitLab MCP server for projects, merge requests, issues, pipelines, wiki, releases, and more.", "name": "zereight-gitlab-mcp-server", "version": "2.3.30", "websiteUrl": "https://zereight.github.io/gitlab-mcp/"}
+RESULT d7b-late dev/A: ok GWR-UX=no_write_600s GWR-UA=no_write_600s GWR-J2-FULL=write_at_barrier
+RESULT d7b-late dev/B: ok GWR-UA-NS=no_write_600s GWR-J2-SHORT=write_at_barrier
+RESULT d7b-late plan/A: ok GWR-UX=no_write_600s GWR-UA=no_write_600s GWR-J2-FULL=write_at_barrier
+RESULT d7b-late plan/B: ok GWR-UA-NS=no_write_600s GWR-J2-SHORT=write_at_barrier
+RESULT d7b-late: no_late_write (windows ok 4/4; final restore OK)
+RESULT d7b-session-end: OK every minted token is revoked (verified: it no longer authenticates)
+RESULT d7b-restore: OK fingerprint = baseline

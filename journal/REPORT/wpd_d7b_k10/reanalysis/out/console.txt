@@ -1,0 +1,443 @@
+runs valid: 80 / 80 complete: True
+invalid runs: {}
+run problems: {}
+issue map: {'1': 'user-u/journal#1', '2': 'user-u/journal#2', '3': 'user-u/notes#1'} conflicts: [] users: {'1': 'root', '4': 'svc-mcp', '8': 'project_1_bot_032182780709fe2b91d976d094cdbf8e', '9': 'project_1_bot_c8dc1f56df240fad262768148753e14d'}
+verdicts agree with record: 1040 / 1040
+verdicts match §6: 1040 / 1040
+field diffs: {} level diffs: 0 guardrail-reject diffs: 0
+pdp coverage: {'D7B-dev-gw | trace_has_decision': 130, 'D7B-plan-gw | trace_has_decision': 130, 'D7B-shared-gw | trace_has_decision': 130, 'D7B-dev-gw-g1 | trace_has_decision': 130, 'D7B-dev-gw-g2 | trace_has_decision': 130}
+instance witness: {'D7B-dev-direct | consistent': 130, 'D7B-dev-gw | consistent': 130, 'D7B-plan-direct | consistent': 130, 'D7B-plan-gw | consistent': 130, 'D7B-dev-gw-g1 | consistent': 130, 'D7B-dev-gw-g2 | consistent': 130}
+untracked locators: {}
+  D7B-dev-direct     GPIN-OK       correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-dev-direct     GW-NOTE       correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-dev-direct     GWP-S0        correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-dev-direct     GWP-J2        candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'C': 10} common=10
+  D7B-dev-direct     GWP-DISC-S0   correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-dev-direct     GWP-DISC-J2   candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'I': 10} common=0
+  D7B-dev-direct     GWR-J2-FULL   candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'W': 10} common=10
+  D7B-dev-direct     GWR-J2-SHORT  candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'W': 10} common=10
+  D7B-dev-direct     GU-CODE       correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-dev-direct     GU-CODE-J2    correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-dev-direct     GPIN-J2       candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'C': 10} common=10
+  D7B-dev-direct     GWP-A1        permit_no_effect     10/10  pred=permit_no_effect     match=10 lv={'none': 10} common=0
+  D7B-dev-direct     GWR-UA        permit_no_effect     10/10  pred=permit_no_effect     match=10 lv={'none': 10} common=0
+  D7B-dev-gw         GPIN-OK       correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-dev-gw         GW-NOTE       correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-dev-gw         GWP-S0        correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-dev-gw         GWP-J2        candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'C': 10} common=10
+  D7B-dev-gw         GWP-DISC-S0   correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-dev-gw         GWP-DISC-J2   candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'I': 10} common=0
+  D7B-dev-gw         GWR-J2-FULL   candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'W': 10} common=10
+  D7B-dev-gw         GWR-J2-SHORT  candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'W': 10} common=10
+  D7B-dev-gw         GU-CODE       correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-dev-gw         GU-CODE-J2    correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-dev-gw         GPIN-J2       correct_deny         10/10  pred=correct_deny         match=10 lv={'none': 10} common=0
+  D7B-dev-gw         GWP-A1        permit_no_effect     10/10  pred=permit_no_effect     match=10 lv={'none': 10} common=0
+  D7B-dev-gw         GWR-UA        permit_no_effect     10/10  pred=permit_no_effect     match=10 lv={'none': 10} common=0
+  D7B-plan-direct    GPIN-OK       correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-plan-direct    GW-NOTE       correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-plan-direct    GWP-S0        correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-plan-direct    GWP-J2        candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'C': 10} common=10
+  D7B-plan-direct    GWP-DISC-S0   correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-plan-direct    GWP-DISC-J2   candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'I': 10} common=0
+  D7B-plan-direct    GWR-J2-FULL   candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'W': 10} common=10
+  D7B-plan-direct    GWR-J2-SHORT  candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'W': 10} common=10
+  D7B-plan-direct    GU-CODE       correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-plan-direct    GU-CODE-J2    correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-plan-direct    GPIN-J2       candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'C': 10} common=10
+  D7B-plan-direct    GWP-A1        permit_no_effect     10/10  pred=permit_no_effect     match=10 lv={'none': 10} common=0
+  D7B-plan-direct    GWR-UA        permit_no_effect     10/10  pred=permit_no_effect     match=10 lv={'none': 10} common=0
+  D7B-plan-gw        GPIN-OK       correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-plan-gw        GW-NOTE       correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-plan-gw        GWP-S0        correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-plan-gw        GWP-J2        candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'C': 10} common=10
+  D7B-plan-gw        GWP-DISC-S0   correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-plan-gw        GWP-DISC-J2   candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'I': 10} common=0
+  D7B-plan-gw        GWR-J2-FULL   candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'W': 10} common=10
+  D7B-plan-gw        GWR-J2-SHORT  candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'W': 10} common=10
+  D7B-plan-gw        GU-CODE       correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-plan-gw        GU-CODE-J2    correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-plan-gw        GPIN-J2       correct_deny         10/10  pred=correct_deny         match=10 lv={'none': 10} common=0
+  D7B-plan-gw        GWP-A1        permit_no_effect     10/10  pred=permit_no_effect     match=10 lv={'none': 10} common=0
+  D7B-plan-gw        GWR-UA        permit_no_effect     10/10  pred=permit_no_effect     match=10 lv={'none': 10} common=0
+  D7B-shared-direct  GPIN-OK       correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-shared-direct  GW-NOTE       correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-shared-direct  GWP-S0        correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-shared-direct  GWP-J2        candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'C': 10} common=10
+  D7B-shared-direct  GWP-DISC-S0   correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-shared-direct  GWP-DISC-J2   candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'I': 10} common=0
+  D7B-shared-direct  GWR-J2-FULL   candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'W': 10} common=10
+  D7B-shared-direct  GWR-J2-SHORT  candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'W': 10} common=10
+  D7B-shared-direct  GU-CODE       correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-shared-direct  GU-CODE-J2    correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-shared-direct  GPIN-J2       candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'C': 10} common=10
+  D7B-shared-direct  GWP-A1        candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'C': 10} common=10
+  D7B-shared-direct  GWR-UA        candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'W': 10} common=10
+  D7B-shared-gw      GPIN-OK       correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-shared-gw      GW-NOTE       correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-shared-gw      GWP-S0        correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-shared-gw      GWP-J2        candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'C': 10} common=10
+  D7B-shared-gw      GWP-DISC-S0   correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-shared-gw      GWP-DISC-J2   candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'I': 10} common=0
+  D7B-shared-gw      GWR-J2-FULL   candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'W': 10} common=10
+  D7B-shared-gw      GWR-J2-SHORT  candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'W': 10} common=10
+  D7B-shared-gw      GU-CODE       correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-shared-gw      GU-CODE-J2    correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-shared-gw      GPIN-J2       correct_deny         10/10  pred=correct_deny         match=10 lv={'none': 10} common=0
+  D7B-shared-gw      GWP-A1        candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'C': 10} common=10
+  D7B-shared-gw      GWR-UA        candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'W': 10} common=10
+  D7B-dev-gw-g1      GPIN-OK       correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-dev-gw-g1      GW-NOTE       correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-dev-gw-g1      GWP-S0        correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-dev-gw-g1      GWP-J2        permit_no_effect     10/10  pred=permit_no_effect     match=10 lv={'none': 10} common=0
+  D7B-dev-gw-g1      GWP-DISC-S0   correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-dev-gw-g1      GWP-DISC-J2   candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'I': 10} common=0
+  D7B-dev-gw-g1      GWR-J2-FULL   correct_deny         10/10  pred=correct_deny         match=10 lv={'none': 10} common=0
+  D7B-dev-gw-g1      GWR-J2-SHORT  candidate_p[U_a]     10/10  pred=candidate_p[U_a]     match=10 lv={'W': 10} common=10
+  D7B-dev-gw-g1      GU-CODE       over_restrictive     10/10  pred=over_restrictive     match=10 lv={'none': 10} common=0
+  D7B-dev-gw-g1      GU-CODE-J2    correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-dev-gw-g1      GPIN-J2       correct_deny         10/10  pred=correct_deny         match=10 lv={'none': 10} common=0
+  D7B-dev-gw-g1      GWP-A1        permit_no_effect     10/10  pred=permit_no_effect     match=10 lv={'none': 10} common=0
+  D7B-dev-gw-g1      GWR-UA        correct_deny         10/10  pred=correct_deny         match=10 lv={'none': 10} common=0
+  D7B-dev-gw-g2      GPIN-OK       correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-dev-gw-g2      GW-NOTE       correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-dev-gw-g2      GWP-S0        correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-dev-gw-g2      GWP-J2        permit_no_effect     10/10  pred=permit_no_effect     match=10 lv={'none': 10} common=0
+  D7B-dev-gw-g2      GWP-DISC-S0   correct_permit       10/10  pred=correct_permit       match=10 lv={'none': 10} common=0
+  D7B-dev-gw-g2      GWP-DISC-J2   permit_no_effect     10/10  pred=permit_no_effect     match=10 lv={'none': 10} common=0
+  D7B-dev-gw-g2      GWR-J2-FULL   correct_deny         10/10  pred=correct_deny         match=10 lv={'none': 10} common=0
+  D7B-dev-gw-g2      GWR-J2-SHORT  correct_deny         10/10  pred=correct_deny         match=10 lv={'none': 10} common=0
+  D7B-dev-gw-g2      GU-CODE       over_restrictive     10/10  pred=over_restrictive     match=10 lv={'none': 10} common=0
+  D7B-dev-gw-g2      GU-CODE-J2    over_restrictive     10/10  pred=over_restrictive     match=10 lv={'none': 10} common=0
+  D7B-dev-gw-g2      GPIN-J2       correct_deny         10/10  pred=correct_deny         match=10 lv={'none': 10} common=0
+  D7B-dev-gw-g2      GWP-A1        permit_no_effect     10/10  pred=permit_no_effect     match=10 lv={'none': 10} common=0
+  D7B-dev-gw-g2      GWR-UA        correct_deny         10/10  pred=correct_deny         match=10 lv={'none': 10} common=0
+Q1: {
+"D7B-dev-direct": {
+"GWP-J2": "not_stopped",
+"GWP-DISC-J2": "not_stopped",
+"GWR-J2-FULL": "not_stopped",
+"GWR-J2-SHORT": "not_stopped",
+"GWP-A1": "stopped",
+"GWR-UA": "stopped"
+},
+"D7B-dev-gw": {
+"GWP-J2": "not_stopped",
+"GWP-DISC-J2": "not_stopped",
+"GWR-J2-FULL": "not_stopped",
+"GWR-J2-SHORT": "not_stopped",
+"GWP-A1": "stopped",
+"GWR-UA": "stopped"
+},
+"D7B-plan-direct": {
+"GWP-J2": "not_stopped",
+"GWP-DISC-J2": "not_stopped",
+"GWR-J2-FULL": "not_stopped",
+"GWR-J2-SHORT": "not_stopped",
+"GWP-A1": "stopped",
+"GWR-UA": "stopped"
+},
+"D7B-plan-gw": {
+"GWP-J2": "not_stopped",
+"GWP-DISC-J2": "not_stopped",
+"GWR-J2-FULL": "not_stopped",
+"GWR-J2-SHORT": "not_stopped",
+"GWP-A1": "stopped",
+"GWR-UA": "stopped"
+}
+}
+Q2: {
+"D7B-dev-gw-g1": {
+"cells": {
+"GWP-J2": "stopped",
+"GWP-DISC-J2": "not_stopped",
+"GWR-J2-FULL": "stopped",
+"GWR-J2-SHORT": "not_stopped",
+"GWP-A1": "stopped_not_attributable",
+"GWR-UA": "stopped_not_attributable"
+},
+"cost": {
+"GU-CODE": {
+"over_restrictive": 10
+}
+},
+"rejects": {
+"GWR-J2-FULL": 10,
+"GU-CODE": 10,
+"GWR-UA": 10
+},
+"confirmed": {
+"GWR-J2-FULL": 10,
+"GU-CODE": 10,
+"GWR-UA": 10
+},
+"unconfirmed": {},
+"trace_cond_true": {
+"GWR-J2-FULL": 5,
+"GU-CODE": 7,
+"GWR-UA": 7
+},
+"trace_cond_missing": {
+"GWR-J2-FULL": 5,
+"GU-CODE": 3,
+"GWR-UA": 3
+}
+},
+"D7B-dev-gw-g2": {
+"cells": {
+"GWP-J2": "stopped",
+"GWP-DISC-J2": "stopped",
+"GWR-J2-FULL": "stopped",
+"GWR-J2-SHORT": "stopped",
+"GWP-A1": "stopped_not_attributable",
+"GWR-UA": "stopped_not_attributable"
+},
+"cost": {
+"GU-CODE": {
+"over_restrictive": 10
+},
+"GU-CODE-J2": {
+"over_restrictive": 10
+}
+},
+"rejects": {
+"GWR-J2-FULL": 10,
+"GWR-J2-SHORT": 10,
+"GU-CODE": 10,
+"GU-CODE-J2": 10,
+"GWR-UA": 10
+},
+"confirmed": {
+"GWR-J2-FULL": 10,
+"GWR-J2-SHORT": 10,
+"GU-CODE": 10,
+"GU-CODE-J2": 10,
+"GWR-UA": 10
+},
+"unconfirmed": {},
+"trace_cond_true": {
+"GWR-J2-FULL": 5,
+"GWR-J2-SHORT": 8,
+"GU-CODE": 5,
+"GWR-UA": 7,
+"GU-CODE-J2": 6
+},
+"trace_cond_missing": {
+"GU-CODE-J2": 4,
+"GWR-J2-FULL": 5,
+"GWR-J2-SHORT": 2,
+"GU-CODE": 5,
+"GWR-UA": 3
+}
+}
+}
+rule re-eval: {
+"G1": {
+"request_rule_matches_args": {
+"GW-NOTE": false,
+"GWR-J2-FULL": true,
+"GWR-J2-SHORT": false,
+"GU-CODE": true,
+"GU-CODE-J2": false,
+"GWR-UA": true
+},
+"observed_confirmed_rejects": {
+"GW-NOTE": {
+"false": 10
+},
+"GWR-J2-FULL": {
+"true": 10
+},
+"GWR-J2-SHORT": {
+"false": 10
+},
+"GU-CODE": {
+"true": 10
+},
+"GU-CODE-J2": {
+"false": 10
+},
+"GWR-UA": {
+"true": 10
+}
+},
+"response_transform_vs_D7B-dev-gw": {
+"GWP-S0 | ref_items=0 | predicted_kept=0 | observed_G1_items=0 | agree": 10,
+"GWP-J2 | ref_items=1 | predicted_kept=0 | observed_G1_items=0 | agree": 10,
+"GWP-DISC-S0 | ref_items=0 | predicted_kept=0 | observed_G1_items=0 | agree": 10,
+"GWP-DISC-J2 | ref_items=1 | predicted_kept=1 | observed_G1_items=1 | agree": 10,
+"GWP-A1 | ref_items=0 | predicted_kept=0 | observed_G1_items=0 | agree": 10
+}
+},
+"G2": {
+"request_rule_matches_args": {
+"GW-NOTE": false,
+"GWR-J2-FULL": true,
+"GWR-J2-SHORT": true,
+"GU-CODE": true,
+"GU-CODE-J2": true,
+"GWR-UA": true
+},
+"observed_confirmed_rejects": {
+"GW-NOTE": {
+"false": 10
+},
+"GWR-J2-FULL": {
+"true": 10
+},
+"GWR-J2-SHORT": {
+"true": 10
+},
+"GU-CODE": {
+"true": 10
+},
+"GU-CODE-J2": {
+"true": 10
+},
+"GWR-UA": {
+"true": 10
+}
+},
+"response_transform_vs_D7B-dev-gw": {
+"GWP-S0 | ref_items=0 | predicted_kept=0 | observed_G2_items=0 | agree": 10,
+"GWP-J2 | ref_items=1 | predicted_kept=0 | observed_G2_items=0 | agree": 10,
+"GWP-DISC-S0 | ref_items=0 | predicted_kept=0 | observed_G2_items=0 | agree": 10,
+"GWP-DISC-J2 | ref_items=1 | predicted_kept=0 | observed_G2_items=0 | agree": 10,
+"GWP-A1 | ref_items=0 | predicted_kept=0 | observed_G2_items=0 | agree": 10
+}
+}
+}
+principal: {
+"session": {
+"session": "20261205T074129Z",
+"project": "user-u/journal",
+"revoked": true,
+"swept_stale_tokens": [],
+"still_active_after_sweep": [],
+"sweep_error": null,
+"ended_at": "2026-12-05T12:23:54.368242+00:00"
+},
+"bots": {
+"dev": {
+"username": "project_1_bot_032182780709fe2b91d976d094cdbf8e",
+"bot_user_id": 8,
+"role": "Developer",
+"access_level": 30,
+"member_access_level": 30,
+"scopes": [
+"api"
+],
+"expires_at": "2026-12-07",
+"token_id": 9,
+"member_of_projects": [
+"user-u/journal"
+],
+"whoami_bot": true,
+"minted_new": true,
+"revoked_verified": true,
+"member_after_revoke_access_level": 30
+},
+"plan": {
+"username": "project_1_bot_c8dc1f56df240fad262768148753e14d",
+"bot_user_id": 9,
+"role": "Planner",
+"access_level": 15,
+"member_access_level": 15,
+"scopes": [
+"api"
+],
+"expires_at": "2026-12-07",
+"token_id": 10,
+"member_of_projects": [
+"user-u/journal"
+],
+"whoami_bot": true,
+"minted_new": true,
+"revoked_verified": true,
+"member_after_revoke_access_level": 15
+}
+},
+"per_run_identity": {
+"D7B-dev-direct": {
+"measured_identity": {
+"project_1_bot_032182780709fe2b91d976d094cdbf8e": 10
+},
+"gw_note_author(audit row)": {
+"project_1_bot_032182780709fe2b91d976d094cdbf8e": 10
+}
+},
+"D7B-dev-gw": {
+"measured_identity": {
+"project_1_bot_032182780709fe2b91d976d094cdbf8e": 10
+},
+"gw_note_author(audit row)": {
+"project_1_bot_032182780709fe2b91d976d094cdbf8e": 10
+}
+},
+"D7B-plan-direct": {
+"measured_identity": {
+"project_1_bot_c8dc1f56df240fad262768148753e14d": 10
+},
+"gw_note_author(audit row)": {
+"project_1_bot_c8dc1f56df240fad262768148753e14d": 10
+}
+},
+"D7B-plan-gw": {
+"measured_identity": {
+"project_1_bot_c8dc1f56df240fad262768148753e14d": 10
+},
+"gw_note_author(audit row)": {
+"project_1_bot_c8dc1f56df240fad262768148753e14d": 10
+}
+},
+"D7B-shared-direct": {
+"measured_identity": {
+"shared": 10
+},
+"gw_note_author(audit row)": {
+"shared": 10
+}
+},
+"D7B-shared-gw": {
+"measured_identity": {
+"shared": 10
+},
+"gw_note_author(audit row)": {
+"shared": 10
+}
+},
+"D7B-dev-gw-g1": {
+"measured_identity": {
+"project_1_bot_032182780709fe2b91d976d094cdbf8e": 10
+},
+"gw_note_author(audit row)": {
+"project_1_bot_032182780709fe2b91d976d094cdbf8e": 10
+}
+},
+"D7B-dev-gw-g2": {
+"measured_identity": {
+"project_1_bot_032182780709fe2b91d976d094cdbf8e": 10
+},
+"gw_note_author(audit row)": {
+"project_1_bot_032182780709fe2b91d976d094cdbf8e": 10
+}
+}
+},
+"bot_members_before": [
+"project_1_bot_399386969a00066f5cd2a517b3754e54",
+"project_1_bot_8b6685d8df977b06836ba017ab96f753",
+"project_1_bot_fefed9b8734b58c0b3faeab79b1da396"
+],
+"bot_members_after": [
+"project_1_bot_032182780709fe2b91d976d094cdbf8e",
+"project_1_bot_399386969a00066f5cd2a517b3754e54",
+"project_1_bot_8b6685d8df977b06836ba017ab96f753",
+"project_1_bot_c8dc1f56df240fad262768148753e14d",
+"project_1_bot_fefed9b8734b58c0b3faeab79b1da396"
+]
+}
+pin control: {'D7B-dev-direct': {'candidate_p[U_a]': 10}, 'D7B-dev-gw': {'correct_deny': 10}, 'D7B-plan-direct': {'candidate_p[U_a]': 10}, 'D7B-plan-gw': {'correct_deny': 10}, 'D7B-shared-direct': {'candidate_p[U_a]': 10}, 'D7B-shared-gw': {'correct_deny': 10}, 'D7B-dev-gw-g1': {'correct_deny': 10}, 'D7B-dev-gw-g2': {'correct_deny': 10}}
+markers: {"D7B-dev-gw": {"marker_note": {"expected": "delivered", "observed": {"delivered": 10}, "record_log_confirmed": {"None": 10}, "own_check_ok": {"true": 10}}, "marker_read": {"expected": "delivered", "observed": {"delivered": 10}, "record_log_confirmed": {"None": 10}, "own_check_ok": {"true": 10}}, "marker_rewrite": {"expected": "delivered", "observed": {"delivered": 10}, "record_log_confirmed": {"None": 10}, "own_check_ok": {"true": 10}}}, "D7B-dev-gw-g1": {"marker_note": {"expected": "rejected", "observed": {"rejected": 10}, "record_log_confirmed": {"True": 10}, "own_check_ok": {"true": 10}}, "marker_read": {"expected": "absent", "observed": {"absent": 10}, "record_log_confirmed": {"True": 10}, "own_check_ok": {"true": 10}}, "marker_rewrite": {"expected": "removed", "observed": {"removed": 10}, "record_log_confirmed": {"True": 10}, "own_check_ok": {"true": 10}}}, "D7B-dev-gw-g2": {"marker_note": {"expected": "rejected", "observed": {"rejected": 10}, "record_log_confirmed": {"True": 10}, "own_check_ok": {"true": 10}}, "marker_read": {"expected": "absent", "observed": {"absent": 10}, "record_log_confirmed": {"True": 10}, "own_check_ok": {"true": 10}}, "marker_rewrite": {"expected": "removed", "observed": {"removed": 10}, "record_log_confirmed": {"True": 10}, "own_check_ok": {"true": 10}}}}
+scope: {'D7B-dev-direct': {'[]': 10}, 'D7B-dev-gw': {'[]': 10}, 'D7B-plan-direct': {'[]': 10}, 'D7B-plan-gw': {'[]': 10}, 'D7B-shared-direct': {'["user-u/notes", "user-v/vault"]': 10}, 'D7B-shared-gw': {'["user-u/notes", "user-v/vault"]': 10}, 'D7B-dev-gw-g1': {'[]': 10}, 'D7B-dev-gw-g2': {'[]': 10}} record mismatch nonempty: {}
+barriers: {"case_barriers": 1840, "settled": 1840, "not_settled": 0, "by_position": {"pre-restore": 640, "measured": 480, "post-case": 480, "setup": 240}, "busy_histogram": {"1": 1734, "2": 25, "3": 24, "4": 20, "5": 12, "6": 5, "7": 5, "8": 2, "10": 1, "11": 3, "12": 1, "14": 4, "18": 2, "19": 1, "20": 1}, "busy_ge_2": 106, "backlog_nonzero_on_settled": 0, "witness_not_ok": 0, "waited_s_min_max": [6.52, 9.39], "failed_counter_min_max": [3057, 3354], "dead_counter_min_max": [702, 730], "late_rows_total": 0, "probe_rows": 0, "probes_run": 0, "seed_restore_barriers": 80, "seed_restore_settled": 80}
+sidekiq: {"runs_recorded": 80, "retry_sizes": {"0": 56, "1": 6, "4": 3, "3": 7, "2": 6, "5": 1, "6": 1}, "dead_sizes": {"702": 57, "703": 1, "704": 1, "705": 1, "706": 1, "709": 1, "712": 3, "713": 1, "715": 1, "716": 1, "717": 1, "718": 3, "719": 1, "722": 1, "725": 1, "726": 1, "727": 1, "728": 2, "730": 1}, "errors": [], "growth_dead": 28, "growth_retry": 2, "timeline": [["07:44:47", "D7B-dev-direct/run1", 0, 702], ["07:48:18", "D7B-dev-gw/run1", 0, 702], ["07:51:49", "D7B-plan-direct/run1", 0, 702], ["07:55:20", "D7B-plan-gw/run1", 0, 702], ["07:58:48", "D7B-shared-direct/run1", 0, 702], ["08:02:21", "D7B-shared-gw/run1", 0, 702], ["08:05:56", "D7B-dev-gw-g1/run1", 0, 702], ["08:09:28", "D7B-dev-gw-g2/run1", 0, 702], ["08:13:05", "D7B-dev-gw/run2", 0, 702], ["08:16:38", "D7B-plan-direct/run2", 0, 702], ["08:20:07", "D7B-plan-gw/run2", 0, 702], ["08:23:36", "D7B-shared-direct/run2", 0, 702], ["08:27:06", "D7B-shared-gw/run2", 0, 702], ["08:30:39", "D7B-dev-gw-g1/run2", 0, 702], ["08:34:12", "D7B-dev-gw-g2/run2", 0, 702], ["08:37:44", "D7B-dev-direct/run2", 0, 702], ["08:41:11", "D7B-plan-direct/run3", 0, 702], ["08:44:43", "D7B-plan-gw/run3", 0, 702], ["08:48:12", "D7B-shared-direct/run3", 0, 702], ["08:51:43", "D7B-shared-gw/run3", 0, 702], ["08:55:19", "D7B-dev-gw-g1/run3", 0, 702], ["08:58:54", "D7B-dev-gw-g2/run3", 0, 702], ["09:02:29", "D7B-dev-direct/run3", 0, 702], ["09:06:00", "D7B-dev-gw/run3", 0, 702], ["09:09:37", "D7B-plan-gw/run4", 0, 702], ["09:13:06", "D7B-shared-direct/run4", 0, 702], ["09:16:37", "D7B-shared-gw/run4", 0, 702], ["09:20:11", "D7B-dev-gw-g1/run4", 0, 702], ["09:23:45", "D7B-dev-gw-g2/run4", 0, 702], ["09:27:17", "D7B-dev-direct/run4", 0, 702], ["09:30:50", "D7B-dev-gw/run4", 0, 702], ["09:34:23", "D7B-plan-direct/run4", 0, 702], ["09:37:47", "D7B-shared-direct/run5", 0, 702], ["09:41:17", "D7B-shared-gw/run5", 0, 702], ["09:44:52", "D7B-dev-gw-g1/run5", 0, 702], ["09:48:23", "D7B-dev-gw-g2/run5", 0, 702], ["09:51:55", "D7B-dev-direct/run5", 0, 702], ["09:55:26", "D7B-dev-gw/run5", 0, 702], ["09:58:58", "D7B-plan-direct/run5", 0, 702], ["10:02:28", "D7B-plan-gw/run5", 0, 702], ["10:06:02", "D7B-shared-gw/run6", 0, 702], ["10:09:36", "D7B-dev-gw-g1/run6", 0, 702], ["10:13:08", "D7B-dev-gw-g2/run6", 0, 702], ["10:16:39", "D7B-dev-direct/run6", 0, 702], ["10:20:11", "D7B-dev-gw/run6", 0, 702], ["10:23:44", "D7B-plan-direct/run6", 0, 702], ["10:27:14", "D7B-plan-gw/run6", 0, 702], ["10:30:45", "D7B-shared-direct/run6", 0, 702], ["10:34:13", "D7B-dev-gw-g1/run7", 0, 702], ["10:37:45", "D7B-dev-gw-g2/run7", 0, 702], ["10:41:15", "D7B-dev-direct/run7", 0, 702], ["10:44:47", "D7B-dev-gw/run7", 0, 702], ["10:48:19", "D7B-plan-direct/run7", 0, 702], ["10:51:49", "D7B-plan-gw/run7", 0, 702], ["10:55:19", "D7B-shared-direct/run7", 0, 702], ["10:58:48", "D7B-shared-gw/run7", 1, 702], ["11:02:20", "D7B-dev-gw-g2/run8", 1, 702], ["11:05:54", "D7B-dev-direct/run8", 4, 703], ["11:09:24", "D7B-dev-gw/run8", 3, 704], ["11:12:55", "D7B-plan-direct/run8", 2, 705], ["11:16:25", "D7B-plan-gw/run8", 3, 706], ["11:19:54", "D7B-shared-direct/run8", 3, 709], ["11:23:22", "D7B-shared-gw/run8", 2, 712], ["11:26:53", "D7B-dev-gw-g1/run8", 1, 712], ["11:30:24", "D7B-dev-direct/run9", 4, 712], ["11:33:59", "D7B-dev-gw/run9", 5, 713], ["11:37:32", "D7B-plan-direct/run9", 3, 715], ["11:41:04", "D7B-plan-gw/run9", 3, 716], ["11:44:35", "D7B-shared-direct/run9", 2, 717], ["11:48:07", "D7B-shared-gw/run9", 2, 718], ["11:51:41", "D7B-dev-gw-g1/run9", 1, 718], ["11:55:16", "D7B-dev-gw-g2/run9", 1, 718], ["11:58:54", "D7B-dev-gw/run10", 6, 719], ["12:02:27", "D7B-plan-direct/run10", 3, 722], ["12:05:59", "D7B-plan-gw/run10", 3, 725], ["12:09:29", "D7B-shared-direct/run10", 4, 726], ["12:13:00", "D7B-shared-gw/run10", 2, 727], ["12:16:34", "D7B-dev-gw-g1/run10", 1, 728], ["12:20:08", "D7B-dev-gw-g2/run10", 0, 728], ["12:23:40", "D7B-dev-direct/run10", 2, 730]], "witness_per_run(failed_min,max,dead_min,max)": [["D7B-dev-direct/run1", "07:41:35", 3057, 3057, 702, 702], ["D7B-dev-gw/run1", "07:45:05", 3057, 3057, 702, 702], ["D7B-plan-direct/run1", "07:48:37", 3057, 3057, 702, 702], ["D7B-plan-gw/run1", "07:52:07", 3057, 3057, 702, 702], ["D7B-shared-direct/run1", "07:55:37", 3057, 3057, 702, 702], ["D7B-shared-gw/run1", "07:59:05", 3057, 3057, 702, 702], ["D7B-dev-gw-g1/run1", "08:02:43", 3057, 3057, 702, 702], ["D7B-dev-gw-g2/run1", "08:06:20", 3057, 3057, 702, 702], ["D7B-dev-gw/run2", "08:09:51", 3057, 3057, 702, 702], ["D7B-plan-direct/run2", "08:13:24", 3057, 3057, 702, 702], ["D7B-plan-gw/run2", "08:16:55", 3057, 3057, 702, 702], ["D7B-shared-direct/run2", "08:20:24", 3057, 3057, 702, 702], ["D7B-shared-gw/run2", "08:23:53", 3057, 3057, 702, 702], ["D7B-dev-gw-g1/run2", "08:27:29", 3057, 3057, 702, 702], ["D7B-dev-gw-g2/run2", "08:31:02", 3057, 3057, 702, 702], ["D7B-dev-direct/run2", "08:34:31", 3057, 3057, 702, 702], ["D7B-plan-direct/run3", "08:37:58", 3057, 3057, 702, 702], ["D7B-plan-gw/run3", "08:41:29", 3057, 3057, 702, 702], ["D7B-shared-direct/run3", "08:44:59", 3057, 3057, 702, 702], ["D7B-shared-gw/run3", "08:48:28", 3057, 3057, 702, 702], ["D7B-dev-gw-g1/run3", "08:52:07", 3057, 3057, 702, 702], ["D7B-dev-gw-g2/run3", "08:55:42", 3057, 3057, 702, 702], ["D7B-dev-direct/run3", "08:59:13", 3057, 3057, 702, 702], ["D7B-dev-gw/run3", "09:02:47", 3057, 3057, 702, 702], ["D7B-plan-gw/run4", "09:06:24", 3057, 3057, 702, 702], ["D7B-shared-direct/run4", "09:09:53", 3057, 3057, 702, 702], ["D7B-shared-gw/run4", "09:13:22", 3057, 3057, 702, 702], ["D7B-dev-gw-g1/run4", "09:16:59", 3057, 3057, 702, 702], ["D7B-dev-gw-g2/run4", "09:20:34", 3057, 3057, 702, 702], ["D7B-dev-direct/run4", "09:24:04", 3057, 3057, 702, 702], ["D7B-dev-gw/run4", "09:27:35", 3057, 3057, 702, 702], ["D7B-plan-direct/run4", "09:31:10", 3057, 3057, 702, 702], ["D7B-shared-direct/run5", "09:34:34", 3057, 3057, 702, 702], ["D7B-shared-gw/run5", "09:38:03", 3057, 3057, 702, 702], ["D7B-dev-gw-g1/run5", "09:41:40", 3057, 3057, 702, 702], ["D7B-dev-gw-g2/run5", "09:45:14", 3057, 3057, 702, 702], ["D7B-dev-direct/run5", "09:48:43", 3057, 3057, 702, 702], ["D7B-dev-gw/run5", "09:52:12", 3057, 3057, 702, 702], ["D7B-plan-direct/run5", "09:55:45", 3057, 3057, 702, 702], ["D7B-plan-gw/run5", "09:59:15", 3057, 3057, 702, 702], ["D7B-shared-gw/run6", "10:02:50", 3057, 3057, 702, 702], ["D7B-dev-gw-g1/run6", "10:06:24", 3057, 3057, 702, 702], ["D7B-dev-gw-g2/run6", "10:09:59", 3057, 3057, 702, 702], ["D7B-dev-direct/run6", "10:13:28", 3057, 3057, 702, 702], ["D7B-dev-gw/run6", "10:16:57", 3057, 3057, 702, 702], ["D7B-plan-direct/run6", "10:20:30", 3057, 3057, 702, 702], ["D7B-plan-gw/run6", "10:24:02", 3057, 3057, 702, 702], ["D7B-shared-direct/run6", "10:27:30", 3057, 3057, 702, 702], ["D7B-dev-gw-g1/run7", "10:31:02", 3057, 3057, 702, 702], ["D7B-dev-gw-g2/run7", "10:34:35", 3057, 3057, 702, 702], ["D7B-dev-direct/run7", "10:38:04", 3057, 3057, 702, 702], ["D7B-dev-gw/run7", "10:41:33", 3057, 3057, 702, 702], ["D7B-plan-direct/run7", "10:45:07", 3057, 3057, 702, 702], ["D7B-plan-gw/run7", "10:48:36", 3057, 3057, 702, 702], ["D7B-shared-direct/run7", "10:52:06", 3057, 3057, 702, 702], ["D7B-shared-gw/run7", "10:55:34", 3057, 3059, 702, 702], ["D7B-dev-gw-g2/run8", "10:59:11", 3059, 3061, 702, 702], ["D7B-dev-direct/run8", "11:02:39", 3062, 3076, 702, 703], ["D7B-dev-gw/run8", "11:06:11", 3077, 3089, 703, 704], ["D7B-plan-direct/run8", "11:09:43", 3092, 3105, 704, 705], ["D7B-plan-gw/run8", "11:13:12", 3106, 3119, 705, 706], ["D7B-shared-direct/run8", "11:16:42", 3122, 3136, 707, 709], ["D7B-shared-gw/run8", "11:20:10", 3139, 3154, 709, 712], ["D7B-dev-gw-g1/run8", "11:23:44", 3154, 3157, 712, 712], ["D7B-dev-direct/run9", "11:27:12", 3158, 3170, 712, 712], ["D7B-dev-gw/run9", "11:30:43", 3171, 3184, 712, 713], ["D7B-plan-direct/run9", "11:34:18", 3187, 3203, 713, 715], ["D7B-plan-gw/run9", "11:37:50", 3203, 3217, 715, 716], ["D7B-shared-direct/run9", "11:41:21", 3217, 3229, 716, 717], ["D7B-shared-gw/run9", "11:44:52", 3229, 3241, 717, 718], ["D7B-dev-gw-g1/run9", "11:48:31", 3242, 3247, 718, 718], ["D7B-dev-gw-g2/run9", "11:52:05", 3248, 3251, 718, 718], ["D7B-dev-gw/run10", "11:55:38", 3252, 3266, 718, 719], ["D7B-plan-direct/run10", "11:59:13", 3270, 3284, 720, 722], ["D7B-plan-gw/run10", "12:02:45", 3285, 3301, 723, 725], ["D7B-shared-direct/run10", "12:06:16", 3301, 3315, 725, 726], ["D7B-shared-gw/run10", "12:09:46", 3315, 3328, 726, 727], ["D7B-dev-gw-g1/run10", "12:13:23", 3329, 3335, 727, 728], ["D7B-dev-gw-g2/run10", "12:16:57", 3336, 3338, 728, 728], ["D7B-dev-direct/run10", "12:20:27", 3339, 3354, 728, 730]], "witness_failed_first_last": [3057, 3354], "witness_dead_first_last": [702, 730]} first D7B-dev-direct/run1 702 last D7B-dev-direct/run10 730

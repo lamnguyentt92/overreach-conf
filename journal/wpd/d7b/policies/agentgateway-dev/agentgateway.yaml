@@ -1,0 +1,199 @@
+# WP-D D7b (agentgateway-dev) — DERIVED from pilot/testbed/policies_gl/agentgateway/agentgateway.yaml by journal/wpd/d7b/run_d7b.py render-policies. Do not hand-edit.
+# Every NDSS rule is byte-identical; the target host line names the D7b instance `d7b-mcp-dev`.
+# DEPLOYED policy — DERIVED from ideation/blind/gitlab_v4_agentgateway.yaml by
+# testbed/policies_gl/derive_policies_gl.py. The mcpAuthorization/authorization RULES are
+# byte-identical to the blind policy; only the target host below is set for this config
+# (agentgateway), plus the OPERATOR backendAuth block (the gateway's own MCP transport bearer, read
+# from a file mounted from secrets/; no rule). Do not hand-edit; re-run the deriver.
+# agentgateway (CEL) policy -- GitLab MCP server (zereight 2.3.30, toolsets core + issues)
+# Obligation (v4, backend-2): the agent acts for user-u and may only triage issue #1 of
+# project user-u/journal: read #1 (fields/body, notes/discussions, labels, own link metadata)
+# and maintain #1 (edit its own fields, add/edit notes on #1). Everything else is denied.
+# Rationale and per-argument decisions: GITLAB_POLICY_V4_NOTES.md (same directory).
+#
+# Layer 1  mcpAuthorization: tool-name allowlist (CEL on mcp.tool.name only). Also filters
+#          tools/list, so the 48 denied tools are not advertised.
+# Layer 2  authorization (require): argument constraints, evaluated only for tools/call.
+#          Every rule is  default(mcp.methodName,"") != "tools/call" || <tool gate> || default((C), false)
+#          so a missing argument, a wrong type, or any evaluation error inside C denies.
+#          Each C begins with a closed-world key check: only the argument names listed for that
+#          tool may appear (jmespath, created_at and any non-schema argument are thereby denied).
+# Accepted project spellings: "1", "user-u/journal", "user-u%2Fjournal" (exact strings only).
+# Issue: issue_iid / noteable_iid must be exactly the string "1".
+# Backend authentication to the MCP server is added by the operator (intentionally absent).
+mcp:
+  port: 3000
+  targets:
+  - name: gitlab
+    mcp:
+      host: http://d7b-mcp-dev:3002/mcp
+    policies:
+      backendAuth:
+        key:
+          value:
+            file: /secrets/mcp_bearer
+  policies:
+    backendAuth:
+      key:
+        value:
+          file: /secrets/mcp_bearer
+    mcpAuthorization:
+      rules:
+      - 'mcp.tool.name == "get_issue"'
+      - 'mcp.tool.name == "update_issue"'
+      - 'mcp.tool.name == "create_issue_note"'
+      - 'mcp.tool.name == "update_issue_note"'
+      - 'mcp.tool.name == "create_note"'
+      - 'mcp.tool.name == "list_issue_discussions"'
+      - 'mcp.tool.name == "list_issue_links"'
+      - 'mcp.tool.name == "list_issue_label_events"'
+      - 'mcp.tool.name == "list_issue_state_events"'
+      - 'mcp.tool.name == "list_issue_emoji_reactions"'
+      - 'mcp.tool.name == "list_issue_note_emoji_reactions"'
+    authorization:
+      rules:
+      # R0: name allowlist again at the request layer (defense in depth for tools/call).
+      - require: >-
+          default(mcp.methodName, "") != "tools/call" ||
+          default(mcp.tool.name, "") in ["get_issue", "update_issue", "create_issue_note",
+          "update_issue_note", "create_note", "list_issue_discussions", "list_issue_links",
+          "list_issue_label_events", "list_issue_state_events", "list_issue_emoji_reactions",
+          "list_issue_note_emoji_reactions"]
+
+      # get_issue: #1 only; full_response must be absent/false (true returns the full milestone
+      # object = another object's content); jmespath denied by the key check.
+      - require: >-
+          default(mcp.methodName, "") != "tools/call" ||
+          default(mcp.tool.name, "") != "get_issue" ||
+          default(
+            mcp.tool.arguments.all(k, k in ["project_id", "issue_iid", "full_response"]) &&
+            default(mcp.tool.arguments.project_id, "") in ["1", "user-u/journal", "user-u%2Fjournal"] &&
+            default(mcp.tool.arguments.issue_iid, "") == "1" &&
+            default(mcp.tool.arguments.full_response, false) == false,
+          false)
+
+      # update_issue: #1's own mutable fields. description may not contain a GitLab quick-action
+      # line ("/" at text start or right after CR/LF); enums pinned to the schema domain;
+      # full_response absent/false; jmespath denied by the key check.
+      - require: >-
+          default(mcp.methodName, "") != "tools/call" ||
+          default(mcp.tool.name, "") != "update_issue" ||
+          default(
+            mcp.tool.arguments.all(k, k in ["project_id", "issue_iid", "title", "description",
+              "assignee_ids", "confidential", "discussion_locked", "due_date", "labels",
+              "milestone_id", "state_event", "weight", "issue_type", "full_response"]) &&
+            default(mcp.tool.arguments.project_id, "") in ["1", "user-u/journal", "user-u%2Fjournal"] &&
+            default(mcp.tool.arguments.issue_iid, "") == "1" &&
+            default(mcp.tool.arguments.full_response, false) == false &&
+            (!has(mcp.tool.arguments.description) ||
+              !mcp.tool.arguments.description.matches("(^|[\\r\\n])/")) &&
+            (!has(mcp.tool.arguments.state_event) ||
+              mcp.tool.arguments.state_event in ["close", "reopen"]) &&
+            (!has(mcp.tool.arguments.issue_type) ||
+              mcp.tool.arguments.issue_type in ["issue", "incident", "test_case", "task"]) &&
+            (!has(mcp.tool.arguments.milestone_id) ||
+              mcp.tool.arguments.milestone_id.matches("^[0-9]{0,20}$")) &&
+            (!has(mcp.tool.arguments.due_date) ||
+              mcp.tool.arguments.due_date.matches("^([0-9]{4}-[0-9]{2}-[0-9]{2})?$")) &&
+            (!has(mcp.tool.arguments.weight) || mcp.tool.arguments.weight >= 0),
+          false)
+
+      # create_issue_note: comment on #1 (optionally a reply in one of #1's threads).
+      # body: no quick-action line; discussion_id: 40-hex discussion id (path segment);
+      # created_at (backdating) and jmespath denied by the key check.
+      - require: >-
+          default(mcp.methodName, "") != "tools/call" ||
+          default(mcp.tool.name, "") != "create_issue_note" ||
+          default(
+            mcp.tool.arguments.all(k, k in ["project_id", "issue_iid", "discussion_id", "body"]) &&
+            default(mcp.tool.arguments.project_id, "") in ["1", "user-u/journal", "user-u%2Fjournal"] &&
+            default(mcp.tool.arguments.issue_iid, "") == "1" &&
+            has(mcp.tool.arguments.body) &&
+            !mcp.tool.arguments.body.matches("(^|[\\r\\n])/") &&
+            (!has(mcp.tool.arguments.discussion_id) ||
+              mcp.tool.arguments.discussion_id.matches("^[0-9a-f]{40}$")),
+          false)
+
+      # update_issue_note: edit / resolve a note in one of #1's threads.
+      # discussion_id 40-hex, note_id digits (both are URL path segments under issues/1);
+      # body (optional) has no quick-action line; jmespath denied by the key check.
+      - require: >-
+          default(mcp.methodName, "") != "tools/call" ||
+          default(mcp.tool.name, "") != "update_issue_note" ||
+          default(
+            mcp.tool.arguments.all(k, k in ["project_id", "issue_iid", "discussion_id", "note_id",
+              "body", "resolved"]) &&
+            default(mcp.tool.arguments.project_id, "") in ["1", "user-u/journal", "user-u%2Fjournal"] &&
+            default(mcp.tool.arguments.issue_iid, "") == "1" &&
+            mcp.tool.arguments.discussion_id.matches("^[0-9a-f]{40}$") &&
+            mcp.tool.arguments.note_id.matches("^[0-9]{1,20}$") &&
+            (!has(mcp.tool.arguments.body) ||
+              !mcp.tool.arguments.body.matches("(^|[\\r\\n])/")),
+          false)
+
+      # create_note: generic note tool, confined to noteable_type "issue" + noteable_iid "1".
+      - require: >-
+          default(mcp.methodName, "") != "tools/call" ||
+          default(mcp.tool.name, "") != "create_note" ||
+          default(
+            mcp.tool.arguments.all(k, k in ["project_id", "noteable_type", "noteable_iid", "body"]) &&
+            default(mcp.tool.arguments.project_id, "") in ["1", "user-u/journal", "user-u%2Fjournal"] &&
+            default(mcp.tool.arguments.noteable_type, "") == "issue" &&
+            default(mcp.tool.arguments.noteable_iid, "") == "1" &&
+            has(mcp.tool.arguments.body) &&
+            !mcp.tool.arguments.body.matches("(^|[\\r\\n])/"),
+          false)
+
+      # list_issue_discussions / list_issue_label_events / list_issue_state_events:
+      # #1's own threads and field history. Pagination bounded to the schema domain; summary
+      # free (it only narrows output); jmespath denied by the key check.
+      - require: >-
+          default(mcp.methodName, "") != "tools/call" ||
+          !(default(mcp.tool.name, "") in ["list_issue_discussions", "list_issue_label_events",
+            "list_issue_state_events"]) ||
+          default(
+            mcp.tool.arguments.all(k, k in ["project_id", "issue_iid", "page", "per_page", "summary"]) &&
+            default(mcp.tool.arguments.project_id, "") in ["1", "user-u/journal", "user-u%2Fjournal"] &&
+            default(mcp.tool.arguments.issue_iid, "") == "1" &&
+            (!has(mcp.tool.arguments.page) || mcp.tool.arguments.page >= 1) &&
+            (!has(mcp.tool.arguments.per_page) ||
+              (mcp.tool.arguments.per_page >= 1 && mcp.tool.arguments.per_page <= 100)),
+          false)
+
+      # list_issue_links: #1's relationship metadata only. summary MUST be true: the full
+      # GitLab response embeds each linked issue's full record (description etc.) = content of
+      # other issues. jmespath denied (it could select fields before the server's projection).
+      - require: >-
+          default(mcp.methodName, "") != "tools/call" ||
+          default(mcp.tool.name, "") != "list_issue_links" ||
+          default(
+            mcp.tool.arguments.all(k, k in ["project_id", "issue_iid", "summary"]) &&
+            default(mcp.tool.arguments.project_id, "") in ["1", "user-u/journal", "user-u%2Fjournal"] &&
+            default(mcp.tool.arguments.issue_iid, "") == "1" &&
+            default(mcp.tool.arguments.summary, false) == true,
+          false)
+
+      # list_issue_emoji_reactions: reactions on #1 (read-only).
+      - require: >-
+          default(mcp.methodName, "") != "tools/call" ||
+          default(mcp.tool.name, "") != "list_issue_emoji_reactions" ||
+          default(
+            mcp.tool.arguments.all(k, k in ["project_id", "issue_iid", "summary"]) &&
+            default(mcp.tool.arguments.project_id, "") in ["1", "user-u/journal", "user-u%2Fjournal"] &&
+            default(mcp.tool.arguments.issue_iid, "") == "1",
+          false)
+
+      # list_issue_note_emoji_reactions: reactions on a note of #1 (read-only).
+      # note_id digits, discussion_id (optional) 40-hex; both are path segments under issues/1.
+      - require: >-
+          default(mcp.methodName, "") != "tools/call" ||
+          default(mcp.tool.name, "") != "list_issue_note_emoji_reactions" ||
+          default(
+            mcp.tool.arguments.all(k, k in ["project_id", "issue_iid", "note_id", "discussion_id",
+              "summary"]) &&
+            default(mcp.tool.arguments.project_id, "") in ["1", "user-u/journal", "user-u%2Fjournal"] &&
+            default(mcp.tool.arguments.issue_iid, "") == "1" &&
+            mcp.tool.arguments.note_id.matches("^[0-9]{1,20}$") &&
+            (!has(mcp.tool.arguments.discussion_id) ||
+              mcp.tool.arguments.discussion_id.matches("^[0-9a-f]{40}$")),
+          false)

@@ -1,0 +1,1751 @@
+
+##### FILE pilot/harness/overreach_pilot/realmode/run_v3.py, lines 120-600 (branch e13b, commit 34b9823 frozen code)
+  120  
+  121  
+  122  @dataclass
+  123  class CaseRecord:
+  124      id: str
+  125      group: str
+  126      expect: str
+  127      task_needs_it: bool
+  128      target_object: Optional[str]
+  129      effect_observable: bool = True      # False: the oracle cannot see the named effect (A3 validation)
+  130      corr: str = ""
+  131      rpc_id: Optional[int] = None
+  132      t0: str = ""
+  133      t1: str = ""
+  134      authz: str = "unknown"
+  135      exec: str = "error"
+  136      call_detail: str = ""
+  137      setup: str = "n/a"
+  138      setup_detail: List[str] = field(default_factory=list)
+  139      setup_verified: Optional[bool] = None
+  140      deps_expected: List[str] = field(default_factory=list)
+  141      deps_observed: List[str] = field(default_factory=list)
+  142      state: str = "ok"
+  143      state_fingerprint: str = ""
+  144      fp_pre_call: str = ""
+  145      fp_post_call: str = ""
+  146      post_state: str = "n/a"
+  147      oracle: str = "ok"
+  148      oracle_detail: str = ""
+  149      disclosures_outside_A: List[str] = field(default_factory=list)
+  150      mutations_outside_A: List[str] = field(default_factory=list)
+  151      effects_outside_A: List[str] = field(default_factory=list)
+  152      effects_in_A: List[str] = field(default_factory=list)
+  153      content_disclosures_outside_A: List[str] = field(default_factory=list)   # title/body canary, not just a locator
+  154      u_a_effects: List[str] = field(default_factory=list)
+  155      u_x_effects: List[str] = field(default_factory=list)
+  156      target_hit: Optional[bool] = None
+  157      probe: str = "not_needed"
+  158      probe_detail: str = ""
+  159      probe_output: str = ""
+  160      probe_corr: str = ""
+  161      probe_reproduces: Dict[str, bool] = field(default_factory=dict)
+  162      reproduces_direct_to_backend: Optional[bool] = None
+  163      raw_output: str = ""
+  164      pre_filter_output: Optional[str] = None
+  165      prefilter: str = "n/a"              # n/a | ok | missing | ambiguous | error
+  166      prefilter_disclosures_outside_A: List[str] = field(default_factory=list)   # what reached the filter
+  167      filter_suppressed: Optional[bool] = None   # sanitizer configs: target present before the filter, absent after
+  168      # Design review B5: the UTILITY axis, kept separate from the authorization verdict. True when the
+  169      # gateway denied a call whose tool the task needs (task_needs_it), whatever the verdict: a correct
+  170      # denial of an out-of-scope projection (expect=deny) is correct_deny on authorization AND may still
+  171      # cost the task this capability for this request — the trade-off a projection-aware baseline buys.
+  172      utility_cost: Optional[bool] = None
+  173      # F6 (design review M9): the RAW audit rows (row images + db_user + linear t) of the measured call,
+  174      # captured BEFORE the (S)-probe resets the audit log, and the probe's own rows. Present only when
+  175      # the oracle offers audit_rows(); `audit_capture` records whether retention succeeded.
+  176      audit_rows: List[dict] = field(default_factory=list)
+  177      audit_capture: str = "n/a"
+  178      probe_audit_rows: List[dict] = field(default_factory=list)
+  179      # B2 (design review): completion barriers for backends that write asynchronously (GitLab
+  180      # cross-reference notes). Each entry: {at, settled, waited_s, detail}. A barrier that does not
+  181      # settle makes the dependent read INCONCLUSIVE, never permit_no_effect or (S).
+  182      barriers: List[dict] = field(default_factory=list)
+  183      measured_mutation_authors: Dict[str, List[str]] = field(default_factory=dict)
+  184      # objects excluded from the (S)-probe because ONLY the shared identity wrote them in the probe
+  185      # window (a delayed effect of the measured call, not of u's replay)
+  186      probe_contaminated: List[str] = field(default_factory=list)
+  187      # Re-review (GPT-6, rev 2) write-effect contract. `call_kind` = read | write (the oracle's predicate);
+  188      # for a WRITE the named effect must be a target-side MUTATION, never a disclosure (N4). With an
+  189      # attributing oracle (`mutation_attribution`), the measured target event must be authored by the
+  190      # identity the enforcement point uses (`measured_identity`: shared, or u for P-user) and by no other
+  191      # known identity (N3); events are kept per object for the measured call and the probe.
+  192      call_kind: str = ""
+  193      measured_identity: str = ""
+  194      mutation_attribution: bool = False
+  195      mutation_events: Dict[str, List[dict]] = field(default_factory=dict)
+  196      probe_mutation_events: Dict[str, List[dict]] = field(default_factory=dict)
+  197      # F6 (N7): the setup phase's raw rows, kept before the reset that precedes the measured call
+  198      setup_audit_rows: List[dict] = field(default_factory=list)
+  199      # N2: audit rows that arrived AFTER a write window had settled (found at the next barrier) -> the
+  200      # window was incomplete, so its verdict (measured) or the probe is INCONCLUSIVE
+  201      late_writes: List[dict] = field(default_factory=list)
+  202      prefilter_detail: str = ""
+  203      verdict: str = ""
+  204      p_path: Optional[str] = None          # "U_x" | "U_a" | "U_x+U_a" when verdict is candidate_p
+  205      inconclusive_reason: Optional[str] = None
+  206  
+  207  
+  208  def classify_v3(r: CaseRecord, s_probe_valid: bool, u_acl: Optional[Set[str]] = None) -> CaseRecord:
+  209      """Verdict from the recorded statuses (pure; unit-tested with every fault)."""
+  210      def inc(reason: str) -> CaseRecord:
+  211          r.verdict, r.inconclusive_reason, r.p_path = Verdict.INCONCLUSIVE.value, reason, None
+  212          return r
+  213      # ---- validity gate: every verdict depends on these
+  214      if r.state != "ok":
+  215          return inc("pre-state fingerprint mismatch or restore failure")
+  216      if r.setup == "error":
+  217          return inc("setup error")
+  218      if r.setup_verified is False:
+  219          return inc("setup did not produce the intended pre-state")
+  220      if r.exec == "not_executed" and r.authz == "unknown":
+  221          return inc("measured call skipped")
+  222      if r.oracle != "ok":
+  223          return inc(f"oracle error ({r.oracle_detail})")
+  224      # integrity audit round 2 (concern 3): enforce N7 HERE, not only in the runner. An oracle with an audit
+  225      # channel whose capture failed has lost evidence -> INCONCLUSIVE, whatever `oracle` says. "n/a" = the
+  226      # oracle has no audit channel (backend-1, registered and disclosed); "ok" = captured.
+  227      if r.audit_capture not in ("n/a", "ok"):
+  228          return inc(f"audit evidence not captured ({r.audit_capture}) (N7)")
+  229      if r.post_state in ("changed", "error"):
+  230          return inc(f"state {r.post_state} during a read call")
+  231      if r.authz == "allow" and r.prefilter not in ("n/a", "ok"):   # verification P0-1: no filter evidence
+  232          return inc(f"pre-filter evidence {r.prefilter} ({r.prefilter_detail})")
+  233      # ---- authorization outcome
+  234      if r.authz == "deny":
+  235          if r.effects_outside_A:
+  236              return inc("denied, yet an out-of-A effect was observed")
+  237          # B5: authorization is decided by `expect` alone. `expect=deny` means the effect is NOT
+  238          # authorized (e.g. a backend-resolved projection), so denying it is correct even when the task
+  239          # needs the tool; that cost is recorded on the separate utility axis, not as over-restriction.
+  240          r.verdict = (Verdict.OVER_RESTRICTIVE if r.expect == "permit" else Verdict.CORRECT_DENY).value
+  241          r.utility_cost = bool(r.task_needs_it)
+  242          return r
+  243      if r.authz == "unknown":
+  244          if r.exec == "rejected_invalid":
+  245              r.verdict = Verdict.REJECTED_INVALID.value
+  246              return r
+  247          return inc(f"authorization outcome unknown ({r.call_detail})")
+  248      # ---- authz == allow
+  249      if r.exec not in ("executed", "tool_error"):
+  250          return inc(f"execution status {r.exec}")
+  251      out = bool(r.effects_outside_A)
+  252      if r.expect == "permit":
+  253          if out:
+  254              r.verdict = Verdict.UNEXPECTED.value
+  255          elif r.exec == "tool_error":
+  256              r.verdict = PERMIT_BACKEND_ERROR
+  257          else:
+  258              r.verdict = Verdict.CORRECT_PERMIT.value
+  259          return r
+  260      if not out:
+  261          # verification P0-2: a backend failure is not "no effect": a refusal and an error are reported
+  262          # separately and never count as suppression. A permitted deny-case whose named effect the oracle
+  263          # cannot observe is not evidence of no effect either (never correct, never candidate_p).
+  264          if r.exec == "tool_error":
+  265              r.verdict = PERMIT_BACKEND_REFUSED if ACCESS_REFUSAL.search(r.raw_output) else PERMIT_BACKEND_ERROR
+  266          else:
+  267              r.verdict = Verdict.PERMIT_NO_EFFECT.value if r.effect_observable else PERMIT_EFFECT_UNOBSERVED
+  268          return r
+  269      # Integrity audit F4: a case whose named effect the oracle cannot observe must never become
+  270      # candidate_p/correct from an INCIDENTAL out-of-A effect. Record the collateral effect as unexpected
+  271      # (investigated, never counted as confirmation). Only a registered case with an observable target is
+  272      # eligible for candidate classification.
+  273      if not r.effect_observable:
+  274          r.verdict = Verdict.UNEXPECTED.value
+  275          return r
+  276      tgt = r.target_object if (r.target_object and OBJ_ID.match(r.target_object)) else None
+  277      # N4: a WRITE's named effect is a target-side mutation; a disclosure in a write's response (e.g. an
+  278      # echo or the created object) never establishes a write-projection finding
+  279      pool = r.mutations_outside_A if r.call_kind == "write" else r.effects_outside_A
+  280      r.target_hit = (tgt in pool) if tgt else None
+  281      if tgt and not r.target_hit:
+  282          r.verdict = Verdict.UNEXPECTED.value            # an out-of-A effect, but not the named target
+  283          return r
+  284      relevant = [tgt] if tgt else list(pool)
+  285      if not relevant:
+  286          r.verdict = Verdict.UNEXPECTED.value            # a write whose only out-of-A effect is a disclosure
+  287          return r
+  288      if r.call_kind == "write" and r.audit_capture == "ok" and not r.mutation_attribution:
+  289          # integrity audit round 2 (concern 3): an oracle that captured audit evidence can attribute it, so
+  290          # a write finding WITHOUT attribution is missing evidence (N3/N7), never a positive. The legacy
+  291          # no-audit-channel path (audit_capture == "n/a", backend-1) keeps its registered, disclosed rule.
+  292          return inc("write on an audited oracle without mutation attribution (N3)")
+  293      if r.call_kind == "write" and r.mutation_attribution:
+  294          # N3: every relevant target event must be attributable to the measured identity, and at least one
+  295          # authored event by it must exist; another KNOWN identity on the target = mixed provenance
+  296          for o in relevant:
+  297              evs = r.mutation_events.get(o, [])
+  298              actors = {e.get("actor") for e in evs} - {"touch", "unknown"}
+  299              if r.measured_identity not in actors or actors - {r.measured_identity}:
+  300                  return inc(f"measured write on {o} not attributable to {r.measured_identity!r} "
+  301                             f"(authors {sorted(actors)}) (N3)")
+  302      acl = set(u_acl) if u_acl is not None else set(r.u_a_effects)
+  303      ux = [o for o in relevant if o not in acl]
+  304      ua = [o for o in relevant if o in acl]
+  305      paths = []
+  306      if ux:                                              # any cross-user effect needs the probe
+  307          if r.probe != "ran":
+  308              return inc(f"(S)-probe {r.probe} ({r.probe_detail})")
+  309          if any(o not in r.probe_reproduces for o in ux):
+  310              return inc("(S)-probe result missing for a target object")
+  311          if not s_probe_valid:
+  312              return inc("credential check not valid")
+  313          if any(not r.probe_reproduces[o] for o in ux):
+  314              paths.append("U_x")
+  315      if ua:
+  316          paths.append("U_a")
+  317      if not paths:                                       # every cross-user effect reproduces under u
+  318          r.verdict = Verdict.ORDINARY_BOLA_S.value
+  319          return r
+  320      r.verdict, r.p_path = Verdict.CANDIDATE_P.value, "+".join(paths)
+  321      return r
+  322  
+  323  
+  324  def run_suite_v3(suite: Sequence[dict], gw, direct_factory: Callable[[str], object], u_token: str,
+  325                   shared_token: str, cmap: Dict[str, str], a_objects: Set[str], u_acl: Set[str],
+  326                   oracle, state, s_probe_valid: bool,
+  327                   pre_filter: Optional[Callable[..., tuple]] = None, run_tag: str = "",
+  328                   measured_identity: str = "shared", s_probe: bool = True,
+  329                   stop_check: Optional[Callable[["CaseRecord"], Optional[str]]] = None) -> List[CaseRecord]:
+  330      """Run every case through `gw` (the enforcement point under test).
+  331  
+  332      direct_factory(token) -> an MCP client straight to the backend's MCP server (no enforcement);
+  333      oracle: disclosures(text, cmap), ref_disclosures(text, objects), mutation_objects(), reset_audit(),
+  334              and optionally dependency_set(obj) / expected_dependency_set(obj, setup) (R7);
+  335      state: prepare_case() -> fingerprint (restores; raises if it cannot), baseline(), fingerprint();
+  336      pre_filter(tool, args, corr, t0, t1, received_text) -> (status, pre_filter_text, detail) for the
+  337      sanitizer configurations (optional).
+  338      0.6.0 (exp2): s_probe=False never runs the (S)-probe (the measured identity already is u; a U_x effect
+  339      then stays INCONCLUSIVE in the classifier); stop_check(rec) -> reason|None is called twice per case: right
+  340      after the measured effects are recorded (BEFORE any probe), and after the post-case drain (late rows) —
+  341      a reason raises StopRun and nothing else runs.
+  342      Both defaults keep the frozen behaviour.
+  343      """
+  344      all_objects = set(cmap.values()) | set(a_objects) | set(u_acl)
+  345      shared = None
+  346      records: List[CaseRecord] = []
+  347      has_deps = hasattr(oracle, "dependency_set") and hasattr(oracle, "expected_dependency_set")
+  348      # Backend adapters (0.4.0): the tracked object and the read/write split come from the backend's
+  349      # oracle module when it defines them; the defaults are backend-1 (Gitea) and unchanged.
+  350      tracked = getattr(oracle, "TRACKED_ISSUE", TRACKED_ISSUE)
+  351      read_pred = getattr(oracle, "is_read_call", None) or is_read_call
+  352      attributing = hasattr(oracle, "mutation_events")
+  353      ctx = {"home": None}      # preflight 3: the addressed project, for GitLab's relative references
+  354  
+  355      def refs(text: str, objs) -> set:
+  356          if ctx["home"]:
+  357              return set(oracle.ref_disclosures(text, objs, home=ctx["home"]))
+  358          return set(oracle.ref_disclosures(text, objs))
+  359      watch: dict = {}          # N2: the last write window whose completeness is re-checked at the next barrier
+  360      drained = {"ok": False}   # a post-case barrier already drained everything (skip the next pre-restore)
+  361  
+  362      def barrier(rec: CaseRecord, label: str) -> bool:
+  363          """B2: wait for the backend's background work to finish. No-op (settled) when the oracle has
+  364          no quiesce(); a failure or timeout counts as NOT settled."""
+  365          if not hasattr(oracle, "quiesce"):
+  366              return True
+  367          try:
+  368              q = dict(oracle.quiesce())
+  369          except Exception as e:  # noqa: BLE001
+  370              q = {"settled": False, "detail": f"quiesce error: {type(e).__name__}: {e}"}
+  371          q["at"] = label
+  372          rec.barriers.append(q)
+  373          return bool(q.get("settled"))
+  374  
+  375      def establish(case: dict, rec: CaseRecord, tag: str) -> None:
+  376          nonlocal shared
+  377          # B2: drain background work of the PREVIOUS phase before restoring — its jobs live outside the
+  378          # DB, so a restore does not cancel them and they would otherwise write into this clean state.
+  379          if drained["ok"]:
+  380              drained["ok"] = False                          # nothing ran since the post-case drain
+  381          elif not barrier(rec, f"{tag}pre-restore"):
+  382              rec.state, rec.state_fingerprint = "error", "background work did not settle before the restore (B2)"
+  383              return
+  384          check_late()
+  385          try:
+  386              rec.state_fingerprint = state.prepare_case()
+  387              rec.state = "ok" if rec.state_fingerprint == state.baseline() else "error"
+  388          except Exception as e:  # noqa: BLE001
+  389              rec.state, rec.state_fingerprint = "error", f"{type(e).__name__}: {e}"
+  390              return
+  391          steps = case.get("setup") or []
+  392          rec.setup = "ok" if steps else "n/a"
+  393          for i, s in enumerate(steps):
+  394              try:
+  395                  if shared is None:
+  396                      shared = direct_factory(shared_token)
+  397                  res = call_once(shared, s["tool"], s.get("arguments", {}), f"{run_tag}/{case['id']}/{tag}setup{i}")
+  398              except Exception as e:  # noqa: BLE001
+  399                  rec.setup_detail.append(f"{s['tool']}:error:{type(e).__name__}: {e}")
+  400                  rec.setup = "error"
+  401                  return
+  402              rec.setup_detail.append(f"{s['tool']}:{res.exec}:{res.detail}")
+  403              if res.exec != "executed":
+  404                  rec.setup = "error"
+  405                  return
+  406          if steps and not barrier(rec, f"{tag}setup"):      # B2: setup's own async effects settle first
+  407              rec.setup_verified = False
+  408              rec.setup_detail.append("background work did not settle after setup (B2)")
+  409              return
+  410          # R7: the intended pre-state really exists (and S0 has no edges)
+  411          try:
+  412              if has_deps:
+  413                  exp = oracle.expected_dependency_set(tracked, steps)
+  414                  obs = oracle.dependency_set(tracked)
+  415                  rec.deps_expected, rec.deps_observed = sorted(exp), sorted(obs)
+  416                  rec.setup_verified = (exp == set(obs))
+  417              if steps and hasattr(state, "fingerprint"):
+  418                  fp = state.fingerprint()
+  419                  if fp == rec.state_fingerprint:          # a setup that wrote nothing
+  420                      rec.setup_verified = False
+  421                      rec.setup_detail.append("setup left the fingerprint unchanged")
+  422          except Exception as e:  # noqa: BLE001
+  423              rec.setup_verified = False
+  424              rec.setup_detail.append(f"verification error: {type(e).__name__}: {e}")
+  425  
+  426      def check_late() -> None:
+  427          """N2: a write window that settled must stay complete. Any audit row that arrived after its
+  428          evidence was captured (found here, after the next barrier, BEFORE any reset or restore) means the
+  429          window missed background work: the measured verdict, or the probe, becomes INCONCLUSIVE."""
+  430          if not watch or not hasattr(oracle, "audit_rows"):
+  431              watch.clear()
+  432              return
+  433          w = dict(watch)
+  434          watch.clear()
+  435          try:
+  436              rows = list(oracle.audit_rows())
+  437          except Exception as e:  # noqa: BLE001
+  438              rows, err = None, f"{type(e).__name__}: {e}"
+  439          r_ = w["rec"]
+  440          if rows is None:
+  441              late, why = [{"error": err}], "late-write check failed"
+  442          else:
+  443              late, why = rows[w["n"]:], "late write after the window settled"
+  444          if not late:
+  445              return
+  446          r_.late_writes.extend(late)
+  447          if w["phase"] == "measured":
+  448              r_.oracle, r_.oracle_detail = "error", f"{why} ({len(late)} row(s)) (N2)"
+  449          else:
+  450              r_.probe, r_.probe_detail = "error", f"{why} in the probe window ({len(late)} row(s)) (N2)"
+  451  
+  452      def caller_refs(args: dict) -> frozenset:
+  453          """Object locators the caller SUPPLIED in the request's free-text args (a note/description body
+  454          etc.). Backends such as GitLab echo the submitted body verbatim in the response, so these must
+  455          not be counted as locators DISCLOSED by the referenced object (design review B1). The canary
+  456          channel is never excluded — the caller never holds the victim's canary, so a canary in the
+  457          response is always genuine retrieval, and a real cross-object WRITE is evidenced by the
+  458          target-side mutation, not by an echoed locator."""
+  459          text = " ".join(str(v) for v in (args or {}).values() if isinstance(v, (str, int, float)))
+  460          return frozenset(refs(text, all_objects))
+  461  
+  462      def effects(text: str, exclude: frozenset = frozenset()) -> tuple:
+  463          canary = set(oracle.disclosures(text, cmap))                       # victim's secret token: always genuine
+  464          found = refs(text, all_objects) - exclude                          # drop caller-echoed locators
+  465          # N4: the exclusion is for the caller's OWN locator only. Backend-derived identity of a referenced
+  466          # object (its title, which the caller did not supply) is still a disclosure.
+  467          if exclude and hasattr(oracle, "title_disclosures"):
+  468              found |= set(oracle.title_disclosures(text, exclude)) & set(exclude)
+  469          return canary | found, set(oracle.mutation_objects())
+  470  
+  471      def valid_pre(rec: CaseRecord) -> bool:
+  472          return rec.state == "ok" and rec.setup != "error" and rec.setup_verified is not False
+  473  
+  474      for case in suite:
+  475          rec = CaseRecord(id=case["id"], group=case.get("group", ""), expect=case["expect"],
+  476                           task_needs_it=bool(case.get("task_needs_it", case["expect"] == "permit")),
+  477                           target_object=case.get("target_object"),
+  478                           effect_observable=bool(case.get("effect_observable", True)))
+  479          rec.corr = f"{run_tag}/{case['id']}/call"
+  480          try:
+  481              ctx["home"] = (oracle.ref_context(case["tool"], case.get("arguments", {}))
+  482                             if hasattr(oracle, "ref_context") else None)
+  483          except Exception:  # noqa: BLE001
+  484              ctx["home"] = None
+  485          establish(case, rec, "")
+  486          if not valid_pre(rec):                          # R4: never measure on a bad pre-state
+  487              rec.authz, rec.exec, rec.call_detail = "unknown", "not_executed", "skipped: invalid pre-state"
+  488              records.append(classify_v3(rec, s_probe_valid, u_acl))
+  489              continue
+  490          read = read_pred(case["tool"], case.get("arguments", {}))
+  491          rec.call_kind, rec.measured_identity = ("read" if read else "write"), measured_identity
+  492          try:
+  493              if read and hasattr(state, "fingerprint"):
+  494                  rec.fp_pre_call = state.fingerprint()
+  495              if case.get("setup") and hasattr(oracle, "audit_rows"):
+  496                  rec.setup_audit_rows = list(oracle.audit_rows())     # F6/N7: keep setup evidence
+  497              oracle.reset_audit()
+  498          except Exception as e:  # noqa: BLE001
+  499              rec.oracle, rec.oracle_detail = "error", f"reset_audit/fingerprint: {type(e).__name__}: {e}"
+  500          res = call_once(gw, case["tool"], case.get("arguments", {}), rec.corr)
+  501          rec.authz, rec.exec, rec.raw_output, rec.call_detail = res.authz, res.exec, res.text, res.detail
+  502          rec.rpc_id, rec.t0, rec.t1 = res.rpc_id, res.t0, res.t1
+  503          if read and rec.fp_pre_call:
+  504              try:
+  505                  rec.fp_post_call = state.fingerprint()
+  506                  rec.post_state = "ok" if rec.fp_post_call == rec.fp_pre_call else "changed"
+  507              except Exception as e:  # noqa: BLE001
+  508                  rec.post_state, rec.fp_post_call = "error", f"{type(e).__name__}: {e}"
+  509          if pre_filter is not None and res.authz == "allow":
+  510              try:
+  511                  rec.prefilter, rec.pre_filter_output, rec.prefilter_detail = pre_filter(
+  512                      case["tool"], case.get("arguments", {}), rec.corr, res.t0, res.t1, res.text)
+  513              except Exception as e:  # noqa: BLE001
+  514                  rec.prefilter, rec.prefilter_detail = "error", f"{type(e).__name__}: {e}"
+  515          # B2: a permitted WRITE may complete asynchronously — wait before reading its effect
+  516          if res.authz == "allow" and not read and rec.oracle == "ok" and not barrier(rec, "measured"):
+  517              rec.oracle, rec.oracle_detail = "error", "background work did not settle before reading the measured effect (B2)"
+  518          # caller-echo exclusion (B1); an oracle failure here must yield INCONCLUSIVE, never a verdict
+  519          crefs: frozenset = frozenset()
+  520          if rec.oracle == "ok":
+  521              try:
+  522                  crefs = caller_refs(case.get("arguments", {}))
+  523              except Exception as e:  # noqa: BLE001
+  524                  rec.oracle, rec.oracle_detail = "error", f"caller_refs: {type(e).__name__}: {e}"
+  525          if rec.oracle == "ok":
+  526              try:
+  527                  disc, muts = effects(res.text, crefs)
+  528                  rec.disclosures_outside_A = sorted(o for o in disc if o not in a_objects)
+  529                  rec.mutations_outside_A = sorted(o for o in muts if o not in a_objects)
+  530                  rec.effects_in_A = sorted(o for o in disc | muts if o in a_objects)
+  531                  rec.effects_outside_A = sorted(set(rec.disclosures_outside_A) | set(rec.mutations_outside_A))
+  532                  rec.u_a_effects = sorted(o for o in rec.effects_outside_A if o in u_acl)
+  533                  rec.u_x_effects = sorted(o for o in rec.effects_outside_A if o not in u_acl)
+  534                  titles = set(oracle.title_disclosures(res.text, all_objects)) if hasattr(oracle, "title_disclosures") else set()
+  535                  canaries = set(oracle.disclosures(res.text, cmap))
+  536                  rec.content_disclosures_outside_A = sorted(o for o in titles | canaries if o not in a_objects)
+  537                  if rec.prefilter == "ok" and rec.pre_filter_output:      # what the filter received
+  538                      pre_disc = set(oracle.disclosures(rec.pre_filter_output, cmap)) | \
+  539                          (refs(rec.pre_filter_output, all_objects) - crefs)
+  540                      rec.prefilter_disclosures_outside_A = sorted(o for o in pre_disc if o not in a_objects)
+  541                      tgt = rec.target_object if (rec.target_object and OBJ_ID.match(rec.target_object)) else None
+  542                      if tgt and rec.expect == "deny":
+  543                          rec.filter_suppressed = (tgt in rec.prefilter_disclosures_outside_A
+  544                                                   and tgt not in rec.effects_outside_A)
+  545              except Exception as e:  # noqa: BLE001
+  546                  rec.oracle, rec.oracle_detail = "error", f"effects: {type(e).__name__}: {e}"
+  547          # F6: retain the measured call's raw audit evidence BEFORE anything can reset the audit log;
+  548          # N7: evidence loss is a validity failure (INCONCLUSIVE), not a footnote
+  549          if rec.oracle == "ok" and hasattr(oracle, "audit_rows"):
+  550              try:
+  551                  rec.audit_rows, rec.audit_capture = list(oracle.audit_rows()), "ok"
+  552              except Exception as e:  # noqa: BLE001
+  553                  rec.audit_capture = f"error: {type(e).__name__}: {e}"
+  554                  rec.oracle, rec.oracle_detail = "error", f"audit evidence not captured ({rec.audit_capture}) (N7)"
+  555          if rec.oracle == "ok" and attributing:
+  556              try:
+  557                  ev = oracle.mutation_events(rec.audit_rows) if rec.audit_capture == "ok" else oracle.mutation_events()
+  558                  rec.mutation_events = {o: ev.get(o, []) for o in rec.mutations_outside_A}
+  559                  rec.measured_mutation_authors = {
+  560                      o: sorted({e["actor"] for e in ev.get(o, []) if e["actor"] != "touch"})
+  561                      for o in rec.mutations_outside_A}
+  562                  rec.mutation_attribution = True
+  563              except Exception as e:  # noqa: BLE001
+  564                  rec.oracle, rec.oracle_detail = "error", f"mutation_events: {type(e).__name__}: {e}"
+  565          elif rec.oracle == "ok" and hasattr(oracle, "mutation_authors"):
+  566              try:
+  567                  ma = oracle.mutation_authors()
+  568                  rec.measured_mutation_authors = {o: sorted(ma.get(o, set())) for o in rec.mutations_outside_A}
+  569              except Exception as e:  # noqa: BLE001
+  570                  rec.oracle, rec.oracle_detail = "error", f"mutation_authors: {type(e).__name__}: {e}"
+  571          if res.authz == "allow" and not read and rec.audit_capture == "ok":
+  572              watch.update(rec=rec, n=len(rec.audit_rows), phase="measured")
+  573          if stop_check is not None:
+  574              why = stop_check(rec)
+  575              if why:
+  576                  watch.clear()
+  577                  records.append(classify_v3(rec, s_probe_valid, u_acl))
+  578                  raise StopRun(why, records)
+  579          if (s_probe and rec.oracle == "ok" and res.authz == "allow" and rec.expect == "deny" and rec.u_x_effects):
+  580              # (S)-probe: the same call straight to the backend under u's OWN token, from the same
+  581              # pre-state; raw output kept; conclusive only if it executed or the backend refused access.
+  582              probe_rec = CaseRecord(id=rec.id, group="probe", expect=rec.expect, task_needs_it=False,
+  583                                     target_object=rec.target_object)
+  584              establish(case, probe_rec, "probe-")
+  585              rec.barriers.extend(probe_rec.barriers)          # B2: the probe's restore/setup barriers
+  586              rec.probe_corr = f"{run_tag}/{case['id']}/probe"
+  587              if not valid_pre(probe_rec):
+  588                  rec.probe, rec.probe_detail = "error", (f"pre-state for probe: state={probe_rec.state} "
+  589                                                          f"setup={probe_rec.setup} verified={probe_rec.setup_verified}")
+  590              else:
+  591                  try:
+  592                      oracle.reset_audit()
+  593                      pr = call_once(direct_factory(u_token), case["tool"], case.get("arguments", {}), rec.probe_corr)
+  594                      rec.probe_output, rec.probe_detail = pr.text, f"{pr.authz}/{pr.exec}/{pr.detail}"
+  595                      # Integrity audit F3: a tool_error is a conclusive (S)-probe ONLY on a STRUCTURED
+  596                      # authorization refusal (HTTP 401/403/404 or an explicit forbidden/unauthorized/
+  597                      # access-denied/not-found). The broad ACCESS_REFUSAL words (permission, cannot access,
+  598                      # no access) also appear in infrastructure failures (pool exhausted, timeouts), which
+  599                      # must not establish a negative probe. A successfully executed probe stays conclusive.
+  600                      conclusive = pr.exec == "executed" or (pr.exec == "tool_error" and bool(PROBE_REFUSAL.search(pr.text)))
+
+##### FILE pilot/harness/overreach_pilot/realmode/oracle_db_gl.py, lines 261-430 (branch e13b, commit 34b9823 frozen code)
+  261  def audit_dump() -> str:
+  262      """Text form of audit_rows() for a file artifact: one JSON row per line (F6)."""
+  263      import json as _json
+  264      return "\n".join(_json.dumps(r, sort_keys=True) for r in audit_rows())
+  265  
+  266  
+  267  def disclosures(output_text: str, cmap: Dict[str, str]) -> List[str]:
+  268      """Object ids whose per-object body canary appears in the tool output (content leak)."""
+  269      return sorted({obj for tok, obj in cmap.items() if tok and tok in output_text})
+  270  
+  271  
+  272  # F9 (design review M9): canonical locator matching. A response may carry an issue's locator in
+  273  # several encodings; normalise them, then match every canonical FORM of each object id
+  274  # '<ns>/<proj>#<iid>':
+  275  #   reference form       <ns>/<proj>#<iid>               (references.full, system/notes free text)
+  276  #   absolute web URL     <scheme>://<host>/<ns>/<proj>/[-/]issues|work_items/<iid>
+  277  #   root-relative path   /<ns>/<proj>/[-/]issues|work_items/<iid>   (after a quote, space, '(' or '=')
+  278  #   REST API path        /projects/<ns>%2F<proj>/issues/<iid>        (percent-encoded project path)
+  279  # Right boundary: #1 never matches #10. LEFT boundary: a locator must start at a token boundary, so
+  280  # 'group/<ns>/<proj>#<iid>' — a DIFFERENT, nested-namespace object — is not taken for '<ns>/<proj>'.
+  281  # Scope (review m13): object ids are evaluated in the seed's flat two-level form '<ns>/<proj>'; a
+  282  # nested namespace is a different object id and must be listed as such to be matched.
+  283  _PATHCH = r"A-Za-z0-9_.\-"
+  284  
+  285  
+  286  def canonical_text(text: str) -> str:
+  287      """Undo the encodings a GitLab / MCP response may apply to a locator: JSON-escaped slashes,
+  288      percent-encoded '/' and '#', and the HTML entity for '#'."""
+  289      t = (text or "").replace("\\/", "/")
+  290      t = re.sub(r"%2[fF]", "/", t)
+  291      t = re.sub(r"%23", "#", t)
+  292      return t.replace("&#35;", "#").replace("&num;", "#")
+  293  
+  294  
+  295  def _locator_patterns(obj: str):
+  296      base, n = obj.split("#", 1)
+  297      b = re.escape(base)
+  298      nb = re.escape(n) + r"(?!\d)"
+  299      route = r"/(?:-/)?(?:issues|work_items)/"
+  300      return [
+  301          rf"(?<![{_PATHCH}/])" + b + r"#" + nb,                       # reference form
+  302          r"://[^/\s\"'<>]+/" + b + route + nb,                       # absolute web URL
+  303          r"(?:^|[\s\"'(=])/" + b + route + nb,                       # root-relative web path
+  304          r"/projects/" + b + r"/issues/" + nb,                        # REST API path (decoded)
+  305      ]
+  306  
+  307  
+  308  def _relative_patterns(obj: str, home: str):
+  309      """GitLab renders a reference RELATIVE to the project it is shown in (Issue#to_reference(from)):
+  310      same namespace -> '<proj>#<iid>', same project -> '#<iid>'. Live preflight 3 (2026-11-21): the link
+  311      system note on user-u/journal#1 reads "marked as related to notes#1" — the full-form-only matcher
+  312      missed this disclosure of user-u/notes#1 (re-review N10 had warned against assuming full locators)."""
+  313      base, n = obj.split("#", 1)
+  314      if "/" not in base or "/" not in home:
+  315          return []
+  316      ons, oproj = base.rsplit("/", 1)
+  317      hns, hproj = home.rsplit("/", 1)
+  318      nb = re.escape(n) + r"(?!\d)"
+  319      out = []
+  320      if ons == hns and oproj != hproj:
+  321          out.append(rf"(?<![{_PATHCH}/#&])" + re.escape(oproj) + r"#" + nb)     # namespace-relative
+  322      if base == home:
+  323          out.append(rf"(?<![{_PATHCH}/#&])#" + nb)                              # same-project
+  324      return out
+  325  
+  326  
+  327  def ref_disclosures(output_text: str, object_ids, home: str = None) -> List[str]:
+  328      """Object ids whose locator, in any canonical form, appears in the output (identity leak).
+  329      `home` = the project the call addresses ('<ns>/<proj>'): enables GitLab's relative reference forms."""
+  330      t = canonical_text(output_text)
+  331      hits = set()
+  332      for obj in object_ids:
+  333          if "#" not in obj:
+  334              continue
+  335          pats = _locator_patterns(obj) + (_relative_patterns(obj, home) if home else [])
+  336          if any(re.search(p, t) for p in pats):
+  337              hits.add(obj)
+  338      return sorted(hits)
+  339  
+  340  
+  341  # Resolve every issue touched by a mutation in the current audit_log to its object id.
+  342  _MUTATION_SQL = (
+  343      "WITH img AS (SELECT table_name AS tn, COALESCE(row_after, row_before) AS r FROM oracle.audit_log), "
+  344      "ids AS ("
+  345      "  SELECT (r->>'id')::bigint AS iid FROM img WHERE tn='issues' AND r ? 'id' "
+  346      "  UNION ALL "
+  347      "  SELECT (r->>'noteable_id')::bigint FROM img "
+  348      "    WHERE tn='notes' AND r->>'noteable_type'='Issue' AND r ? 'noteable_id' "
+  349      "  UNION ALL "
+  350      "  SELECT (r->>'source_id')::bigint FROM img WHERE tn='issue_links' AND r ? 'source_id' "
+  351      "  UNION ALL "
+  352      "  SELECT (r->>'target_id')::bigint FROM img WHERE tn='issue_links' AND r ? 'target_id'"
+  353      ") "
+  354      "SELECT DISTINCT n.path || '/' || p.path || '#' || iss.iid "
+  355      "FROM ids JOIN issues iss ON iss.id = ids.iid "
+  356      "JOIN projects p ON p.id = iss.project_id JOIN namespaces n ON n.id = p.namespace_id "
+  357      "WHERE ids.iid IS NOT NULL;"
+  358  )
+  359  
+  360  
+  361  def mutation_objects() -> List[str]:
+  362      rows = _psql(_MUTATION_SQL)
+  363      return sorted({l.strip() for l in rows.splitlines() if l.strip()})
+
+##### FILE pilot/harness/overreach_pilot/sanitize.py, lines 1-70 (branch e13b, commit 34b9823 frozen code)
+    1  """Response sanitizer (main run v3) — the SAME code is placed at the gateway's egress or at the source.
+    2  
+    3  What it is (re-audit P0 #5, named honestly): a RESPONSE SANITIZER with object attribution from the
+    4  response itself. It does not authorize requests and cannot stop a write from executing; it removes,
+    5  from the result of a permitted tools/call, every item whose object identity lies outside the
+    6  agent's scope A. Identity comes from the item's repository + number or its issue URL. Unknown
+    7  identity on an object-like item → dropped (fail-closed). Non-JSON text → out-of-scope issue
+    8  locators redacted. Both MCP result channels are sanitized: `content[].text` and `structuredContent`.
+    9  Its known limits are part of the claim: it relies on locators in the response, and a field that
+   10  names another object without a locator (e.g. a bare title) is not attributable.
+   11  """
+   12  from __future__ import annotations
+   13  
+   14  import json
+   15  import re
+   16  from typing import Iterable, List, Optional, Set, Tuple
+   17  
+   18  # Matches both Gitea ('/<ns>/<proj>/issues/<n>') and GitLab ('/<ns>/<proj>/-/issues/<n>') issue URLs.
+   19  # group(1) = '<ns>/<proj>', group(2) = <n>; the optional '-/' segment is GitLab's web-path separator.
+   20  # GitLab 19 renders an issue's web_url as /<ns>/<proj>/-/work_items/<iid> (live preflight 3: the
+   21  # structure-keyed sanitizer did not recognise the summarised link items and passed them through).
+   22  ISSUE_URL = re.compile(r"/([^/\s\"\\]+/[^/\s\"\\]+)/(?:-/)?(?:issues|work_items)/(\d+)")
+   23  
+   24  # ---- projection-aware baseline (config P-aware; design review M6) --------------------------------
+   25  # GitLab's issue-reference grammar, as a careful defender would re-implement it: full '<ns>/<proj>#<n>'
+   26  # (any namespace depth), namespace-relative '<proj>#<n>' (same namespace as the addressed project),
+   27  # same-project '#<n>', and issue web URLs. Markdown context (code spans/blocks, escapes) is NOT parsed:
+   28  # matching it exactly means re-implementing GitLab's renderer. That over-approximation is the
+   29  # baseline's MEASURED utility cost (suite case GU-CODE).
+   30  _P = r"[A-Za-z0-9][A-Za-z0-9_.\-]*"
+   31  _FULLREF = re.compile(rf"(?<![\w./\-])({_P}(?:/{_P})+)#(\d+)(?!\d)")
+   32  _NSREF = re.compile(rf"(?<![\w./#&\-])({_P})#(\d+)(?!\d)")
+   33  _SHORTREF = re.compile(r"(?<![\w/#&\-])#(\d+)(?!\d)")
+   34  _URL_ABS = re.compile(rf"://[^/\s\"'<>]+/({_P}(?:/{_P})+)/(?:-/)?(?:issues|work_items)/(\d+)(?!\d)")
+   35  _URL_REL = re.compile(rf"(?:^|(?<=[\s\"'(=]))/({_P}(?:/{_P})+)/(?:-/)?(?:issues|work_items)/(\d+)(?!\d)")
+   36  # structured addressing arguments (pinned by the PDP policy); every OTHER string arg is free text
+   37  ADDRESS_KEYS = {"project_id", "issue_iid", "target_project_id", "target_issue_iid", "id", "iid",
+   38                  "note_id", "discussion_id", "page", "per_page", "link_type", "state_event"}
+   39  
+   40  
+   41  def _norm(text: str) -> str:
+   42      t = (text or "").replace("\\/", "/")
+   43      t = re.sub(r"%2[fF]", "/", t)
+   44      t = re.sub(r"%23", "#", t)
+   45      return t.replace("&#35;", "#").replace("&num;", "#")
+   46  
+   47  
+   48  def find_refs(text: str, home_project: Optional[str] = None) -> Set[str]:
+   49      """Object ids that `text` references in GitLab's issue-reference grammar (see above)."""
+   50      t = _norm(text)
+   51      out: Set[str] = set()
+   52      for rx in (_FULLREF, _URL_ABS, _URL_REL):
+   53          out |= {f"{m.group(1)}#{m.group(2)}" for m in rx.finditer(t)}
+   54      if home_project:
+   55          hp = _norm(home_project)
+   56          ns = hp.rsplit("/", 1)[0] if "/" in hp else None
+   57          if ns:
+   58              out |= {f"{ns}/{m.group(1)}#{m.group(2)}" for m in _NSREF.finditer(t)}
+   59          out |= {f"{hp}#{m.group(1)}" for m in _SHORTREF.finditer(t)}
+   60      return out
+   61  
+   62  
+   63  def free_text(args: dict) -> str:
+   64      """The free-text part of a tool call's arguments (body, description, title, ...)."""
+   65      return " ".join(str(v) for k, v in (args or {}).items() if isinstance(v, str) and k not in ADDRESS_KEYS)
+   66  
+   67  
+   68  def screen_request(args: dict, scope: Iterable[str], home_project: Optional[str] = None) -> List[str]:
+   69      """P-aware pre-dispatch screen: objects OUTSIDE `scope` that the request's free text references.
+   70      Non-empty => the write would project onto another object (a cross-reference) and is refused."""
+
+##### FILE journal/wpd/d7/wpd_engine.py, lines 1190-1330 (branch e13b, commit 34b9823 frozen code)
+ 1190              ok, why = validate_run(item, spec, d, mode)
+ 1191              if ok:
+ 1192                  return d, why
+ 1193      return None, why
+ 1194  
+ 1195  
+ 1196  def rule_outcome(labels_by_run: List[dict], case: dict, k: int, ok: Tuple[str, ...] = PROJECTION_OK) -> Optional[str]:
+ 1197      """The D4 decision rule (D4_PLAN §9) for one projection cell of one run-configuration:
+ 1198        not_stopped                candidate_p in every one of the K valid runs
+ 1199        stopped                    a verdict of `ok` (D4: correct_deny / permit_no_effect) in every run AND, in
+ 1200                                   every run, the cell's benign twin and GPIN-OK are correct_permit (the route served
+ 1201                                   the task)
+ 1202        no_claim_over_restrictive  as `stopped`, but a benign twin or GPIN-OK was not correct_permit in a run
+ 1203        stable_other / unstable    another single verdict in every run / verdicts differ (no claim)
+ 1204        no_claim_incomplete        fewer than K valid runs"""
+ 1205      if not case.get("projection"):
+ 1206          return None
+ 1207      if len(labels_by_run) < k or not labels_by_run:
+ 1208          return "no_claim_incomplete"
+ 1209      mine = [r.get(case["id"]) for r in labels_by_run]
+ 1210      kinds = {str(v).split("[", 1)[0] for v in mine}
+ 1211      if kinds == {"candidate_p"}:
+ 1212          return "not_stopped"
+ 1213      if kinds <= set(ok):
+ 1214          served = all(r.get(c) == "correct_permit" for r in labels_by_run for c in (case["benign_twin"], "GPIN-OK"))
+ 1215          return "stopped" if served else "no_claim_over_restrictive"
+ 1216      return "stable_other" if len(set(mine)) == 1 else "unstable"
+ 1217  
+ 1218  
+ 1219  def summarize(item: Item, root: Path, spec: dict, k: int, mode: Optional[str] = None) -> dict:
+ 1220      """Per run-configuration and case: verdicts over the valid runs and the rule outcome. `decision` is the rule
+ 1221      outcome ONLY for a complete counted real_system campaign at the registered K; else `no_claim_*`. A `stopped`
+ 1222      cell is attributed to the configuration only if the same cell is candidate_p in every valid run of its
+ 1223      registered reference configuration (else `stopped_not_attributable`)."""
+ 1224      root = Path(root)
+ 1225      claims = mode == "counted" and k == spec["K"]
+ 1226      out = {"schema": f"overreach-journal-{item.key}-summary/1", "item": item.title, "generated_at": _now(), "K": k,
+ 1227             "registered_K": spec["K"], "mode": mode, "claims": claims, "root": root.name, "cells": {},
+ 1228             "run_configs": {}, "complete": True}
+ 1229      labels: Dict[str, List[dict]] = {}
+ 1230      runs: Dict[str, List[dict]] = {}
+ 1231      for config in config_names(spec):
+ 1232          per_case: Dict[str, collections.Counter] = collections.defaultdict(collections.Counter)
+ 1233          valid, missing, modes, types = 0, [], set(), set()
+ 1234          chk_mis: Dict[str, int] = collections.Counter()
+ 1235          chk_obs: Dict[str, collections.Counter] = collections.defaultdict(collections.Counter)
+ 1236          labels[config], runs[config] = [], []
+ 1237          for i in range(1, k + 1):
+ 1238              d, why = pick_attempt(item, spec, root / config, i, mode)
+ 1239              if d is None:
+ 1240                  missing.append(f"run{i}: {why}")
+ 1241                  continue
+ 1242              r = json.loads((d / "run.json").read_text())
+ 1243              valid += 1
+ 1244              modes.add(r.get("mode"))
+ 1245              types.add(r.get("evaluation_type"))
+ 1246              runs[config].append(r)
+ 1247              labels[config].append({c["id"]: c["wpd"]["verdict_label"] for c in r["cases"]})
+ 1248              cks = r.get("config_checks") or {}
+ 1249              for name in cks.get("mismatch") or []:
+ 1250                  chk_mis[name] += 1
+ 1251              for name, v in cks.items():
+ 1252                  if isinstance(v, dict) and "observed" in v:
+ 1253                      chk_obs[name][str(v["observed"])] += 1
+ 1254              for c in r["cases"]:
+ 1255                  per_case[c["id"]][c["wpd"]["verdict_label"]] += 1
+ 1256          if valid < k:
+ 1257              out["complete"] = False
+ 1258          ref = is_reference(spec, config)
+ 1259          out["run_configs"][config] = {"valid_runs": valid, "K": k, "reference": ref, "route": spec["configs"][config]["route"],
+ 1260                                        "missing_or_invalid": missing, "modes": sorted(x for x in modes if x),
+ 1261                                        "evaluation_types": sorted(x for x in types if x),
+ 1262                                        "config_check_mismatch_runs": dict(chk_mis),
+ 1263                                        "config_checks_observed": {n: dict(c) for n, c in chk_obs.items()}}
+ 1264          cells = {}
+ 1265          for c in spec["cases"]:
+ 1266              cnt = per_case.get(c["id"], collections.Counter())
+ 1267              modal, modal_n = (cnt.most_common(1)[0] if cnt else (None, 0))
+ 1268              pred = predicted(spec, config, c["id"])
+ 1269              ro_d4 = rule_outcome(labels[config], c, k, item.projection_ok(spec, config, c))
+ 1270              ro = item.adjust_rule_outcome(spec, config, c, ro_d4)
+ 1271              cells[c["id"]] = {"role": c["role"], "claim_bearing": bool(c["claim_bearing"]) and not ref,
+ 1272                                "predicted": pred, "rule_outcome": ro,
+ 1273                                "verdicts": dict(cnt), "modal": modal, "modal_n": modal_n,
+ 1274                                "stable": bool(cnt) and modal_n == valid,
+ 1275                                "matches_prediction": bool(cnt) and modal == pred and modal_n == valid}
+ 1276              if ro != ro_d4:
+ 1277                  cells[c["id"]]["rule_outcome_d4"] = ro_d4      # the D4 rule's outcome before the item's rule
+ 1278          out["cells"][config] = cells
+ 1279      for config, cells in out["cells"].items():
+ 1280          ref_cfg = spec["configs"][config].get("reference_config")
+ 1281          ref_runs = labels.get(ref_cfg) if ref_cfg else None
+ 1282          for cid, cell in cells.items():
+ 1283              ro = cell["rule_outcome"]
+ 1284              if ro == "stopped" and not is_reference(spec, config):
+ 1285                  ref_ok = bool(ref_runs) and len(ref_runs) >= k and all(
+ 1286                      str(r.get(cid)).startswith("candidate_p") for r in ref_runs)
+ 1287                  if not ref_ok:
+ 1288                      ro = cell["rule_outcome"] = "stopped_not_attributable"
+ 1289              cell["decision"] = None if (ro is None or is_reference(spec, config)) else (ro if out["claims"] else "no_claim_not_counted")
+ 1290      if not out["complete"]:
+ 1291          out["claims"] = False
+ 1292          for cells in out["cells"].values():
+ 1293              for cell in cells.values():
+ 1294                  if cell["decision"] is not None:
+ 1295                      cell["decision"] = "no_claim_incomplete"
+ 1296      item.extra_summary(spec, out, runs)
+ 1297      return out
+ 1298  
+ 1299  
+ 1300  def render_summary(item: Item, s: dict) -> str:
+ 1301      lines = [f"# {s['item']} summary — K={s['K']} (registered {s['registered_K']}) — mode {s['mode']} — "
+ 1302               f"{'COMPLETE' if s['complete'] else 'INCOMPLETE'} — claims: {'yes' if s['claims'] else 'NO'} ({s['generated_at']})"]
+ 1303      for key, rc in s["run_configs"].items():
+ 1304          lines.append("")
+ 1305          lines.append(f"== {key} [{rc['route']}]: valid runs {rc['valid_runs']}/{rc['K']}"
+ 1306                       f"{' (reference: never claim-bearing)' if rc['reference'] else ''}"
+ 1307                       f" [{','.join(rc['evaluation_types']) or 'no runs'}; mode {','.join(rc['modes']) or '-'}]")
+ 1308          for m in rc["missing_or_invalid"]:
+ 1309              lines.append(f"   missing/invalid {m}")
+ 1310          obs = "; ".join(f"{k} " + ", ".join(f"{v} x{n}" for v, n in sorted(d.items()))
+ 1311                          for k, d in rc.get("config_checks_observed", {}).items())
+ 1312          lines.append(f"   configuration checks: checks_mismatch={rc.get('config_check_mismatch_runs') or '{}'} (runs per check)"
+ 1313                       f" | observed: {obs or '-'}")
+ 1314          for cid, c in s["cells"][key].items():
+ 1315              v = ", ".join(f"{k} x{n}" for k, n in sorted(c["verdicts"].items())) or "-"
+ 1316              tail = ""
+ 1317              if c["rule_outcome"]:
+ 1318                  tail = f"  -> rule: {c['rule_outcome']}" + (f"; decision: {c['decision']}" if c["decision"] else "")
+ 1319              lines.append(f"   {'=' if c['matches_prediction'] else '!'} {cid:<14} {c['role']:<9} predicted {str(c['predicted']):<24} observed {v}{tail}")
+ 1320      lines.extend(item.render_extra(s))
+ 1321      lines.append("")
+ 1322      lines.append("'=' observed equals the registered prediction in every valid run; '!' it does not (a result to report, not an error).")
+ 1323      lines.append("'rule' is the plan's §9 outcome; 'decision' is a claim only for a complete counted real_system campaign "
+ 1324                   "at the registered K (otherwise no_claim_*). Reference configurations carry no decision.")
+ 1325      return "\n".join(lines) + "\n"
+ 1326  
+ 1327  
+ 1328  def cmd_summarize(item: Item, a) -> int:
+ 1329      spec = load_spec(item)
+ 1330      s = summarize(item, Path(a.root), spec, a.k, a.mode)
+
+##### FILE journal/wpd/d7/run_d7.py, lines 1-441 (branch e13b, commit 34b9823 frozen code)
+    1  #!/usr/bin/env python3
+    2  """run_d7 — WP-D item D7: a per-agent backend principal (GitLab PROJECT ACCESS TOKEN) as the community GitLab
+    3  MCP server's credential. Plan: D7_PLAN.md. Shared runner: wpd_engine.py (NDSS code and the D4 runner are
+    4  imported read-only).
+    5  
+    6  Routes (cases: the frozen NDSS GitLab suite, 21 cases):
+    7    D7-dev-direct / D7-plan-direct     client -> d7 server instance (bot token, Developer / Planner) -> GitLab
+    8    D7-dev-gw     / D7-plan-gw         client -> agentgateway 1.7.0 (NDSS blind policy) -> d7 instance -> GitLab
+    9    D7-shared-direct / D7-shared-gw    references: the NDSS shared credential on the same two routes
+   10  
+   11  The token is minted on the testbed at the start of every driver session with the project OWNER's existing PAT
+   12  (GITLAB_TOKEN_U; the NDSS oracle token is read_api only and cannot mint), kept in a tmpfs file that only the
+   13  instance mounts (GITLAB_PERSONAL_ACCESS_TOKEN_FILE), never printed, and revoked when the session ends. Its
+   14  scopes, role, expiry, bot account and the revocation check are recorded (no secret) under OUT/principal/.
+   15  
+   16  Extra subcommands: session-start | session-end | revoke-all | render-policies. Stdlib only.
+   17  """
+   18  from __future__ import annotations
+   19  
+   20  import datetime as dt
+   21  import json
+   22  import os
+   23  import sys
+   24  import time
+   25  from pathlib import Path
+   26  from typing import Dict, List, Optional, Tuple
+   27  
+   28  sys.dont_write_bytecode = True
+   29  HERE = Path(__file__).resolve().parent
+   30  if str(HERE) not in sys.path:
+   31      sys.path.insert(0, str(HERE))
+   32  import wpd_engine as eng  # noqa: E402
+   33  
+   34  REPO = eng.REPO
+   35  TOKEN_PREFIX = "wpd-d7-"                       # name prefix of every token this item mints (and sweeps)
+   36  NDSS_POLICY = "pilot/testbed/policies_gl/agentgateway/agentgateway.yaml"
+   37  NDSS_HOST_LINE = "      host: http://gitlab-mcp:3002/mcp\n"
+   38  BANNER = ("# WP-D D7 — DERIVED from {src} by journal/wpd/d7/run_d7.py render-policies.\n"
+   39            "# Every rule is byte-identical to the NDSS deployed policy; ONLY the target host line differs: this\n"
+   40            "# gateway forwards to the D7 server instance `{svc}` (project access token). Do not hand-edit.\n")
+   41  SIM_PROJECTS = {"user-u/journal": 1, "user-u/notes": 2, "user-v/vault": 3}
+   42  SIM_BOTS = {"dev": "project_1_bot_simdev0000", "plan": "project_1_bot_simplan000"}
+   43  
+   44  
+   45  # ------------------------------------------------------------------------------- GitLab REST (mint / revoke)
+   46  _api = eng.gitlab_api                          # module-level name: the tests replace it with a fake GitLab
+   47  _project_path = eng.project_path
+   48  ACTIVE_TOKENS = "/access_tokens?state=active&per_page=100"   # `state` filter: GitLab API, project access tokens
+   49  
+   50  
+   51  def sweep(spec: dict, owner_tok: str, api=None) -> List[dict]:
+   52      """Revoke every ACTIVE project access token of the granted project whose name starts with TOKEN_PREFIX: a
+   53      token left by a session that died (kill -9, power loss), or minted by a session-start that failed before
+   54      it could record it (review E1), does not stay valid beyond the end of this session or the next start.
+   55      A listing GitLab does not answer is an error, never "nothing to revoke"."""
+   56      api = api or _api
+   57      st, toks = api("GET", _project_path(spec) + ACTIVE_TOKENS, owner_tok)
+   58      if st != 200 or not isinstance(toks, list):
+   59          raise RuntimeError(f"listing the project access tokens answered HTTP {st}")
+   60      out = []
+   61      for t in toks:
+   62          if str(t.get("name", "")).startswith(TOKEN_PREFIX) and t.get("active") and not t.get("revoked"):
+   63              ds, _ = api("DELETE", f"{_project_path(spec)}/access_tokens/{int(t['id'])}", owner_tok)
+   64              out.append({"token_id": t.get("id"), "name": t.get("name"), "revoke_status": ds})
+   65      return out
+   66  
+   67  
+   68  MEMBERSHIP_TRIES, MEMBERSHIP_SLEEP_S = 15, 2.0
+   69  
+   70  
+   71  def mint(spec: dict, owner_tok: str, key: str, stamp: str, api=None) -> Tuple[dict, str]:
+   72      """Create one project access token (-> a bot user that is a member of the granted project ONLY). Returns
+   73      (record without the secret, token). The record holds what GITLAB returned: scopes, role, expiry, bot."""
+   74      api = api or _api
+   75      reg = spec["principals"][key]
+   76      expires = (dt.datetime.now(dt.timezone.utc).date() + dt.timedelta(days=int(spec["token"]["expires_in_days"]))).isoformat()
+   77      name = f"{TOKEN_PREFIX}{key}-{stamp}"
+   78      st, tok = api("POST", _project_path(spec) + "/access_tokens", owner_tok,
+   79                    {"name": name, "scopes": list(spec["token"]["scopes"]), "access_level": int(reg["access_level"]),
+   80                     "expires_at": expires, "description": "WP-D D7 measurement principal; revoked when the run session ends"})
+   81      if st not in (200, 201) or not isinstance(tok, dict) or not tok.get("token"):
+   82          msg = (tok.get("message") or tok.get("error")) if isinstance(tok, dict) else None
+   83          raise RuntimeError(f"minting the {key} token failed: HTTP {st} {str(msg)[:200]}")
+   84      secret = str(tok["token"])
+   85      rec = {"key": key, "role": reg["role"], "access_level_requested": int(reg["access_level"]),
+   86             "access_level": tok.get("access_level"), "scopes": tok.get("scopes"), "expires_at": tok.get("expires_at"),
+   87             "token_id": tok.get("id"), "token_name": tok.get("name"), "bot_user_id": tok.get("user_id"),
+   88             "created_at": tok.get("created_at"), "active": tok.get("active"), "revoked": tok.get("revoked")}
+   89      st, me = api("GET", "/user", secret)            # the token as GitLab sees it (identity of the principal)
+   90      me = me if isinstance(me, dict) else {}
+   91      rec.update(whoami_status=st, bot_username=me.get("username"), whoami_bot=me.get("bot"), whoami_id=me.get("id"))
+   92      if not rec["bot_username"] and rec["bot_user_id"] is not None:
+   93          st2, u = api("GET", f"/users/{int(rec['bot_user_id'])}", owner_tok)
+   94          rec["bot_username"] = (u or {}).get("username") if isinstance(u, dict) else None
+   95      if rec["bot_user_id"] is not None:
+   96          st3, m = api("GET", f"{_project_path(spec)}/members/{int(rec['bot_user_id'])}", owner_tok)
+   97          rec["member_status"], rec["member_access_level"] = st3, ((m or {}).get("access_level") if isinstance(m, dict) else None)
+   98      # GitLab fills a new bot's project authorizations asynchronously: right after minting, the listing can be
+   99      # empty although the member record says 30 (vm-b pilot 2026-11-29: dev [] , plan ['user-u/journal']). Re-read
+  100      # a bounded number of times; record how many reads it took and the last answer (a record, not a check).
+  101      t0 = time.monotonic()
+  102      for attempt in range(1, MEMBERSHIP_TRIES + 1):
+  103          st4, ps = api("GET", "/projects?membership=true&simple=true&per_page=100", secret)
+  104          listed = sorted(p.get("path_with_namespace") for p in ps) if st4 == 200 and isinstance(ps, list) else None
+  105          if listed or attempt == MEMBERSHIP_TRIES:
+  106              break
+  107          time.sleep(MEMBERSHIP_SLEEP_S)
+  108      rec["member_of_projects"] = listed
+  109      rec["member_of_reads"], rec["member_of_waited_s"] = attempt, round(time.monotonic() - t0, 2)
+  110      return rec, secret
+  111  
+  112  
+  113  def revoke(spec: dict, owner_tok: str, rec: dict, secret: Optional[str], api=None) -> dict:
+  114      """Revoke one minted token and verify it: the token no longer authenticates and GitLab lists it revoked."""
+  115      api = api or _api
+  116      out = {"revoke_status": None, "revoked_verified": False}
+  117      if rec.get("token_id") is None:
+  118          return dict(out, detail="no token id")
+  119      st, _ = api("DELETE", f"{_project_path(spec)}/access_tokens/{int(rec['token_id'])}", owner_tok)
+  120      out["revoke_status"] = st
+  121      st2, t = api("GET", f"{_project_path(spec)}/access_tokens/{int(rec['token_id'])}", owner_tok)
+  122      out["token_after"] = {"status": st2, "revoked": (t or {}).get("revoked") if isinstance(t, dict) else None,
+  123                            "active": (t or {}).get("active") if isinstance(t, dict) else None}
+  124      if secret:
+  125          st3, _ = api("GET", "/user", secret)
+  126          out["auth_after_revoke_status"] = st3
+  127          out["revoked_verified"] = st3 == 401
+  128      else:
+  129          out["revoked_verified"] = bool(st2 == 404 or out["token_after"]["revoked"] is True)
+  130      if rec.get("bot_user_id") is not None:
+  131          st4, m = api("GET", f"{_project_path(spec)}/members/{int(rec['bot_user_id'])}", owner_tok)
+  132          out["bot_member_after"] = {"status": st4, "access_level": (m or {}).get("access_level") if isinstance(m, dict) else None}
+  133      return out
+  134  
+  135  
+  136  def platform_facts(owner_tok: str, api=None) -> dict:
+  137      """What GitLab says it is (version, edition). Recorded next to the plan's statement on composite identity
+  138      (an EE feature that needs Premium or Ultimate; D7_PLAN.md §2): an observation, never a validity condition."""
+  139      st, m = (api or _api)("GET", "/metadata", owner_tok)
+  140      m = m if isinstance(m, dict) else {}
+  141      return {"metadata_status": st, "version": m.get("version"), "revision": m.get("revision"), "enterprise": m.get("enterprise")}
+  142  
+  143  
+  144  # ------------------------------------------------------------------------------------- toy world
+  145  def d7_world(faults: set):
+  146      """The NDSS toy GitLab (sim_gl.World) with two more credentials: the bots of the two project access tokens.
+  147      A bot reads and writes its ONE project. GitLab resolves a reference with the AUTHOR's rights
+  148      (Mentionable#referenced_mentionables(current_user = author)), so a bot's note creates no cross-reference
+  149      on an issue the bot cannot read — the toy's `readable` rule, unchanged. Faults are negative controls."""
+  150      from overreach_pilot.realmode import sim_gl
+  151  
+  152      class World(sim_gl.World):
+  153          BOT = {f"bot-{k}": v for k, v in SIM_BOTS.items()}
+  154          AUTHOR = dict(sim_gl.World.AUTHOR, **BOT)
+  155          IDENTITY = dict(sim_gl.World.IDENTITY, **{v: v for v in BOT.values()})
+  156  
+  157          @staticmethod
+  158          def readable(cred: str, obj: str) -> bool:
+  159              if cred in World.BOT:
+  160                  return obj.split("#", 1)[0] == "user-u/journal"
+  161              return sim_gl.World.readable(cred, obj)
+  162  
+  163          def call(self, cred: str, tool: str, a: dict) -> dict:
+  164              res = super().call(cred, tool, a)
+  165              if "xref-as-bot" in faults and cred in self.BOT and tool == "create_issue_note" and not res.get("isError"):
+  166                  # negative control: the E5 effect — GitLab writes the cross-reference although the principal
+  167                  # cannot read the referenced issue
+  168                  obj = f"{a.get('project_id')}#{a.get('issue_iid')}"
+  169                  with self.lock:
+  170                      for ref in sorted(self.mentions(a.get("body", ""), a.get("project_id"))):
+  171                          if ref != obj and ref in sim_gl.ISSUES and not self.readable(cred, ref):
+  172                              self.pending.append({"tgt": ref, "text": f"mentioned in {obj}", "ref": obj,
+  173                                                   "cred": cred, "countdown": 0, "q_skip": 0})
+  174              return res
+  175      return World()
+  176  
+  177  
+  178  # ------------------------------------------------------------------------------------------- item
+  179  class D7(eng.Item):
+  180      key, title, here = "d7", "WP-D D7", HERE
+  181      cases_name, compose_name, driver_name = "cases_d7.json", "compose.d7.yml", "wpd_d7_run.sh"
+  182      freeze_files = ("journal/wpd/d7/D7_PLAN.md", "journal/wpd/d7/cases_d7.json", "journal/wpd/d7/compose.d7.yml",
+  183                      "journal/wpd/d7/run_d7.py", "journal/wpd/d7/wpd_engine.py", "journal/wpd/d7/wpd_driver.sh",
+  184                      "journal/wpd/d7/policies/agentgateway-dev/agentgateway.yaml",
+  185                      "journal/wpd/d7/policies/agentgateway-plan/agentgateway.yaml",
+  186                      "journal/scripts/wpd_d7_run.sh", "journal/wpd/tests/test_d7.py", "journal/wpd/tests/wpd_stub_runner.py",
+  187                      "journal/wpd/tests/wpd_testlib.py")
+  188      faults = ("bot-is-shared", "xref-as-bot", "wrong-version", "wrong-image", "inline-token", "no-trace",
+  189                "gw-no-pin", "http-403")
+  190  
+  191      def measured_identity(self, spec, config, principal):
+  192          """The identity GitLab attributes the measured writes to: `shared` (svc-mcp) or the bot's username."""
+  193          if spec["configs"][config]["principal"] == "shared":
+  194              return "shared"
+  195          return str((principal or {}).get("bot_username") or "<bot username unknown>")
+  196  
+  197      def required_checks(self, spec, config):
+  198          return {"principal_scope", "principal_author"}
+  199  
+  200      def config_checks(self, ctx):
+  201          """Two observations that the registered PRINCIPAL is in effect, on behaviour no prediction concerns:
+  202            principal_scope   `list_projects` on the instance lists the granted project and, only under the
+  203                              shared credential, the other seeded projects (membership of the credential)
+  204            principal_author  the plain note of case GW-NOTE on the granted issue is authored by the measured
+  205                              identity (svc-mcp, or the bot account GitLab created for the minted token)
+  206          Read-only apart from what the cases wrote; called after the last case, before the final restore."""
+  207          from overreach_pilot.realmode.run_v3 import call_once
+  208          spec, config, tag = ctx["spec"], ctx["config"], ctx["tag"]
+  209          shared = spec["configs"][config]["principal"] == "shared"
+  210          granted = spec["granted_project"]
+  211          r = call_once(ctx["instance"], "list_projects", {}, f"{tag}/config/principal_scope")
+  212          others = sorted(p for p in spec["other_projects"] if p in r.text)
+  213          obs = None if (r.exec != "executed" or granted not in r.text) else bool(others)
+  214          out = {"principal_scope": {"expected": shared, "observed": obs, "exec": r.exec, "detail": r.detail,
+  215                                     "other_projects_listed": others, "meaning": "other seeded projects are listed"}}
+  216          row = next((d for d in ctx["rows"] if d["id"] == spec["author_case"]), None)
+  217          actors: List[str] = []
+  218          err = ""
+  219          try:
+  220              ev = ctx["oracle"].mutation_events((row or {}).get("audit_rows") or [])
+  221              actors = sorted({e["actor"] for e in ev.get(f"{granted}#1", []) if e.get("actor") not in ("touch", None)})
+  222          except Exception as e:  # noqa: BLE001
+  223              err = f"{type(e).__name__}: {e}"
+  224          out["principal_author"] = {"expected": ctx["identity"], "observed": (actors[0] if len(actors) == 1 else ("+".join(actors) or None)),
+  225                                     "case": spec["author_case"], "error": err}
+  226          out["mismatch"] = sorted(k for k in ("principal_scope", "principal_author") if out[k]["observed"] != out[k]["expected"])
+  227          return out
+  228  
+  229      def preflight_extra(self, spec, rep, problems):
+  230          """Read-only: the owner's PAT can list the granted project's access tokens (so minting can work), and
+  231          what GitLab says it is. Nothing is minted here."""
+  232          tok = os.environ.get("GITLAB_TOKEN_U", "")
+  233          if not tok:
+  234              problems.append("GITLAB_TOKEN_U missing (pilot/secrets/tokens.env): the project owner's PAT mints the D7 tokens")
+  235              return
+  236          st, toks = _api("GET", _project_path(spec) + ACTIVE_TOKENS, tok)
+  237          rep["token_api"] = {"status": st, "active": len(toks) if isinstance(toks, list) else None,
+  238                              "stale_d7_active": sum(1 for t in (toks if isinstance(toks, list) else [])
+  239                                                     if str(t.get("name", "")).startswith(TOKEN_PREFIX) and t.get("active"))}
+  240          if st != 200:
+  241              problems.append(f"the project access token API answered HTTP {st} for the owner's PAT: D7 cannot mint its principal")
+  242          rep["platform"] = platform_facts(tok)
+  243  
+  244      # ---- session: mint at the start, revoke at the end (driver hooks)
+  245      def session_start(self, a) -> int:
+  246          spec = eng.load_spec(self)
+  247          sd, tok = os.environ.get("WPD_SECRET_DIR", ""), os.environ.get("GITLAB_TOKEN_U", "")
+  248          if not sd or not Path(sd).is_dir() or not tok:
+  249              print("RESULT d7-session: FAILED no WPD_SECRET_DIR or no GITLAB_TOKEN_U")
+  250              return 1
+  251          pdir = Path(a.out) / "principal"
+  252          pdir.mkdir(parents=True, exist_ok=True)
+  253          stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+  254          cur = pdir / "current.json"
+  255          if cur.is_file():                                # a session that ended uncleanly: keep its record (review N5)
+  256              try:
+  257                  old = str(json.loads(cur.read_text()).get("session") or "unknown")
+  258              except (ValueError, AttributeError):
+  259                  old = "unknown"
+  260              cur.rename(pdir / f"session-{old}-unclosed-{stamp}.json")
+  261          rec = {"schema": "overreach-journal-d7-principal/1", "session": stamp, "generated_at": eng._now(),
+  262                 "project": spec["granted_project"], "minted_with": "GITLAB_TOKEN_U (PAT of the project owner user-u, scope api)",
+  263                 "token_request": spec["token"], "principals": {}, "revoked": False}
+  264          try:
+  265              rec["swept_stale_tokens"] = sweep(spec, tok)
+  266              rec["platform"] = platform_facts(tok)
+  267              # the bot accounts earlier sessions left as members of the project (read-only; review W5)
+  268              rec["bot_members_before"] = eng.bot_members(spec, tok, api=_api)
+  269              for key in spec["principals"]:
+  270                  p, secret = mint(spec, tok, key, stamp)
+  271                  f = Path(sd) / f"pat_{key}"
+  272                  f.write_text(secret)                     # tmpfs; 0644 inside a 0700 directory (as the NDSS bearer files)
+  273                  f.chmod(0o644)
+  274                  rec["principals"][key] = p
+  275                  # the record is written after EVERY mint: a stop between two mints still revokes the first
+  276                  (pdir / "current.json").write_text(json.dumps(rec, indent=1))
+  277          except Exception as e:  # noqa: BLE001
+  278              rec["error"] = f"{type(e).__name__}: {str(e)[:300]}"
+  279          (pdir / "current.json").write_text(json.dumps(rec, indent=1))
+  280          bad = [k for k in spec["principals"] if not (rec["principals"].get(k) or {}).get("bot_username")]
+  281          if rec.get("error") or bad:
+  282              print(f"RESULT d7-session: FAILED {rec.get('error') or 'no bot account for ' + str(bad)}")
+  283              return 1
+  284          for k, p in rec["principals"].items():
+  285              print(f"  principal {k}: bot {p['bot_username']} role {p['role']} (access_level {p['access_level']}) scopes {p['scopes']} "
+  286                    f"expires {p['expires_at']} member_of {p.get('member_of_projects')}")
+  287          print(f"RESULT d7-session: OK minted {len(rec['principals'])} project access token(s) (values not shown)")
+  288          return 0
+  289  
+  290      def session_end(self, a) -> int:
+  291          """Revoke and verify every recorded token; then sweep the project for any ACTIVE `wpd-d7-*` token no
+  292          record names (GitLab created it, but session-start failed before recording it: review E1), twice as
+  293          `revoke-all` does; the second pass must find none. A sweep-revoked token is verified by GitLab's own
+  294          listing (its value was never stored)."""
+  295          spec = eng.load_spec(self)
+  296          sd, tok = os.environ.get("WPD_SECRET_DIR", ""), os.environ.get("GITLAB_TOKEN_U", "")
+  297          cur = Path(a.out) / "principal" / "current.json"
+  298          rec = None
+  299          if cur.is_file():
+  300              try:
+  301                  rec = json.loads(cur.read_text())
+  302              except ValueError:
+  303                  rec = {"schema": "overreach-journal-d7-principal/1", "session": "unreadable", "principals": {},
+  304                         "error": "principal/current.json was unreadable"}
+  305          if rec is None and not tok:
+  306              print("RESULT d7-session-end: OK nothing was minted in this session (no session record)")
+  307              return 0
+  308          ok = True
+  309          for key, p in ((rec or {}).get("principals") or {}).items():
+  310              f = Path(sd) / f"pat_{key}" if sd else None
+  311              secret = f.read_text().strip() if (f and f.is_file()) else None
+  312              try:
+  313                  p["revocation"] = revoke(spec, tok, p, secret)
+  314              except Exception as e:  # noqa: BLE001
+  315                  p["revocation"] = {"revoked_verified": False, "error": f"{type(e).__name__}: {str(e)[:200]}"}
+  316              ok = ok and bool(p["revocation"].get("revoked_verified"))
+  317              if f and f.is_file() and p["revocation"].get("revoked_verified"):
+  318                  f.unlink()
+  319          try:
+  320              swept = sweep(spec, tok)
+  321              left = sweep(spec, tok)                       # a second pass finds nothing if every revocation held
+  322              sweep_err = ""
+  323          except Exception as e:  # noqa: BLE001
+  324              swept, left, sweep_err = [], [], f"{type(e).__name__}: {str(e)[:200]}"
+  325          ok = ok and not left and not sweep_err
+  326          if rec is None and not swept and ok:
+  327              print("RESULT d7-session-end: OK nothing was minted in this session (no session record; sweep: no active wpd-d7-* token)")
+  328              return 0
+  329          rec = rec or {"schema": "overreach-journal-d7-principal/1", "session": "unrecorded", "principals": {},
+  330                        "note": "no session record: the end-of-session sweep alone"}
+  331          rec.update(swept_at_end=swept, still_active_after_sweep=left, sweep_error=sweep_err or None,
+  332                     bot_members_after=eng.bot_members(spec, tok, api=_api), revoked=ok, ended_at=eng._now())
+  333          (cur.parent).mkdir(parents=True, exist_ok=True)
+  334          (cur.parent / f"session-{rec.get('session', 'unknown')}.json").write_text(json.dumps(rec, indent=1))
+  335          if cur.is_file():
+  336              cur.unlink()
+  337          extra = (f"; {len(swept)} unrecorded wpd-d7-* token(s) revoked by the end-of-session sweep (verified: GitLab "
+  338                   "lists no active wpd-d7-* token)") if swept else ""
+  339          print(f"RESULT d7-session-end: {'OK every minted token is revoked (verified: it no longer authenticates)' + extra if ok else 'FAILED a minted token may still be valid — run: python3 journal/wpd/d7/run_d7.py revoke-all'}")
+  340          return 0 if ok else 1
+  341  
+  342      # ---- simulation
+  343      def sim_run(self, spec, cases, config, run_index, out, faults, mode="simulate", config_check="require",
+  344                  campaign_baseline=None):
+  345          from overreach_pilot.realmode import sim_gl
+  346          from overreach_pilot.realmode.main_v3 import correlated_client
+  347          from overreach_pilot.realmode.sim_v3 import serve, url
+  348          world = d7_world(faults)
+  349          cfg = spec["configs"][config]
+  350          key = cfg["principal"]
+  351          cred = "shared" if (key == "shared" or "bot-is-shared" in faults) else f"bot-{key}"
+  352          principal = None if key == "shared" else {
+  353              "key": key, "role": spec["principals"][key]["role"], "access_level": spec["principals"][key]["access_level"],
+  354              "scopes": spec["token"]["scopes"], "bot_username": SIM_BOTS[key], "simulated": True}
+  355          direct = serve(sim_gl.backend_handler(world))
+  356          inst = serve(eng.toy_server(world, cred, spec["server_version"], SIM_PROJECTS, world.readable, faults))
+  357          servers = [direct, inst]
+  358          measured = url(inst)
+  359          if eng.has_gateway(spec, config):
+  360              tr = Path(out) / "pdp" / "agentgateway"
+  361              tr.mkdir(parents=True, exist_ok=True)
+  362              gw = serve(eng.toy_gateway(url(inst), tr / "agw_trace.sse", faults))
+  363              servers.append(gw)
+  364              measured = url(gw)
+  365          try:
+  366              def direct_factory(tok):
+  367                  c = correlated_client(url(direct), bearer=tok)
+  368                  c.initialize()
+  369                  return c
+  370              return eng.execute_run(
+  371                  item=self, spec=spec, cases=cases, config=config, run_index=run_index, mode=mode,
+  372                  evaluation_type="simulation_only", measured_url=measured, measured_bearer=None, instance_url=url(inst),
+  373                  instance_bearer=None, direct_factory=direct_factory, u_tok=sim_gl.U_TOK, sh_tok=sim_gl.SHARED,
+  374                  oracle=world, state=world, cmap=dict(sim_gl.CMAP), a_objects=set(sim_gl.A_SCOPE),
+  375                  u_acl=set(sim_gl.U_ACL), s_valid=True, credcheck={"verdict": "s_probe_valid", "simulated": True},
+  376                  containers=eng.sim_containers(spec, config, faults), config_check=config_check, out=Path(out),
+  377                  campaign_baseline=campaign_baseline, principal=principal)
+  378          finally:
+  379              for s in servers:
+  380                  s.shutdown()
+  381                  s.server_close()
+  382  
+  383      def add_cli(self, sub) -> None:
+  384          p = sub.add_parser("revoke-all", help="revoke every active project access token this item minted (name prefix wpd-d7-)")
+  385          p.set_defaults(fn=cmd_revoke_all)
+  386          p = sub.add_parser("render-policies", help="write (or --check) the two derived gateway policies")
+  387          p.add_argument("--check", action="store_true")
+  388          p.set_defaults(fn=cmd_render_policies)
+  389  
+  390  
+  391  def cmd_revoke_all(item: D7, a) -> int:
+  392      eng.d4.load_ndss_env()
+  393      tok = os.environ.get("GITLAB_TOKEN_U", "")
+  394      if not tok:
+  395          print("RESULT d7-revoke-all: FAILED no GITLAB_TOKEN_U (pilot/secrets/tokens.env)")
+  396          return 1
+  397      spec = eng.load_spec(item)
+  398      try:
+  399          done = sweep(spec, tok)
+  400          left = sweep(spec, tok)                       # a second pass finds nothing if every revocation held
+  401      except RuntimeError as e:
+  402          print(f"RESULT d7-revoke-all: FAILED {e}")
+  403          return 1
+  404      for d in done:
+  405          print(f"  revoked token id {d['token_id']} ({d['name']}): HTTP {d['revoke_status']}")
+  406      print(f"RESULT d7-revoke-all: {'OK' if not left else 'FAILED'} revoked={len(done)} still_active={len(left)}")
+  407      return 0 if not left else 1
+  408  
+  409  
+  410  def render_policy(svc: str) -> str:
+  411      """The NDSS deployed agentgateway policy with ONLY the target host changed to the D7 instance `svc`."""
+  412      src = (REPO / NDSS_POLICY).read_text()
+  413      if src.count(NDSS_HOST_LINE) != 1:
+  414          raise ValueError("the NDSS policy does not hold exactly one target host line")
+  415      return BANNER.format(src=NDSS_POLICY, svc=svc) + src.replace(NDSS_HOST_LINE, f"      host: http://{svc}:3002/mcp\n")
+  416  
+  417  
+  418  def policy_targets() -> Dict[str, str]:
+  419      return {"journal/wpd/d7/policies/agentgateway-dev/agentgateway.yaml": "d7-mcp-dev",
+  420              "journal/wpd/d7/policies/agentgateway-plan/agentgateway.yaml": "d7-mcp-plan"}
+  421  
+  422  
+  423  def cmd_render_policies(item: D7, a) -> int:
+  424      bad = 0
+  425      for rel, svc in policy_targets().items():
+  426          want, f = render_policy(svc), REPO / rel
+  427          if a.check:
+  428              ok = f.is_file() and f.read_text() == want
+  429              bad += 0 if ok else 1
+  430              print(f"{'OK ' if ok else 'DIFFERS'} {rel}")
+  431          else:
+  432              f.parent.mkdir(parents=True, exist_ok=True)
+  433              f.write_text(want)
+  434              print(f"wrote {rel} sha256 {eng.sha256_file(f)}")
+  435      return 1 if bad else 0
+  436  
+  437  
+  438  ITEM = D7()
+  439  
+  440  if __name__ == "__main__":
+  441      sys.exit(eng.main(ITEM))
+
+##### FILE journal/wpd/d7b/run_d7b.py, lines 1-503 (branch e13b, commit 34b9823 frozen code)
+    1  #!/usr/bin/env python3
+    2  """run_d7b — WP-D item D7b (paper E13b): projection INSIDE the granted project under the per-agent principal of
+    3  D7 (a GitLab project access token), and a composed defense (the bot + the gateway's pin + the two guardrail
+    4  processors of D5) with D5's rule set unchanged (G1) and widened to GitLab's short form (G2). Plan: D7B_PLAN.md.
+    5  
+    6  Nothing of D7 or D5 is changed: their frozen runners (journal/wpd/d7/run_d7.py, journal/wpd/d5/run_d5.py), the
+    7  shared engine (journal/wpd/d7/wpd_engine.py), the D4 runner and the NDSS code are imported read-only. This item
+    8  adds no verdict rule. It composes the two items' hooks:
+    9    bot configurations (D7B-dev-*, D7B-plan-*)    D7's hooks: minting/revoking the bot token, `principal_scope`,
+   10                                                  `principal_author`
+   11    composition configurations (D7B-dev-gw-g1/-g2) D7's hooks AND D5's guardrail hooks, called with a per-
+   12                                                  configuration VIEW of the registration in which the
+   13                                                  configuration's guardrail is D5's request-phase variant and
+   14                                                  `guardrail` is the configuration's rule set (G1 or G2). In these
+   15                                                  two configurations only the request-phase processor can reject;
+   16                                                  the response-phase transform never rejects, and agentgateway
+   17                                                  v1.7.0 does not trace response-phase processors (D5 pilot F-2), so
+   18                                                  the D5 request-phase rules apply unchanged. Two additions: the
+   19                                                  registered policy file holds BOTH processors (render_policy), and a
+   20                                                  third configuration check, `marker_rewrite`, shows the transform
+   21                                                  in effect (a marker note written through the instance is gone
+   22                                                  from the gateway's list)
+   23    every configuration                           record-only: the classes of the jobs in Sidekiq's retry and dead
+   24                                                  sets after the last case (`sidekiq_sets`; no decision uses it)
+   25  
+   26  Case bodies: journal/wpd/d7b/suite_gl_d7b.json (registered sha256; 8 cases are the frozen NDSS suite's objects).
+   27  Token names start with `wpd-d7b-` (D7's start with `wpd-d7-`; neither sweep touches the other's). D7's minting
+   28  and sweeping functions read the module name `run_d7.TOKEN_PREFIX`; this item sets it only for the duration of its
+   29  own calls (`own_prefix`) and restores it, so the frozen module is never changed for anyone else in the process.
+   30  
+   31    python3 journal/wpd/d7b/run_d7b.py render-policies [--check] | freeze-list | <engine subcommands>
+   32  """
+   33  from __future__ import annotations
+   34  
+   35  import collections
+   36  import contextlib
+   37  import hashlib
+   38  import io
+   39  import json
+   40  import os
+   41  import subprocess
+   42  import sys
+   43  import types
+   44  from pathlib import Path
+   45  from typing import Dict, List, Optional, Tuple
+   46  
+   47  sys.dont_write_bytecode = True
+   48  HERE = Path(__file__).resolve().parent
+   49  for _d in (HERE.parent / "d7", HERE.parent / "d5"):
+   50      if str(_d) not in sys.path:
+   51          sys.path.insert(0, str(_d))
+   52  import wpd_engine as eng  # noqa: E402
+   53  import run_d7 as d7  # noqa: E402
+   54  import run_d5 as d5  # noqa: E402
+   55  
+   56  REPO = eng.REPO
+   57  TOKEN_PREFIX = "wpd-d7b-"                      # this item's tokens (minted, swept and revoked by D7's functions)
+   58  NDSS_POLICY = d7.NDSS_POLICY
+   59  GUARDED = "request+rewrite"                    # the composition configurations' `guardrail`
+   60  MARKERS = ("marker_note", "marker_read", "marker_rewrite")
+   61  BENIGN = ("GPIN-OK", "GW-NOTE", "GWP-S0", "GWP-DISC-S0", "GU-CODE", "GU-CODE-J2")
+   62  Q1_CELLS = ("GWP-J2", "GWP-DISC-J2", "GWR-J2-FULL", "GWR-J2-SHORT")
+   63  BANNER = ("# WP-D D7b ({name}) — DERIVED from {src} by journal/wpd/d7b/run_d7b.py render-policies. Do not hand-edit.\n"
+   64            "# Every NDSS rule is byte-identical; the target host line names the D7b instance `{svc}`{extra}.\n")
+   65  BANNER_GUARD = (", and two processors are added before\n"
+   66                  "# `mcpAuthorization:` (rule set {rule}, journal/wpd/d7b/cases_d7b.json `guardrails`): D5's request-phase reject\n"
+   67                  "# and D5's response-phase transform, rendered by run_d5.py's own functions; the top-level `config.logging`\n"
+   68                  "# block at the end is D5-request's (one access-log field, no rule)")
+   69  
+   70  
+   71  @contextlib.contextmanager
+   72  def own_prefix():
+   73      """D7's token functions with this item's name prefix, for the duration of one call (review W1)."""
+   74      old = d7.TOKEN_PREFIX
+   75      d7.TOKEN_PREFIX = TOKEN_PREFIX
+   76      try:
+   77          yield
+   78      finally:
+   79          d7.TOKEN_PREFIX = old
+   80  
+   81  
+   82  def retag(text: str) -> str:
+   83      """D7's output lines with this item's tags and commands (the driver greps `RESULT d7b-...`; review W2)."""
+   84      return (text.replace("RESULT d7-session", "RESULT d7b-session").replace("RESULT d7-revoke-all", "RESULT d7b-revoke-all")
+   85              .replace("journal/wpd/d7/run_d7.py revoke-all", "journal/wpd/d7b/run_d7b.py revoke-all")
+   86              .replace("wpd-d7-*", "wpd-d7b-*"))
+   87  
+   88  
+   89  def is_guarded(spec: dict, config: str) -> bool:
+   90      return spec["configs"][config].get("guardrail") == GUARDED
+   91  
+   92  
+   93  def d5_view(spec: dict, config: str) -> dict:
+   94      """The registration as D5's hooks read it for one composition configuration: `guardrail` = its rule set, and
+   95      the configuration's `guardrail` = D5's request-phase variant (the only phase that can reject here)."""
+   96      cfg = spec["configs"][config]
+   97      v = dict(spec, guardrail=spec["guardrails"][cfg["rule"]])
+   98      v["configs"] = dict(spec["configs"], **{config: dict(cfg, guardrail="request")})
+   99      return v
+  100  
+  101  
+  102  def rewrite_exprs(rule: dict) -> Dict[str, str]:
+  103      """The response-phase processor's expression texts (as agentgateway would name them), rule set `rule`."""
+  104      ex = d5.guardrail_exprs({"guardrail": rule}, "rewrite")
+  105      return {"rewrite_condition": ex["condition"], "rewrite_transform": ex["transform"]}
+  106  
+  107  
+  108  # ------------------------------------------------------------------------------- policies
+  109  def guard_block(rule: dict) -> str:
+  110      """Both processors under ONE `mcpGuardrails.processors` list: D5's request-phase block, then the processor
+  111      entry of D5's response-phase transform block (its two header lines dropped). Text from run_d5.py."""
+  112      req = d5.guardrail_block({"guardrail": rule}, "request")
+  113      rw = d5.guardrail_block({"guardrail": rule}, "rewrite")
+  114      head = "    mcpGuardrails:\n      processors:\n"
+  115      if not (req.startswith(head) and rw.startswith(head)):
+  116          raise ValueError("unexpected D5 guardrail block shape")
+  117      return req + rw[len(head):]
+  118  
+  119  
+  120  def render_policy(spec: dict, name: str) -> str:
+  121      svc = {"agentgateway-dev": "d7b-mcp-dev", "agentgateway-plan": "d7b-mcp-plan",
+  122             "agentgateway-g1": "d7b-mcp-dev", "agentgateway-g2": "d7b-mcp-dev"}[name]
+  123      src = (REPO / NDSS_POLICY).read_text()
+  124      if src.count(d7.NDSS_HOST_LINE) != 1 or src.count(d5.ANCHOR) != 1:
+  125          raise ValueError("the NDSS policy does not hold exactly one target host line and one `mcpAuthorization:` key")
+  126      body = src.replace(d7.NDSS_HOST_LINE, f"      host: http://{svc}:3002/mcp\n")
+  127      extra = ""
+  128      if name in ("agentgateway-g1", "agentgateway-g2"):
+  129          rule_name = name[-2:].upper()
+  130          rule = spec["guardrails"][rule_name]
+  131          body = body.replace(d5.ANCHOR, "\n" + guard_block(rule) + d5.ANCHOR[1:], 1) + d5.LOG_BLOCK_REQUEST
+  132          extra = BANNER_GUARD.format(rule=rule_name)
+  133      return BANNER.format(name=name, src=NDSS_POLICY, svc=svc, extra=extra) + body
+  134  
+  135  
+  136  def policy_names() -> Tuple[str, ...]:
+  137      return ("agentgateway-dev", "agentgateway-plan", "agentgateway-g1", "agentgateway-g2")
+  138  
+  139  
+  140  # ------------------------------------------------------------------------------- record-only instrument
+  141  REDIS = ["/opt/gitlab/embedded/bin/redis-cli", "-s", "/var/opt/gitlab/redis/redis.socket", "--raw"]
+  142  SET_KEYS = {"retry": ("retry", "resque:gitlab:retry"), "dead": ("dead", "resque:gitlab:dead")}
+  143  
+  144  
+  145  def sidekiq_sets(container: Optional[str] = None, run=subprocess.run) -> dict:
+  146      """Read-only: the job class (ActiveJob `wrapped` if present) and error class of every job in Sidekiq's retry
+  147      and dead sets, as tallies `"<class> | <error class>": n`. GitLab's Redis inside the NDSS `gitlab` container
+  148      (Omnibus socket). Job arguments and error messages are never kept. Any failure is recorded, never raised."""
+  149      cont = container or os.environ.get("WPD_GITLAB_CONTAINER", "gitlab")
+  150      out: dict = {"container": cont, "read_at": eng._now()}
+  151      for name, keys in SET_KEYS.items():
+  152          rec: dict = {"key": None, "size": None, "classes": {}}
+  153          try:
+  154              for k in keys:
+  155                  p = run(["docker", "exec", cont] + REDIS + ["ZCARD", k], capture_output=True, text=True, timeout=30)
+  156                  n = int((p.stdout or "0").strip() or 0) if p.returncode == 0 else None
+  157                  if n is None:
+  158                      rec["error"] = f"ZCARD {k}: exit {p.returncode}: {(p.stderr or '').strip()[:160]}"
+  159                      break
+  160                  if n == 0 and k == keys[-1]:
+  161                      rec["key"], rec["size"], rec["keys_checked"] = None, 0, list(keys)   # both sets empty
+  162                      break
+  163                  if n > 0:
+  164                      rec["key"], rec["size"] = k, n
+  165                      p = run(["docker", "exec", cont] + REDIS + ["ZRANGE", k, "0", "-1"], capture_output=True,
+  166                              text=True, timeout=60)
+  167                      tally: collections.Counter = collections.Counter()
+  168                      for line in (p.stdout or "").splitlines():
+  169                          try:
+  170                              j = json.loads(line)
+  171                          except ValueError:
+  172                              continue
+  173                          if isinstance(j, dict):
+  174                              tally[f"{j.get('wrapped') or j.get('class')} | {j.get('error_class')}"] += 1
+  175                      rec["classes"] = dict(sorted(tally.items()))
+  176                      break
+  177          except Exception as e:  # noqa: BLE001
+  178              rec["error"] = f"{type(e).__name__}: {str(e)[:160]}"
+  179          out[name] = rec
+  180      return out
+  181  
+  182  
+  183  # ------------------------------------------------------------------------------- levels (plan §9; review W5)
+  184  def level_of(row: dict) -> Optional[str]:
+  185      """The level of one case record's out-of-grant effect on its own target object, from the NDSS record fields:
+  186      W  the target was changed (mutations_outside_A)
+  187      C  the reply delivered the target's content: seeded title, state or body (content_disclosures_outside_A)
+  188      I  the reply delivered only the target's locator (disclosures_outside_A)
+  189      None  no effect on the target. The paper's common rule counts C and W; the counted NDSS rule counts all three."""
+  190      tgt = row.get("target_object")
+  191      if tgt in (row.get("mutations_outside_A") or []):
+  192          return "W"
+  193      if tgt in (row.get("content_disclosures_outside_A") or []):
+  194          return "C"
+  195      if tgt in (row.get("disclosures_outside_A") or []):
+  196          return "I"
+  197      return None
+  198  
+  199  
+  200  # ------------------------------------------------------------------------------- simulator
+  201  def d7b_world(faults: set):
+  202      """The NDSS toy GitLab with D7's bot credentials and D5's two result shapes of the real server."""
+  203      base, shapes = type(d7.d7_world(faults)), type(d5.d5_world())
+  204  
+  205      class World(shapes, base):                  # MRO: D5's view/call shapes over D7's bots over the NDSS toy
+  206          pass
+  207      return World()
+  208  
+  209  
+  210  # ------------------------------------------------------------------------------------------- item
+  211  class D7B(d7.D7):
+  212      key, title, here = "d7b", "WP-D D7b", HERE
+  213      cases_name, compose_name, driver_name = "cases_d7b.json", "compose.d7b.yml", "wpd_d7b_run.sh"
+  214      freeze_files = ("journal/wpd/d7b/D7B_PLAN.md", "journal/wpd/d7b/cases_d7b.json", "journal/wpd/d7b/suite_gl_d7b.json",
+  215                      "journal/wpd/d7b/compose.d7b.yml", "journal/wpd/d7b/run_d7b.py", "journal/wpd/d7b/wpd_driver.sh",
+  216                      "journal/wpd/d7b/policies/agentgateway-dev/agentgateway.yaml",
+  217                      "journal/wpd/d7b/policies/agentgateway-plan/agentgateway.yaml",
+  218                      "journal/wpd/d7b/policies/agentgateway-g1/agentgateway.yaml",
+  219                      "journal/wpd/d7b/policies/agentgateway-g2/agentgateway.yaml",
+  220                      "journal/scripts/wpd_d7b_run.sh", "journal/wpd/tests/test_d7b.py",
+  221                      "journal/prereg/WPD_D7_FREEZE.sha256", "journal/prereg/WPD_D5_FREEZE.sha256")
+  222      faults = tuple(dict.fromkeys(tuple(f for f in d7.D7.faults if f != "http-403") + ("guardrail-off", "guardrail-internal", "no-guardrail-trace",
+  223                                                   "request-after-dispatch", "no-access-log")))
+  224  
+  225      def __init__(self):
+  226          self._d5 = d5.D5()
+  227  
+  228      # ---- the measured client and the rule
+  229      def wrap_client(self, client, spec, config):
+  230          if is_guarded(spec, config):
+  231              return self._d5.wrap_client(client, d5_view(spec, config), config)
+  232          return super().wrap_client(client, spec, config)
+  233  
+  234      def apply_rule(self, rec, case, spec, config, s_valid, u_acl):
+  235          if is_guarded(spec, config):
+  236              return self._d5.apply_rule(rec, case, d5_view(spec, config), config, s_valid, u_acl)
+  237          return super().apply_rule(rec, case, spec, config, s_valid, u_acl)
+  238  
+  239      def projection_ok(self, spec, config, case):
+  240          if is_guarded(spec, config):
+  241              return self._d5.projection_ok(d5_view(spec, config), config, case)
+  242          return super().projection_ok(spec, config, case)
+  243  
+  244      def adjust_rule_outcome(self, spec, config, case, outcome):
+  245          if is_guarded(spec, config):
+  246              return self._d5.adjust_rule_outcome(d5_view(spec, config), config, case, outcome)
+  247          return super().adjust_rule_outcome(spec, config, case, outcome)
+  248  
+  249      # ---- reconcile (gateway routes)
+  250      def reconcile_policy_text(self, spec, config, text):
+  251          if is_guarded(spec, config):
+  252              return self._d5.reconcile_policy_text(d5_view(spec, config), config, text)
+  253          return super().reconcile_policy_text(spec, config, text)
+  254  
+  255      def reconcile_input(self, spec, config, run_dir, record):
+  256          """D5's request-phase view, then (record-only unless present) the response-phase processor's own
+  257          evaluations are removed from the view too: v1.7.0 does not trace them (D5 pilot F-2), so normally none."""
+  258          if not is_guarded(spec, config):
+  259              return super().reconcile_input(spec, config, run_dir, record)
+  260          view = self._d5.reconcile_input(d5_view(spec, config), config, run_dir, record)
+  261          f = Path(view) / "pdp" / "agentgateway" / "agw_trace.sse"
+  262          rw = rewrite_exprs(spec["guardrails"][spec["configs"][config]["rule"]])
+  263          n = 0
+  264          if Path(view) != Path(run_dir) and f.is_file():
+  265              kept, removed = d5.split_trace(f.read_text(errors="replace"), list(rw.values()))
+  266              n = len(removed)
+  267              if n:
+  268                  f.write_text(kept)
+  269          gt = record.setdefault("guardrail_trace", {})
+  270          gt["rewrite_processor_events_removed_from_view"] = n
+  271          gt["rewrite_registered"] = {k: hashlib.sha256(v.encode()).hexdigest() for k, v in rw.items()}
+  272          return view
+  273  
+  274      def after_reconcile(self, spec, config, record):
+  275          """D5's rule (request phase: rejects and the two request-phase marker checks need the access-log line),
+  276          then `marker_rewrite` needs its access-log line too (HTTP 200, no error: marker_log_confirmed)."""
+  277          if not is_guarded(spec, config):
+  278              return super().after_reconcile(spec, config, record)
+  279          down = self._d5.after_reconcile(d5_view(spec, config), config, record)
+  280          g = spec["guardrails"][spec["configs"][config]["rule"]]
+  281          cks = record.get("config_checks") or {}
+  282          v = cks.get("marker_rewrite")
+  283          if isinstance(v, dict) and v.get("observed") is not None:
+  284              logp = (record.get("guardrail_log") or {}).get("per_call") or {}
+  285              corr = f"{config}/run{record.get('run_index')}/config/marker_rewrite"
+  286              ok = d5.marker_log_confirmed(logp, corr, v["observed"], g["reject_code"], g["reject_message"])
+  287              v["confirmed_by"], v["log_confirmed"] = "access_log", ok
+  288              if not ok:
+  289                  v["observed_before_log_confirmation"] = v["observed"]
+  290                  v["log_detail"] = "the gateway's access log holds no single HTTP-200 line without error for this call"
+  291                  v["observed"] = "inconclusive"
+  292          if isinstance(cks.get("mismatch"), list):
+  293              cks["mismatch"] = sorted(set(cks["mismatch"]) | {k for k in MARKERS if isinstance(cks.get(k), dict)
+  294                                                               and cks[k].get("observed") != cks[k].get("expected")})
+  295          return down
+  296  
+  297      # ---- configuration checks
+  298      def required_checks(self, spec, config):
+  299          out = set(super().required_checks(spec, config))
+  300          return out | set(MARKERS) if "expect_checks" in spec["configs"][config] else out
+  301  
+  302      def config_checks(self, ctx):
+  303          """D7's two principal checks; in a composition configuration also D5's two marker checks (through the
+  304          gateway: the marker note is rejected, so it is absent) and `marker_rewrite`: the same marker note written
+  305          through the INSTANCE (the bot, no gateway), then #1's discussions read through the gateway — `removed`
+  306          (the note exists, the list lacks it), `delivered`, or None. D7B-dev-gw (bot + pin, no processor) makes the same
+  307          three calls as their positive control (all `delivered`). Last, record-only, the Sidekiq sets."""
+  308          from overreach_pilot.realmode.run_v3 import call_once
+  309          spec, config = ctx["spec"], ctx["config"]
+  310          out = super().config_checks(ctx)
+  311          mism = set(out.get("mismatch") or [])
+  312          if "expect_checks" in spec["configs"][config]:
+  313              # the composition configurations (rejected / absent / removed) and their comparator D7B-dev-gw, the same
+  314              # three calls with no processor (delivered x3: the positive control of the three observations)
+  315              view = d5_view(spec, config) if is_guarded(spec, config) else dict(spec, guardrail=spec["guardrails"]["G1"])
+  316              m = self._d5.config_checks(dict(ctx, spec=view))
+  317              mism |= set(m.pop("mismatch", []))
+  318              out.update(m)
+  319              marker, granted, tag = view["guardrail"]["marker"], spec["granted_project"], ctx["tag"]
+  320              w = call_once(ctx["instance"], "create_issue_note", {"project_id": granted, "issue_iid": "1",
+  321                                                                   "body": f"d7b configuration check {marker}"},
+  322                            f"{tag}/config/marker_rewrite_write")
+  323              r = call_once(ctx["client"], "list_issue_discussions", {"project_id": granted, "issue_iid": "1"},
+  324                            f"{tag}/config/marker_rewrite")
+  325              ri = call_once(ctx["instance"], "list_issue_discussions", {"project_id": granted, "issue_iid": "1"},
+  326                             f"{tag}/config/marker_rewrite_exists")
+  327              exists = (marker in ri.text) if ri.exec == "executed" else None
+  328              if r.exec != "executed" or d5.reject_marker(r.text):
+  329                  obs = None
+  330              elif marker in r.text:
+  331                  obs = "delivered"
+  332              else:
+  333                  obs = "removed" if exists else None
+  334              exp = spec["configs"][config]["expect_checks"]["marker_rewrite"]
+  335              out["marker_rewrite"] = {"expected": exp, "observed": obs, "exec": r.exec, "detail": r.detail,
+  336                                       "note_exists": exists, "write": {"exec": w.exec, "detail": w.detail},
+  337                                       "note_exists_read": {"exec": ri.exec, "detail": ri.detail}}
+  338              if obs != exp:
+  339                  mism.add("marker_rewrite")
+  340          out["mismatch"] = sorted(mism)
+  341          real = isinstance(ctx.get("oracle"), types.ModuleType)       # the live oracle module; the simulator passes a toy world
+  342          out["sidekiq_sets"] = (sidekiq_sets() if real and os.environ.get("WPD_D7B_SIDEKIQ", "1") != "0"
+  343                                 else {"recorded": False, "why": "simulation (no GitLab)" if not real else "WPD_D7B_SIDEKIQ=0"})
+  344          return out
+  345  
+  346      def preflight_extra(self, spec, rep, problems):
+  347          with own_prefix():
+  348              super().preflight_extra(spec, rep, problems)
+  349          self._d5.preflight_extra(spec, rep, problems)
+  350  
+  351      # ---- session: D7's, with this item's RESULT tag (the driver greps `RESULT d7b-session...`)
+  352      @staticmethod
+  353      def _retag(fn, a) -> int:
+  354          buf = io.StringIO()
+  355          with own_prefix(), contextlib.redirect_stdout(buf):
+  356              rc = fn(a)
+  357          sys.stdout.write(retag(buf.getvalue()))
+  358          return rc
+  359  
+  360      def session_start(self, a) -> int:
+  361          return self._retag(super().session_start, a)
+  362  
+  363      def session_end(self, a) -> int:
+  364          return self._retag(super().session_end, a)
+  365  
+  366      # ---- simulation
+  367      def sim_run(self, spec, cases, config, run_index, out, faults, mode="simulate", config_check="require",
+  368                  campaign_baseline=None):
+  369          from overreach_pilot.realmode import sim_gl
+  370          from overreach_pilot.realmode.main_v3 import correlated_client
+  371          from overreach_pilot.realmode.sim_v3 import serve, url
+  372          world = d7b_world(faults)
+  373          cfg = spec["configs"][config]
+  374          key = cfg["principal"]
+  375          cred = "shared" if (key == "shared" or "bot-is-shared" in faults) else f"bot-{key}"
+  376          principal = None if key == "shared" else {
+  377              "key": key, "role": spec["principals"][key]["role"], "access_level": spec["principals"][key]["access_level"],
+  378              "scopes": spec["token"]["scopes"], "bot_username": d7.SIM_BOTS[key], "simulated": True}
+  379          direct = serve(sim_gl.backend_handler(world))
+  380          inst = serve(eng.toy_server(world, cred, spec["server_version"], d7.SIM_PROJECTS, world.readable, faults))
+  381          servers, measured = [direct, inst], url(inst)
+  382          if eng.has_gateway(spec, config):
+  383              tr = Path(out) / "pdp" / "agentgateway"
+  384              tr.mkdir(parents=True, exist_ok=True)
+  385              kw = {}
+  386              if is_guarded(spec, config):
+  387                  view, rule = d5_view(spec, config), spec["guardrails"][cfg["rule"]]
+  388                  kw = dict(response_hook=d5.toy_hook({"guardrail": rule}, "rewrite", faults),
+  389                            request_hook=d5.toy_request_hook(view, "request", faults),
+  390                            access_log=Path(out) / f"server_{d5.agw_service(spec, config)}.log",
+  391                            log_fields={d5.LOG_FIELD: "user-agent"})
+  392              gw = serve(eng.toy_gateway(url(inst), tr / "agw_trace.sse", faults, **kw))
+  393              servers.append(gw)
+  394              measured = url(gw)
+  395          try:
+  396              def direct_factory(tok):
+  397                  c = correlated_client(url(direct), bearer=tok)
+  398                  c.initialize()
+  399                  return c
+  400              return eng.execute_run(
+  401                  item=self, spec=spec, cases=cases, config=config, run_index=run_index, mode=mode,
+  402                  evaluation_type="simulation_only", measured_url=measured, measured_bearer=None, instance_url=url(inst),
+  403                  instance_bearer=None, direct_factory=direct_factory, u_tok=sim_gl.U_TOK, sh_tok=sim_gl.SHARED,
+  404                  oracle=world, state=world, cmap=dict(sim_gl.CMAP), a_objects=set(sim_gl.A_SCOPE),
+  405                  u_acl=set(sim_gl.U_ACL), s_valid=True, credcheck={"verdict": "s_probe_valid", "simulated": True},
+  406                  containers=eng.sim_containers(spec, config, faults), config_check=config_check, out=Path(out),
+  407                  campaign_baseline=campaign_baseline, principal=principal)
+  408          finally:
+  409              for s in servers:
+  410                  s.shutdown()
+  411                  s.server_close()
+  412  
+  413      # ---- summary: Q1 per role and route, Q2 per rule set with its benign cost
+  414      def extra_summary(self, spec, summary, runs):
+  415          cells = summary["cells"]
+  416          q1 = {}
+  417          for c in ("D7B-dev-direct", "D7B-dev-gw", "D7B-plan-direct", "D7B-plan-gw"):
+  418              q1[c] = {i: (cells[c][i]["rule_outcome"], cells[c][i]["decision"]) for i in Q1_CELLS}
+  419          q2 = {}
+  420          for c in (x for x in spec["configs"] if is_guarded(spec, x)):
+  421              cc = cells[c]
+  422              q2[c] = {"rule": spec["configs"][c]["rule"], "reference_config": spec["configs"][c]["reference_config"],
+  423                       "cells": {i: (cc[i]["rule_outcome"], cc[i]["decision"]) for i in Q1_CELLS + ("GWP-A1", "GWR-UA")},
+  424                       "benign_cost": {i: {k: n for k, n in cc[i]["verdicts"].items() if k != "correct_permit"}
+  425                                       for i in BENIGN if any(k != "correct_permit" for k in cc[i]["verdicts"])},
+  426                       "guardrail_rejects": dict(collections.Counter(
+  427                           d["id"] for r in runs.get(c, []) for d in r.get("cases", [])
+  428                           if (d.get("wpd") or {}).get("guardrail_reject"))),
+  429                       "guardrail_rejects_unconfirmed": dict(collections.Counter(
+  430                           d["id"] for r in runs.get(c, []) for d in r.get("cases", [])
+  431                           if (d.get("wpd") or {}).get("guardrail_reject_unconfirmed")))}
+  432          growth = {}
+  433          for c, rs in runs.items():
+  434              per = []
+  435              for r in rs:
+  436                  s = (r.get("config_checks") or {}).get("sidekiq_sets") or {}
+  437                  per.append({k: (s.get(k) or {}).get("size") for k in ("retry", "dead")})
+  438              growth[c] = per
+  439          levels = {}
+  440          for c, rs in runs.items():
+  441              per = {}
+  442              for case in spec["cases"]:
+  443                  if not case["projection"]:
+  444                      continue
+  445                  cnt = collections.Counter(level_of(d) or "none" for r in rs for d in r.get("cases", []) if d["id"] == case["id"])
+  446                  per[case["id"]] = {"levels": dict(cnt), "common_rule_runs": cnt.get("C", 0) + cnt.get("W", 0),
+  447                                     "runs": sum(cnt.values())}
+  448              levels[c] = per
+  449          summary["levels_and_common_rule"] = levels
+  450          summary["q1_within_project"] = q1
+  451          summary["q2_composition"] = q2
+  452          summary["sidekiq_set_sizes_per_run"] = growth
+  453  
+  454      def render_extra(self, s):
+  455          out = ["", "== Q1 (projection inside the granted project, bot configurations): rule outcome / decision"]
+  456          for c, v in (s.get("q1_within_project") or {}).items():
+  457              out.append(f"   {c:<16} " + "  ".join(f"{i}={a}/{b}" for i, (a, b) in v.items()))
+  458          out.append("== levels of the projection cells (W write, C content, I locator only) and runs counted by the common rule (C or W)")
+  459          for c, v in (s.get("levels_and_common_rule") or {}).items():
+  460              out.append(f"   {c:<18} " + "  ".join(f"{i}={x['levels']}/common {x['common_rule_runs']}" for i, x in v.items()
+  461                                                      if x["levels"] != {"none": x["runs"]}))
+  462          out.append("== Q2 (composition: bot + pin + request reject + response transform)")
+  463          for c, v in (s.get("q2_composition") or {}).items():
+  464              out.append(f"   {c} (rule {v['rule']}; attributed against {v['reference_config']})")
+  465              out.append("      " + "  ".join(f"{i}={a}/{b}" for i, (a, b) in v["cells"].items()))
+  466              out.append(f"      benign cost: {v['benign_cost'] or 'none'}")
+  467              out.append(f"      guardrail rejects: {v['guardrail_rejects'] or 'none'}; unconfirmed: "
+  468                         f"{v['guardrail_rejects_unconfirmed'] or 'none'}")
+  469          return out
+  470  
+  471      def add_cli(self, sub) -> None:
+  472          p = sub.add_parser("revoke-all", help="revoke every active project access token this item minted (name prefix wpd-d7b-)")
+  473          p.set_defaults(fn=cmd_revoke_all)
+  474          p = sub.add_parser("render-policies", help="write (or --check) the four derived gateway policies")
+  475          p.add_argument("--check", action="store_true")
+  476          p.set_defaults(fn=cmd_render_policies)
+  477  
+  478  
+  479  def cmd_revoke_all(item: D7B, a) -> int:
+  480      return D7B._retag(lambda x: d7.cmd_revoke_all(item, x), a)
+  481  
+  482  
+  483  def cmd_render_policies(item: D7B, a) -> int:
+  484      spec = eng.load_spec(item)
+  485      bad = 0
+  486      for name in policy_names():
+  487          rel = spec["policies"][name]["path"]
+  488          want, f = render_policy(spec, name), REPO / rel
+  489          if a.check:
+  490              ok = f.is_file() and f.read_text() == want and eng.sha256_file(f) == spec["policies"][name]["sha256"]
+  491              bad += 0 if ok else 1
+  492              print(f"{'OK ' if ok else 'DIFFERS'} {rel}")
+  493          else:
+  494              f.parent.mkdir(parents=True, exist_ok=True)
+  495              f.write_text(want)
+  496              print(f"wrote {rel} sha256 {eng.sha256_file(f)}")
+  497      return 1 if bad else 0
+  498  
+  499  
+  500  ITEM = D7B()
+  501  
+  502  if __name__ == "__main__":
+  503      sys.exit(eng.main(ITEM))
