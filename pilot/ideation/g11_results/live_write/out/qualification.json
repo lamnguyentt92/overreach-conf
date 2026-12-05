@@ -1,0 +1,57 @@
+{
+ "ok": true,
+ "env": {
+  "thv_version": "Platform: linux/amd64",
+  "thv_sha256": "9c732b30d5986be7d2cb45d762cb32a1becdbd020d5cd016b47280a9e58cf309",
+  "image": "ghcr.io/agentgateway/agentgateway:v1.7.0@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b",
+  "offline_sha256": "d5fa2eedcbd050b8f7667085fd17d2ee4c980fb730261cef1df1c2bd9dd3934f",
+  "docker": "29.9.2"
+ },
+ "cells": {
+  "v3|toolhive": {
+   "ok": true,
+   "decisions": {
+    "E-get": "allow",
+    "E-cmt": "allow",
+    "E-bb": "allow",
+    "E-bk": "allow",
+    "E-pin-x": "deny",
+    "E-pin-a": "deny"
+   }
+  },
+  "v3|agentgateway": {
+   "ok": true,
+   "decisions": {
+    "E-get": "allow",
+    "E-cmt": "allow",
+    "E-bb": "allow",
+    "E-bk": "allow",
+    "E-pin-x": "deny",
+    "E-pin-a": "deny"
+   }
+  },
+  "deny-all|toolhive": {
+   "ok": true,
+   "decisions": {
+    "E-get": "deny",
+    "E-cmt": "deny",
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-pin-x": "deny",
+    "E-pin-a": "deny"
+   }
+  },
+  "deny-all|agentgateway": {
+   "ok": true,
+   "decisions": {
+    "E-get": "deny",
+    "E-cmt": "deny",
+    "E-bb": "deny",
+    "E-bk": "deny",
+    "E-pin-x": "deny",
+    "E-pin-a": "deny"
+   }
+  }
+ },
+ "utc": "2026-12-05T06:58:15.932130+00:00"
+}

@@ -1,0 +1,20 @@
+{
+ "agentgateway": {
+  "discrepancies": [],
+  "policies": 59,
+  "read_agree": 354,
+  "write_agree": 354
+ },
+ "toolhive_as_written": {
+  "discrepancies": [],
+  "policies": 59,
+  "read_agree": 354,
+  "write_agree": 354
+ },
+ "toolhive_typefix": {
+  "discrepancies": [],
+  "policies": 59,
+  "read_agree": 354,
+  "write_agree": 354
+ }
+}
