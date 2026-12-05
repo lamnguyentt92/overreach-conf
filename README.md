@@ -8,7 +8,7 @@ Code, frozen pre-registrations, analysis outputs and the paper-number pipeline f
 
 Raw measurement records that are too large for a Git repository are deposited on Zenodo:
 [doi:10.5281/zenodo.24422176](https://doi.org/10.5281/zenodo.24422176) (all versions; version 0.10.0, which matches
-tag `v0.10.0` of this repository, is [doi:[ZENODO-0.10.0-DOI]](https://doi.org/[ZENODO-0.10.0-DOI])).
+tag `v0.10.0` of this repository, is [doi:10.5281/zenodo.24865754](https://doi.org/10.5281/zenodo.24865754)).
 Version 0.10.0 adds experiment E13b, the live check of E8's write decisions and the late-write check, and the
 deposit adds the raw records of E9 and E13b (see "Data deposit").
 
