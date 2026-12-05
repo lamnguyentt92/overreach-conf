@@ -7,10 +7,10 @@ Code, frozen pre-registrations, analysis outputs and the paper-number pipeline f
 > ([doi:10.48550/arXiv.2612.04826](https://doi.org/10.48550/arXiv.2612.04826)).
 
 Raw measurement records that are too large for a Git repository are deposited on Zenodo:
-[doi:10.5281/zenodo.24422176](https://doi.org/10.5281/zenodo.24422176) (all versions; version 0.8.0, which matches
-tag `v0.8.0` of this repository, is [doi:10.5281/zenodo.24735839](https://doi.org/10.5281/zenodo.24735839)).
-Version 0.9.0 of this repository adds E9's files and two post hoc analyses (below); E9's raw records will be
-added in the deposit's next version.
+[doi:10.5281/zenodo.24422176](https://doi.org/10.5281/zenodo.24422176) (all versions; version 0.10.0, which matches
+tag `v0.10.0` of this repository, is [doi:[ZENODO-0.10.0-DOI]](https://doi.org/[ZENODO-0.10.0-DOI])).
+Version 0.10.0 adds experiment E13b, the live check of E8's write decisions and the late-write check, and the
+deposit adds the raw records of E9 and E13b (see "Data deposit").
 
 ## What the paper measures
 
@@ -43,12 +43,12 @@ All probing ran against testbeds we deployed ourselves, with synthetic users and
 | `pilot/evidence/` | Version evidence, PDP decision-log captures, analysis outputs of the main runs |
 | `paper_macros/` | The macro files used by the paper, for comparison with a fresh regeneration |
 | `ideation/PILOT_K2.md` | The original pilot protocol (frozen) |
-| `journal/` | Experiments E9 to E13, added for the USENIX Security version (see below) |
-| `journal/prereg/` | Frozen plans and freeze manifests of E10 (`WPC_NC_*`), E11 to E13 (`WPD_*_FREEZE.sha256`; the plans are in `wpd/d4`, `wpd/d5`, `wpd/d7`) and the freeze manifest of E9 |
+| `journal/` | Experiments E9 to E13 and E13b, added for the USENIX Security version (see below) |
+| `journal/prereg/` | Frozen plans and freeze manifests of E9 (`WPC_STUGA_*`), E10 (`WPC_NC_*`), E11 to E13b (`WPD_*_FREEZE.sha256`; the plans are in `wpd/d4`, `wpd/d5`, `wpd/d7`, `wpd/d7b`) |
 | `journal/wpc/` | Code shared by E9 and E10 (runner, analysis, MCP client, policy handling, fake gateway); and the Stuga adapter, oracle, cases and policies (`wpc/stuga/`) |
-| `journal/wpc_nc/`, `journal/wpd/` | E10 (Nextcloud) and E11 to E13 (GitLab product controls): cases, policies, compose files, runners, analyses, tests |
-| `journal/scripts/` | Operator scripts of E10 to E13 |
-| `journal/REPORT/` | Analysis outputs and independent re-analyses of E10 to E13, the results summary, and the integrity audit's strict-completeness check |
+| `journal/wpc_nc/`, `journal/wpd/` | E10 (Nextcloud) and E11 to E13b (GitLab product controls): cases, policies, compose files, runners, analyses, tests |
+| `journal/scripts/` | Operator scripts of E9 to E13b and of the late-write check |
+| `journal/REPORT/` | Analysis outputs and re-analyses of E9 to E13b, the late-write check, the results summary, and the integrity audit's strict-completeness check |
 | `paper_macros/journal_macros.tex` | The paper's macros for E9 to E13, with `make_journal_macros.py` and the input hashes |
 
 Internal experiment names differ from the paper's. The table maps them.
@@ -76,10 +76,20 @@ Paths in the table above are relative to `pilot/`; those below are relative to `
 | E11 | WP-D D4 | `wpd/d4/D4_PLAN.md`, `prereg/WPD_D4_FREEZE.sha256` | `scripts/wpd_d4_run.sh` | `REPORT/wpd_d4_k10/` |
 | E12 | WP-D D5 | `wpd/d5/D5_PLAN.md`, `prereg/WPD_D5_FREEZE.sha256` | `scripts/wpd_d5_run.sh` | `REPORT/wpd_d5_k10/` |
 | E13 | WP-D D7 | `wpd/d7/D7_PLAN.md`, `prereg/WPD_D7_FREEZE.sha256` | `scripts/wpd_d7_run.sh` | `REPORT/wpd_d7_k10/` |
+| E13b | WP-D D7b | `wpd/d7b/D7B_PLAN.md`, `prereg/WPD_D7B_FREEZE.sha256` | `scripts/wpd_d7b_run.sh` | `REPORT/wpd_d7b_k10/` |
+| Late-write check (E13 and E13b writes) | D7b late check | `wpd/d7b/LATE_CHECK_PLAN.md` (registered, not frozen) | `scripts/wpd_d7b_late.sh` | `REPORT/wpd_d7b_late/` |
 
 `REPORT/RESULTS_2026-11-30.md` summarizes E10 to E13 and `REPORT/PILOTS_2026-11-29.md` their pilots. Each results
 folder holds the official analysis and an independent re-analysis (`reanalysis/`) that recomputes every verdict from
 the raw records with its own code.
+
+E13b runs on E13's frozen code plus its own files, so every manifest of E11 to E13 verifies alongside its own. Its
+results folder also holds `xmodel/`, a check by two models of other families (GPT and Gemini): one re-derived a
+sample of 104 case records from the raw records without the runner's labels, the other audited the rules against the
+frozen plan. `xmodel/XMODEL_E13B_TRIAGE.md` lists every finding and how it was resolved, with three post hoc
+measurements from the counted records (`posthoc_*.py`). The late-write check wrote the E13 bot notes again and
+watched each target for ten minutes; `REPORT/wpd_d7b_late/LATE_CHECK_RESULT.md` gives the result and two recording
+deviations from its plan.
 
 ### E9 files released in version 0.9.0
 
@@ -99,6 +109,11 @@ replaces the earlier stand-in.
 (Cedar engine for ToolHive, a CEL interpreter for agentgateway), after reproducing every recorded E8 read decision;
 `pilot/ideation/posthoc_gl_title_state.py` recounts, from the E1-GitLab data deposit, whether each linked-item read
 delivered the target's title and state. Neither was registered.
+
+`pilot/ideation/g11_results/live_write/` replays E8's write decisions through both live policy decision points
+(ToolHive with Cedar, agentgateway with CEL) against a stub MCP server. Its plan (`LIVE_WRITE_PLAN.md`) was committed
+before any live write decision, with the offline decision file as the prediction; `LIVE_WRITE_RESULTS.md` gives the
+result.
 
 ## Checks that need no testbed (about 10 minutes)
 
@@ -124,9 +139,9 @@ for f in numbers.tex census_macros.tex e3_macros.tex; do cmp /tmp/overreach-macr
 bash scripts/run_pilot.sh --mode simulate --scenario go     # ends with COLLECT_DONE and a result zip
 cd ..
 
-# 5. E9 to E13 (journal/): frozen files, tests and the paper's numbers
-for f in WPC_STUGA WPC_NC WPD_D4 WPD_D5 WPD_D7; do sha256sum -c --quiet journal/prereg/${f}_FREEZE.sha256 && echo "$f ok"; done
-(cd journal && python3 -m pytest -q wpd/tests)              # 117 passed (about 6 minutes)
+# 5. E9 to E13b (journal/): frozen files, tests and the paper's numbers
+for f in WPC_STUGA WPC_NC WPD_D4 WPD_D5 WPD_D7 WPD_D7B; do sha256sum -c --quiet journal/prereg/${f}_FREEZE.sha256 && echo "$f ok"; done
+(cd journal && python3 -m pytest -q wpd/tests)              # 146 passed (about 8 minutes)
 (cd journal && python3 -m pytest -q wpc_nc/tests)           # 159 passed (about 3 minutes)
 (cd journal && python3 -m pytest -q wpc/tests)              # 437 passed (about 3 minutes)
 mkdir -p /tmp/overreach-jmacros && python3 paper_macros/make_journal_macros.py . /tmp/overreach-jmacros
@@ -189,14 +204,22 @@ the script headers and the plans are in English.
 
 ## Data deposit
 
-The Zenodo record holds the raw per-run records of E1 on both backends (raw tool responses, the policy decision
-points' own decision logs, sanitizer logs and state fingerprints), the third-party census material kept out of
-this repository (registry evidence per unit, the packets given to the LLM coders and their raw responses), and a
-source archive of this repository. Credentials were redacted from every raw output before packaging, and the
-packaged copies were re-scanned. Each backend zip carries a `VERIFY.txt` with the commands that re-run the
-analyses over it. The analysis outputs of E10 to E13 are in `journal/REPORT/`; their raw per-run bundles (the
-operator scripts' zips, with their SHA-256) are added to the same Zenodo record as a new version. E9's raw records
-follow when its files are released.
+The Zenodo record ([doi:10.5281/zenodo.24422176](https://doi.org/10.5281/zenodo.24422176), all versions) holds:
+
+| Raw records | Deposit version | Files |
+|---|---|---|
+| E1 on Gitea and on GitLab: raw tool responses, the policy decision points' own decision logs, sanitizer logs, state fingerprints | 0.7.0 | `overreach-data-backend1-gitea-k10-0.7.0.zip`, `overreach-data-backend2-gitlab-k10-0.7.0.zip` (each with `VERIFY.txt`) |
+| Census third-party material (registry evidence per unit, LLM coder packets and raw responses) | 0.7.0 | `overreach-census-thirdparty-0.7.0.zip` |
+| E10 to E13: the counted campaigns as the operator scripts bundled them | 0.8.0 | `overreach-data-e10-...` to `overreach-data-e13-...-0.8.0.zip` |
+| E9 (Stuga): the counted campaign | 0.10.0 | `overreach-data-e9-stuga-k10-0.10.0.zip` |
+| E13b: the counted campaign, and the late-write check | 0.10.0 | `overreach-data-e13b-gitlab-bot-projection-k10-0.10.0.zip`, `overreach-data-e13b-late-write-check-0.10.0.zip` |
+| [E2-E8-DEPOSIT] | | |
+
+Each version also holds a source archive of this repository at the matching tag. Every operator bundle's SHA-256 is
+recorded in this repository before deposit (`journal/REPORT/*/BUNDLE.sha256`, the `*.zip.sha256` files and the
+`provenance.bundle_sha256` field of E9's `analysis.json`), and the deposit's `SHA256SUMS` repeats them. Credentials were redacted
+from every raw output before packaging, and the packaged copies were re-scanned; the only credential-shaped strings
+left are synthetic test fixtures (`glpat-FAKE...`). The raw records of E2 to E8 are [E2-E8-STATUS].
 
 ## Safety and ethics
 
