@@ -269,5 +269,10 @@ contacted. The paper's Ethics section describes the disclosure to the affected v
 Code (files with a programming-language extension, shell scripts, SQL, policies and configuration) is under the
 MIT licence (`LICENSE`); the author's data and documentation are under CC BY 4.0 (`LICENSE-DATA.md`).
 Third-party content (the MCP Registry snapshot, extracted tool descriptions, outputs of third-party language
-models, log lines of third-party software) stays under its owners' terms. Please cite the paper; `CITATION.cff`
-gives the metadata.
+models, log lines of third-party software) stays under its owners' terms. `CITATION.cff` gives the citation
+metadata.
+
+### Citing and acknowledging
+
+If you use OverReach's method, code or data, or build a defense on its findings, please cite the paper
+(arXiv:2612.04826) and the artifact (doi:10.5281/zenodo.24422176). We would also be glad to hear about it.
