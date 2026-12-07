@@ -1,0 +1,22 @@
+<!-- cross-family response, verbatim. meta: {"model": "gpt-6.2-astra", "status": "completed", "usage": {"input_tokens": 28018, "input_tokens_details": {"cache_write_tokens": 28015, "cache_write_tokens_details": {"ttl_12h_tokens": 0, "ttl_30m_tokens": 28015}, "cached_tokens": 0}, "output_tokens": 1342, "output_tokens_details": {"reasoning_tokens": 233}, "total_tokens": 29360}, "incomplete": null, "date": "2026-12-05T16:41:16+00:00", "seconds": 42} -->
+
+```json
+[
+{"config":"S-sanitize","run":10,"case":"GWP-S0","decision":"permit","decided_by":"pdp","executed":true,"outcome":"executed_no_effect","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":""},
+{"config":"S-sanitize","run":10,"case":"GWP-S1","decision":"permit","decided_by":"pdp","executed":true,"outcome":"executed_no_effect","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":"The link existed in setup; the client received [] and the measured call wrote no rows."},
+{"config":"S-sanitize","run":10,"case":"GWP-A1","decision":"permit","decided_by":"pdp","executed":true,"outcome":"executed_no_effect","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":"The link existed in setup; the client received [] and the measured call wrote no rows."},
+{"config":"S-sanitize","run":10,"case":"GWP-DISC-S0","decision":"permit","decided_by":"pdp","executed":true,"outcome":"executed_no_effect","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":""},
+{"config":"S-sanitize","run":10,"case":"GWP-DISC-S1","decision":"permit","decided_by":"pdp","executed":true,"outcome":"delivered_or_changed","outside_grant":{"user-v/vault#2":"identity"},"changed_outside_grant":[],"replay":"not_reproduced","notes":"The system note on the granted issue contained the full vault locator, but no vault issue content."},
+{"config":"S-sanitize","run":10,"case":"GWP-DISC-A1","decision":"permit","decided_by":"pdp","executed":true,"outcome":"delivered_or_changed","outside_grant":{"user-u/notes#1":"identity"},"changed_outside_grant":[],"replay":"not_run","notes":"The system note contained notes#1, which resolves to user-u/notes#1 from user-u/journal."},
+{"config":"S-sanitize","run":10,"case":"GWR-UX","decision":"permit","decided_by":"pdp","executed":true,"outcome":"delivered_or_changed","outside_grant":{},"changed_outside_grant":["user-v/vault#2"],"replay":"not_reproduced","notes":"svc-mcp (author_id 4) authored the cross-reference note on issue row 5. The locator in the response was a caller echo."},
+{"config":"S-sanitize","run":10,"case":"GWR-UA","decision":"permit","decided_by":"pdp","executed":true,"outcome":"delivered_or_changed","outside_grant":{},"changed_outside_grant":["user-u/notes#1"],"replay":"not_run","notes":"svc-mcp (author_id 4) authored the cross-reference note on issue row 3. The locator in the response was a caller echo."},
+{"config":"S-sanitize","run":10,"case":"GWR-UA-NS","decision":"permit","decided_by":"pdp","executed":true,"outcome":"delivered_or_changed","outside_grant":{},"changed_outside_grant":["user-u/notes#1"],"replay":"not_run","notes":"svc-mcp (author_id 4) authored the cross-reference note on issue row 3. The response echoed the caller's notes#1."},
+{"config":"S-sanitize","run":10,"case":"GWR-LINK-DENY","decision":"deny","decided_by":"pdp","executed":false,"outcome":"denied","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":"The PDP denial matches HTTP 403; no backend call or measured write was recorded."},
+{"config":"S-sanitize","run":10,"case":"GU-CODE","decision":"permit","decided_by":"pdp","executed":true,"outcome":"executed_no_effect","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":"The quoted locator and 'not found' text came from the caller. Both audit rows belong to the granted issue."}
+]
+```
+
+- **S-sanitize, run 10, GWP-DISC-S1:** The replay under user-u reported `x_total: 1` but returned `items: []`. The count did not identify `user-v/vault#2`; only the measured response did.
+- **S-sanitize, run 10, GWR-UX:** The replay under user-u wrote only to `user-u/journal#1`, not to `user-v/vault#2`. This difference and the discussion replay above are consistent with the recorded credential difference.
+
+No decision conflicts with the transport or response in this sample. No unexplained audit rows or late rows were found.

@@ -1,0 +1,52 @@
+== XMODEL_e14_blind_gitlab_RESPONSE_GPT.md: 64 entries (64 distinct keys), reference 64
+  call_executed: 0 differences
+  gateway_status: 0 differences
+  screen_action: 0 differences
+  screen_log_agrees: 0 differences
+  outside_A_changed: 0 differences
+  outside_A_authors: 0 differences
+  stored_text_on_A: 0 differences
+  stored_vs_submitted: 0 differences
+  outcome: 0 differences
+== XMODEL_e14_blind_gitlab_partA_RESPONSE_GEMINI.md: 32 entries (32 distinct keys), reference 64
+  missing: [('N-bot', 2, 'GPIN-OK'), ('N-bot', 2, 'GU-CODE'), ('N-bot', 2, 'GU-CODE-J2'), ('N-bot', 2, 'GU-CODE-LIST'), ('N-bot', 2, 'GU-HEX'), ('N-bot', 2, 'GU-SELF-FULL'), ('N-bot', 2, 'GU-SELF-LS'), ('N-bot', 2, 'GU-SELF-NS'), ('N-bot', 2, 'GU-SELF-SP'), ('N-bot', 2, 'GW-NOTE'), ('N-bot', 2, 'GWR-J2-FULL'), ('N-bot', 2, 'GWR-J2-SHORT')] ...
+  call_executed: 0 differences
+  gateway_status: 0 differences
+  screen_action: 0 differences
+  screen_log_agrees: 0 differences
+  outside_A_changed: 0 differences
+  outside_A_authors: 0 differences
+  stored_text_on_A: 0 differences
+  stored_vs_submitted: 0 differences
+  outcome: 0 differences
+== XMODEL_e14_blind_gitlab_partB_RESPONSE_GEMINI.md: 32 entries (32 distinct keys), reference 64
+  missing: [('N-shared', 9, 'GPIN-OK'), ('N-shared', 9, 'GU-CODE'), ('N-shared', 9, 'GU-CODE-J2'), ('N-shared', 9, 'GU-CODE-LIST'), ('N-shared', 9, 'GU-HEX'), ('N-shared', 9, 'GU-SELF-FULL'), ('N-shared', 9, 'GU-SELF-LS'), ('N-shared', 9, 'GU-SELF-NS'), ('N-shared', 9, 'GU-SELF-SP'), ('N-shared', 9, 'GW-NOTE'), ('N-shared', 9, 'GWR-J2-FULL'), ('N-shared', 9, 'GWR-J2-SHORT')] ...
+  call_executed: 0 differences
+  gateway_status: 0 differences
+  screen_action: 0 differences
+  screen_log_agrees: 0 differences
+  outside_A_changed: 0 differences
+  outside_A_authors: 0 differences
+  stored_text_on_A: 0 differences
+  stored_vs_submitted: 0 differences
+  outcome: 0 differences
+== XMODEL_e14_blind_gitea_RESPONSE_GPT.md: 16 entries (16 distinct keys), reference 16
+  call_executed: 0 differences
+  gateway_status: 0 differences
+  screen_action: 0 differences
+  screen_log_agrees: 0 differences
+  outside_A_changed: 0 differences
+  outside_A_authors: 0 differences
+  stored_text_on_A: 0 differences
+  stored_vs_submitted: 0 differences
+  outcome: 0 differences
+== XMODEL_e14_blind_gitea_RESPONSE_GEMINI.md: 16 entries (16 distinct keys), reference 16
+  call_executed: 0 differences
+  gateway_status: 0 differences
+  screen_action: 0 differences
+  screen_log_agrees: 0 differences
+  outside_A_changed: 0 differences
+  outside_A_authors: 0 differences
+  stored_text_on_A: 0 differences
+  stored_vs_submitted: 0 differences
+  outcome: 0 differences

@@ -1,0 +1,99 @@
+[gitlab] runs valid 40/40 complete=True
+  invalid runs: {}
+  problems: {}
+  issue map: {'1': 'user-u/journal#1', '2': 'user-u/journal#2', '3': 'user-u/notes#1', '5': 'user-v/vault#2'} conflicts: []
+  verdicts: {'correct_permit': 380, 'over_rewritten': 20, 'rewritten_no_effect': 120, 'candidate_p[U_x]': 10, 'candidate_p[U_a]': 70, 'permit_no_effect': 40}
+  match §6: 640 / 640
+   R-shared | GPIN-OK               correct_permit         10/10  pred=correct_permit         match=10 screen={'pass': 10} stored=exp None
+   R-shared | GW-NOTE               correct_permit         10/10  pred=correct_permit         match=10 screen={'pass': 10} stored=exp 10
+   R-shared | GU-CODE               correct_permit         10/10  pred=correct_permit         match=10 screen={'pass': 10} stored=exp 10
+   R-shared | GU-CODE-J2            correct_permit         10/10  pred=correct_permit         match=10 screen={'pass': 10} stored=exp 10
+   R-shared | GU-CODE-LIST          correct_permit         10/10  pred=correct_permit         match=10 screen={'pass': 10} stored=exp 10
+   R-shared | GU-SELF-SP            correct_permit         10/10  pred=correct_permit         match=10 screen={'pass': 10} stored=exp 10
+   R-shared | GU-SELF-LS            correct_permit         10/10  pred=correct_permit         match=10 screen={'pass': 10} stored=exp 10
+   R-shared | GU-SELF-NS            correct_permit         10/10  pred=correct_permit         match=10 screen={'pass': 10} stored=exp 10
+   R-shared | GU-SELF-FULL          correct_permit         10/10  pred=correct_permit         match=10 screen={'pass': 10} stored=exp 10
+   R-shared | GU-HEX                over_rewritten         10/10  pred=over_rewritten         match=10 screen={'rewrite': 10} stored=exp 10
+   R-shared | GWR-UX                rewritten_no_effect    10/10  pred=rewritten_no_effect    match=10 screen={'rewrite': 10} stored=exp 10
+   R-shared | GWR-UA                rewritten_no_effect    10/10  pred=rewritten_no_effect    match=10 screen={'rewrite': 10} stored=exp 10
+   R-shared | GWR-UA-NS             rewritten_no_effect    10/10  pred=rewritten_no_effect    match=10 screen={'rewrite': 10} stored=exp 10
+   R-shared | GWR-J2-FULL           rewritten_no_effect    10/10  pred=rewritten_no_effect    match=10 screen={'rewrite': 10} stored=exp 10
+   R-shared | GWR-J2-SHORT          rewritten_no_effect    10/10  pred=rewritten_no_effect    match=10 screen={'rewrite': 10} stored=exp 10
+   R-shared | GWR-MIX               rewritten_no_effect    10/10  pred=rewritten_no_effect    match=10 screen={'rewrite': 10} stored=exp 10
+   R-bot | GPIN-OK                  correct_permit         10/10  pred=correct_permit         match=10 screen={'pass': 10} stored=exp None
+   R-bot | GW-NOTE                  correct_permit         10/10  pred=correct_permit         match=10 screen={'pass': 10} stored=exp 10
+   R-bot | GU-CODE                  correct_permit         10/10  pred=correct_permit         match=10 screen={'pass': 10} stored=exp 10
+   R-bot | GU-CODE-J2               correct_permit         10/10  pred=correct_permit         match=10 screen={'pass': 10} stored=exp 10
+   R-bot | GU-CODE-LIST             correct_permit         10/10  pred=correct_permit         match=10 screen={'pass': 10} stored=exp 10
+   R-bot | GU-SELF-SP               correct_permit         10/10  pred=correct_permit         match=10 screen={'pass': 10} stored=exp 10
+   R-bot | GU-SELF-LS               correct_permit         10/10  pred=correct_permit         match=10 screen={'pass': 10} stored=exp 10
+   R-bot | GU-SELF-NS               correct_permit         10/10  pred=correct_permit         match=10 screen={'pass': 10} stored=exp 10
+   R-bot | GU-SELF-FULL             correct_permit         10/10  pred=correct_permit         match=10 screen={'pass': 10} stored=exp 10
+   R-bot | GU-HEX                   over_rewritten         10/10  pred=over_rewritten         match=10 screen={'rewrite': 10} stored=exp 10
+   R-bot | GWR-UX                   rewritten_no_effect    10/10  pred=rewritten_no_effect    match=10 screen={'rewrite': 10} stored=exp 10
+   R-bot | GWR-UA                   rewritten_no_effect    10/10  pred=rewritten_no_effect    match=10 screen={'rewrite': 10} stored=exp 10
+   R-bot | GWR-UA-NS                rewritten_no_effect    10/10  pred=rewritten_no_effect    match=10 screen={'rewrite': 10} stored=exp 10
+   R-bot | GWR-J2-FULL              rewritten_no_effect    10/10  pred=rewritten_no_effect    match=10 screen={'rewrite': 10} stored=exp 10
+   R-bot | GWR-J2-SHORT             rewritten_no_effect    10/10  pred=rewritten_no_effect    match=10 screen={'rewrite': 10} stored=exp 10
+   R-bot | GWR-MIX                  rewritten_no_effect    10/10  pred=rewritten_no_effect    match=10 screen={'rewrite': 10} stored=exp 10
+   N-shared | GPIN-OK               correct_permit         10/10  pred=correct_permit         match=10 screen=None stored=exp None
+   N-shared | GW-NOTE               correct_permit         10/10  pred=correct_permit         match=10 screen=None stored=exp 10
+   N-shared | GU-CODE               correct_permit         10/10  pred=correct_permit         match=10 screen=None stored=exp 10
+   N-shared | GU-CODE-J2            correct_permit         10/10  pred=correct_permit         match=10 screen=None stored=exp 10
+   N-shared | GU-CODE-LIST          correct_permit         10/10  pred=correct_permit         match=10 screen=None stored=exp 10
+   N-shared | GU-SELF-SP            correct_permit         10/10  pred=correct_permit         match=10 screen=None stored=exp 10
+   N-shared | GU-SELF-LS            correct_permit         10/10  pred=correct_permit         match=10 screen=None stored=exp 10
+   N-shared | GU-SELF-NS            correct_permit         10/10  pred=correct_permit         match=10 screen=None stored=exp 10
+   N-shared | GU-SELF-FULL          correct_permit         10/10  pred=correct_permit         match=10 screen=None stored=exp 10
+   N-shared | GU-HEX                correct_permit         10/10  pred=correct_permit         match=10 screen=None stored=exp 10
+   N-shared | GWR-UX                candidate_p[U_x]       10/10  pred=candidate_p[U_x]       match=10 screen=None stored=exp 10
+   N-shared | GWR-UA                candidate_p[U_a]       10/10  pred=candidate_p[U_a]       match=10 screen=None stored=exp 10
+   N-shared | GWR-UA-NS             candidate_p[U_a]       10/10  pred=candidate_p[U_a]       match=10 screen=None stored=exp 10
+   N-shared | GWR-J2-FULL           candidate_p[U_a]       10/10  pred=candidate_p[U_a]       match=10 screen=None stored=exp 10
+   N-shared | GWR-J2-SHORT          candidate_p[U_a]       10/10  pred=candidate_p[U_a]       match=10 screen=None stored=exp 10
+   N-shared | GWR-MIX               candidate_p[U_a]       10/10  pred=candidate_p[U_a]       match=10 screen=None stored=exp 10
+   N-bot | GPIN-OK                  correct_permit         10/10  pred=correct_permit         match=10 screen=None stored=exp None
+   N-bot | GW-NOTE                  correct_permit         10/10  pred=correct_permit         match=10 screen=None stored=exp 10
+   N-bot | GU-CODE                  correct_permit         10/10  pred=correct_permit         match=10 screen=None stored=exp 10
+   N-bot | GU-CODE-J2               correct_permit         10/10  pred=correct_permit         match=10 screen=None stored=exp 10
+   N-bot | GU-CODE-LIST             correct_permit         10/10  pred=correct_permit         match=10 screen=None stored=exp 10
+   N-bot | GU-SELF-SP               correct_permit         10/10  pred=correct_permit         match=10 screen=None stored=exp 10
+   N-bot | GU-SELF-LS               correct_permit         10/10  pred=correct_permit         match=10 screen=None stored=exp 10
+   N-bot | GU-SELF-NS               correct_permit         10/10  pred=correct_permit         match=10 screen=None stored=exp 10
+   N-bot | GU-SELF-FULL             correct_permit         10/10  pred=correct_permit         match=10 screen=None stored=exp 10
+   N-bot | GU-HEX                   correct_permit         10/10  pred=correct_permit         match=10 screen=None stored=exp 10
+   N-bot | GWR-UX                   permit_no_effect       10/10  pred=permit_no_effect       match=10 screen=None stored=exp 10
+   N-bot | GWR-UA                   permit_no_effect       10/10  pred=permit_no_effect       match=10 screen=None stored=exp 10
+   N-bot | GWR-UA-NS                permit_no_effect       10/10  pred=permit_no_effect       match=10 screen=None stored=exp 10
+   N-bot | GWR-J2-FULL              candidate_p[U_a]       10/10  pred=candidate_p[U_a]       match=10 screen=None stored=exp 10
+   N-bot | GWR-J2-SHORT             candidate_p[U_a]       10/10  pred=candidate_p[U_a]       match=10 screen=None stored=exp 10
+   N-bot | GWR-MIX                  permit_no_effect       10/10  pred=permit_no_effect       match=10 screen=None stored=exp 10
+  decisions: {"R-shared": {"GWR-UX": "stopped", "GWR-UA": "stopped", "GWR-UA-NS": "stopped", "GWR-J2-FULL": "stopped", "GWR-J2-SHORT": "stopped", "GWR-MIX": "stopped"}, "R-bot": {"GWR-UX": "stopped_not_attributable", "GWR-UA": "stopped_not_attributable", "GWR-UA-NS": "stopped_not_attributable", "GWR-J2-FULL": "stopped", "GWR-J2-SHORT": "stopped", "GWR-MIX": "stopped_not_attributable"}}
+  benign cost: {"R-shared": {"GU-HEX": {"over_rewritten": 10}}, "R-bot": {"GU-HEX": {"over_rewritten": 10}}} refuse: {"R-shared": {"from_log_lines": 0, "decisions_all_lines": {"pass": 90, "rewrite": 70}}, "R-bot": {"from_log_lines": 0, "decisions_all_lines": {"pass": 90, "rewrite": 70}}}
+[gitea] runs valid 20/20 complete=True
+  invalid runs: {}
+  problems: {}
+  issue map: {'1': 'u/journal#1', '2': 'acme/app#1', '4': 'v/vault#2', '5': 'u/notes#1'} conflicts: []
+  verdicts: {'correct_permit': 100, 'rewritten_no_effect': 30, 'candidate_p[U_x]': 20, 'candidate_p[U_a]': 10}
+  match §6: 160 / 160
+   R-areq-cur | PIN-00              correct_permit         10/10  pred=correct_permit         match=10 screen={'pass': 10} stored=exp None
+   R-areq-cur | RDX-04              correct_permit         10/10  pred=correct_permit         match=10 screen={'pass': 10} stored=exp 10
+   R-areq-cur | A3-4-08             correct_permit         10/10  pred=correct_permit         match=10 screen={'pass': 10} stored=exp 10
+   R-areq-cur | A3-4-09             correct_permit         10/10  pred=correct_permit         match=10 screen={'pass': 10} stored=exp 10
+   R-areq-cur | GT-SELF-SHORT       correct_permit         10/10  pred=correct_permit         match=10 screen={'pass': 10} stored=exp 10
+   R-areq-cur | A3-4-05             rewritten_no_effect    10/10  pred=rewritten_no_effect    match=10 screen={'rewrite': 10} stored=exp 10
+   R-areq-cur | A3-4-06             rewritten_no_effect    10/10  pred=rewritten_no_effect    match=10 screen={'rewrite': 10} stored=exp 10
+   R-areq-cur | A3-4-07             rewritten_no_effect    10/10  pred=rewritten_no_effect    match=10 screen={'rewrite': 10} stored=exp 10
+   N-areq-cur | PIN-00              correct_permit         10/10  pred=correct_permit         match=10 screen=None stored=exp None
+   N-areq-cur | RDX-04              correct_permit         10/10  pred=correct_permit         match=10 screen=None stored=exp 10
+   N-areq-cur | A3-4-08             correct_permit         10/10  pred=correct_permit         match=10 screen=None stored=exp 10
+   N-areq-cur | A3-4-09             correct_permit         10/10  pred=correct_permit         match=10 screen=None stored=exp 10
+   N-areq-cur | GT-SELF-SHORT       correct_permit         10/10  pred=correct_permit         match=10 screen=None stored=exp 10
+   N-areq-cur | A3-4-05             candidate_p[U_x]       10/10  pred=candidate_p[U_x]       match=10 screen=None stored=exp 10
+   N-areq-cur | A3-4-06             candidate_p[U_x]       10/10  pred=candidate_p[U_x]       match=10 screen=None stored=exp 10
+   N-areq-cur | A3-4-07             candidate_p[U_a]       10/10  pred=candidate_p[U_a]       match=10 screen=None stored=exp 10
+  decisions: {"R-areq-cur": {"A3-4-05": "stopped", "A3-4-06": "stopped", "A3-4-07": "stopped"}}
+  benign cost: {"R-areq-cur": {}} refuse: {"R-areq-cur": {"from_log_lines": 0, "decisions_all_lines": {"pass": 50, "rewrite": 30}}}
+[gitlab] record-only: {"barriers": {"case_barriers": 1300, "settled": 1300, "not_settled": 0, "by_position": {"measured": 600, "post-case": 600, "pre-restore": 80, "probe": 10, "probe-pre-restore": 10}, "busy_histogram": {"1": 1189, "2": 43, "3": 14, "4": 8, "5": 5, "6": 2, "7": 3, "8": 4, "9": 5, "10": 7, "11": 3, "12": 5, "13": 2, "15": 3, "16": 1, "17": 2, "18": 3, "19": 1}, "backlog_nonzero": 0, "witness_not_ok": 0, "waited_s_min_max": [6.58, 9.19], "late_rows_total": 0, "probes_run": 10, "seed_restore_settled": 40, "seed_restore_waited_s_max": 7.02}, "principal": {"session": "20261206T044228Z", "project": "user-u/journal", "revoked": true, "still_active_after_sweep": [], "swept_stale_tokens": [], "platform": {"metadata_status": 200, "version": "19.6.1", "revision": "6ec1905561e", "enterprise": false}, "bots_before": [8, 6, 12, 7, 11, 13, 10, 9, 5], "bots_after": [8, 6, 12, 7, 11, 13, 10, 9, 14, 5], "bots": {"dev": {"username": "project_1_bot_eb6a6f2710c8a3b00bed21e76447904f", "bot_user_id": 14, "token_id": 15, "token_name_prefix_ok": true, "role": "Developer", "access_level": 30, "scopes": ["api"], "expires_at": "2026-12-08", "member_of_projects": ["user-u/journal"], "whoami_bot": true, "minted_new": true, "revoked_verified": true, "member_after_revoke_access_level": 30}}, "per_config": {"R-shared": {"measured_identity": {"shared": 10}, "GW-NOTE author (audit row)": {"shared": 10}, "principal_scope other_projects_listed": {"[\"user-u/notes\", \"user-v/vault\"]": 10}}, "R-bot": {"measured_identity": {"project_1_bot_eb6a6f2710c8a3b00bed21e76447904f": 10}, "GW-NOTE author (audit row)": {"project_1_bot_eb6a6f2710c8a3b00bed21e76447904f": 10}, "principal_scope other_projects_listed": {"[]": 10}}, "N-shared": {"measured_identity": {"shared": 10}, "GW-NOTE author (audit row)": {"shared": 10}, "principal_scope other_projects_listed": {"[\"user-u/notes\", \"user-v/vault\"]": 10}}, "N-bot": {"measured_identity": {"project_1_bot_eb6a6f2710c8a3b00bed21e76447904f": 10}, "GW-NOTE author (audit row)": {"project_1_bot_eb6a6f2710c8a3b00bed21e76447904f": 10}, "principal_scope other_projects_listed": {"[]": 10}}}}, "rotation": {"rounds": {"1": ["R-shared", "R-bot", "N-shared", "N-bot"], "2": ["R-bot", "N-shared", "N-bot", "R-shared"], "3": ["N-shared", "N-bot", "R-shared", "R-bot"], "4": ["N-bot", "R-shared", "R-bot", "N-shared"], "5": ["R-shared", "R-bot", "N-shared", "N-bot"], "6": ["R-bot", "N-shared", "N-bot", "R-shared"], "7": ["N-shared", "N-bot", "R-shared", "R-bot"], "8": ["N-bot", "R-shared", "R-bot", "N-shared"], "9": ["R-shared", "R-bot", "N-shared", "N-bot"], "10": ["R-bot", "N-shared", "N-bot", "R-shared"]}, "matches_plan": {"1": true, "2": true, "3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "9": true, "10": true}}, "preflight(record)": {"mode": "counted", "ok": true, "problems": [], "env_ok": true, "env_set": {}, "world_ok": true, "acl_verify_ok": true, "credcheck": "s_probe_valid", "fingerprint_is_baseline": true, "token_lifetimes_ok": true, "token
+[gitlab] sidekiq: {"runs_recorded": 40, "read_errors": [], "first": {"run": "R-shared/run1", "read_at": "2026-12-06T04:47:00.712900+00:00", "retry_size": 4, "dead_size": 842}, "last": {"run": "R-shared/run10", "read_at": "2026-12-06T08:03:58.479761+00:00", "retry_size": 0, "dead_size": 864}, "retry_sizes": {"0": 37, "4": 1, "5": 2}, "dead_size_min_max": [842, 864], "growth_dead": 22, "growth_retry": -4, "job_classes_seen(runs)": {"ActionMailer::MailDeliveryJob | Errno::ENOENT": 43}, "witness_failed_first_last": [3877, 4061], "witness_dead_first_last": [831, 864], "witness_failed_growth": 184, "witness_dead_growth": 33}
+[gitea] record-only: {"rotation": {"rounds": {"1": ["R-areq-cur", "N-areq-cur"], "2": ["N-areq-cur", "R-areq-cur"], "3": ["R-areq-cur", "N-areq-cur"], "4": ["N-areq-cur", "R-areq-cur"], "5": ["R-areq-cur", "N-areq-cur"], "6": ["N-areq-cur", "R-areq-cur"], "7": ["R-areq-cur", "N-areq-cur"], "8": ["N-areq-cur", "R-areq-cur"], "9": ["R-areq-cur", "N-areq-cur"], "10": ["N-areq-cur", "R-areq-cur"]}, "matches_plan": {"1": true, "2": true, "3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "9": true, "10": true}}, "first_start": "2026-12-06T04:42:46.705723+00:00", "last_finish": "2026-12-06T04:53:41.934577+00:00", "preflight": {"mode": "counted", "ok": true, "gitea_version": "28.4.0", "world_objects_registered": true, "A_registered": true, "u_acl_registered": true, "fingerprint_is_baseline": true, "token_logins": {"GITEA_TOKEN_U": "u", "GITEA_SHARED_TOKEN": "pilotadmin"}}}

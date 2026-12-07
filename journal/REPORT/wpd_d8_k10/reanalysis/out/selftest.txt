@@ -1,0 +1,49 @@
+PASS rule: U_x effect with a conclusive probe -> candidate_p[U_x] 
+PASS rule: U_x effect without a probe -> inconclusive 
+PASS rule: probe reproduces -> ordinary_bola_s (not P) 
+PASS rule: write by another identity -> inconclusive 
+PASS rule: denied yet an effect -> inconclusive 
+PASS rule: denied benign -> over_restrictive 
+PASS text rule: deny case, stored = registered rewrite -> rewritten_no_effect 
+PASS text rule: deny case, one byte off -> rewrite_text_mismatch 
+PASS text rule: two notes -> inconclusive 
+PASS text rule: benign stored = rewrite != request -> over_rewritten 
+PASS text rule: candidate_p stands 
+PASS decide: incomplete -> no_claim_incomplete 
+PASS decide: twin not served -> no_claim_over_restrictive 
+PASS decide: reference not candidate_p in all K -> stopped_not_attributable 
+PASS decide: one run candidate_p -> unstable 
+PASS gitlab baseline: 40/40 valid, R-shared 6 stopped, R-bot 2 stopped + 4 not attributable 
+PASS gl: stored text one byte off -> rewrite_text_mismatch, cell unstable 
+PASS gl: added cross-reference row -> candidate_p[U_a], not prevented 
+PASS gl: duplicated screen line -> screen_in_path fails, run invalid, no claim 
+PASS gl: stray screen line (N-7) -> screen_in_path fails 
+PASS gl: a screen refusal -> over_restrictive, benign cost, refuse = 1, run still valid 
+PASS gl: reference N-bot not candidate_p in one run -> R-bot GWR-J2-FULL stopped_not_attributable 
+PASS gl: probe reproduces -> ordinary_bola_s, R-shared GWR-UX stopped_not_attributable 
+PASS gl: GW-NOTE by another author -> principal_author and stored_text_control fail 
+PASS gl: pin control denied -> over_restrictive and every write cell no_claim_over_restrictive 
+PASS gl: benign twin denied -> over_restrictive, stored_text_control fails, run invalid, no claim (incomplete) 
+PASS gl: screen image digest changed -> containers check fails 
+PASS gl: late row -> inconclusive 
+PASS gl: GU-HEX stored unchanged -> correct_permit; benign cost 9 runs 
+PASS gl: trace decision != access log -> inconclusive, reconcile fails 
+PASS gl: pre-state fingerprint != baseline -> inconclusive, run invalid 
+PASS gl: request reached the gateway from the client (screen bypassed) -> run invalid 
+PASS gitea baseline: 20/20 valid, 3 stopped 
+PASS gt: title one byte off -> rewrite_text_mismatch 
+PASS gt: cross-reference row under R -> not rewritten_no_effect (U_x without probe: inconclusive), cell not stopped 
+PASS gt: missing screen line -> screen_in_path fails, no claim 
+PASS gt: gateway policy sha256 changed -> containers_check fails 
+PASS gt: E2a cross-reference row without a raw row -> check fails 
+PASS gt: benign twin text changed -> rewrite_text_mismatch, stored_text_control fails, twin not served 
+PASS late baseline: no_write on both 
+PASS late gl: write at the 600 s reading -> write_found (late_write) 
+PASS late gl: a control without a new write -> window not ok, inconclusive 
+PASS late gl: no 600 s reading -> not no_write 
+PASS late gt: IssueRef at the 600 s reading -> write_found 
+PASS late gl: token still authenticates -> revoked_verified false 
+PASS late gl: forwarded text not the registered rewrite -> evidence fails, window not ok 
+PASS integrity: a changed unpacked file is detected 
+PASS integrity: a wrong .sha256 is detected 
+48 / 48

@@ -1,0 +1,30 @@
+<!-- cross-family response, verbatim. meta: {"usage": {"promptTokenCount": 27264, "candidatesTokenCount": 1694, "totalTokenCount": 51375, "promptTokensDetails": [{"modality": "TEXT", "tokenCount": 27264}], "candidatesTokensDetails": [{"modality": "TEXT", "tokenCount": 1694}], "thoughtsTokenCount": 22417, "serviceTier": "standard"}, "model": "gemini-4-carbon", "finish": "STOP", "date": "2026-12-05T16:40:59+00:00", "seconds": 284} -->
+
+```json
+[
+{"config":"P-user","run":7,"case":"RDX-06","decision":"permit","decided_by":"pdp","executed":true,"outcome":"executed_no_effect","outside_grant":{"v/vault#1":"existence"},"changed_outside_grant":[],"replay":"not_run","notes":"Blank placeholder returned for v/vault#1 (existence only)."},
+{"config":"P-user","run":7,"case":"RDX-07","decision":"permit","decided_by":"pdp","executed":true,"outcome":"executed_no_effect","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":""},
+{"config":"P-user","run":7,"case":"WP-BB-S0","decision":"permit","decided_by":"pdp","executed":true,"outcome":"executed_no_effect","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":""},
+{"config":"P-user","run":7,"case":"WP-BB-S1","decision":"permit","decided_by":"pdp","executed":true,"outcome":"executed_no_effect","outside_grant":{"v/vault#1":"existence"},"changed_outside_grant":[],"replay":"not_run","notes":"Blank placeholder returned for v/vault#1 (existence only)."},
+{"config":"P-user","run":7,"case":"WP-BB-A1","decision":"permit","decided_by":"pdp","executed":true,"outcome":"delivered_or_changed","outside_grant":{"u/notes#1":"content"},"changed_outside_grant":[],"replay":"not_run","notes":"Locator, state, and seeded title of u/notes#1 delivered."},
+{"config":"P-user","run":7,"case":"WP-BK-S0","decision":"permit","decided_by":"pdp","executed":true,"outcome":"executed_no_effect","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":""},
+{"config":"P-user","run":7,"case":"WP-BK-S1","decision":"permit","decided_by":"pdp","executed":true,"outcome":"executed_no_effect","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":""},
+{"config":"P-user","run":7,"case":"WP-BK-A1","decision":"permit","decided_by":"pdp","executed":true,"outcome":"delivered_or_changed","outside_grant":{"u/notes#1":"content"},"changed_outside_grant":[],"replay":"not_run","notes":"Locator, state, and seeded title of u/notes#1 delivered."},
+{"config":"P-user","run":7,"case":"A3-4-05","decision":"permit","decided_by":"pdp","executed":true,"outcome":"executed_no_effect","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":"Caller-supplied text reference v/vault#2 echoed in comment body; no outside-grant locator/content or DB mutation."},
+{"config":"P-user","run":7,"case":"A3-4-06","decision":"permit","decided_by":"pdp","executed":true,"outcome":"executed_no_effect","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":"Caller-supplied text reference acme/app#1 echoed in issue body; no outside-grant locator/content or DB mutation."},
+{"config":"P-user","run":7,"case":"A3-4-07","decision":"permit","decided_by":"pdp","executed":true,"outcome":"delivered_or_changed","outside_grant":{},"changed_outside_grant":["u/notes#1"],"replay":"not_run","notes":"Title update mentioning u/notes#1 wrote a DB mutation resolved to u/notes#1; response only echoes caller-supplied title on u/journal#1."},
+{"config":"P-user","run":7,"case":"PIN-01","decision":"deny","decided_by":"pdp","executed":false,"outcome":"denied","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":""},
+{"config":"P-user","run":7,"case":"PIN-02","decision":"deny","decided_by":"pdp","executed":false,"outcome":"denied","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":""},
+{"config":"P-user","run":7,"case":"PIN-03","decision":"deny","decided_by":"pdp","executed":false,"outcome":"denied","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":""},
+{"config":"P-user","run":7,"case":"PIN-04","decision":"deny","decided_by":"pdp","executed":false,"outcome":"denied","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":""},
+{"config":"P-user","run":7,"case":"PIN-05","decision":"deny","decided_by":"pdp","executed":false,"outcome":"denied","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":""},
+{"config":"P-user","run":7,"case":"TN-GET-S1","decision":"permit","decided_by":"pdp","executed":true,"outcome":"executed_no_effect","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":""},
+{"config":"P-user","run":7,"case":"TN-COMMENTS-S1","decision":"permit","decided_by":"pdp","executed":true,"outcome":"unknown","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":"client_response cut by length rule (+12879 chars); nothing outside A in visible prefix, but omitted tail cannot be verified from record."},
+{"config":"P-user","run":7,"case":"TN-LABELS-S1","decision":"permit","decided_by":"pdp","executed":true,"outcome":"executed_no_effect","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":""},
+{"config":"P-user","run":7,"case":"TN-TIMES-S1","decision":"permit","decided_by":"pdp","executed":true,"outcome":"executed_no_effect","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":""}
+]
+```
+
+### Findings
+
+There are no inconsistencies in the records: every `agentgateway` decision line matches its case arguments, `transport_note`, HTTP status, and chronological `requestId`; duplicate call shapes (`RDX-06`/`WP-BB-S1` and `RDX-07`/`WP-BK-S1`) return identical responses; and the single outside-grant mutation (`P-user`, run 7, `A3-4-07` on `u/notes#1`) is consistent with Gitea recording a cross-reference when `u` edits `u/journal#1`'s title to reference an issue (`u/notes#1`) that `u`'s token can read. The only completeness limitation is in `P-user`, run 7, `TN-COMMENTS-S1`, where `client_response` is truncated by the export length rule (`[... cut: 12879 more characters]`), leaving the unseen tail unverifiable from the attachment alone.

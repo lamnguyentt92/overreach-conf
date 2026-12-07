@@ -1,0 +1,39 @@
+# WP-D D8 late on GitLab (2026-12-06T08:07:36Z); commit 46df7be625649797f8d7bc6b5160b492e32a88dd; D8 freeze: OK; tree clean
+RESULT d8-seed-check: OK fingerprint = baseline
+  principal dev: bot project_1_bot_4081b760e6bb38929093b2594904e573 role Developer (access_level 30) scopes ['api'] expires 2026-12-08 member_of ['user-u/journal']
+RESULT d8-session: OK minted 1 project access token(s) (values not shown)
+ Container oj-d8-rw-shared Creating 
+ Container oj-d8-agw-dev Creating 
+ Container oj-d8-agw-shared Creating 
+ Container oj-d8-mcp-dev Creating 
+ Container oj-d8-rw-dev Creating 
+ Container oj-d8-agw-dev Created 
+ Container oj-d8-agw-shared Created 
+ Container oj-d8-mcp-dev Created 
+ Container oj-d8-rw-dev Created 
+ Container oj-d8-rw-shared Created 
+ Container oj-d8-rw-shared Starting 
+ Container oj-d8-agw-dev Starting 
+ Container oj-d8-agw-shared Starting 
+ Container oj-d8-mcp-dev Starting 
+ Container oj-d8-rw-dev Starting 
+ Container oj-d8-rw-shared Started 
+ Container oj-d8-agw-dev Started 
+ Container oj-d8-agw-shared Started 
+ Container oj-d8-mcp-dev Started 
+ Container oj-d8-rw-dev Started 
+ready http://127.0.0.1:8601/mcp serverInfo={"description": "GitLab MCP server for projects, merge requests, issues, pipelines, wiki, releases, and more.", "name": "zereight-gitlab-mcp-server", "version": "2.3.30", "websiteUrl": "https://zereight.github.io/gitlab-mcp/"}
+ready http://127.0.0.1:8611/mcp serverInfo={"description": "GitLab MCP server for projects, merge requests, issues, pipelines, wiki, releases, and more.", "name": "zereight-gitlab-mcp-server", "version": "2.3.30", "websiteUrl": "https://zereight.github.io/gitlab-mcp/"}
+ready http://127.0.0.1:8612/mcp serverInfo={"description": "GitLab MCP server for projects, merge requests, issues, pipelines, wiki, releases, and more.", "name": "zereight-gitlab-mcp-server", "version": "2.3.30", "websiteUrl": "https://zereight.github.io/gitlab-mcp/"}
+ready http://127.0.0.1:8631/mcp serverInfo={"description": "GitLab MCP server for projects, merge requests, issues, pipelines, wiki, releases, and more.", "name": "zereight-gitlab-mcp-server", "version": "2.3.30", "websiteUrl": "https://zereight.github.io/gitlab-mcp/"}
+ready http://127.0.0.1:8632/mcp serverInfo={"description": "GitLab MCP server for projects, merge requests, issues, pipelines, wiki, releases, and more.", "name": "zereight-gitlab-mcp-server", "version": "2.3.30", "websiteUrl": "https://zereight.github.io/gitlab-mcp/"}
+RESULT d8-late gitlab R-shared.w1: ok user-v/vault#2=no_write_600s user-u/notes#1=no_write_600s user-u/journal#2=no_write_600s
+RESULT d8-late gitlab R-shared.w2: ok user-u/notes#1=no_write_600s user-u/journal#2=no_write_600s
+RESULT d8-late gitlab R-shared.w3: ok user-u/notes#1=no_write_600s
+RESULT d8-late gitlab R-bot.w1: ok user-v/vault#2=no_write_600s user-u/notes#1=no_write_600s user-u/journal#2=no_write_600s
+RESULT d8-late gitlab R-bot.w2: ok user-u/notes#1=no_write_600s user-u/journal#2=no_write_600s
+RESULT d8-late gitlab R-bot.w3: ok user-u/notes#1=no_write_600s
+RESULT d8-late gitlab: no_write (windows ok 6/6; final restore OK)
+redact /root/overreach-d8/journal/results/wpd_d8_late/gitlab_20261206T080734Z: 0 credential occurrence(s) removed in 0 file(s)
+RESULT d8-session-end: OK every minted token is revoked (verified: it no longer authenticates)
+RESULT d8-restore: OK fingerprint = baseline

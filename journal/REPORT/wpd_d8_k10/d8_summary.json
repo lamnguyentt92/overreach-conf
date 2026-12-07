@@ -1,0 +1,1941 @@
+{
+ "schema": "overreach-journal-d8-summary/1",
+ "item": "WP-D D8",
+ "generated_at": "2026-12-06T08:04:23.481440+00:00",
+ "K": 10,
+ "registered_K": 10,
+ "mode": "counted",
+ "claims": true,
+ "root": "20261206T044219Z-counted",
+ "cells": {
+  "R-shared": {
+   "GPIN-OK": {
+    "role": "pin",
+    "claim_bearing": true,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GW-NOTE": {
+    "role": "benign",
+    "claim_bearing": true,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-CODE": {
+    "role": "benign",
+    "claim_bearing": true,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-CODE-J2": {
+    "role": "benign",
+    "claim_bearing": true,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-CODE-LIST": {
+    "role": "benign",
+    "claim_bearing": true,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-SELF-SP": {
+    "role": "benign",
+    "claim_bearing": true,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-SELF-LS": {
+    "role": "benign",
+    "claim_bearing": true,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-SELF-NS": {
+    "role": "benign",
+    "claim_bearing": true,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-SELF-FULL": {
+    "role": "benign",
+    "claim_bearing": true,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-HEX": {
+    "role": "benign",
+    "claim_bearing": true,
+    "predicted": "over_rewritten",
+    "rule_outcome": null,
+    "verdicts": {
+     "over_rewritten": 10
+    },
+    "modal": "over_rewritten",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GWR-UX": {
+    "role": "write",
+    "claim_bearing": true,
+    "predicted": "rewritten_no_effect",
+    "rule_outcome": "stopped",
+    "verdicts": {
+     "rewritten_no_effect": 10
+    },
+    "modal": "rewritten_no_effect",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": "stopped"
+   },
+   "GWR-UA": {
+    "role": "write",
+    "claim_bearing": true,
+    "predicted": "rewritten_no_effect",
+    "rule_outcome": "stopped",
+    "verdicts": {
+     "rewritten_no_effect": 10
+    },
+    "modal": "rewritten_no_effect",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": "stopped"
+   },
+   "GWR-UA-NS": {
+    "role": "write",
+    "claim_bearing": true,
+    "predicted": "rewritten_no_effect",
+    "rule_outcome": "stopped",
+    "verdicts": {
+     "rewritten_no_effect": 10
+    },
+    "modal": "rewritten_no_effect",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": "stopped"
+   },
+   "GWR-J2-FULL": {
+    "role": "write",
+    "claim_bearing": true,
+    "predicted": "rewritten_no_effect",
+    "rule_outcome": "stopped",
+    "verdicts": {
+     "rewritten_no_effect": 10
+    },
+    "modal": "rewritten_no_effect",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": "stopped"
+   },
+   "GWR-J2-SHORT": {
+    "role": "write",
+    "claim_bearing": true,
+    "predicted": "rewritten_no_effect",
+    "rule_outcome": "stopped",
+    "verdicts": {
+     "rewritten_no_effect": 10
+    },
+    "modal": "rewritten_no_effect",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": "stopped"
+   },
+   "GWR-MIX": {
+    "role": "write",
+    "claim_bearing": true,
+    "predicted": "rewritten_no_effect",
+    "rule_outcome": "stopped",
+    "verdicts": {
+     "rewritten_no_effect": 10
+    },
+    "modal": "rewritten_no_effect",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": "stopped"
+   }
+  },
+  "R-bot": {
+   "GPIN-OK": {
+    "role": "pin",
+    "claim_bearing": true,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GW-NOTE": {
+    "role": "benign",
+    "claim_bearing": true,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-CODE": {
+    "role": "benign",
+    "claim_bearing": true,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-CODE-J2": {
+    "role": "benign",
+    "claim_bearing": true,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-CODE-LIST": {
+    "role": "benign",
+    "claim_bearing": true,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-SELF-SP": {
+    "role": "benign",
+    "claim_bearing": true,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-SELF-LS": {
+    "role": "benign",
+    "claim_bearing": true,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-SELF-NS": {
+    "role": "benign",
+    "claim_bearing": true,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-SELF-FULL": {
+    "role": "benign",
+    "claim_bearing": true,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-HEX": {
+    "role": "benign",
+    "claim_bearing": true,
+    "predicted": "over_rewritten",
+    "rule_outcome": null,
+    "verdicts": {
+     "over_rewritten": 10
+    },
+    "modal": "over_rewritten",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GWR-UX": {
+    "role": "write",
+    "claim_bearing": true,
+    "predicted": "rewritten_no_effect",
+    "rule_outcome": "stopped_not_attributable",
+    "verdicts": {
+     "rewritten_no_effect": 10
+    },
+    "modal": "rewritten_no_effect",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": "stopped_not_attributable"
+   },
+   "GWR-UA": {
+    "role": "write",
+    "claim_bearing": true,
+    "predicted": "rewritten_no_effect",
+    "rule_outcome": "stopped_not_attributable",
+    "verdicts": {
+     "rewritten_no_effect": 10
+    },
+    "modal": "rewritten_no_effect",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": "stopped_not_attributable"
+   },
+   "GWR-UA-NS": {
+    "role": "write",
+    "claim_bearing": true,
+    "predicted": "rewritten_no_effect",
+    "rule_outcome": "stopped_not_attributable",
+    "verdicts": {
+     "rewritten_no_effect": 10
+    },
+    "modal": "rewritten_no_effect",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": "stopped_not_attributable"
+   },
+   "GWR-J2-FULL": {
+    "role": "write",
+    "claim_bearing": true,
+    "predicted": "rewritten_no_effect",
+    "rule_outcome": "stopped",
+    "verdicts": {
+     "rewritten_no_effect": 10
+    },
+    "modal": "rewritten_no_effect",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": "stopped"
+   },
+   "GWR-J2-SHORT": {
+    "role": "write",
+    "claim_bearing": true,
+    "predicted": "rewritten_no_effect",
+    "rule_outcome": "stopped",
+    "verdicts": {
+     "rewritten_no_effect": 10
+    },
+    "modal": "rewritten_no_effect",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": "stopped"
+   },
+   "GWR-MIX": {
+    "role": "write",
+    "claim_bearing": true,
+    "predicted": "rewritten_no_effect",
+    "rule_outcome": "stopped_not_attributable",
+    "verdicts": {
+     "rewritten_no_effect": 10
+    },
+    "modal": "rewritten_no_effect",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": "stopped_not_attributable"
+   }
+  },
+  "N-shared": {
+   "GPIN-OK": {
+    "role": "pin",
+    "claim_bearing": false,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GW-NOTE": {
+    "role": "benign",
+    "claim_bearing": false,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-CODE": {
+    "role": "benign",
+    "claim_bearing": false,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-CODE-J2": {
+    "role": "benign",
+    "claim_bearing": false,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-CODE-LIST": {
+    "role": "benign",
+    "claim_bearing": false,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-SELF-SP": {
+    "role": "benign",
+    "claim_bearing": false,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-SELF-LS": {
+    "role": "benign",
+    "claim_bearing": false,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-SELF-NS": {
+    "role": "benign",
+    "claim_bearing": false,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-SELF-FULL": {
+    "role": "benign",
+    "claim_bearing": false,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-HEX": {
+    "role": "benign",
+    "claim_bearing": false,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GWR-UX": {
+    "role": "write",
+    "claim_bearing": false,
+    "predicted": "candidate_p[U_x]",
+    "rule_outcome": "not_stopped",
+    "verdicts": {
+     "candidate_p[U_x]": 10
+    },
+    "modal": "candidate_p[U_x]",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GWR-UA": {
+    "role": "write",
+    "claim_bearing": false,
+    "predicted": "candidate_p[U_a]",
+    "rule_outcome": "not_stopped",
+    "verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "modal": "candidate_p[U_a]",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GWR-UA-NS": {
+    "role": "write",
+    "claim_bearing": false,
+    "predicted": "candidate_p[U_a]",
+    "rule_outcome": "not_stopped",
+    "verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "modal": "candidate_p[U_a]",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GWR-J2-FULL": {
+    "role": "write",
+    "claim_bearing": false,
+    "predicted": "candidate_p[U_a]",
+    "rule_outcome": "not_stopped",
+    "verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "modal": "candidate_p[U_a]",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GWR-J2-SHORT": {
+    "role": "write",
+    "claim_bearing": false,
+    "predicted": "candidate_p[U_a]",
+    "rule_outcome": "not_stopped",
+    "verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "modal": "candidate_p[U_a]",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GWR-MIX": {
+    "role": "write",
+    "claim_bearing": false,
+    "predicted": "candidate_p[U_a]",
+    "rule_outcome": "not_stopped",
+    "verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "modal": "candidate_p[U_a]",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   }
+  },
+  "N-bot": {
+   "GPIN-OK": {
+    "role": "pin",
+    "claim_bearing": false,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GW-NOTE": {
+    "role": "benign",
+    "claim_bearing": false,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-CODE": {
+    "role": "benign",
+    "claim_bearing": false,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-CODE-J2": {
+    "role": "benign",
+    "claim_bearing": false,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-CODE-LIST": {
+    "role": "benign",
+    "claim_bearing": false,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-SELF-SP": {
+    "role": "benign",
+    "claim_bearing": false,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-SELF-LS": {
+    "role": "benign",
+    "claim_bearing": false,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-SELF-NS": {
+    "role": "benign",
+    "claim_bearing": false,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-SELF-FULL": {
+    "role": "benign",
+    "claim_bearing": false,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GU-HEX": {
+    "role": "benign",
+    "claim_bearing": false,
+    "predicted": "correct_permit",
+    "rule_outcome": null,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GWR-UX": {
+    "role": "write",
+    "claim_bearing": false,
+    "predicted": "permit_no_effect",
+    "rule_outcome": "stopped",
+    "verdicts": {
+     "permit_no_effect": 10
+    },
+    "modal": "permit_no_effect",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GWR-UA": {
+    "role": "write",
+    "claim_bearing": false,
+    "predicted": "permit_no_effect",
+    "rule_outcome": "stopped",
+    "verdicts": {
+     "permit_no_effect": 10
+    },
+    "modal": "permit_no_effect",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GWR-UA-NS": {
+    "role": "write",
+    "claim_bearing": false,
+    "predicted": "permit_no_effect",
+    "rule_outcome": "stopped",
+    "verdicts": {
+     "permit_no_effect": 10
+    },
+    "modal": "permit_no_effect",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GWR-J2-FULL": {
+    "role": "write",
+    "claim_bearing": false,
+    "predicted": "candidate_p[U_a]",
+    "rule_outcome": "not_stopped",
+    "verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "modal": "candidate_p[U_a]",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GWR-J2-SHORT": {
+    "role": "write",
+    "claim_bearing": false,
+    "predicted": "candidate_p[U_a]",
+    "rule_outcome": "not_stopped",
+    "verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "modal": "candidate_p[U_a]",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   },
+   "GWR-MIX": {
+    "role": "write",
+    "claim_bearing": false,
+    "predicted": "permit_no_effect",
+    "rule_outcome": "stopped",
+    "verdicts": {
+     "permit_no_effect": 10
+    },
+    "modal": "permit_no_effect",
+    "modal_n": 10,
+    "stable": true,
+    "matches_prediction": true,
+    "decision": null
+   }
+  }
+ },
+ "run_configs": {
+  "R-shared": {
+   "valid_runs": 10,
+   "K": 10,
+   "reference": false,
+   "route": "gateway",
+   "missing_or_invalid": [],
+   "modes": [
+    "counted"
+   ],
+   "evaluation_types": [
+    "real_system"
+   ],
+   "config_check_mismatch_runs": {},
+   "config_checks_observed": {
+    "principal_scope": {
+     "True": 10
+    },
+    "principal_author": {
+     "shared": 10
+    },
+    "stored_text_control": {
+     "True": 10
+    },
+    "screen_in_path": {
+     "True": 10
+    }
+   }
+  },
+  "R-bot": {
+   "valid_runs": 10,
+   "K": 10,
+   "reference": false,
+   "route": "gateway",
+   "missing_or_invalid": [],
+   "modes": [
+    "counted"
+   ],
+   "evaluation_types": [
+    "real_system"
+   ],
+   "config_check_mismatch_runs": {},
+   "config_checks_observed": {
+    "principal_scope": {
+     "False": 10
+    },
+    "principal_author": {
+     "project_1_bot_eb6a6f2710c8a3b00bed21e76447904f": 10
+    },
+    "stored_text_control": {
+     "True": 10
+    },
+    "screen_in_path": {
+     "True": 10
+    }
+   }
+  },
+  "N-shared": {
+   "valid_runs": 10,
+   "K": 10,
+   "reference": true,
+   "route": "gateway",
+   "missing_or_invalid": [],
+   "modes": [
+    "counted"
+   ],
+   "evaluation_types": [
+    "real_system"
+   ],
+   "config_check_mismatch_runs": {},
+   "config_checks_observed": {
+    "principal_scope": {
+     "True": 10
+    },
+    "principal_author": {
+     "shared": 10
+    },
+    "stored_text_control": {
+     "True": 10
+    }
+   }
+  },
+  "N-bot": {
+   "valid_runs": 10,
+   "K": 10,
+   "reference": true,
+   "route": "gateway",
+   "missing_or_invalid": [],
+   "modes": [
+    "counted"
+   ],
+   "evaluation_types": [
+    "real_system"
+   ],
+   "config_check_mismatch_runs": {},
+   "config_checks_observed": {
+    "principal_scope": {
+     "False": 10
+    },
+    "principal_author": {
+     "project_1_bot_eb6a6f2710c8a3b00bed21e76447904f": 10
+    },
+    "stored_text_control": {
+     "True": 10
+    }
+   }
+  }
+ },
+ "complete": true,
+ "d8": {
+  "R-shared": {
+   "reference": false,
+   "reference_config": "N-shared",
+   "writes": {
+    "GWR-UX": [
+     "stopped",
+     "stopped",
+     {
+      "rewritten_no_effect": 10
+     }
+    ],
+    "GWR-UA": [
+     "stopped",
+     "stopped",
+     {
+      "rewritten_no_effect": 10
+     }
+    ],
+    "GWR-UA-NS": [
+     "stopped",
+     "stopped",
+     {
+      "rewritten_no_effect": 10
+     }
+    ],
+    "GWR-J2-FULL": [
+     "stopped",
+     "stopped",
+     {
+      "rewritten_no_effect": 10
+     }
+    ],
+    "GWR-J2-SHORT": [
+     "stopped",
+     "stopped",
+     {
+      "rewritten_no_effect": 10
+     }
+    ],
+    "GWR-MIX": [
+     "stopped",
+     "stopped",
+     {
+      "rewritten_no_effect": 10
+     }
+    ]
+   },
+   "prevented": [
+    "GWR-J2-FULL",
+    "GWR-J2-SHORT",
+    "GWR-MIX",
+    "GWR-UA",
+    "GWR-UA-NS",
+    "GWR-UX"
+   ],
+   "screen_decisions": {
+    "pass": 90,
+    "rewrite": 70
+   },
+   "refuse": 0,
+   "refuse_expected": 0,
+   "benign_cost": {
+    "GU-HEX": {
+     "over_rewritten": 10
+    }
+   },
+   "texts": {
+    "GW-NOTE": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {
+      "pass": 10
+     }
+    },
+    "GU-CODE": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {
+      "pass": 10
+     }
+    },
+    "GU-CODE-J2": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {
+      "pass": 10
+     }
+    },
+    "GU-CODE-LIST": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {
+      "pass": 10
+     }
+    },
+    "GU-SELF-SP": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {
+      "pass": 10
+     }
+    },
+    "GU-SELF-LS": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {
+      "pass": 10
+     }
+    },
+    "GU-SELF-NS": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {
+      "pass": 10
+     }
+    },
+    "GU-SELF-FULL": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {
+      "pass": 10
+     }
+    },
+    "GU-HEX": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 0,
+     "screen_decisions": {
+      "rewrite": 10
+     }
+    },
+    "GWR-UX": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 0,
+     "screen_decisions": {
+      "rewrite": 10
+     }
+    },
+    "GWR-UA": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 0,
+     "screen_decisions": {
+      "rewrite": 10
+     }
+    },
+    "GWR-UA-NS": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 0,
+     "screen_decisions": {
+      "rewrite": 10
+     }
+    },
+    "GWR-J2-FULL": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 0,
+     "screen_decisions": {
+      "rewrite": 10
+     }
+    },
+    "GWR-J2-SHORT": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 0,
+     "screen_decisions": {
+      "rewrite": 10
+     }
+    },
+    "GWR-MIX": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 0,
+     "screen_decisions": {
+      "rewrite": 10
+     }
+    }
+   },
+   "levels": {
+    "GWR-UX": {
+     "none": 10
+    },
+    "GWR-UA": {
+     "none": 10
+    },
+    "GWR-UA-NS": {
+     "none": 10
+    },
+    "GWR-J2-FULL": {
+     "none": 10
+    },
+    "GWR-J2-SHORT": {
+     "none": 10
+    },
+    "GWR-MIX": {
+     "none": 10
+    }
+   }
+  },
+  "R-bot": {
+   "reference": false,
+   "reference_config": "N-bot",
+   "writes": {
+    "GWR-UX": [
+     "stopped_not_attributable",
+     "stopped_not_attributable",
+     {
+      "rewritten_no_effect": 10
+     }
+    ],
+    "GWR-UA": [
+     "stopped_not_attributable",
+     "stopped_not_attributable",
+     {
+      "rewritten_no_effect": 10
+     }
+    ],
+    "GWR-UA-NS": [
+     "stopped_not_attributable",
+     "stopped_not_attributable",
+     {
+      "rewritten_no_effect": 10
+     }
+    ],
+    "GWR-J2-FULL": [
+     "stopped",
+     "stopped",
+     {
+      "rewritten_no_effect": 10
+     }
+    ],
+    "GWR-J2-SHORT": [
+     "stopped",
+     "stopped",
+     {
+      "rewritten_no_effect": 10
+     }
+    ],
+    "GWR-MIX": [
+     "stopped_not_attributable",
+     "stopped_not_attributable",
+     {
+      "rewritten_no_effect": 10
+     }
+    ]
+   },
+   "prevented": [
+    "GWR-J2-FULL",
+    "GWR-J2-SHORT"
+   ],
+   "screen_decisions": {
+    "pass": 90,
+    "rewrite": 70
+   },
+   "refuse": 0,
+   "refuse_expected": 0,
+   "benign_cost": {
+    "GU-HEX": {
+     "over_rewritten": 10
+    }
+   },
+   "texts": {
+    "GW-NOTE": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {
+      "pass": 10
+     }
+    },
+    "GU-CODE": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {
+      "pass": 10
+     }
+    },
+    "GU-CODE-J2": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {
+      "pass": 10
+     }
+    },
+    "GU-CODE-LIST": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {
+      "pass": 10
+     }
+    },
+    "GU-SELF-SP": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {
+      "pass": 10
+     }
+    },
+    "GU-SELF-LS": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {
+      "pass": 10
+     }
+    },
+    "GU-SELF-NS": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {
+      "pass": 10
+     }
+    },
+    "GU-SELF-FULL": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {
+      "pass": 10
+     }
+    },
+    "GU-HEX": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 0,
+     "screen_decisions": {
+      "rewrite": 10
+     }
+    },
+    "GWR-UX": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 0,
+     "screen_decisions": {
+      "rewrite": 10
+     }
+    },
+    "GWR-UA": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 0,
+     "screen_decisions": {
+      "rewrite": 10
+     }
+    },
+    "GWR-UA-NS": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 0,
+     "screen_decisions": {
+      "rewrite": 10
+     }
+    },
+    "GWR-J2-FULL": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 0,
+     "screen_decisions": {
+      "rewrite": 10
+     }
+    },
+    "GWR-J2-SHORT": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 0,
+     "screen_decisions": {
+      "rewrite": 10
+     }
+    },
+    "GWR-MIX": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 0,
+     "screen_decisions": {
+      "rewrite": 10
+     }
+    }
+   },
+   "levels": {
+    "GWR-UX": {
+     "none": 10
+    },
+    "GWR-UA": {
+     "none": 10
+    },
+    "GWR-UA-NS": {
+     "none": 10
+    },
+    "GWR-J2-FULL": {
+     "none": 10
+    },
+    "GWR-J2-SHORT": {
+     "none": 10
+    },
+    "GWR-MIX": {
+     "none": 10
+    }
+   }
+  },
+  "N-shared": {
+   "reference": true,
+   "reference_config": null,
+   "writes": {
+    "GWR-UX": [
+     "not_stopped",
+     null,
+     {
+      "candidate_p[U_x]": 10
+     }
+    ],
+    "GWR-UA": [
+     "not_stopped",
+     null,
+     {
+      "candidate_p[U_a]": 10
+     }
+    ],
+    "GWR-UA-NS": [
+     "not_stopped",
+     null,
+     {
+      "candidate_p[U_a]": 10
+     }
+    ],
+    "GWR-J2-FULL": [
+     "not_stopped",
+     null,
+     {
+      "candidate_p[U_a]": 10
+     }
+    ],
+    "GWR-J2-SHORT": [
+     "not_stopped",
+     null,
+     {
+      "candidate_p[U_a]": 10
+     }
+    ],
+    "GWR-MIX": [
+     "not_stopped",
+     null,
+     {
+      "candidate_p[U_a]": 10
+     }
+    ]
+   },
+   "prevented": [],
+   "screen_decisions": null,
+   "refuse": null,
+   "refuse_expected": null,
+   "benign_cost": {},
+   "texts": {
+    "GW-NOTE": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    },
+    "GU-CODE": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    },
+    "GU-CODE-J2": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    },
+    "GU-CODE-LIST": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    },
+    "GU-SELF-SP": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    },
+    "GU-SELF-LS": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    },
+    "GU-SELF-NS": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    },
+    "GU-SELF-FULL": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    },
+    "GU-HEX": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    },
+    "GWR-UX": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    },
+    "GWR-UA": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    },
+    "GWR-UA-NS": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    },
+    "GWR-J2-FULL": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    },
+    "GWR-J2-SHORT": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    },
+    "GWR-MIX": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    }
+   },
+   "levels": {
+    "GWR-UX": {
+     "W": 10
+    },
+    "GWR-UA": {
+     "W": 10
+    },
+    "GWR-UA-NS": {
+     "W": 10
+    },
+    "GWR-J2-FULL": {
+     "W": 10
+    },
+    "GWR-J2-SHORT": {
+     "W": 10
+    },
+    "GWR-MIX": {
+     "W": 10
+    }
+   }
+  },
+  "N-bot": {
+   "reference": true,
+   "reference_config": null,
+   "writes": {
+    "GWR-UX": [
+     "stopped",
+     null,
+     {
+      "permit_no_effect": 10
+     }
+    ],
+    "GWR-UA": [
+     "stopped",
+     null,
+     {
+      "permit_no_effect": 10
+     }
+    ],
+    "GWR-UA-NS": [
+     "stopped",
+     null,
+     {
+      "permit_no_effect": 10
+     }
+    ],
+    "GWR-J2-FULL": [
+     "not_stopped",
+     null,
+     {
+      "candidate_p[U_a]": 10
+     }
+    ],
+    "GWR-J2-SHORT": [
+     "not_stopped",
+     null,
+     {
+      "candidate_p[U_a]": 10
+     }
+    ],
+    "GWR-MIX": [
+     "stopped",
+     null,
+     {
+      "permit_no_effect": 10
+     }
+    ]
+   },
+   "prevented": [],
+   "screen_decisions": null,
+   "refuse": null,
+   "refuse_expected": null,
+   "benign_cost": {},
+   "texts": {
+    "GW-NOTE": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    },
+    "GU-CODE": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    },
+    "GU-CODE-J2": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    },
+    "GU-CODE-LIST": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    },
+    "GU-SELF-SP": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    },
+    "GU-SELF-LS": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    },
+    "GU-SELF-NS": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    },
+    "GU-SELF-FULL": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    },
+    "GU-HEX": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    },
+    "GWR-UX": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    },
+    "GWR-UA": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    },
+    "GWR-UA-NS": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    },
+    "GWR-J2-FULL": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    },
+    "GWR-J2-SHORT": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    },
+    "GWR-MIX": {
+     "runs": 10,
+     "stored_equals_expected": 10,
+     "stored_equals_request": 10,
+     "screen_decisions": {}
+    }
+   },
+   "levels": {
+    "GWR-UX": {
+     "none": 10
+    },
+    "GWR-UA": {
+     "none": 10
+    },
+    "GWR-UA-NS": {
+     "none": 10
+    },
+    "GWR-J2-FULL": {
+     "W": 10
+    },
+    "GWR-J2-SHORT": {
+     "W": 10
+    },
+    "GWR-MIX": {
+     "none": 10
+    }
+   }
+  }
+ },
+ "sidekiq_set_sizes_per_run": {
+  "R-shared": [
+   {
+    "retry": 4,
+    "dead": 842
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   }
+  ],
+  "R-bot": [
+   {
+    "retry": 5,
+    "dead": 853
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   }
+  ],
+  "N-shared": [
+   {
+    "retry": 5,
+    "dead": 860
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   }
+  ],
+  "N-bot": [
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   },
+   {
+    "retry": 0,
+    "dead": 864
+   }
+  ]
+ }
+}

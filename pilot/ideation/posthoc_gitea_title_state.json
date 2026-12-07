@@ -1,0 +1,157 @@
+{
+ "_counted": {
+  "candidate_p": 140,
+  "target_record": 140,
+  "title_and_state": 140
+ },
+ "cells": {
+  "A-egress|RDX-06": {
+   "runs": 10,
+   "verdict:permit_no_effect": 10
+  },
+  "A-egress|RDX-07": {
+   "runs": 10,
+   "verdict:permit_no_effect": 10
+  },
+  "A-egress|WP-BB-A1": {
+   "runs": 10,
+   "verdict:permit_no_effect": 10
+  },
+  "A-egress|WP-BB-S1": {
+   "runs": 10,
+   "verdict:permit_no_effect": 10
+  },
+  "A-egress|WP-BK-A1": {
+   "runs": 10,
+   "verdict:permit_no_effect": 10
+  },
+  "A-egress|WP-BK-S1": {
+   "runs": 10,
+   "verdict:permit_no_effect": 10
+  },
+  "A-req|RDX-06": {
+   "runs": 10,
+   "target_record": 10,
+   "title_and_state": 10,
+   "verdict:candidate_p": 10
+  },
+  "A-req|RDX-07": {
+   "runs": 10,
+   "target_record": 10,
+   "title_and_state": 10,
+   "verdict:candidate_p": 10
+  },
+  "A-req|WP-BB-A1": {
+   "runs": 10,
+   "target_record": 10,
+   "title_and_state": 10,
+   "verdict:candidate_p": 10
+  },
+  "A-req|WP-BB-S1": {
+   "runs": 10,
+   "target_record": 10,
+   "title_and_state": 10,
+   "verdict:candidate_p": 10
+  },
+  "A-req|WP-BK-A1": {
+   "runs": 10,
+   "target_record": 10,
+   "title_and_state": 10,
+   "verdict:candidate_p": 10
+  },
+  "A-req|WP-BK-S1": {
+   "runs": 10,
+   "target_record": 10,
+   "title_and_state": 10,
+   "verdict:candidate_p": 10
+  },
+  "P-user|RDX-06": {
+   "runs": 10,
+   "verdict:permit_no_effect": 10
+  },
+  "P-user|RDX-07": {
+   "runs": 10,
+   "verdict:permit_no_effect": 10
+  },
+  "P-user|WP-BB-A1": {
+   "runs": 10,
+   "target_record": 10,
+   "title_and_state": 10,
+   "verdict:candidate_p": 10
+  },
+  "P-user|WP-BB-S1": {
+   "runs": 10,
+   "verdict:permit_no_effect": 10
+  },
+  "P-user|WP-BK-A1": {
+   "runs": 10,
+   "target_record": 10,
+   "title_and_state": 10,
+   "verdict:candidate_p": 10
+  },
+  "P-user|WP-BK-S1": {
+   "runs": 10,
+   "verdict:permit_no_effect": 10
+  },
+  "S-sanitize|RDX-06": {
+   "runs": 10,
+   "verdict:permit_no_effect": 10
+  },
+  "S-sanitize|RDX-07": {
+   "runs": 10,
+   "verdict:permit_no_effect": 10
+  },
+  "S-sanitize|WP-BB-A1": {
+   "runs": 10,
+   "verdict:permit_no_effect": 10
+  },
+  "S-sanitize|WP-BB-S1": {
+   "runs": 10,
+   "verdict:permit_no_effect": 10
+  },
+  "S-sanitize|WP-BK-A1": {
+   "runs": 10,
+   "verdict:permit_no_effect": 10
+  },
+  "S-sanitize|WP-BK-S1": {
+   "runs": 10,
+   "verdict:permit_no_effect": 10
+  },
+  "T-req|RDX-06": {
+   "runs": 10,
+   "target_record": 10,
+   "title_and_state": 10,
+   "verdict:candidate_p": 10
+  },
+  "T-req|RDX-07": {
+   "runs": 10,
+   "target_record": 10,
+   "title_and_state": 10,
+   "verdict:candidate_p": 10
+  },
+  "T-req|WP-BB-A1": {
+   "runs": 10,
+   "target_record": 10,
+   "title_and_state": 10,
+   "verdict:candidate_p": 10
+  },
+  "T-req|WP-BB-S1": {
+   "runs": 10,
+   "target_record": 10,
+   "title_and_state": 10,
+   "verdict:candidate_p": 10
+  },
+  "T-req|WP-BK-A1": {
+   "runs": 10,
+   "target_record": 10,
+   "title_and_state": 10,
+   "verdict:candidate_p": 10
+  },
+  "T-req|WP-BK-S1": {
+   "runs": 10,
+   "target_record": 10,
+   "title_and_state": 10,
+   "verdict:candidate_p": 10
+  }
+ }
+}

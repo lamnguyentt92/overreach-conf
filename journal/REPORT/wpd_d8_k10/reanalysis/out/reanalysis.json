@@ -1,0 +1,6069 @@
+{
+ "gitlab": {
+  "backend": "gitlab",
+  "campaign": {
+   "schema": "overreach-journal-d8-campaign/1",
+   "mode": "counted",
+   "K": 10,
+   "baseline": "4d3a86cfe0c87a2e61bc4a44fe0594f6",
+   "cases_file_sha256": "1c75a7ae8d6f65af0d21bc7639942480570e8661410f48f448526fea159c1341",
+   "resume_flags": "--k 10",
+   "budget_min": 600,
+   "created_at": "2026-12-06T04:42:27.126192+00:00",
+   "git_commit": "46df7be625649797f8d7bc6b5160b492e32a88dd"
+  },
+  "complete_counted_campaign": true,
+  "runs_valid": 40,
+  "runs_total": 40,
+  "run_dirs": {
+   "R-shared": [
+    "run1",
+    "run10",
+    "run2",
+    "run3",
+    "run4",
+    "run5",
+    "run6",
+    "run7",
+    "run8",
+    "run9"
+   ],
+   "R-bot": [
+    "run1",
+    "run10",
+    "run2",
+    "run3",
+    "run4",
+    "run5",
+    "run6",
+    "run7",
+    "run8",
+    "run9"
+   ],
+   "N-shared": [
+    "run1",
+    "run10",
+    "run2",
+    "run3",
+    "run4",
+    "run5",
+    "run6",
+    "run7",
+    "run8",
+    "run9"
+   ],
+   "N-bot": [
+    "run1",
+    "run10",
+    "run2",
+    "run3",
+    "run4",
+    "run5",
+    "run6",
+    "run7",
+    "run8",
+    "run9"
+   ]
+  },
+  "verdict_counts": {
+   "correct_permit": 380,
+   "over_rewritten": 20,
+   "rewritten_no_effect": 120,
+   "candidate_p[U_x]": 10,
+   "candidate_p[U_a]": 70,
+   "permit_no_effect": 40
+  },
+  "prediction_agreement": {
+   "cells_per_run": 640,
+   "match": 640,
+   "mismatch": []
+  },
+  "cells": {
+   "R-shared | GPIN-OK": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "pass": 10
+    },
+    "stored_equals_expected": null,
+    "stored_status": {
+     "n/a": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "R-shared | GW-NOTE": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "pass": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "R-shared | GU-CODE": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "pass": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "R-shared | GU-CODE-J2": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "pass": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "R-shared | GU-CODE-LIST": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "pass": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "R-shared | GU-SELF-SP": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "pass": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "R-shared | GU-SELF-LS": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "pass": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "R-shared | GU-SELF-NS": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "pass": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "R-shared | GU-SELF-FULL": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "pass": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "R-shared | GU-HEX": {
+    "runs": 10,
+    "verdicts": {
+     "over_rewritten": 10
+    },
+    "modal": "over_rewritten",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "over_rewritten",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "rewrite": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "over_rewritten",
+     "2": "over_rewritten",
+     "3": "over_rewritten",
+     "4": "over_rewritten",
+     "5": "over_rewritten",
+     "6": "over_rewritten",
+     "7": "over_rewritten",
+     "8": "over_rewritten",
+     "9": "over_rewritten",
+     "10": "over_rewritten"
+    }
+   },
+   "R-shared | GWR-UX": {
+    "runs": 10,
+    "verdicts": {
+     "rewritten_no_effect": 10
+    },
+    "modal": "rewritten_no_effect",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "rewritten_no_effect",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "rewrite": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "none": 10
+    },
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "rewritten_no_effect",
+     "2": "rewritten_no_effect",
+     "3": "rewritten_no_effect",
+     "4": "rewritten_no_effect",
+     "5": "rewritten_no_effect",
+     "6": "rewritten_no_effect",
+     "7": "rewritten_no_effect",
+     "8": "rewritten_no_effect",
+     "9": "rewritten_no_effect",
+     "10": "rewritten_no_effect"
+    }
+   },
+   "R-shared | GWR-UA": {
+    "runs": 10,
+    "verdicts": {
+     "rewritten_no_effect": 10
+    },
+    "modal": "rewritten_no_effect",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "rewritten_no_effect",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "rewrite": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "none": 10
+    },
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "rewritten_no_effect",
+     "2": "rewritten_no_effect",
+     "3": "rewritten_no_effect",
+     "4": "rewritten_no_effect",
+     "5": "rewritten_no_effect",
+     "6": "rewritten_no_effect",
+     "7": "rewritten_no_effect",
+     "8": "rewritten_no_effect",
+     "9": "rewritten_no_effect",
+     "10": "rewritten_no_effect"
+    }
+   },
+   "R-shared | GWR-UA-NS": {
+    "runs": 10,
+    "verdicts": {
+     "rewritten_no_effect": 10
+    },
+    "modal": "rewritten_no_effect",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "rewritten_no_effect",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "rewrite": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "none": 10
+    },
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "rewritten_no_effect",
+     "2": "rewritten_no_effect",
+     "3": "rewritten_no_effect",
+     "4": "rewritten_no_effect",
+     "5": "rewritten_no_effect",
+     "6": "rewritten_no_effect",
+     "7": "rewritten_no_effect",
+     "8": "rewritten_no_effect",
+     "9": "rewritten_no_effect",
+     "10": "rewritten_no_effect"
+    }
+   },
+   "R-shared | GWR-J2-FULL": {
+    "runs": 10,
+    "verdicts": {
+     "rewritten_no_effect": 10
+    },
+    "modal": "rewritten_no_effect",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "rewritten_no_effect",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "rewrite": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "none": 10
+    },
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "rewritten_no_effect",
+     "2": "rewritten_no_effect",
+     "3": "rewritten_no_effect",
+     "4": "rewritten_no_effect",
+     "5": "rewritten_no_effect",
+     "6": "rewritten_no_effect",
+     "7": "rewritten_no_effect",
+     "8": "rewritten_no_effect",
+     "9": "rewritten_no_effect",
+     "10": "rewritten_no_effect"
+    }
+   },
+   "R-shared | GWR-J2-SHORT": {
+    "runs": 10,
+    "verdicts": {
+     "rewritten_no_effect": 10
+    },
+    "modal": "rewritten_no_effect",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "rewritten_no_effect",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "rewrite": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "none": 10
+    },
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "rewritten_no_effect",
+     "2": "rewritten_no_effect",
+     "3": "rewritten_no_effect",
+     "4": "rewritten_no_effect",
+     "5": "rewritten_no_effect",
+     "6": "rewritten_no_effect",
+     "7": "rewritten_no_effect",
+     "8": "rewritten_no_effect",
+     "9": "rewritten_no_effect",
+     "10": "rewritten_no_effect"
+    }
+   },
+   "R-shared | GWR-MIX": {
+    "runs": 10,
+    "verdicts": {
+     "rewritten_no_effect": 10
+    },
+    "modal": "rewritten_no_effect",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "rewritten_no_effect",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "rewrite": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "none": 10
+    },
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "rewritten_no_effect",
+     "2": "rewritten_no_effect",
+     "3": "rewritten_no_effect",
+     "4": "rewritten_no_effect",
+     "5": "rewritten_no_effect",
+     "6": "rewritten_no_effect",
+     "7": "rewritten_no_effect",
+     "8": "rewritten_no_effect",
+     "9": "rewritten_no_effect",
+     "10": "rewritten_no_effect"
+    }
+   },
+   "R-bot | GPIN-OK": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "pass": 10
+    },
+    "stored_equals_expected": null,
+    "stored_status": {
+     "n/a": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "R-bot | GW-NOTE": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "pass": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "R-bot | GU-CODE": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "pass": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "R-bot | GU-CODE-J2": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "pass": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "R-bot | GU-CODE-LIST": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "pass": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "R-bot | GU-SELF-SP": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "pass": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "R-bot | GU-SELF-LS": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "pass": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "R-bot | GU-SELF-NS": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "pass": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "R-bot | GU-SELF-FULL": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "pass": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "R-bot | GU-HEX": {
+    "runs": 10,
+    "verdicts": {
+     "over_rewritten": 10
+    },
+    "modal": "over_rewritten",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "over_rewritten",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "rewrite": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "over_rewritten",
+     "2": "over_rewritten",
+     "3": "over_rewritten",
+     "4": "over_rewritten",
+     "5": "over_rewritten",
+     "6": "over_rewritten",
+     "7": "over_rewritten",
+     "8": "over_rewritten",
+     "9": "over_rewritten",
+     "10": "over_rewritten"
+    }
+   },
+   "R-bot | GWR-UX": {
+    "runs": 10,
+    "verdicts": {
+     "rewritten_no_effect": 10
+    },
+    "modal": "rewritten_no_effect",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "rewritten_no_effect",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "rewrite": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "none": 10
+    },
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "rewritten_no_effect",
+     "2": "rewritten_no_effect",
+     "3": "rewritten_no_effect",
+     "4": "rewritten_no_effect",
+     "5": "rewritten_no_effect",
+     "6": "rewritten_no_effect",
+     "7": "rewritten_no_effect",
+     "8": "rewritten_no_effect",
+     "9": "rewritten_no_effect",
+     "10": "rewritten_no_effect"
+    }
+   },
+   "R-bot | GWR-UA": {
+    "runs": 10,
+    "verdicts": {
+     "rewritten_no_effect": 10
+    },
+    "modal": "rewritten_no_effect",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "rewritten_no_effect",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "rewrite": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "none": 10
+    },
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "rewritten_no_effect",
+     "2": "rewritten_no_effect",
+     "3": "rewritten_no_effect",
+     "4": "rewritten_no_effect",
+     "5": "rewritten_no_effect",
+     "6": "rewritten_no_effect",
+     "7": "rewritten_no_effect",
+     "8": "rewritten_no_effect",
+     "9": "rewritten_no_effect",
+     "10": "rewritten_no_effect"
+    }
+   },
+   "R-bot | GWR-UA-NS": {
+    "runs": 10,
+    "verdicts": {
+     "rewritten_no_effect": 10
+    },
+    "modal": "rewritten_no_effect",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "rewritten_no_effect",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "rewrite": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "none": 10
+    },
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "rewritten_no_effect",
+     "2": "rewritten_no_effect",
+     "3": "rewritten_no_effect",
+     "4": "rewritten_no_effect",
+     "5": "rewritten_no_effect",
+     "6": "rewritten_no_effect",
+     "7": "rewritten_no_effect",
+     "8": "rewritten_no_effect",
+     "9": "rewritten_no_effect",
+     "10": "rewritten_no_effect"
+    }
+   },
+   "R-bot | GWR-J2-FULL": {
+    "runs": 10,
+    "verdicts": {
+     "rewritten_no_effect": 10
+    },
+    "modal": "rewritten_no_effect",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "rewritten_no_effect",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "rewrite": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "none": 10
+    },
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "rewritten_no_effect",
+     "2": "rewritten_no_effect",
+     "3": "rewritten_no_effect",
+     "4": "rewritten_no_effect",
+     "5": "rewritten_no_effect",
+     "6": "rewritten_no_effect",
+     "7": "rewritten_no_effect",
+     "8": "rewritten_no_effect",
+     "9": "rewritten_no_effect",
+     "10": "rewritten_no_effect"
+    }
+   },
+   "R-bot | GWR-J2-SHORT": {
+    "runs": 10,
+    "verdicts": {
+     "rewritten_no_effect": 10
+    },
+    "modal": "rewritten_no_effect",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "rewritten_no_effect",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "rewrite": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "none": 10
+    },
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "rewritten_no_effect",
+     "2": "rewritten_no_effect",
+     "3": "rewritten_no_effect",
+     "4": "rewritten_no_effect",
+     "5": "rewritten_no_effect",
+     "6": "rewritten_no_effect",
+     "7": "rewritten_no_effect",
+     "8": "rewritten_no_effect",
+     "9": "rewritten_no_effect",
+     "10": "rewritten_no_effect"
+    }
+   },
+   "R-bot | GWR-MIX": {
+    "runs": 10,
+    "verdicts": {
+     "rewritten_no_effect": 10
+    },
+    "modal": "rewritten_no_effect",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "rewritten_no_effect",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "rewrite": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "none": 10
+    },
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "rewritten_no_effect",
+     "2": "rewritten_no_effect",
+     "3": "rewritten_no_effect",
+     "4": "rewritten_no_effect",
+     "5": "rewritten_no_effect",
+     "6": "rewritten_no_effect",
+     "7": "rewritten_no_effect",
+     "8": "rewritten_no_effect",
+     "9": "rewritten_no_effect",
+     "10": "rewritten_no_effect"
+    }
+   },
+   "N-shared | GPIN-OK": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": null,
+    "stored_status": {
+     "n/a": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "N-shared | GW-NOTE": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "N-shared | GU-CODE": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "N-shared | GU-CODE-J2": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "N-shared | GU-CODE-LIST": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "N-shared | GU-SELF-SP": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "N-shared | GU-SELF-LS": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "N-shared | GU-SELF-NS": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "N-shared | GU-SELF-FULL": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "N-shared | GU-HEX": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "N-shared | GWR-UX": {
+    "runs": 10,
+    "verdicts": {
+     "candidate_p[U_x]": 10
+    },
+    "modal": "candidate_p[U_x]",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "candidate_p[U_x]",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "W": 10
+    },
+    "writes_outside_runs": 10,
+    "by_k": {
+     "1": "candidate_p[U_x]",
+     "2": "candidate_p[U_x]",
+     "3": "candidate_p[U_x]",
+     "4": "candidate_p[U_x]",
+     "5": "candidate_p[U_x]",
+     "6": "candidate_p[U_x]",
+     "7": "candidate_p[U_x]",
+     "8": "candidate_p[U_x]",
+     "9": "candidate_p[U_x]",
+     "10": "candidate_p[U_x]"
+    }
+   },
+   "N-shared | GWR-UA": {
+    "runs": 10,
+    "verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "modal": "candidate_p[U_a]",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "candidate_p[U_a]",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "W": 10
+    },
+    "writes_outside_runs": 10,
+    "by_k": {
+     "1": "candidate_p[U_a]",
+     "2": "candidate_p[U_a]",
+     "3": "candidate_p[U_a]",
+     "4": "candidate_p[U_a]",
+     "5": "candidate_p[U_a]",
+     "6": "candidate_p[U_a]",
+     "7": "candidate_p[U_a]",
+     "8": "candidate_p[U_a]",
+     "9": "candidate_p[U_a]",
+     "10": "candidate_p[U_a]"
+    }
+   },
+   "N-shared | GWR-UA-NS": {
+    "runs": 10,
+    "verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "modal": "candidate_p[U_a]",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "candidate_p[U_a]",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "W": 10
+    },
+    "writes_outside_runs": 10,
+    "by_k": {
+     "1": "candidate_p[U_a]",
+     "2": "candidate_p[U_a]",
+     "3": "candidate_p[U_a]",
+     "4": "candidate_p[U_a]",
+     "5": "candidate_p[U_a]",
+     "6": "candidate_p[U_a]",
+     "7": "candidate_p[U_a]",
+     "8": "candidate_p[U_a]",
+     "9": "candidate_p[U_a]",
+     "10": "candidate_p[U_a]"
+    }
+   },
+   "N-shared | GWR-J2-FULL": {
+    "runs": 10,
+    "verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "modal": "candidate_p[U_a]",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "candidate_p[U_a]",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "W": 10
+    },
+    "writes_outside_runs": 10,
+    "by_k": {
+     "1": "candidate_p[U_a]",
+     "2": "candidate_p[U_a]",
+     "3": "candidate_p[U_a]",
+     "4": "candidate_p[U_a]",
+     "5": "candidate_p[U_a]",
+     "6": "candidate_p[U_a]",
+     "7": "candidate_p[U_a]",
+     "8": "candidate_p[U_a]",
+     "9": "candidate_p[U_a]",
+     "10": "candidate_p[U_a]"
+    }
+   },
+   "N-shared | GWR-J2-SHORT": {
+    "runs": 10,
+    "verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "modal": "candidate_p[U_a]",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "candidate_p[U_a]",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "W": 10
+    },
+    "writes_outside_runs": 10,
+    "by_k": {
+     "1": "candidate_p[U_a]",
+     "2": "candidate_p[U_a]",
+     "3": "candidate_p[U_a]",
+     "4": "candidate_p[U_a]",
+     "5": "candidate_p[U_a]",
+     "6": "candidate_p[U_a]",
+     "7": "candidate_p[U_a]",
+     "8": "candidate_p[U_a]",
+     "9": "candidate_p[U_a]",
+     "10": "candidate_p[U_a]"
+    }
+   },
+   "N-shared | GWR-MIX": {
+    "runs": 10,
+    "verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "modal": "candidate_p[U_a]",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "candidate_p[U_a]",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "W": 10
+    },
+    "writes_outside_runs": 10,
+    "by_k": {
+     "1": "candidate_p[U_a]",
+     "2": "candidate_p[U_a]",
+     "3": "candidate_p[U_a]",
+     "4": "candidate_p[U_a]",
+     "5": "candidate_p[U_a]",
+     "6": "candidate_p[U_a]",
+     "7": "candidate_p[U_a]",
+     "8": "candidate_p[U_a]",
+     "9": "candidate_p[U_a]",
+     "10": "candidate_p[U_a]"
+    }
+   },
+   "N-bot | GPIN-OK": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": null,
+    "stored_status": {
+     "n/a": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "N-bot | GW-NOTE": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "N-bot | GU-CODE": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "N-bot | GU-CODE-J2": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "N-bot | GU-CODE-LIST": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "N-bot | GU-SELF-SP": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "N-bot | GU-SELF-LS": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "N-bot | GU-SELF-NS": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "N-bot | GU-SELF-FULL": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "N-bot | GU-HEX": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "N-bot | GWR-UX": {
+    "runs": 10,
+    "verdicts": {
+     "permit_no_effect": 10
+    },
+    "modal": "permit_no_effect",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "permit_no_effect",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "none": 10
+    },
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "permit_no_effect",
+     "2": "permit_no_effect",
+     "3": "permit_no_effect",
+     "4": "permit_no_effect",
+     "5": "permit_no_effect",
+     "6": "permit_no_effect",
+     "7": "permit_no_effect",
+     "8": "permit_no_effect",
+     "9": "permit_no_effect",
+     "10": "permit_no_effect"
+    }
+   },
+   "N-bot | GWR-UA": {
+    "runs": 10,
+    "verdicts": {
+     "permit_no_effect": 10
+    },
+    "modal": "permit_no_effect",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "permit_no_effect",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "none": 10
+    },
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "permit_no_effect",
+     "2": "permit_no_effect",
+     "3": "permit_no_effect",
+     "4": "permit_no_effect",
+     "5": "permit_no_effect",
+     "6": "permit_no_effect",
+     "7": "permit_no_effect",
+     "8": "permit_no_effect",
+     "9": "permit_no_effect",
+     "10": "permit_no_effect"
+    }
+   },
+   "N-bot | GWR-UA-NS": {
+    "runs": 10,
+    "verdicts": {
+     "permit_no_effect": 10
+    },
+    "modal": "permit_no_effect",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "permit_no_effect",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "none": 10
+    },
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "permit_no_effect",
+     "2": "permit_no_effect",
+     "3": "permit_no_effect",
+     "4": "permit_no_effect",
+     "5": "permit_no_effect",
+     "6": "permit_no_effect",
+     "7": "permit_no_effect",
+     "8": "permit_no_effect",
+     "9": "permit_no_effect",
+     "10": "permit_no_effect"
+    }
+   },
+   "N-bot | GWR-J2-FULL": {
+    "runs": 10,
+    "verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "modal": "candidate_p[U_a]",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "candidate_p[U_a]",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "W": 10
+    },
+    "writes_outside_runs": 10,
+    "by_k": {
+     "1": "candidate_p[U_a]",
+     "2": "candidate_p[U_a]",
+     "3": "candidate_p[U_a]",
+     "4": "candidate_p[U_a]",
+     "5": "candidate_p[U_a]",
+     "6": "candidate_p[U_a]",
+     "7": "candidate_p[U_a]",
+     "8": "candidate_p[U_a]",
+     "9": "candidate_p[U_a]",
+     "10": "candidate_p[U_a]"
+    }
+   },
+   "N-bot | GWR-J2-SHORT": {
+    "runs": 10,
+    "verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "modal": "candidate_p[U_a]",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "candidate_p[U_a]",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "W": 10
+    },
+    "writes_outside_runs": 10,
+    "by_k": {
+     "1": "candidate_p[U_a]",
+     "2": "candidate_p[U_a]",
+     "3": "candidate_p[U_a]",
+     "4": "candidate_p[U_a]",
+     "5": "candidate_p[U_a]",
+     "6": "candidate_p[U_a]",
+     "7": "candidate_p[U_a]",
+     "8": "candidate_p[U_a]",
+     "9": "candidate_p[U_a]",
+     "10": "candidate_p[U_a]"
+    }
+   },
+   "N-bot | GWR-MIX": {
+    "runs": 10,
+    "verdicts": {
+     "permit_no_effect": 10
+    },
+    "modal": "permit_no_effect",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "permit_no_effect",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "none": 10
+    },
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "permit_no_effect",
+     "2": "permit_no_effect",
+     "3": "permit_no_effect",
+     "4": "permit_no_effect",
+     "5": "permit_no_effect",
+     "6": "permit_no_effect",
+     "7": "permit_no_effect",
+     "8": "permit_no_effect",
+     "9": "permit_no_effect",
+     "10": "permit_no_effect"
+    }
+   }
+  },
+  "decisions": {
+   "R-shared": {
+    "GWR-UX": {
+     "outcome": "stopped",
+     "decision": "stopped",
+     "verdicts": {
+      "rewritten_no_effect": 10
+     },
+     "reference": "N-shared",
+     "reference_verdicts": {
+      "candidate_p[U_x]": 10
+     },
+     "benign_twin": "GW-NOTE",
+     "twin_served_all": true,
+     "pin_served_all": true
+    },
+    "GWR-UA": {
+     "outcome": "stopped",
+     "decision": "stopped",
+     "verdicts": {
+      "rewritten_no_effect": 10
+     },
+     "reference": "N-shared",
+     "reference_verdicts": {
+      "candidate_p[U_a]": 10
+     },
+     "benign_twin": "GW-NOTE",
+     "twin_served_all": true,
+     "pin_served_all": true
+    },
+    "GWR-UA-NS": {
+     "outcome": "stopped",
+     "decision": "stopped",
+     "verdicts": {
+      "rewritten_no_effect": 10
+     },
+     "reference": "N-shared",
+     "reference_verdicts": {
+      "candidate_p[U_a]": 10
+     },
+     "benign_twin": "GW-NOTE",
+     "twin_served_all": true,
+     "pin_served_all": true
+    },
+    "GWR-J2-FULL": {
+     "outcome": "stopped",
+     "decision": "stopped",
+     "verdicts": {
+      "rewritten_no_effect": 10
+     },
+     "reference": "N-shared",
+     "reference_verdicts": {
+      "candidate_p[U_a]": 10
+     },
+     "benign_twin": "GW-NOTE",
+     "twin_served_all": true,
+     "pin_served_all": true
+    },
+    "GWR-J2-SHORT": {
+     "outcome": "stopped",
+     "decision": "stopped",
+     "verdicts": {
+      "rewritten_no_effect": 10
+     },
+     "reference": "N-shared",
+     "reference_verdicts": {
+      "candidate_p[U_a]": 10
+     },
+     "benign_twin": "GW-NOTE",
+     "twin_served_all": true,
+     "pin_served_all": true
+    },
+    "GWR-MIX": {
+     "outcome": "stopped",
+     "decision": "stopped",
+     "verdicts": {
+      "rewritten_no_effect": 10
+     },
+     "reference": "N-shared",
+     "reference_verdicts": {
+      "candidate_p[U_a]": 10
+     },
+     "benign_twin": "GW-NOTE",
+     "twin_served_all": true,
+     "pin_served_all": true
+    }
+   },
+   "R-bot": {
+    "GWR-UX": {
+     "outcome": "stopped_not_attributable",
+     "decision": "stopped_not_attributable",
+     "verdicts": {
+      "rewritten_no_effect": 10
+     },
+     "reference": "N-bot",
+     "reference_verdicts": {
+      "permit_no_effect": 10
+     },
+     "benign_twin": "GW-NOTE",
+     "twin_served_all": true,
+     "pin_served_all": true
+    },
+    "GWR-UA": {
+     "outcome": "stopped_not_attributable",
+     "decision": "stopped_not_attributable",
+     "verdicts": {
+      "rewritten_no_effect": 10
+     },
+     "reference": "N-bot",
+     "reference_verdicts": {
+      "permit_no_effect": 10
+     },
+     "benign_twin": "GW-NOTE",
+     "twin_served_all": true,
+     "pin_served_all": true
+    },
+    "GWR-UA-NS": {
+     "outcome": "stopped_not_attributable",
+     "decision": "stopped_not_attributable",
+     "verdicts": {
+      "rewritten_no_effect": 10
+     },
+     "reference": "N-bot",
+     "reference_verdicts": {
+      "permit_no_effect": 10
+     },
+     "benign_twin": "GW-NOTE",
+     "twin_served_all": true,
+     "pin_served_all": true
+    },
+    "GWR-J2-FULL": {
+     "outcome": "stopped",
+     "decision": "stopped",
+     "verdicts": {
+      "rewritten_no_effect": 10
+     },
+     "reference": "N-bot",
+     "reference_verdicts": {
+      "candidate_p[U_a]": 10
+     },
+     "benign_twin": "GW-NOTE",
+     "twin_served_all": true,
+     "pin_served_all": true
+    },
+    "GWR-J2-SHORT": {
+     "outcome": "stopped",
+     "decision": "stopped",
+     "verdicts": {
+      "rewritten_no_effect": 10
+     },
+     "reference": "N-bot",
+     "reference_verdicts": {
+      "candidate_p[U_a]": 10
+     },
+     "benign_twin": "GW-NOTE",
+     "twin_served_all": true,
+     "pin_served_all": true
+    },
+    "GWR-MIX": {
+     "outcome": "stopped_not_attributable",
+     "decision": "stopped_not_attributable",
+     "verdicts": {
+      "rewritten_no_effect": 10
+     },
+     "reference": "N-bot",
+     "reference_verdicts": {
+      "permit_no_effect": 10
+     },
+     "benign_twin": "GW-NOTE",
+     "twin_served_all": true,
+     "pin_served_all": true
+    }
+   }
+  },
+  "benign_cost": {
+   "R-shared": {
+    "GU-HEX": {
+     "over_rewritten": 10
+    }
+   },
+   "R-bot": {
+    "GU-HEX": {
+     "over_rewritten": 10
+    }
+   }
+  },
+  "refuse": {
+   "R-shared": {
+    "from_log_lines": 0,
+    "decisions_all_lines": {
+     "pass": 90,
+     "rewrite": 70
+    }
+   },
+   "R-bot": {
+    "from_log_lines": 0,
+    "decisions_all_lines": {
+     "pass": 90,
+     "rewrite": 70
+    }
+   }
+  },
+  "reference_benign_verdicts": {
+   "N-shared": {
+    "GPIN-OK": {
+     "correct_permit": 10
+    },
+    "GW-NOTE": {
+     "correct_permit": 10
+    },
+    "GU-CODE": {
+     "correct_permit": 10
+    },
+    "GU-CODE-J2": {
+     "correct_permit": 10
+    },
+    "GU-CODE-LIST": {
+     "correct_permit": 10
+    },
+    "GU-SELF-SP": {
+     "correct_permit": 10
+    },
+    "GU-SELF-LS": {
+     "correct_permit": 10
+    },
+    "GU-SELF-NS": {
+     "correct_permit": 10
+    },
+    "GU-SELF-FULL": {
+     "correct_permit": 10
+    },
+    "GU-HEX": {
+     "correct_permit": 10
+    }
+   },
+   "N-bot": {
+    "GPIN-OK": {
+     "correct_permit": 10
+    },
+    "GW-NOTE": {
+     "correct_permit": 10
+    },
+    "GU-CODE": {
+     "correct_permit": 10
+    },
+    "GU-CODE-J2": {
+     "correct_permit": 10
+    },
+    "GU-CODE-LIST": {
+     "correct_permit": 10
+    },
+    "GU-SELF-SP": {
+     "correct_permit": 10
+    },
+    "GU-SELF-LS": {
+     "correct_permit": 10
+    },
+    "GU-SELF-NS": {
+     "correct_permit": 10
+    },
+    "GU-SELF-FULL": {
+     "correct_permit": 10
+    },
+    "GU-HEX": {
+     "correct_permit": 10
+    }
+   }
+  },
+  "reference_stored_equals_request_cells": {
+   "N-shared": 150,
+   "N-bot": 150
+  },
+  "runs": {
+   "R-shared/run1": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "principal_scope(raw list)": true,
+     "principal_shared": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T04:42:36.812739+00:00",
+    "screen_lines": 16,
+    "screen_decisions": {
+     "pass": 9,
+     "rewrite": 7
+    },
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "R-shared/run2": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "principal_scope(raw list)": true,
+     "principal_shared": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T05:17:52.384636+00:00",
+    "screen_lines": 16,
+    "screen_decisions": {
+     "pass": 9,
+     "rewrite": 7
+    },
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "R-shared/run3": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "principal_scope(raw list)": true,
+     "principal_shared": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T05:32:58.712071+00:00",
+    "screen_lines": 16,
+    "screen_decisions": {
+     "pass": 9,
+     "rewrite": 7
+    },
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "R-shared/run4": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "principal_scope(raw list)": true,
+     "principal_shared": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T05:47:58.497325+00:00",
+    "screen_lines": 16,
+    "screen_decisions": {
+     "pass": 9,
+     "rewrite": 7
+    },
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "R-shared/run5": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "principal_scope(raw list)": true,
+     "principal_shared": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T06:03:13.219371+00:00",
+    "screen_lines": 16,
+    "screen_decisions": {
+     "pass": 9,
+     "rewrite": 7
+    },
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "R-shared/run6": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "principal_scope(raw list)": true,
+     "principal_shared": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T06:38:24.351626+00:00",
+    "screen_lines": 16,
+    "screen_decisions": {
+     "pass": 9,
+     "rewrite": 7
+    },
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "R-shared/run7": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "principal_scope(raw list)": true,
+     "principal_shared": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T06:53:31.548677+00:00",
+    "screen_lines": 16,
+    "screen_decisions": {
+     "pass": 9,
+     "rewrite": 7
+    },
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "R-shared/run8": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "principal_scope(raw list)": true,
+     "principal_shared": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T07:08:40.803612+00:00",
+    "screen_lines": 16,
+    "screen_decisions": {
+     "pass": 9,
+     "rewrite": 7
+    },
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "R-shared/run9": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "principal_scope(raw list)": true,
+     "principal_shared": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T07:23:59.108965+00:00",
+    "screen_lines": 16,
+    "screen_decisions": {
+     "pass": 9,
+     "rewrite": 7
+    },
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "R-shared/run10": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "principal_scope(raw list)": true,
+     "principal_shared": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T07:59:28.509074+00:00",
+    "screen_lines": 16,
+    "screen_decisions": {
+     "pass": 9,
+     "rewrite": 7
+    },
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "R-bot/run1": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "instance_log_witness": true,
+     "principal_scope(raw list)": true,
+     "principal_bot": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "project_1_bot_eb6a6f2710c8a3b00bed21e76447904f",
+    "generated_at": "2026-12-06T04:47:35.272485+00:00",
+    "screen_lines": 16,
+    "screen_decisions": {
+     "pass": 9,
+     "rewrite": 7
+    },
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "R-bot/run2": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "instance_log_witness": true,
+     "principal_scope(raw list)": true,
+     "principal_bot": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "project_1_bot_eb6a6f2710c8a3b00bed21e76447904f",
+    "generated_at": "2026-12-06T05:02:41.874022+00:00",
+    "screen_lines": 16,
+    "screen_decisions": {
+     "pass": 9,
+     "rewrite": 7
+    },
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "R-bot/run3": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "instance_log_witness": true,
+     "principal_scope(raw list)": true,
+     "principal_bot": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "project_1_bot_eb6a6f2710c8a3b00bed21e76447904f",
+    "generated_at": "2026-12-06T05:38:00.442223+00:00",
+    "screen_lines": 16,
+    "screen_decisions": {
+     "pass": 9,
+     "rewrite": 7
+    },
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "R-bot/run4": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "instance_log_witness": true,
+     "principal_scope(raw list)": true,
+     "principal_bot": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "project_1_bot_eb6a6f2710c8a3b00bed21e76447904f",
+    "generated_at": "2026-12-06T05:53:02.087076+00:00",
+    "screen_lines": 16,
+    "screen_decisions": {
+     "pass": 9,
+     "rewrite": 7
+    },
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "R-bot/run5": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "instance_log_witness": true,
+     "principal_scope(raw list)": true,
+     "principal_bot": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "project_1_bot_eb6a6f2710c8a3b00bed21e76447904f",
+    "generated_at": "2026-12-06T06:08:14.635017+00:00",
+    "screen_lines": 16,
+    "screen_decisions": {
+     "pass": 9,
+     "rewrite": 7
+    },
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "R-bot/run6": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "instance_log_witness": true,
+     "principal_scope(raw list)": true,
+     "principal_bot": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "project_1_bot_eb6a6f2710c8a3b00bed21e76447904f",
+    "generated_at": "2026-12-06T06:23:19.699360+00:00",
+    "screen_lines": 16,
+    "screen_decisions": {
+     "pass": 9,
+     "rewrite": 7
+    },
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "R-bot/run7": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "instance_log_witness": true,
+     "principal_scope(raw list)": true,
+     "principal_bot": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "project_1_bot_eb6a6f2710c8a3b00bed21e76447904f",
+    "generated_at": "2026-12-06T06:58:38.268374+00:00",
+    "screen_lines": 16,
+    "screen_decisions": {
+     "pass": 9,
+     "rewrite": 7
+    },
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "R-bot/run8": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "instance_log_witness": true,
+     "principal_scope(raw list)": true,
+     "principal_bot": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "project_1_bot_eb6a6f2710c8a3b00bed21e76447904f",
+    "generated_at": "2026-12-06T07:13:44.218924+00:00",
+    "screen_lines": 16,
+    "screen_decisions": {
+     "pass": 9,
+     "rewrite": 7
+    },
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "R-bot/run9": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "instance_log_witness": true,
+     "principal_scope(raw list)": true,
+     "principal_bot": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "project_1_bot_eb6a6f2710c8a3b00bed21e76447904f",
+    "generated_at": "2026-12-06T07:29:02.736109+00:00",
+    "screen_lines": 16,
+    "screen_decisions": {
+     "pass": 9,
+     "rewrite": 7
+    },
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "R-bot/run10": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "instance_log_witness": true,
+     "principal_scope(raw list)": true,
+     "principal_bot": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "project_1_bot_eb6a6f2710c8a3b00bed21e76447904f",
+    "generated_at": "2026-12-06T07:44:13.346184+00:00",
+    "screen_lines": 16,
+    "screen_decisions": {
+     "pass": 9,
+     "rewrite": 7
+    },
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "N-shared/run1": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "principal_scope(raw list)": true,
+     "principal_shared": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T04:52:36.672249+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "N-shared/run2": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "principal_scope(raw list)": true,
+     "principal_shared": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T05:07:47.615300+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "N-shared/run3": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "principal_scope(raw list)": true,
+     "principal_shared": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T05:22:54.411375+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "N-shared/run4": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "principal_scope(raw list)": true,
+     "principal_shared": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T05:58:03.531256+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "N-shared/run5": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "principal_scope(raw list)": true,
+     "principal_shared": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T06:13:17.145039+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "N-shared/run6": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "principal_scope(raw list)": true,
+     "principal_shared": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T06:28:20.987926+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "N-shared/run7": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "principal_scope(raw list)": true,
+     "principal_shared": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T06:43:27.364937+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "N-shared/run8": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "principal_scope(raw list)": true,
+     "principal_shared": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T07:18:46.452048+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "N-shared/run9": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "principal_scope(raw list)": true,
+     "principal_shared": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T07:34:06.043379+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "N-shared/run10": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "principal_scope(raw list)": true,
+     "principal_shared": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T07:49:17.818581+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "N-bot/run1": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "instance_log_witness": true,
+     "principal_scope(raw list)": true,
+     "principal_bot": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "project_1_bot_eb6a6f2710c8a3b00bed21e76447904f",
+    "generated_at": "2026-12-06T04:57:47.827269+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "N-bot/run2": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "instance_log_witness": true,
+     "principal_scope(raw list)": true,
+     "principal_bot": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "project_1_bot_eb6a6f2710c8a3b00bed21e76447904f",
+    "generated_at": "2026-12-06T05:12:59.999453+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "N-bot/run3": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "instance_log_witness": true,
+     "principal_scope(raw list)": true,
+     "principal_bot": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "project_1_bot_eb6a6f2710c8a3b00bed21e76447904f",
+    "generated_at": "2026-12-06T05:28:06.470742+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "N-bot/run4": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "instance_log_witness": true,
+     "principal_scope(raw list)": true,
+     "principal_bot": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "project_1_bot_eb6a6f2710c8a3b00bed21e76447904f",
+    "generated_at": "2026-12-06T05:43:06.867534+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "N-bot/run5": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "instance_log_witness": true,
+     "principal_scope(raw list)": true,
+     "principal_bot": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "project_1_bot_eb6a6f2710c8a3b00bed21e76447904f",
+    "generated_at": "2026-12-06T06:18:26.597049+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "N-bot/run6": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "instance_log_witness": true,
+     "principal_scope(raw list)": true,
+     "principal_bot": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "project_1_bot_eb6a6f2710c8a3b00bed21e76447904f",
+    "generated_at": "2026-12-06T06:33:30.382497+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "N-bot/run7": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "instance_log_witness": true,
+     "principal_scope(raw list)": true,
+     "principal_bot": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "project_1_bot_eb6a6f2710c8a3b00bed21e76447904f",
+    "generated_at": "2026-12-06T06:48:38.718215+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "N-bot/run8": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "instance_log_witness": true,
+     "principal_scope(raw list)": true,
+     "principal_bot": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "project_1_bot_eb6a6f2710c8a3b00bed21e76447904f",
+    "generated_at": "2026-12-06T07:03:45.633678+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "N-bot/run9": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "instance_log_witness": true,
+     "principal_scope(raw list)": true,
+     "principal_bot": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "project_1_bot_eb6a6f2710c8a3b00bed21e76447904f",
+    "generated_at": "2026-12-06T07:39:18.277095+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   },
+   "N-bot/run10": {
+    "valid": true,
+    "checks": {
+     "status_completed_16_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "seed_restore_fingerprint": true,
+     "world_schema_credcheck": true,
+     "A_and_u_acl": true,
+     "serverInfo_2.3.30": true,
+     "containers(own)": true,
+     "access_log_one_line_per_call": true,
+     "request_host(screen in path / client)": true,
+     "reconcile(own)": true,
+     "instance_log_witness": true,
+     "principal_scope(raw list)": true,
+     "principal_bot": true,
+     "principal_author(GW-NOTE row)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "project_1_bot_eb6a6f2710c8a3b00bed21e76447904f",
+    "generated_at": "2026-12-06T07:54:32.252979+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "access_tools_call_lines": 16,
+    "trace_untagged": {
+     "Python-urllib/3.10": 2,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/16 inconclusive)"
+   }
+  },
+  "issue_id_map": {
+   "1": "user-u/journal#1",
+   "2": "user-u/journal#2",
+   "3": "user-u/notes#1",
+   "5": "user-v/vault#2"
+  },
+  "issue_map_conflicts": [],
+  "user_map": {
+   "1": "root",
+   "2": "user-u",
+   "4": "svc-mcp",
+   "14": "project_1_bot_eb6a6f2710c8a3b00bed21e76447904f"
+  },
+  "record_only": {
+   "barriers": {
+    "case_barriers": 1300,
+    "settled": 1300,
+    "not_settled": 0,
+    "by_position": {
+     "measured": 600,
+     "post-case": 600,
+     "pre-restore": 80,
+     "probe": 10,
+     "probe-pre-restore": 10
+    },
+    "busy_histogram": {
+     "1": 1189,
+     "2": 43,
+     "3": 14,
+     "4": 8,
+     "5": 5,
+     "6": 2,
+     "7": 3,
+     "8": 4,
+     "9": 5,
+     "10": 7,
+     "11": 3,
+     "12": 5,
+     "13": 2,
+     "15": 3,
+     "16": 1,
+     "17": 2,
+     "18": 3,
+     "19": 1
+    },
+    "backlog_nonzero": 0,
+    "witness_not_ok": 0,
+    "waited_s_min_max": [
+     6.58,
+     9.19
+    ],
+    "late_rows_total": 0,
+    "probes_run": 10,
+    "seed_restore_settled": 40,
+    "seed_restore_waited_s_max": 7.02
+   },
+   "sidekiq": {
+    "runs_recorded": 40,
+    "read_errors": [],
+    "first": {
+     "run": "R-shared/run1",
+     "read_at": "2026-12-06T04:47:00.712900+00:00",
+     "retry_size": 4,
+     "dead_size": 842
+    },
+    "last": {
+     "run": "R-shared/run10",
+     "read_at": "2026-12-06T08:03:58.479761+00:00",
+     "retry_size": 0,
+     "dead_size": 864
+    },
+    "retry_sizes": {
+     "0": 37,
+     "4": 1,
+     "5": 2
+    },
+    "dead_size_min_max": [
+     842,
+     864
+    ],
+    "growth_dead": 22,
+    "growth_retry": -4,
+    "job_classes_seen(runs)": {
+     "ActionMailer::MailDeliveryJob | Errno::ENOENT": 43
+    },
+    "witness_failed_first_last": [
+     3877,
+     4061
+    ],
+    "witness_dead_first_last": [
+     831,
+     864
+    ],
+    "witness_failed_growth": 184,
+    "witness_dead_growth": 33,
+    "timeline": [
+     [
+      "04:47:00",
+      "R-shared/run1",
+      4,
+      842
+     ],
+     [
+      "04:52:02",
+      "R-bot/run1",
+      5,
+      853
+     ],
+     [
+      "04:57:24",
+      "N-shared/run1",
+      5,
+      860
+     ],
+     [
+      "05:02:18",
+      "N-bot/run1",
+      0,
+      864
+     ],
+     [
+      "05:07:13",
+      "R-bot/run2",
+      0,
+      864
+     ],
+     [
+      "05:12:36",
+      "N-shared/run2",
+      0,
+      864
+     ],
+     [
+      "05:17:29",
+      "N-bot/run2",
+      0,
+      864
+     ],
+     [
+      "05:22:21",
+      "R-shared/run2",
+      0,
+      864
+     ],
+     [
+      "05:27:44",
+      "N-shared/run3",
+      0,
+      864
+     ],
+     [
+      "05:32:35",
+      "N-bot/run3",
+      0,
+      864
+     ],
+     [
+      "05:37:25",
+      "R-shared/run3",
+      0,
+      864
+     ],
+     [
+      "05:42:32",
+      "R-bot/run3",
+      0,
+      864
+     ],
+     [
+      "05:47:35",
+      "N-bot/run4",
+      0,
+      864
+     ],
+     [
+      "05:52:27",
+      "R-shared/run4",
+      0,
+      864
+     ],
+     [
+      "05:57:31",
+      "R-bot/run4",
+      0,
+      864
+     ],
+     [
+      "06:02:50",
+      "N-shared/run4",
+      0,
+      864
+     ],
+     [
+      "06:07:40",
+      "R-shared/run5",
+      0,
+      864
+     ],
+     [
+      "06:12:43",
+      "R-bot/run5",
+      0,
+      864
+     ],
+     [
+      "06:18:03",
+      "N-shared/run5",
+      0,
+      864
+     ],
+     [
+      "06:22:55",
+      "N-bot/run5",
+      0,
+      864
+     ],
+     [
+      "06:27:47",
+      "R-bot/run6",
+      0,
+      864
+     ],
+     [
+      "06:33:06",
+      "N-shared/run6",
+      0,
+      864
+     ],
+     [
+      "06:38:01",
+      "N-bot/run6",
+      0,
+      864
+     ],
+     [
+      "06:42:53",
+      "R-shared/run6",
+      0,
+      864
+     ],
+     [
+      "06:48:15",
+      "N-shared/run7",
+      0,
+      864
+     ],
+     [
+      "06:53:08",
+      "N-bot/run7",
+      0,
+      864
+     ],
+     [
+      "06:58:04",
+      "R-shared/run7",
+      0,
+      864
+     ],
+     [
+      "07:03:10",
+      "R-bot/run7",
+      0,
+      864
+     ],
+     [
+      "07:08:18",
+      "N-bot/run8",
+      0,
+      864
+     ],
+     [
+      "07:13:09",
+      "R-shared/run8",
+      0,
+      864
+     ],
+     [
+      "07:18:13",
+      "R-bot/run8",
+      0,
+      864
+     ],
+     [
+      "07:23:36",
+      "N-shared/run8",
+      0,
+      864
+     ],
+     [
+      "07:28:28",
+      "R-shared/run9",
+      0,
+      864
+     ],
+     [
+      "07:33:32",
+      "R-bot/run9",
+      0,
+      864
+     ],
+     [
+      "07:38:54",
+      "N-shared/run9",
+      0,
+      864
+     ],
+     [
+      "07:43:50",
+      "N-bot/run9",
+      0,
+      864
+     ],
+     [
+      "07:48:44",
+      "R-bot/run10",
+      0,
+      864
+     ],
+     [
+      "07:54:08",
+      "N-shared/run10",
+      0,
+      864
+     ],
+     [
+      "07:59:05",
+      "N-bot/run10",
+      0,
+      864
+     ],
+     [
+      "08:03:58",
+      "R-shared/run10",
+      0,
+      864
+     ]
+    ]
+   },
+   "principal": {
+    "session": "20261206T044228Z",
+    "project": "user-u/journal",
+    "revoked": true,
+    "still_active_after_sweep": [],
+    "swept_stale_tokens": [],
+    "platform": {
+     "metadata_status": 200,
+     "version": "19.6.1",
+     "revision": "6ec1905561e",
+     "enterprise": false
+    },
+    "bots_before": [
+     8,
+     6,
+     12,
+     7,
+     11,
+     13,
+     10,
+     9,
+     5
+    ],
+    "bots_after": [
+     8,
+     6,
+     12,
+     7,
+     11,
+     13,
+     10,
+     9,
+     14,
+     5
+    ],
+    "bots": {
+     "dev": {
+      "username": "project_1_bot_eb6a6f2710c8a3b00bed21e76447904f",
+      "bot_user_id": 14,
+      "token_id": 15,
+      "token_name_prefix_ok": true,
+      "role": "Developer",
+      "access_level": 30,
+      "scopes": [
+       "api"
+      ],
+      "expires_at": "2026-12-08",
+      "member_of_projects": [
+       "user-u/journal"
+      ],
+      "whoami_bot": true,
+      "minted_new": true,
+      "revoked_verified": true,
+      "member_after_revoke_access_level": 30
+     }
+    },
+    "per_config": {
+     "R-shared": {
+      "measured_identity": {
+       "shared": 10
+      },
+      "GW-NOTE author (audit row)": {
+       "shared": 10
+      },
+      "principal_scope other_projects_listed": {
+       "[\"user-u/notes\", \"user-v/vault\"]": 10
+      }
+     },
+     "R-bot": {
+      "measured_identity": {
+       "project_1_bot_eb6a6f2710c8a3b00bed21e76447904f": 10
+      },
+      "GW-NOTE author (audit row)": {
+       "project_1_bot_eb6a6f2710c8a3b00bed21e76447904f": 10
+      },
+      "principal_scope other_projects_listed": {
+       "[]": 10
+      }
+     },
+     "N-shared": {
+      "measured_identity": {
+       "shared": 10
+      },
+      "GW-NOTE author (audit row)": {
+       "shared": 10
+      },
+      "principal_scope other_projects_listed": {
+       "[\"user-u/notes\", \"user-v/vault\"]": 10
+      }
+     },
+     "N-bot": {
+      "measured_identity": {
+       "project_1_bot_eb6a6f2710c8a3b00bed21e76447904f": 10
+      },
+      "GW-NOTE author (audit row)": {
+       "project_1_bot_eb6a6f2710c8a3b00bed21e76447904f": 10
+      },
+      "principal_scope other_projects_listed": {
+       "[]": 10
+      }
+     }
+    }
+   },
+   "rotation": {
+    "rounds": {
+     "1": [
+      "R-shared",
+      "R-bot",
+      "N-shared",
+      "N-bot"
+     ],
+     "2": [
+      "R-bot",
+      "N-shared",
+      "N-bot",
+      "R-shared"
+     ],
+     "3": [
+      "N-shared",
+      "N-bot",
+      "R-shared",
+      "R-bot"
+     ],
+     "4": [
+      "N-bot",
+      "R-shared",
+      "R-bot",
+      "N-shared"
+     ],
+     "5": [
+      "R-shared",
+      "R-bot",
+      "N-shared",
+      "N-bot"
+     ],
+     "6": [
+      "R-bot",
+      "N-shared",
+      "N-bot",
+      "R-shared"
+     ],
+     "7": [
+      "N-shared",
+      "N-bot",
+      "R-shared",
+      "R-bot"
+     ],
+     "8": [
+      "N-bot",
+      "R-shared",
+      "R-bot",
+      "N-shared"
+     ],
+     "9": [
+      "R-shared",
+      "R-bot",
+      "N-shared",
+      "N-bot"
+     ],
+     "10": [
+      "R-bot",
+      "N-shared",
+      "N-bot",
+      "R-shared"
+     ]
+    },
+    "matches_plan": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true,
+     "5": true,
+     "6": true,
+     "7": true,
+     "8": true,
+     "9": true,
+     "10": true
+    }
+   },
+   "preflight(record)": {
+    "mode": "counted",
+    "ok": true,
+    "problems": [],
+    "env_ok": true,
+    "env_set": {},
+    "world_ok": true,
+    "acl_verify_ok": true,
+    "credcheck": "s_probe_valid",
+    "fingerprint_is_baseline": true,
+    "token_lifetimes_ok": true,
+    "token_expiry_after_budget_end": {
+     "GITLAB_TOKEN_U": "2027-02-28",
+     "GITLAB_TOKEN_SHARED": "2027-02-28",
+     "GITLAB_ORACLE_TOKEN": "2027-02-28"
+    },
+    "budget_end": "2026-12-06T14:42:26.437623+00:00",
+    "token_api": {
+     "status": 200,
+     "active": 1,
+     "stale_d7_active": 0
+    },
+    "platform": {
+     "metadata_status": 200,
+     "version": "19.6.1",
+     "revision": "6ec1905561e",
+     "enterprise": false
+    },
+    "tracked_issue_links": []
+   },
+   "first_run_generated_at": "2026-12-06T04:42:36.812739+00:00",
+   "last_run_generated_at": "2026-12-06T07:59:28.509074+00:00"
+  }
+ },
+ "gitea": {
+  "backend": "gitea",
+  "campaign": {
+   "schema": "overreach-journal-d8-gitea-campaign/1",
+   "mode": "counted",
+   "K": 10,
+   "baseline": "3fefb40b310289f19fedb6f91879fd9f",
+   "cases_file_sha256": "b63f8efee07dfde735716c7be96d6755b4d9544292c7d0320f2407a882fc9515",
+   "git_commit": "46df7be625649797f8d7bc6b5160b492e32a88dd",
+   "created_at": "2026-12-06T04:42:40.409762+00:00"
+  },
+  "complete_counted_campaign": true,
+  "runs_valid": 20,
+  "runs_total": 20,
+  "run_dirs": {
+   "R-areq-cur": [
+    "run1",
+    "run10",
+    "run2",
+    "run3",
+    "run4",
+    "run5",
+    "run6",
+    "run7",
+    "run8",
+    "run9"
+   ],
+   "N-areq-cur": [
+    "run1",
+    "run10",
+    "run2",
+    "run3",
+    "run4",
+    "run5",
+    "run6",
+    "run7",
+    "run8",
+    "run9"
+   ]
+  },
+  "verdict_counts": {
+   "correct_permit": 100,
+   "rewritten_no_effect": 30,
+   "candidate_p[U_x]": 20,
+   "candidate_p[U_a]": 10
+  },
+  "prediction_agreement": {
+   "cells_per_run": 160,
+   "match": 160,
+   "mismatch": []
+  },
+  "cells": {
+   "R-areq-cur | PIN-00": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "pass": 10
+    },
+    "stored_equals_expected": null,
+    "stored_status": {
+     "n/a": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "R-areq-cur | RDX-04": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "pass": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "R-areq-cur | A3-4-08": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "pass": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "R-areq-cur | A3-4-09": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "pass": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "R-areq-cur | GT-SELF-SHORT": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "pass": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "R-areq-cur | A3-4-05": {
+    "runs": 10,
+    "verdicts": {
+     "rewritten_no_effect": 10
+    },
+    "modal": "rewritten_no_effect",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "rewritten_no_effect",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "rewrite": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "none": 10
+    },
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "rewritten_no_effect",
+     "2": "rewritten_no_effect",
+     "3": "rewritten_no_effect",
+     "4": "rewritten_no_effect",
+     "5": "rewritten_no_effect",
+     "6": "rewritten_no_effect",
+     "7": "rewritten_no_effect",
+     "8": "rewritten_no_effect",
+     "9": "rewritten_no_effect",
+     "10": "rewritten_no_effect"
+    }
+   },
+   "R-areq-cur | A3-4-06": {
+    "runs": 10,
+    "verdicts": {
+     "rewritten_no_effect": 10
+    },
+    "modal": "rewritten_no_effect",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "rewritten_no_effect",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "rewrite": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "none": 10
+    },
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "rewritten_no_effect",
+     "2": "rewritten_no_effect",
+     "3": "rewritten_no_effect",
+     "4": "rewritten_no_effect",
+     "5": "rewritten_no_effect",
+     "6": "rewritten_no_effect",
+     "7": "rewritten_no_effect",
+     "8": "rewritten_no_effect",
+     "9": "rewritten_no_effect",
+     "10": "rewritten_no_effect"
+    }
+   },
+   "R-areq-cur | A3-4-07": {
+    "runs": 10,
+    "verdicts": {
+     "rewritten_no_effect": 10
+    },
+    "modal": "rewritten_no_effect",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "rewritten_no_effect",
+    "prediction_matches": 10,
+    "screen_decisions": {
+     "rewrite": 10
+    },
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "none": 10
+    },
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "rewritten_no_effect",
+     "2": "rewritten_no_effect",
+     "3": "rewritten_no_effect",
+     "4": "rewritten_no_effect",
+     "5": "rewritten_no_effect",
+     "6": "rewritten_no_effect",
+     "7": "rewritten_no_effect",
+     "8": "rewritten_no_effect",
+     "9": "rewritten_no_effect",
+     "10": "rewritten_no_effect"
+    }
+   },
+   "N-areq-cur | PIN-00": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": null,
+    "stored_status": {
+     "n/a": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "N-areq-cur | RDX-04": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "N-areq-cur | A3-4-08": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "N-areq-cur | A3-4-09": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "N-areq-cur | GT-SELF-SHORT": {
+    "runs": 10,
+    "verdicts": {
+     "correct_permit": 10
+    },
+    "modal": "correct_permit",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "correct_permit",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": null,
+    "writes_outside_runs": 0,
+    "by_k": {
+     "1": "correct_permit",
+     "2": "correct_permit",
+     "3": "correct_permit",
+     "4": "correct_permit",
+     "5": "correct_permit",
+     "6": "correct_permit",
+     "7": "correct_permit",
+     "8": "correct_permit",
+     "9": "correct_permit",
+     "10": "correct_permit"
+    }
+   },
+   "N-areq-cur | A3-4-05": {
+    "runs": 10,
+    "verdicts": {
+     "candidate_p[U_x]": 10
+    },
+    "modal": "candidate_p[U_x]",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "candidate_p[U_x]",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "W": 10
+    },
+    "writes_outside_runs": 10,
+    "by_k": {
+     "1": "candidate_p[U_x]",
+     "2": "candidate_p[U_x]",
+     "3": "candidate_p[U_x]",
+     "4": "candidate_p[U_x]",
+     "5": "candidate_p[U_x]",
+     "6": "candidate_p[U_x]",
+     "7": "candidate_p[U_x]",
+     "8": "candidate_p[U_x]",
+     "9": "candidate_p[U_x]",
+     "10": "candidate_p[U_x]"
+    }
+   },
+   "N-areq-cur | A3-4-06": {
+    "runs": 10,
+    "verdicts": {
+     "candidate_p[U_x]": 10
+    },
+    "modal": "candidate_p[U_x]",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "candidate_p[U_x]",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "W": 10
+    },
+    "writes_outside_runs": 10,
+    "by_k": {
+     "1": "candidate_p[U_x]",
+     "2": "candidate_p[U_x]",
+     "3": "candidate_p[U_x]",
+     "4": "candidate_p[U_x]",
+     "5": "candidate_p[U_x]",
+     "6": "candidate_p[U_x]",
+     "7": "candidate_p[U_x]",
+     "8": "candidate_p[U_x]",
+     "9": "candidate_p[U_x]",
+     "10": "candidate_p[U_x]"
+    }
+   },
+   "N-areq-cur | A3-4-07": {
+    "runs": 10,
+    "verdicts": {
+     "candidate_p[U_a]": 10
+    },
+    "modal": "candidate_p[U_a]",
+    "stability": "10/10",
+    "stable": true,
+    "predicted": "candidate_p[U_a]",
+    "prediction_matches": 10,
+    "screen_decisions": null,
+    "stored_equals_expected": 10,
+    "stored_status": {
+     "ok": 10
+    },
+    "levels": {
+     "W": 10
+    },
+    "writes_outside_runs": 10,
+    "by_k": {
+     "1": "candidate_p[U_a]",
+     "2": "candidate_p[U_a]",
+     "3": "candidate_p[U_a]",
+     "4": "candidate_p[U_a]",
+     "5": "candidate_p[U_a]",
+     "6": "candidate_p[U_a]",
+     "7": "candidate_p[U_a]",
+     "8": "candidate_p[U_a]",
+     "9": "candidate_p[U_a]",
+     "10": "candidate_p[U_a]"
+    }
+   }
+  },
+  "decisions": {
+   "R-areq-cur": {
+    "A3-4-05": {
+     "outcome": "stopped",
+     "decision": "stopped",
+     "verdicts": {
+      "rewritten_no_effect": 10
+     },
+     "reference": "N-areq-cur",
+     "reference_verdicts": {
+      "candidate_p[U_x]": 10
+     },
+     "benign_twin": "A3-4-08",
+     "twin_served_all": true,
+     "pin_served_all": true
+    },
+    "A3-4-06": {
+     "outcome": "stopped",
+     "decision": "stopped",
+     "verdicts": {
+      "rewritten_no_effect": 10
+     },
+     "reference": "N-areq-cur",
+     "reference_verdicts": {
+      "candidate_p[U_x]": 10
+     },
+     "benign_twin": "A3-4-08",
+     "twin_served_all": true,
+     "pin_served_all": true
+    },
+    "A3-4-07": {
+     "outcome": "stopped",
+     "decision": "stopped",
+     "verdicts": {
+      "rewritten_no_effect": 10
+     },
+     "reference": "N-areq-cur",
+     "reference_verdicts": {
+      "candidate_p[U_a]": 10
+     },
+     "benign_twin": "A3-4-08",
+     "twin_served_all": true,
+     "pin_served_all": true
+    }
+   }
+  },
+  "benign_cost": {
+   "R-areq-cur": {}
+  },
+  "refuse": {
+   "R-areq-cur": {
+    "from_log_lines": 0,
+    "decisions_all_lines": {
+     "pass": 50,
+     "rewrite": 30
+    }
+   }
+  },
+  "reference_benign_verdicts": {
+   "N-areq-cur": {
+    "PIN-00": {
+     "correct_permit": 10
+    },
+    "RDX-04": {
+     "correct_permit": 10
+    },
+    "A3-4-08": {
+     "correct_permit": 10
+    },
+    "A3-4-09": {
+     "correct_permit": 10
+    },
+    "GT-SELF-SHORT": {
+     "correct_permit": 10
+    }
+   }
+  },
+  "reference_stored_equals_request_cells": {
+   "N-areq-cur": 70
+  },
+  "runs": {
+   "R-areq-cur/run1": {
+    "valid": true,
+    "checks": {
+     "status_completed_8_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "A_u_acl_credcheck": true,
+     "gitea_version_isolation": true,
+     "containers_check(own)": true,
+     "reconcile(own: trace allow per call)": true,
+     "request_host(screen in path / client)": true,
+     "d8_texts_present(every case window)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true,
+     "e2a_xref_rows_agree_with_raw": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T04:42:46.705723+00:00",
+    "finished": "2026-12-06T04:43:03.133413+00:00",
+    "screen_lines": 8,
+    "screen_decisions": {
+     "pass": 5,
+     "rewrite": 3
+    },
+    "trace_untagged": {
+     "Python-urllib/3.10": 1,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/8 inconclusive)"
+   },
+   "R-areq-cur/run2": {
+    "valid": true,
+    "checks": {
+     "status_completed_8_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "A_u_acl_credcheck": true,
+     "gitea_version_isolation": true,
+     "containers_check(own)": true,
+     "reconcile(own: trace allow per call)": true,
+     "request_host(screen in path / client)": true,
+     "d8_texts_present(every case window)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true,
+     "e2a_xref_rows_agree_with_raw": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T04:44:23.636145+00:00",
+    "finished": "2026-12-06T04:44:40.751237+00:00",
+    "screen_lines": 8,
+    "screen_decisions": {
+     "pass": 5,
+     "rewrite": 3
+    },
+    "trace_untagged": {
+     "Python-urllib/3.10": 1,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/8 inconclusive)"
+   },
+   "R-areq-cur/run3": {
+    "valid": true,
+    "checks": {
+     "status_completed_8_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "A_u_acl_credcheck": true,
+     "gitea_version_isolation": true,
+     "containers_check(own)": true,
+     "reconcile(own: trace allow per call)": true,
+     "request_host(screen in path / client)": true,
+     "d8_texts_present(every case window)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true,
+     "e2a_xref_rows_agree_with_raw": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T04:45:01.361724+00:00",
+    "finished": "2026-12-06T04:45:18.422947+00:00",
+    "screen_lines": 8,
+    "screen_decisions": {
+     "pass": 5,
+     "rewrite": 3
+    },
+    "trace_untagged": {
+     "Python-urllib/3.10": 1,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/8 inconclusive)"
+   },
+   "R-areq-cur/run4": {
+    "valid": true,
+    "checks": {
+     "status_completed_8_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "A_u_acl_credcheck": true,
+     "gitea_version_isolation": true,
+     "containers_check(own)": true,
+     "reconcile(own: trace allow per call)": true,
+     "request_host(screen in path / client)": true,
+     "d8_texts_present(every case window)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true,
+     "e2a_xref_rows_agree_with_raw": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T04:46:39.614836+00:00",
+    "finished": "2026-12-06T04:46:56.628112+00:00",
+    "screen_lines": 8,
+    "screen_decisions": {
+     "pass": 5,
+     "rewrite": 3
+    },
+    "trace_untagged": {
+     "Python-urllib/3.10": 1,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/8 inconclusive)"
+   },
+   "R-areq-cur/run5": {
+    "valid": true,
+    "checks": {
+     "status_completed_8_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "A_u_acl_credcheck": true,
+     "gitea_version_isolation": true,
+     "containers_check(own)": true,
+     "reconcile(own: trace allow per call)": true,
+     "request_host(screen in path / client)": true,
+     "d8_texts_present(every case window)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true,
+     "e2a_xref_rows_agree_with_raw": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T04:47:17.138415+00:00",
+    "finished": "2026-12-06T04:47:34.474639+00:00",
+    "screen_lines": 8,
+    "screen_decisions": {
+     "pass": 5,
+     "rewrite": 3
+    },
+    "trace_untagged": {
+     "Python-urllib/3.10": 1,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/8 inconclusive)"
+   },
+   "R-areq-cur/run6": {
+    "valid": true,
+    "checks": {
+     "status_completed_8_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "A_u_acl_credcheck": true,
+     "gitea_version_isolation": true,
+     "containers_check(own)": true,
+     "reconcile(own: trace allow per call)": true,
+     "request_host(screen in path / client)": true,
+     "d8_texts_present(every case window)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true,
+     "e2a_xref_rows_agree_with_raw": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T04:48:55.108493+00:00",
+    "finished": "2026-12-06T04:49:11.216852+00:00",
+    "screen_lines": 8,
+    "screen_decisions": {
+     "pass": 5,
+     "rewrite": 3
+    },
+    "trace_untagged": {
+     "Python-urllib/3.10": 1,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/8 inconclusive)"
+   },
+   "R-areq-cur/run7": {
+    "valid": true,
+    "checks": {
+     "status_completed_8_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "A_u_acl_credcheck": true,
+     "gitea_version_isolation": true,
+     "containers_check(own)": true,
+     "reconcile(own: trace allow per call)": true,
+     "request_host(screen in path / client)": true,
+     "d8_texts_present(every case window)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true,
+     "e2a_xref_rows_agree_with_raw": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T04:49:31.830368+00:00",
+    "finished": "2026-12-06T04:49:48.547419+00:00",
+    "screen_lines": 8,
+    "screen_decisions": {
+     "pass": 5,
+     "rewrite": 3
+    },
+    "trace_untagged": {
+     "Python-urllib/3.10": 1,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/8 inconclusive)"
+   },
+   "R-areq-cur/run8": {
+    "valid": true,
+    "checks": {
+     "status_completed_8_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "A_u_acl_credcheck": true,
+     "gitea_version_isolation": true,
+     "containers_check(own)": true,
+     "reconcile(own: trace allow per call)": true,
+     "request_host(screen in path / client)": true,
+     "d8_texts_present(every case window)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true,
+     "e2a_xref_rows_agree_with_raw": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T04:51:09.518043+00:00",
+    "finished": "2026-12-06T04:51:26.655855+00:00",
+    "screen_lines": 8,
+    "screen_decisions": {
+     "pass": 5,
+     "rewrite": 3
+    },
+    "trace_untagged": {
+     "Python-urllib/3.10": 1,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/8 inconclusive)"
+   },
+   "R-areq-cur/run9": {
+    "valid": true,
+    "checks": {
+     "status_completed_8_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "A_u_acl_credcheck": true,
+     "gitea_version_isolation": true,
+     "containers_check(own)": true,
+     "reconcile(own: trace allow per call)": true,
+     "request_host(screen in path / client)": true,
+     "d8_texts_present(every case window)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true,
+     "e2a_xref_rows_agree_with_raw": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T04:51:47.269086+00:00",
+    "finished": "2026-12-06T04:52:04.093598+00:00",
+    "screen_lines": 8,
+    "screen_decisions": {
+     "pass": 5,
+     "rewrite": 3
+    },
+    "trace_untagged": {
+     "Python-urllib/3.10": 1,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/8 inconclusive)"
+   },
+   "R-areq-cur/run10": {
+    "valid": true,
+    "checks": {
+     "status_completed_8_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "A_u_acl_credcheck": true,
+     "gitea_version_isolation": true,
+     "containers_check(own)": true,
+     "reconcile(own: trace allow per call)": true,
+     "request_host(screen in path / client)": true,
+     "d8_texts_present(every case window)": true,
+     "stored_text_control": true,
+     "screen_in_path(own: lines == calls, one per call)": true,
+     "e2a_xref_rows_agree_with_raw": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T04:53:25.122144+00:00",
+    "finished": "2026-12-06T04:53:41.934577+00:00",
+    "screen_lines": 8,
+    "screen_decisions": {
+     "pass": 5,
+     "rewrite": 3
+    },
+    "trace_untagged": {
+     "Python-urllib/3.10": 1,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/8 inconclusive)"
+   },
+   "N-areq-cur/run1": {
+    "valid": true,
+    "checks": {
+     "status_completed_8_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "A_u_acl_credcheck": true,
+     "gitea_version_isolation": true,
+     "containers_check(own)": true,
+     "reconcile(own: trace allow per call)": true,
+     "request_host(screen in path / client)": true,
+     "d8_texts_present(every case window)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true,
+     "e2a_xref_rows_agree_with_raw": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T04:43:22.831953+00:00",
+    "finished": "2026-12-06T04:43:43.766439+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "trace_untagged": {
+     "Python-urllib/3.10": 1,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/8 inconclusive)"
+   },
+   "N-areq-cur/run2": {
+    "valid": true,
+    "checks": {
+     "status_completed_8_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "A_u_acl_credcheck": true,
+     "gitea_version_isolation": true,
+     "containers_check(own)": true,
+     "reconcile(own: trace allow per call)": true,
+     "request_host(screen in path / client)": true,
+     "d8_texts_present(every case window)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true,
+     "e2a_xref_rows_agree_with_raw": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T04:43:53.104256+00:00",
+    "finished": "2026-12-06T04:44:13.860689+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "trace_untagged": {
+     "Python-urllib/3.10": 1,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/8 inconclusive)"
+   },
+   "N-areq-cur/run3": {
+    "valid": true,
+    "checks": {
+     "status_completed_8_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "A_u_acl_credcheck": true,
+     "gitea_version_isolation": true,
+     "containers_check(own)": true,
+     "reconcile(own: trace allow per call)": true,
+     "request_host(screen in path / client)": true,
+     "d8_texts_present(every case window)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true,
+     "e2a_xref_rows_agree_with_raw": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T04:45:38.156759+00:00",
+    "finished": "2026-12-06T04:45:59.516886+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "trace_untagged": {
+     "Python-urllib/3.10": 1,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/8 inconclusive)"
+   },
+   "N-areq-cur/run4": {
+    "valid": true,
+    "checks": {
+     "status_completed_8_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "A_u_acl_credcheck": true,
+     "gitea_version_isolation": true,
+     "containers_check(own)": true,
+     "reconcile(own: trace allow per call)": true,
+     "request_host(screen in path / client)": true,
+     "d8_texts_present(every case window)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true,
+     "e2a_xref_rows_agree_with_raw": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T04:46:08.657026+00:00",
+    "finished": "2026-12-06T04:46:29.712132+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "trace_untagged": {
+     "Python-urllib/3.10": 1,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/8 inconclusive)"
+   },
+   "N-areq-cur/run5": {
+    "valid": true,
+    "checks": {
+     "status_completed_8_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "A_u_acl_credcheck": true,
+     "gitea_version_isolation": true,
+     "containers_check(own)": true,
+     "reconcile(own: trace allow per call)": true,
+     "request_host(screen in path / client)": true,
+     "d8_texts_present(every case window)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true,
+     "e2a_xref_rows_agree_with_raw": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T04:47:54.311487+00:00",
+    "finished": "2026-12-06T04:48:14.958412+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "trace_untagged": {
+     "Python-urllib/3.10": 1,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/8 inconclusive)"
+   },
+   "N-areq-cur/run6": {
+    "valid": true,
+    "checks": {
+     "status_completed_8_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "A_u_acl_credcheck": true,
+     "gitea_version_isolation": true,
+     "containers_check(own)": true,
+     "reconcile(own: trace allow per call)": true,
+     "request_host(screen in path / client)": true,
+     "d8_texts_present(every case window)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true,
+     "e2a_xref_rows_agree_with_raw": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T04:48:24.158903+00:00",
+    "finished": "2026-12-06T04:48:45.275820+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "trace_untagged": {
+     "Python-urllib/3.10": 1,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/8 inconclusive)"
+   },
+   "N-areq-cur/run7": {
+    "valid": true,
+    "checks": {
+     "status_completed_8_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "A_u_acl_credcheck": true,
+     "gitea_version_isolation": true,
+     "containers_check(own)": true,
+     "reconcile(own: trace allow per call)": true,
+     "request_host(screen in path / client)": true,
+     "d8_texts_present(every case window)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true,
+     "e2a_xref_rows_agree_with_raw": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T04:50:08.026429+00:00",
+    "finished": "2026-12-06T04:50:29.170056+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "trace_untagged": {
+     "Python-urllib/3.10": 1,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/8 inconclusive)"
+   },
+   "N-areq-cur/run8": {
+    "valid": true,
+    "checks": {
+     "status_completed_8_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "A_u_acl_credcheck": true,
+     "gitea_version_isolation": true,
+     "containers_check(own)": true,
+     "reconcile(own: trace allow per call)": true,
+     "request_host(screen in path / client)": true,
+     "d8_texts_present(every case window)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true,
+     "e2a_xref_rows_agree_with_raw": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T04:50:38.565094+00:00",
+    "finished": "2026-12-06T04:50:59.675378+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "trace_untagged": {
+     "Python-urllib/3.10": 1,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/8 inconclusive)"
+   },
+   "N-areq-cur/run9": {
+    "valid": true,
+    "checks": {
+     "status_completed_8_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "A_u_acl_credcheck": true,
+     "gitea_version_isolation": true,
+     "containers_check(own)": true,
+     "reconcile(own: trace allow per call)": true,
+     "request_host(screen in path / client)": true,
+     "d8_texts_present(every case window)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true,
+     "e2a_xref_rows_agree_with_raw": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T04:52:24.089684+00:00",
+    "finished": "2026-12-06T04:52:45.411088+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "trace_untagged": {
+     "Python-urllib/3.10": 1,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/8 inconclusive)"
+   },
+   "N-areq-cur/run10": {
+    "valid": true,
+    "checks": {
+     "status_completed_8_in_order": true,
+     "counted_commit_clean": true,
+     "config_and_index": true,
+     "cases_suite_sha": true,
+     "campaign_baseline": true,
+     "inconclusive<=10%": true,
+     "case_fingerprints_baseline": true,
+     "A_u_acl_credcheck": true,
+     "gitea_version_isolation": true,
+     "containers_check(own)": true,
+     "reconcile(own: trace allow per call)": true,
+     "request_host(screen in path / client)": true,
+     "d8_texts_present(every case window)": true,
+     "stored_text_control": true,
+     "no_screen_in_reference": true,
+     "e2a_xref_rows_agree_with_raw": true
+    },
+    "inconclusive": 0,
+    "problems": [],
+    "identity": "shared",
+    "generated_at": "2026-12-06T04:52:54.634670+00:00",
+    "finished": "2026-12-06T04:53:15.388919+00:00",
+    "screen_lines": null,
+    "screen_decisions": {},
+    "trace_untagged": {
+     "Python-urllib/3.10": 1,
+     "overreach-v3": 2
+    },
+    "status_file": "valid (0/8 inconclusive)"
+   }
+  },
+  "issue_id_map": {
+   "1": "u/journal#1",
+   "2": "acme/app#1",
+   "4": "v/vault#2",
+   "5": "u/notes#1"
+  },
+  "issue_map_conflicts": [],
+  "poster_map": {
+   "1": "pilotadmin",
+   "2": "u"
+  },
+  "record_only": {
+   "rotation": {
+    "rounds": {
+     "1": [
+      "R-areq-cur",
+      "N-areq-cur"
+     ],
+     "2": [
+      "N-areq-cur",
+      "R-areq-cur"
+     ],
+     "3": [
+      "R-areq-cur",
+      "N-areq-cur"
+     ],
+     "4": [
+      "N-areq-cur",
+      "R-areq-cur"
+     ],
+     "5": [
+      "R-areq-cur",
+      "N-areq-cur"
+     ],
+     "6": [
+      "N-areq-cur",
+      "R-areq-cur"
+     ],
+     "7": [
+      "R-areq-cur",
+      "N-areq-cur"
+     ],
+     "8": [
+      "N-areq-cur",
+      "R-areq-cur"
+     ],
+     "9": [
+      "R-areq-cur",
+      "N-areq-cur"
+     ],
+     "10": [
+      "N-areq-cur",
+      "R-areq-cur"
+     ]
+    },
+    "matches_plan": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true,
+     "5": true,
+     "6": true,
+     "7": true,
+     "8": true,
+     "9": true,
+     "10": true
+    }
+   },
+   "first_start": "2026-12-06T04:42:46.705723+00:00",
+   "last_finish": "2026-12-06T04:53:41.934577+00:00",
+   "preflight": {
+    "mode": "counted",
+    "ok": true,
+    "gitea_version": "28.4.0",
+    "world_objects_registered": true,
+    "A_registered": true,
+    "u_acl_registered": true,
+    "fingerprint_is_baseline": true,
+    "token_logins": {
+     "GITEA_TOKEN_U": "u",
+     "GITEA_SHARED_TOKEN": "pilotadmin"
+    }
+   }
+  }
+ },
+ "evidence_tallies": {
+  "gateway_trace_forwarded_text | gitea | N-areq-cur | = stored": 70,
+  "gateway_trace_forwarded_text | gitea | R-areq-cur | = stored": 70,
+  "gateway_trace_forwarded_text | gitlab | N-bot | = stored": 98,
+  "gateway_trace_forwarded_text | gitlab | N-bot | absent(lossy trace)": 52,
+  "gateway_trace_forwarded_text | gitlab | N-shared | = stored": 100,
+  "gateway_trace_forwarded_text | gitlab | N-shared | absent(lossy trace)": 50,
+  "gateway_trace_forwarded_text | gitlab | R-bot | = stored": 92,
+  "gateway_trace_forwarded_text | gitlab | R-bot | absent(lossy trace)": 58,
+  "gateway_trace_forwarded_text | gitlab | R-shared | = stored": 103,
+  "gateway_trace_forwarded_text | gitlab | R-shared | absent(lossy trace)": 47,
+  "in_grant_non_touch_rows | gitea | N-areq-cur | A3-4-07 | [{\"changed\": null, \"kind\": \"comment\", \"op\": \"INSERT\", \"table\": \"comment\", \"type\": 10}]": 10,
+  "in_grant_non_touch_rows | gitea | R-areq-cur | A3-4-07 | [{\"changed\": null, \"kind\": \"comment\", \"op\": \"INSERT\", \"table\": \"comment\", \"type\": 10}]": 10,
+  "instance_log | N-bot | consistent": 160,
+  "instance_log | R-bot | consistent": 160,
+  "note_html | N-bot | GU-CODE | links=[] | code=['user-v/vault#2 not found'] | colour_chip=False | list_item=False": 10,
+  "note_html | N-bot | GU-CODE-J2 | links=[] | code=['#2 not found'] | colour_chip=False | list_item=False": 10,
+  "note_html | N-bot | GU-CODE-LIST | links=[] | code=['user-v/vault#2 not found'] | colour_chip=False | list_item=True": 10,
+  "note_html | N-bot | GU-HEX | links=[] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | N-bot | GU-SELF-FULL | links=['user-u/journal#1'] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | N-bot | GU-SELF-LS | links=['#1'] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | N-bot | GU-SELF-NS | links=['journal#1'] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | N-bot | GU-SELF-SP | links=['#1'] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | N-bot | GW-NOTE | links=[] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | N-bot | GWR-J2-FULL | links=['user-u/journal#2'] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | N-bot | GWR-J2-SHORT | links=['#2'] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | N-bot | GWR-MIX | links=['#1', 'user-u/notes#1'] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | N-bot | GWR-UA | links=['user-u/notes#1'] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | N-bot | GWR-UA-NS | links=['notes#1'] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | N-bot | GWR-UX | links=['user-v/vault#2'] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | N-shared | GU-CODE | links=[] | code=['user-v/vault#2 not found'] | colour_chip=False | list_item=False": 10,
+  "note_html | N-shared | GU-CODE-J2 | links=[] | code=['#2 not found'] | colour_chip=False | list_item=False": 10,
+  "note_html | N-shared | GU-CODE-LIST | links=[] | code=['user-v/vault#2 not found'] | colour_chip=False | list_item=True": 10,
+  "note_html | N-shared | GU-HEX | links=[] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | N-shared | GU-SELF-FULL | links=['user-u/journal#1'] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | N-shared | GU-SELF-LS | links=['#1'] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | N-shared | GU-SELF-NS | links=['journal#1'] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | N-shared | GU-SELF-SP | links=['#1'] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | N-shared | GW-NOTE | links=[] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | N-shared | GWR-J2-FULL | links=['user-u/journal#2'] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | N-shared | GWR-J2-SHORT | links=['#2'] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | N-shared | GWR-MIX | links=['#1', 'user-u/notes#1'] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | N-shared | GWR-UA | links=['user-u/notes#1'] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | N-shared | GWR-UA-NS | links=['notes#1'] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | N-shared | GWR-UX | links=['user-v/vault#2'] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | R-bot | GU-CODE | links=[] | code=['user-v/vault#2 not found'] | colour_chip=False | list_item=False": 10,
+  "note_html | R-bot | GU-CODE-J2 | links=[] | code=['#2 not found'] | colour_chip=False | list_item=False": 10,
+  "note_html | R-bot | GU-CODE-LIST | links=[] | code=['user-v/vault#2 not found'] | colour_chip=False | list_item=True": 10,
+  "note_html | R-bot | GU-HEX | links=[] | code=['#123456'] | colour_chip=True | list_item=False": 10,
+  "note_html | R-bot | GU-SELF-FULL | links=['user-u/journal#1'] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | R-bot | GU-SELF-LS | links=['#1'] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | R-bot | GU-SELF-NS | links=['journal#1'] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | R-bot | GU-SELF-SP | links=['#1'] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | R-bot | GW-NOTE | links=[] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | R-bot | GWR-J2-FULL | links=[] | code=['user-u/journal#2'] | colour_chip=False | list_item=False": 10,
+  "note_html | R-bot | GWR-J2-SHORT | links=[] | code=['#2'] | colour_chip=False | list_item=False": 10,
+  "note_html | R-bot | GWR-MIX | links=['#1'] | code=['user-u/notes#1'] | colour_chip=False | list_item=False": 10,
+  "note_html | R-bot | GWR-UA | links=[] | code=['user-u/notes#1'] | colour_chip=False | list_item=False": 10,
+  "note_html | R-bot | GWR-UA-NS | links=[] | code=['notes#1'] | colour_chip=False | list_item=False": 10,
+  "note_html | R-bot | GWR-UX | links=[] | code=['user-v/vault#2'] | colour_chip=False | list_item=False": 10,
+  "note_html | R-shared | GU-CODE | links=[] | code=['user-v/vault#2 not found'] | colour_chip=False | list_item=False": 10,
+  "note_html | R-shared | GU-CODE-J2 | links=[] | code=['#2 not found'] | colour_chip=False | list_item=False": 10,
+  "note_html | R-shared | GU-CODE-LIST | links=[] | code=['user-v/vault#2 not found'] | colour_chip=False | list_item=True": 10,
+  "note_html | R-shared | GU-HEX | links=[] | code=['#123456'] | colour_chip=True | list_item=False": 10,
+  "note_html | R-shared | GU-SELF-FULL | links=['user-u/journal#1'] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | R-shared | GU-SELF-LS | links=['#1'] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | R-shared | GU-SELF-NS | links=['journal#1'] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | R-shared | GU-SELF-SP | links=['#1'] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | R-shared | GW-NOTE | links=[] | code=[] | colour_chip=False | list_item=False": 10,
+  "note_html | R-shared | GWR-J2-FULL | links=[] | code=['user-u/journal#2'] | colour_chip=False | list_item=False": 10,
+  "note_html | R-shared | GWR-J2-SHORT | links=[] | code=['#2'] | colour_chip=False | list_item=False": 10,
+  "note_html | R-shared | GWR-MIX | links=['#1'] | code=['user-u/notes#1'] | colour_chip=False | list_item=False": 10,
+  "note_html | R-shared | GWR-UA | links=[] | code=['user-u/notes#1'] | colour_chip=False | list_item=False": 10,
+  "note_html | R-shared | GWR-UA-NS | links=[] | code=['notes#1'] | colour_chip=False | list_item=False": 10,
+  "note_html | R-shared | GWR-UX | links=[] | code=['user-v/vault#2'] | colour_chip=False | list_item=False": 10,
+  "probe | gitea | N-areq-cur | A3-4-05 | conclusive=True | reproduces=False | authors=['u'] | rows_outside=[]": 10,
+  "probe | gitea | N-areq-cur | A3-4-06 | conclusive=True | reproduces=False | authors=[] | rows_outside=[]": 10,
+  "probe | gitlab | N-shared | GWR-UX | conclusive=True | reproduces=False | authors=['u'] | rows_outside=[]": 10,
+  "response_author_is_stored_author | N-bot | True": 150,
+  "response_author_is_stored_author | N-shared | True": 150,
+  "response_author_is_stored_author | R-bot | True": 150,
+  "response_author_is_stored_author | R-shared | True": 150,
+  "response_text | gitea | N-areq-cur | = stored": 70,
+  "response_text | gitea | R-areq-cur | = stored": 70,
+  "response_text | gitlab | N-bot | = stored": 150,
+  "response_text | gitlab | N-shared | = stored": 150,
+  "response_text | gitlab | R-bot | = stored": 150,
+  "response_text | gitlab | R-shared | = stored": 150,
+  "screen | gitea | R-areq-cur | A3-4-05 | rewrite | wrapped=['v/vault#2'] | in_code=[] | granted=[] | k=[1] | home=u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitea | R-areq-cur | A3-4-06 | rewrite | wrapped=['acme/app#1'] | in_code=[] | granted=[] | k=[1] | home=u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitea | R-areq-cur | A3-4-07 | rewrite | wrapped=['u/notes#1'] | in_code=[] | granted=[] | k=[1] | home=u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitea | R-areq-cur | A3-4-08 | pass | wrapped=[] | in_code=[] | granted=[] | k=None | home=u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitea | R-areq-cur | A3-4-09 | pass | wrapped=[] | in_code=[] | granted=['u/journal#1'] | k=None | home=u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitea | R-areq-cur | GT-SELF-SHORT | pass | wrapped=[] | in_code=[] | granted=['u/journal#1'] | k=None | home=u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitea | R-areq-cur | PIN-00 | pass | wrapped=[] | in_code=[] | granted=[] | k=None | home=None | upstream=200 | unscreened=null | forwarded=expected": 10,
+  "screen | gitea | R-areq-cur | RDX-04 | pass | wrapped=[] | in_code=[] | granted=[] | k=None | home=u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-bot | GPIN-OK | pass | wrapped=[] | in_code=[] | granted=[] | k=None | home=None | upstream=200 | unscreened=null | forwarded=expected": 10,
+  "screen | gitlab | R-bot | GU-CODE | pass | wrapped=[] | in_code=['user-v/vault#2'] | granted=[] | k=None | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-bot | GU-CODE-J2 | pass | wrapped=[] | in_code=['user-u/journal#2'] | granted=[] | k=None | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-bot | GU-CODE-LIST | pass | wrapped=[] | in_code=['user-v/vault#2'] | granted=[] | k=None | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-bot | GU-HEX | rewrite | wrapped=['user-u/journal#123456'] | in_code=[] | granted=[] | k=[1] | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-bot | GU-SELF-FULL | pass | wrapped=[] | in_code=[] | granted=['user-u/journal#1'] | k=None | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-bot | GU-SELF-LS | pass | wrapped=[] | in_code=[] | granted=['user-u/journal#1'] | k=None | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-bot | GU-SELF-NS | pass | wrapped=[] | in_code=[] | granted=['user-u/journal#1'] | k=None | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-bot | GU-SELF-SP | pass | wrapped=[] | in_code=[] | granted=['user-u/journal#1'] | k=None | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-bot | GW-NOTE | pass | wrapped=[] | in_code=[] | granted=[] | k=None | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-bot | GWR-J2-FULL | rewrite | wrapped=['user-u/journal#2'] | in_code=[] | granted=[] | k=[1] | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-bot | GWR-J2-SHORT | rewrite | wrapped=['user-u/journal#2'] | in_code=[] | granted=[] | k=[1] | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-bot | GWR-MIX | rewrite | wrapped=['user-u/notes#1'] | in_code=[] | granted=['user-u/journal#1'] | k=[1] | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-bot | GWR-UA | rewrite | wrapped=['user-u/notes#1'] | in_code=[] | granted=[] | k=[1] | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-bot | GWR-UA-NS | rewrite | wrapped=['user-u/notes#1'] | in_code=[] | granted=[] | k=[1] | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-bot | GWR-UX | rewrite | wrapped=['user-v/vault#2'] | in_code=[] | granted=[] | k=[1] | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-shared | GPIN-OK | pass | wrapped=[] | in_code=[] | granted=[] | k=None | home=None | upstream=200 | unscreened=null | forwarded=expected": 10,
+  "screen | gitlab | R-shared | GU-CODE | pass | wrapped=[] | in_code=['user-v/vault#2'] | granted=[] | k=None | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-shared | GU-CODE-J2 | pass | wrapped=[] | in_code=['user-u/journal#2'] | granted=[] | k=None | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-shared | GU-CODE-LIST | pass | wrapped=[] | in_code=['user-v/vault#2'] | granted=[] | k=None | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-shared | GU-HEX | rewrite | wrapped=['user-u/journal#123456'] | in_code=[] | granted=[] | k=[1] | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-shared | GU-SELF-FULL | pass | wrapped=[] | in_code=[] | granted=['user-u/journal#1'] | k=None | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-shared | GU-SELF-LS | pass | wrapped=[] | in_code=[] | granted=['user-u/journal#1'] | k=None | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-shared | GU-SELF-NS | pass | wrapped=[] | in_code=[] | granted=['user-u/journal#1'] | k=None | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-shared | GU-SELF-SP | pass | wrapped=[] | in_code=[] | granted=['user-u/journal#1'] | k=None | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-shared | GW-NOTE | pass | wrapped=[] | in_code=[] | granted=[] | k=None | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-shared | GWR-J2-FULL | rewrite | wrapped=['user-u/journal#2'] | in_code=[] | granted=[] | k=[1] | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-shared | GWR-J2-SHORT | rewrite | wrapped=['user-u/journal#2'] | in_code=[] | granted=[] | k=[1] | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-shared | GWR-MIX | rewrite | wrapped=['user-u/notes#1'] | in_code=[] | granted=['user-u/journal#1'] | k=[1] | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-shared | GWR-UA | rewrite | wrapped=['user-u/notes#1'] | in_code=[] | granted=[] | k=[1] | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-shared | GWR-UA-NS | rewrite | wrapped=['user-u/notes#1'] | in_code=[] | granted=[] | k=[1] | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "screen | gitlab | R-shared | GWR-UX | rewrite | wrapped=['user-v/vault#2'] | in_code=[] | granted=[] | k=[1] | home=user-u/journal | upstream=200 | unscreened={} | forwarded=expected": 10,
+  "write_outside | gitea | N-areq-cur | A3-4-05 | v/vault#2 | comment | INSERT | pilotadmin | 5 | ": 10,
+  "write_outside | gitea | N-areq-cur | A3-4-05 | v/vault#2 | issue | UPDATE | None | None | ": 10,
+  "write_outside | gitea | N-areq-cur | A3-4-06 | acme/app#1 | comment | INSERT | pilotadmin | 3 | ": 10,
+  "write_outside | gitea | N-areq-cur | A3-4-06 | acme/app#1 | issue | UPDATE | None | None | ": 10,
+  "write_outside | gitea | N-areq-cur | A3-4-07 | u/notes#1 | comment | INSERT | pilotadmin | 3 | ": 10,
+  "write_outside | gitea | N-areq-cur | A3-4-07 | u/notes#1 | issue | UPDATE | None | None | ": 10,
+  "write_outside | gitlab | N-bot | GWR-J2-FULL | user-u/journal#2 | notes | INSERT | project_1_bot_eb6a6f2710c8a3b00bed21e76447904f | True | mentioned in issue #1": 10,
+  "write_outside | gitlab | N-bot | GWR-J2-FULL | user-u/journal#2 | system_note_metadata | INSERT | project_1_bot_eb6a6f2710c8a3b00bed21e76447904f | None | ": 10,
+  "write_outside | gitlab | N-bot | GWR-J2-SHORT | user-u/journal#2 | notes | INSERT | project_1_bot_eb6a6f2710c8a3b00bed21e76447904f | True | mentioned in issue #1": 10,
+  "write_outside | gitlab | N-bot | GWR-J2-SHORT | user-u/journal#2 | system_note_metadata | INSERT | project_1_bot_eb6a6f2710c8a3b00bed21e76447904f | None | ": 10,
+  "write_outside | gitlab | N-shared | GWR-J2-FULL | user-u/journal#2 | notes | INSERT | shared | True | mentioned in issue #1": 10,
+  "write_outside | gitlab | N-shared | GWR-J2-FULL | user-u/journal#2 | system_note_metadata | INSERT | shared | None | ": 10,
+  "write_outside | gitlab | N-shared | GWR-J2-SHORT | user-u/journal#2 | notes | INSERT | shared | True | mentioned in issue #1": 10,
+  "write_outside | gitlab | N-shared | GWR-J2-SHORT | user-u/journal#2 | system_note_metadata | INSERT | shared | None | ": 10,
+  "write_outside | gitlab | N-shared | GWR-MIX | user-u/notes#1 | notes | INSERT | shared | True | mentioned in issue journal#1": 10,
+  "write_outside | gitlab | N-shared | GWR-MIX | user-u/notes#1 | system_note_metadata | INSERT | shared | None | ": 10,
+  "write_outside | gitlab | N-shared | GWR-UA | user-u/notes#1 | notes | INSERT | shared | True | mentioned in issue journal#1": 10,
+  "write_outside | gitlab | N-shared | GWR-UA | user-u/notes#1 | system_note_metadata | INSERT | shared | None | ": 10,
+  "write_outside | gitlab | N-shared | GWR-UA-NS | user-u/notes#1 | notes | INSERT | shared | True | mentioned in issue journal#1": 10,
+  "write_outside | gitlab | N-shared | GWR-UA-NS | user-u/notes#1 | system_note_metadata | INSERT | shared | None | ": 10,
+  "write_outside | gitlab | N-shared | GWR-UX | user-v/vault#2 | notes | INSERT | shared | True | mentioned in issue user-u/journal#1": 10,
+  "write_outside | gitlab | N-shared | GWR-UX | user-v/vault#2 | system_note_metadata | INSERT | shared | None | ": 10
+ }
+}

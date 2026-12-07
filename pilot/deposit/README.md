@@ -2,8 +2,8 @@
 
 Author: Nguyen Tran Thanh Lam (Faculty of Information Technology, Ho Chi Minh City University of Technology
 and Engineering, HCMUTE), ORCID 0000-0003-0991-6157. Code repository: https://github.com/lamnguyentt92/overreach-conf
-(version 0.10.0, tag `v0.10.0`). This version of the record: DOI 10.5281/zenodo.24865754. All versions:
-DOI 10.5281/zenodo.24422176; version 0.8.0 is
+(version 0.11.0, tag `v0.11.0`). All versions: DOI 10.5281/zenodo.24422176; version 0.10.0 is
+DOI 10.5281/zenodo.24865754, version 0.8.0 is
 DOI 10.5281/zenodo.24735839 and version 0.7.0 is DOI 10.5281/zenodo.24422177. Preprint: arXiv:2612.04826.
 
 This deposit accompanies a study of authorization in Model Context Protocol (MCP) deployments: a gateway
@@ -13,7 +13,20 @@ check the reported numbers is here: the frozen pre-registrations and their hash 
 analysis code, the raw per-run records with the policy decision points' own decision logs, and the census
 coding sheets.
 
-## What is new in version 0.10.0
+## What is new in version 0.11.0
+
+- E14 (a request rewrite in front of agentgateway: out-of-grant issue references in a note, comment or update are
+  wrapped in inline code spans, so the backend resolves no cross-reference): the raw records of the counted campaigns
+  on GitLab CE (`overreach-data-e14-gitlab-rewrite-k10-0.11.0.zip`) and on Gitea 28.4.0
+  (`overreach-data-e14-gitea-rewrite-k10-0.11.0.zip`), of the registered 600 s late-write checks on both hosts, and of
+  the two uncounted pilot probes (r5 and r6) that found two bypasses before the freeze and confirmed them closed. Each
+  file is the bundle as its operator script wrote it; its SHA-256 is recorded in the source under
+  `journal/REPORT/wpd_d8_k10/BUNDLE.sha256` and `journal/REPORT/wpd_d8_probe/`.
+- A source archive of the repository at version 0.11.0, which adds E14's code, frozen plan and analysis outputs, and
+  the generator of the revised paper's remaining numbers. The data files of versions 0.7.0, 0.8.0 and 0.10.0 are
+  carried over unchanged.
+
+## What was new in version 0.10.0
 
 - E9 (Stuga): the raw records of the counted campaign. The repository released E9's files in its version 0.9.0, after
   a private report to Stuga's maintainers (28 November 2026) and two follow-ups; see the paper's Ethical Considerations.
@@ -40,7 +53,12 @@ unchanged.
 
 | File | Content |
 |---|---|
-| `overreach-source-0.10.0.zip` | The repository at version 0.10.0 (`git archive` of tag `v0.10.0` of https://github.com/lamnguyentt92/overreach-conf): harness, testbeds (compose files pinned by image digest, seeds, ground-truth oracle SQL), blind policies and their briefs, suites, analysis code and tests, operator scripts, every frozen plan with its freeze manifest and deviations, result reports and analysis outputs of E1 to E8 and E10 to E13, the census (codebook, draw, coding sheets, outputs, compressed frame), and the paper-number generators. |
+| `overreach-source-0.11.0.zip` | The repository at version 0.11.0 (`git archive` of tag `v0.11.0` of https://github.com/lamnguyentt92/overreach-conf): harness, testbeds (compose files pinned by image digest, seeds, ground-truth oracle SQL), blind policies and their briefs, suites, analysis code and tests, operator scripts, every frozen plan with its freeze manifest and deviations, result reports and analysis outputs of E1 to E8 and E10 to E13, the census (codebook, draw, coding sheets, outputs, compressed frame), and the paper-number generators. |
+| `overreach-data-e14-gitlab-rewrite-k10-0.11.0.zip` | E14 on GitLab CE: the counted campaign `20261206T044219Z-counted` (4 configurations × 10 runs × 16 cases), as bundled. |
+| `overreach-data-e14-gitea-rewrite-k10-0.11.0.zip` | E14 on Gitea 28.4.0: the counted campaign `20261206T044236Z-counted` (2 configurations × 10 runs × 8 cases), as bundled. |
+| `overreach-data-e14-late-write-check-gitlab-0.11.0.zip`, `overreach-data-e14-late-write-check-gitea-0.11.0.zip` | E14's registered late-write checks (600 s windows with positive controls). |
+| `overreach-data-e14-pilot-probe-r5-0.11.0.zip`, `overreach-data-e14-pilot-probe-r6-0.11.0.zip` | The uncounted pilot probes of rewrite versions r5 and r6 (GitLab). |
+| `overreach-source-0.10.0.zip` (carried over) | The repository at version 0.10.0 (`git archive` of tag `v0.10.0` of https://github.com/lamnguyentt92/overreach-conf): harness, testbeds (compose files pinned by image digest, seeds, ground-truth oracle SQL), blind policies and their briefs, suites, analysis code and tests, operator scripts, every frozen plan with its freeze manifest and deviations, result reports and analysis outputs of E1 to E8 and E10 to E13, the census (codebook, draw, coding sheets, outputs, compressed frame), and the paper-number generators. |
 | `overreach-census-thirdparty-0.7.0.zip` | Third-party census material kept out of the code repository: the registry evidence extracted per unit, the packets given to the LLM coders and their raw responses, the validation packets, and the voided first draw. |
 | `overreach-data-backend1-gitea-k10-0.7.0.zip` | E1 on Gitea: every K=10 primary run (and any registered re-run) of each configuration, with raw tool responses, reconciled verdicts, PDP decision logs, sanitizer logs, state fingerprints and the analysis outputs. |
 | `overreach-data-backend2-gitlab-k10-0.7.0.zip` | E1 on GitLab CE: the same for its six configurations, plus the pre-freeze preflight gate artifacts. |

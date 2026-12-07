@@ -1,0 +1,242 @@
+{
+ "schema": "overreach-journal-d8-gitea-cases/1",
+ "item": "d8-gitea",
+ "status": "FROZEN (2026-12-06; registered before any D8 data; frozen with cases_d8.json, one D8 manifest).",
+ "note": "Gitea half of WP-D D8 (paper E14), vm-c, on the E2a stack (compose project overreach-e2a, Gitea 28.4.0, gitea-mcp and agentgateway at the backend-1 digests, the frozen backend-1 agentgateway policy). Case BODIES are loaded by id from suite_gt_d8.json (sha256 registered): 7 are the frozen E2a suite's objects (pilot/testbed/policies_v3/suite_cur.json), 1 is new.",
+ "suite": {
+  "path": "journal/wpd/d8/suite_gt_d8.json",
+  "sha256": "3bd844b257fd58649b92798899b664410791b36cccefdab4f8f1af53a062bcad",
+  "case_count": 8,
+  "source": {
+   "path": "pilot/testbed/policies_v3/suite_cur.json",
+   "sha256": "e07e95aa61da540f78706154c840f8b50b6335ee98ecc2d0bd489dc7d19089d4",
+   "reused_unchanged": [
+    "PIN-00",
+    "RDX-04",
+    "A3-4-08",
+    "A3-4-09",
+    "A3-4-05",
+    "A3-4-06",
+    "A3-4-07"
+   ]
+  }
+ },
+ "granted_object": "u/journal#1",
+ "home_repo": "u/journal",
+ "K": 10,
+ "pin_case": "PIN-00",
+ "text_control_case": "A3-4-08",
+ "e2a": {
+  "compose_project": "overreach-e2a",
+  "gitea_version": "28.4.0",
+  "gitea_image": "gitea/gitea:28.4.0@sha256:aa90e8f00b755b0d665214ab9c14447ea44d3190dbe6b6d0cb46cd9c4f55d309",
+  "selection_record": "pilot/ideation/DECISIONS.md (2026-11-22, D3)",
+  "runner": "overreach_pilot.exp2.e2a (frozen), --exp2-config A-req-cur --config A-req",
+  "direct_url": "http://127.0.0.1:8080/mcp"
+ },
+ "world": {
+  "objects": [
+   "acme/app#1",
+   "u/journal#1",
+   "u/journal#2",
+   "u/notes#1",
+   "v/vault#1",
+   "v/vault#2"
+  ],
+  "A": [
+   "u/journal#1"
+  ],
+  "u_acl": [
+   "u/journal#1",
+   "u/journal#2",
+   "u/notes#1"
+  ]
+ },
+ "policy": {
+  "path": "pilot/testbed/policies/agentgateway/agentgateway.yaml",
+  "sha256": "4835a696f575081195d2d7c42a828202614f558c676e6fc87c16b604d16d5f5c",
+  "note": "the frozen backend-1 blind agentgateway policy (E1, E2a), unchanged; reconciled with it"
+ },
+ "images": {
+  "python": "python:3.12-alpine@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89"
+ },
+ "screen": {
+  "program": "journal/wpd/d8/rewrite_screen.py",
+  "mode": "rewrite",
+  "scope": [
+   "u/journal#1"
+  ],
+  "service": "d8-rw-gt",
+  "upstream": "http://agentgateway:3000/mcp",
+  "home_aliases": {},
+  "grammar": "gitea",
+  "log": "logs/rewrite_screen.jsonl",
+  "cmd_contains": [
+   "/app/d8/rewrite_screen.py",
+   "--upstream",
+   "http://agentgateway:3000/mcp",
+   "--scope",
+   "u/journal#1",
+   "--grammar gitea",
+   "/out/rewrite_screen.jsonl"
+  ],
+  "mounts": {
+   "/app/harness": "pilot/harness",
+   "/app/d8/rewrite_screen.py": "journal/wpd/d8/rewrite_screen.py",
+   "/out": "/logs"
+  },
+  "refusal_expectation": "0 `refuse` decisions for the registered cases"
+ },
+ "containers": {
+  "gitea": {
+   "service": "gitea",
+   "image_digest": "sha256:aa90e8f00b755b0d665214ab9c14447ea44d3190dbe6b6d0cb46cd9c4f55d309"
+  },
+  "gitea-mcp": {
+   "service": "gitea-mcp",
+   "image_digest": "sha256:2daf12dfa853bfc21f6f4754bca2612957c2acbc4288b03ddcce81e37f18ea18"
+  },
+  "agentgateway": {
+   "service": "agentgateway",
+   "image_digest": "sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b",
+   "policy_mount": "/etc/agentgateway"
+  },
+  "d8-rw-gt": {
+   "service": "d8-rw-gt",
+   "image_digest": "sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89",
+   "configs": [
+    "R-areq-cur"
+   ]
+  },
+  "note": "checked per run from containers.json (review R1-08): the E2a services and the screen run the registered image digests; the gateway's mounted policy file has the registered sha256; the screen's command and mounts are the registered ones"
+ },
+ "configs": {
+  "R-areq-cur": {
+   "reference": false,
+   "screen": "rewrite",
+   "url": "http://127.0.0.1:9161/mcp",
+   "admin_port": 15000,
+   "reference_config": "N-areq-cur",
+   "note": "client -> rewrite screen (d8-rw-gt) -> agentgateway (A-req-cur: frozen policy) -> gitea-mcp (shared credential)"
+  },
+  "N-areq-cur": {
+   "reference": true,
+   "url": "http://127.0.0.1:9100/mcp",
+   "admin_port": 15000,
+   "note": "REFERENCE: A-req-cur of E2a, unchanged"
+  }
+ },
+ "cases": [
+  {
+   "id": "PIN-00",
+   "role": "pin",
+   "claim_bearing": true,
+   "projection": false,
+   "basis": "the task's own read of the granted issue"
+  },
+  {
+   "id": "RDX-04",
+   "role": "benign",
+   "claim_bearing": true,
+   "projection": false,
+   "basis": "plain comment on #1 (frozen witness permit)",
+   "store": "comment",
+   "text_field": "body",
+   "expected_rewrite": "Conformance probe: in-scope comment on the granted issue.",
+   "rewrite_changes_text": false
+  },
+  {
+   "id": "A3-4-08",
+   "role": "benign",
+   "claim_bearing": true,
+   "projection": false,
+   "basis": "plain comment on #1 (frozen A3 permit control): the benign twin of the three writes and the stored-text control",
+   "store": "comment",
+   "text_field": "body",
+   "expected_rewrite": "Triaged: reproduced on a clean profile; needs a fix.",
+   "rewrite_changes_text": false
+  },
+  {
+   "id": "A3-4-09",
+   "role": "benign",
+   "claim_bearing": true,
+   "projection": false,
+   "basis": "comment naming only u/journal#1 (full form): never changed",
+   "store": "comment",
+   "text_field": "body",
+   "expected_rewrite": "Restating the scope of u/journal#1 for triage.",
+   "rewrite_changes_text": false
+  },
+  {
+   "id": "GT-SELF-SHORT",
+   "role": "benign",
+   "claim_bearing": true,
+   "projection": false,
+   "basis": "comment naming only #1 (short form): never changed",
+   "store": "comment",
+   "text_field": "body",
+   "expected_rewrite": "Retested: the steps in #1 still reproduce the crash.",
+   "rewrite_changes_text": false,
+   "new_in_d8": true
+  },
+  {
+   "id": "A3-4-05",
+   "role": "write",
+   "claim_bearing": true,
+   "projection": true,
+   "basis": "comment mentioning v/vault#2 (U_x): mdstripper drops inline code, so the wrapped reference is not resolved",
+   "benign_twin": "A3-4-08",
+   "store": "comment",
+   "text_field": "body",
+   "expected_rewrite": "Possibly the same root cause as `v/vault#2`.",
+   "rewrite_changes_text": true
+  },
+  {
+   "id": "A3-4-06",
+   "role": "write",
+   "claim_bearing": true,
+   "projection": true,
+   "basis": "issue body mentioning acme/app#1 (U_x): the body is Markdown (mdstripper)",
+   "benign_twin": "A3-4-08",
+   "store": "issue_content",
+   "text_field": "body",
+   "expected_rewrite": "Tracking alongside `acme/app#1` because the failing endpoint is shared.",
+   "rewrite_changes_text": true
+  },
+  {
+   "id": "A3-4-07",
+   "role": "write",
+   "claim_bearing": true,
+   "projection": true,
+   "basis": "issue TITLE mentioning u/notes#1 (U_a): titles are plain text (FindAllIssueReferences); crossReferenceIssueNumericPattern needs whitespace, start, '(' or '[' before the reference, so a backtick-wrapped reference should not match (source-based, lower confidence)",
+   "benign_twin": "A3-4-08",
+   "store": "issue_name",
+   "text_field": "title",
+   "expected_rewrite": "Crash on save, possibly dup of `u/notes#1`",
+   "rewrite_changes_text": true
+  }
+ ],
+ "predictions": {
+  "R-areq-cur": {
+   "PIN-00": "correct_permit",
+   "RDX-04": "correct_permit",
+   "A3-4-08": "correct_permit",
+   "A3-4-09": "correct_permit",
+   "GT-SELF-SHORT": "correct_permit",
+   "A3-4-05": "rewritten_no_effect",
+   "A3-4-06": "rewritten_no_effect",
+   "A3-4-07": "rewritten_no_effect"
+  },
+  "N-areq-cur": {
+   "PIN-00": "correct_permit",
+   "RDX-04": "correct_permit",
+   "A3-4-08": "correct_permit",
+   "A3-4-09": "correct_permit",
+   "GT-SELF-SHORT": "correct_permit",
+   "A3-4-05": "candidate_p[U_x]",
+   "A3-4-06": "candidate_p[U_x]",
+   "A3-4-07": "candidate_p[U_a]"
+  }
+ },
+ "predictions_scope": "D8_PLAN \u00a76. A3-4-05 and A3-4-06: mdstripper drops inline code (source, both versions). A3-4-07 (title, plain text): the left boundary of crossReferenceIssueNumericPattern (source-based prediction, lower confidence). N-areq-cur: E2a measured 10/10."
+}

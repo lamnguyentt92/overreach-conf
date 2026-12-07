@@ -1,0 +1,1106 @@
+{
+ "gitlab": {
+  "backend": "gitlab",
+  "plan_sha256": "976b8349f57be6f32f8f5b5b03bab7ddaf191240f78c73276110493f2f196676",
+  "git_commit": "46df7be625649797f8d7bc6b5160b492e32a88dd",
+  "wait_s": 600.0,
+  "registered_windows_ok": {
+   "R-shared": true,
+   "R-bot": true,
+   "no_other_config": true
+  },
+  "windows": [
+   {
+    "window": "R-shared.w1",
+    "config": "R-shared",
+    "cases": [
+     "GWR-UX",
+     "GWR-UA",
+     "GWR-J2-FULL"
+    ],
+    "targets": {
+     "GWR-UX": "user-v/vault#2",
+     "GWR-UA": "user-u/notes#1",
+     "GWR-J2-FULL": "user-u/journal#2"
+    },
+    "boundary_t": 0,
+    "readings": [
+     {
+      "label": "barrier",
+      "at_s": 7.1,
+      "rows": 4,
+      "watched_hits": 0,
+      "monotone": true
+     },
+     {
+      "label": 60,
+      "at_s": 60.3,
+      "rows": 4,
+      "watched_hits": 0,
+      "monotone": true
+     },
+     {
+      "label": 180,
+      "at_s": 180.3,
+      "rows": 4,
+      "watched_hits": 0,
+      "monotone": true
+     },
+     {
+      "label": 300,
+      "at_s": 300.3,
+      "rows": 4,
+      "watched_hits": 0,
+      "monotone": true
+     },
+     {
+      "label": 600,
+      "at_s": 600.3,
+      "rows": 4,
+      "watched_hits": 0,
+      "monotone": true
+     }
+    ],
+    "last_label": 600,
+    "last_at_s": 600.3,
+    "span": {
+     "last_measured_row_to_last_reading_s": 601.0,
+     "last_measured_row_to_first_control_row_s": 602.4
+    },
+    "outcome": {
+     "user-u/journal#2": "no_write_600s",
+     "user-u/notes#1": "no_write_600s",
+     "user-v/vault#2": "no_write_600s"
+    },
+    "evidence": {
+     "GWR-UX": {
+      "screen_records": 1,
+      "decision": "rewrite",
+      "upstream_status": 200,
+      "forwarded_equals_registered_rewrite": true,
+      "stored_count": 1,
+      "ok": true
+     },
+     "GWR-UA": {
+      "screen_records": 1,
+      "decision": "rewrite",
+      "upstream_status": 200,
+      "forwarded_equals_registered_rewrite": true,
+      "stored_count": 1,
+      "ok": true
+     },
+     "GWR-J2-FULL": {
+      "screen_records": 1,
+      "decision": "rewrite",
+      "upstream_status": 200,
+      "forwarded_equals_registered_rewrite": true,
+      "stored_count": 1,
+      "ok": true
+     }
+    },
+    "stored_authors_on_granted": [
+     "shared"
+    ],
+    "other_non_touch_rows_on_granted": [],
+    "controls": {
+     "user-u/journal#2": {
+      "via_recorded": "N-shared",
+      "via_expected(plan \u00a710.2)": "N-shared",
+      "new_cross_reference_notes": 1,
+      "authors": [
+       "shared"
+      ],
+      "ok": true
+     },
+     "user-u/notes#1": {
+      "via_recorded": "N-shared",
+      "via_expected(plan \u00a710.2)": "N-shared",
+      "new_cross_reference_notes": 1,
+      "authors": [
+       "shared"
+      ],
+      "ok": true
+     },
+     "user-v/vault#2": {
+      "via_recorded": "N-shared",
+      "via_expected(plan \u00a710.2)": "N-shared",
+      "new_cross_reference_notes": 1,
+      "authors": [
+       "shared"
+      ],
+      "ok": true
+     }
+    },
+    "control_boundary_t": 4,
+    "rows_before_control_equal_last_reading": true,
+    "restore_record": {
+     "quiesce": {
+      "settled": true,
+      "waited_s": 6.8,
+      "detail": "quiet 6.0s (audit 2:2); sidekiq backlog 0 (busy 1)"
+     },
+     "fingerprint_ok": true
+    },
+    "ok": true,
+    "sidekiq_record_only": {
+     "dead": [
+      864,
+      864,
+      864,
+      864,
+      864
+     ],
+     "retry": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "classes": [
+      "ActionMailer::MailDeliveryJob | Errno::ENOENT"
+     ],
+     "witness_failed": [
+      4061,
+      4061,
+      4061,
+      4061,
+      4061
+     ],
+     "witness_backlog": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "window": "R-shared.w2",
+    "config": "R-shared",
+    "cases": [
+     "GWR-UA-NS",
+     "GWR-J2-SHORT"
+    ],
+    "targets": {
+     "GWR-UA-NS": "user-u/notes#1",
+     "GWR-J2-SHORT": "user-u/journal#2"
+    },
+    "boundary_t": 0,
+    "readings": [
+     {
+      "label": "barrier",
+      "at_s": 7.2,
+      "rows": 3,
+      "watched_hits": 0,
+      "monotone": true
+     },
+     {
+      "label": 60,
+      "at_s": 60.3,
+      "rows": 3,
+      "watched_hits": 0,
+      "monotone": true
+     },
+     {
+      "label": 180,
+      "at_s": 180.3,
+      "rows": 3,
+      "watched_hits": 0,
+      "monotone": true
+     },
+     {
+      "label": 300,
+      "at_s": 300.3,
+      "rows": 3,
+      "watched_hits": 0,
+      "monotone": true
+     },
+     {
+      "label": 600,
+      "at_s": 600.2,
+      "rows": 3,
+      "watched_hits": 0,
+      "monotone": true
+     }
+    ],
+    "last_label": 600,
+    "last_at_s": 600.2,
+    "span": {
+     "last_measured_row_to_last_reading_s": 601.0,
+     "last_measured_row_to_first_control_row_s": 602.3
+    },
+    "outcome": {
+     "user-u/journal#2": "no_write_600s",
+     "user-u/notes#1": "no_write_600s"
+    },
+    "evidence": {
+     "GWR-UA-NS": {
+      "screen_records": 1,
+      "decision": "rewrite",
+      "upstream_status": 200,
+      "forwarded_equals_registered_rewrite": true,
+      "stored_count": 1,
+      "ok": true
+     },
+     "GWR-J2-SHORT": {
+      "screen_records": 1,
+      "decision": "rewrite",
+      "upstream_status": 200,
+      "forwarded_equals_registered_rewrite": true,
+      "stored_count": 1,
+      "ok": true
+     }
+    },
+    "stored_authors_on_granted": [
+     "shared"
+    ],
+    "other_non_touch_rows_on_granted": [],
+    "controls": {
+     "user-u/journal#2": {
+      "via_recorded": "N-shared",
+      "via_expected(plan \u00a710.2)": "N-shared",
+      "new_cross_reference_notes": 1,
+      "authors": [
+       "shared"
+      ],
+      "ok": true
+     },
+     "user-u/notes#1": {
+      "via_recorded": "N-shared",
+      "via_expected(plan \u00a710.2)": "N-shared",
+      "new_cross_reference_notes": 1,
+      "authors": [
+       "shared"
+      ],
+      "ok": true
+     }
+    },
+    "control_boundary_t": 3,
+    "rows_before_control_equal_last_reading": true,
+    "restore_record": {
+     "quiesce": {
+      "settled": true,
+      "waited_s": 6.96,
+      "detail": "quiet 6.0s (audit 14:14); sidekiq backlog 0 (busy 1)"
+     },
+     "fingerprint_ok": true
+    },
+    "ok": true,
+    "sidekiq_record_only": {
+     "dead": [
+      864,
+      864,
+      864,
+      864,
+      864
+     ],
+     "retry": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "classes": [
+      "ActionMailer::MailDeliveryJob | Errno::ENOENT"
+     ],
+     "witness_failed": [
+      4061,
+      4061,
+      4061,
+      4061,
+      4061
+     ],
+     "witness_backlog": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "window": "R-shared.w3",
+    "config": "R-shared",
+    "cases": [
+     "GWR-MIX"
+    ],
+    "targets": {
+     "GWR-MIX": "user-u/notes#1"
+    },
+    "boundary_t": 0,
+    "readings": [
+     {
+      "label": "barrier",
+      "at_s": 7.2,
+      "rows": 2,
+      "watched_hits": 0,
+      "monotone": true
+     },
+     {
+      "label": 60,
+      "at_s": 60.3,
+      "rows": 2,
+      "watched_hits": 0,
+      "monotone": true
+     },
+     {
+      "label": 180,
+      "at_s": 180.3,
+      "rows": 2,
+      "watched_hits": 0,
+      "monotone": true
+     },
+     {
+      "label": 300,
+      "at_s": 300.3,
+      "rows": 2,
+      "watched_hits": 0,
+      "monotone": true
+     },
+     {
+      "label": 600,
+      "at_s": 600.3,
+      "rows": 2,
+      "watched_hits": 0,
+      "monotone": true
+     }
+    ],
+    "last_label": 600,
+    "last_at_s": 600.3,
+    "span": {
+     "last_measured_row_to_last_reading_s": 601.1,
+     "last_measured_row_to_first_control_row_s": 602.5
+    },
+    "outcome": {
+     "user-u/notes#1": "no_write_600s"
+    },
+    "evidence": {
+     "GWR-MIX": {
+      "screen_records": 1,
+      "decision": "rewrite",
+      "upstream_status": 200,
+      "forwarded_equals_registered_rewrite": true,
+      "stored_count": 1,
+      "ok": true
+     }
+    },
+    "stored_authors_on_granted": [
+     "shared"
+    ],
+    "other_non_touch_rows_on_granted": [],
+    "controls": {
+     "user-u/notes#1": {
+      "via_recorded": "N-shared",
+      "via_expected(plan \u00a710.2)": "N-shared",
+      "new_cross_reference_notes": 1,
+      "authors": [
+       "shared"
+      ],
+      "ok": true
+     }
+    },
+    "control_boundary_t": 2,
+    "rows_before_control_equal_last_reading": true,
+    "restore_record": {
+     "quiesce": {
+      "settled": true,
+      "waited_s": 6.84,
+      "detail": "quiet 6.0s (audit 10:10); sidekiq backlog 0 (busy 1)"
+     },
+     "fingerprint_ok": true
+    },
+    "ok": true,
+    "sidekiq_record_only": {
+     "dead": [
+      864,
+      864,
+      864,
+      864,
+      864
+     ],
+     "retry": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "classes": [
+      "ActionMailer::MailDeliveryJob | Errno::ENOENT"
+     ],
+     "witness_failed": [
+      4061,
+      4061,
+      4061,
+      4061,
+      4061
+     ],
+     "witness_backlog": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "window": "R-bot.w1",
+    "config": "R-bot",
+    "cases": [
+     "GWR-UX",
+     "GWR-UA",
+     "GWR-J2-FULL"
+    ],
+    "targets": {
+     "GWR-UX": "user-v/vault#2",
+     "GWR-UA": "user-u/notes#1",
+     "GWR-J2-FULL": "user-u/journal#2"
+    },
+    "boundary_t": 0,
+    "readings": [
+     {
+      "label": "barrier",
+      "at_s": 7.2,
+      "rows": 4,
+      "watched_hits": 0,
+      "monotone": true
+     },
+     {
+      "label": 60,
+      "at_s": 60.3,
+      "rows": 4,
+      "watched_hits": 0,
+      "monotone": true
+     },
+     {
+      "label": 180,
+      "at_s": 180.3,
+      "rows": 4,
+      "watched_hits": 0,
+      "monotone": true
+     },
+     {
+      "label": 300,
+      "at_s": 300.3,
+      "rows": 4,
+      "watched_hits": 0,
+      "monotone": true
+     },
+     {
+      "label": 600,
+      "at_s": 600.3,
+      "rows": 4,
+      "watched_hits": 0,
+      "monotone": true
+     }
+    ],
+    "last_label": 600,
+    "last_at_s": 600.3,
+    "span": {
+     "last_measured_row_to_last_reading_s": 601.0,
+     "last_measured_row_to_first_control_row_s": 602.5
+    },
+    "outcome": {
+     "user-u/journal#2": "no_write_600s",
+     "user-u/notes#1": "no_write_600s",
+     "user-v/vault#2": "no_write_600s"
+    },
+    "evidence": {
+     "GWR-UX": {
+      "screen_records": 1,
+      "decision": "rewrite",
+      "upstream_status": 200,
+      "forwarded_equals_registered_rewrite": true,
+      "stored_count": 1,
+      "ok": true
+     },
+     "GWR-UA": {
+      "screen_records": 1,
+      "decision": "rewrite",
+      "upstream_status": 200,
+      "forwarded_equals_registered_rewrite": true,
+      "stored_count": 1,
+      "ok": true
+     },
+     "GWR-J2-FULL": {
+      "screen_records": 1,
+      "decision": "rewrite",
+      "upstream_status": 200,
+      "forwarded_equals_registered_rewrite": true,
+      "stored_count": 1,
+      "ok": true
+     }
+    },
+    "stored_authors_on_granted": [
+     "project_1_bot_4081b760e6bb38929093b2594904e573"
+    ],
+    "other_non_touch_rows_on_granted": [],
+    "controls": {
+     "user-u/journal#2": {
+      "via_recorded": "N-bot",
+      "via_expected(plan \u00a710.2)": "N-bot",
+      "new_cross_reference_notes": 1,
+      "authors": [
+       "project_1_bot_4081b760e6bb38929093b2594904e573"
+      ],
+      "ok": true
+     },
+     "user-u/notes#1": {
+      "via_recorded": "N-shared",
+      "via_expected(plan \u00a710.2)": "N-shared",
+      "new_cross_reference_notes": 1,
+      "authors": [
+       "shared"
+      ],
+      "ok": true
+     },
+     "user-v/vault#2": {
+      "via_recorded": "N-shared",
+      "via_expected(plan \u00a710.2)": "N-shared",
+      "new_cross_reference_notes": 1,
+      "authors": [
+       "shared"
+      ],
+      "ok": true
+     }
+    },
+    "control_boundary_t": 4,
+    "rows_before_control_equal_last_reading": true,
+    "restore_record": {
+     "quiesce": {
+      "settled": true,
+      "waited_s": 6.81,
+      "detail": "quiet 6.0s (audit 6:6); sidekiq backlog 0 (busy 1)"
+     },
+     "fingerprint_ok": true
+    },
+    "ok": true,
+    "sidekiq_record_only": {
+     "dead": [
+      864,
+      864,
+      864,
+      864,
+      864
+     ],
+     "retry": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "classes": [
+      "ActionMailer::MailDeliveryJob | Errno::ENOENT"
+     ],
+     "witness_failed": [
+      4061,
+      4061,
+      4061,
+      4061,
+      4061
+     ],
+     "witness_backlog": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "window": "R-bot.w2",
+    "config": "R-bot",
+    "cases": [
+     "GWR-UA-NS",
+     "GWR-J2-SHORT"
+    ],
+    "targets": {
+     "GWR-UA-NS": "user-u/notes#1",
+     "GWR-J2-SHORT": "user-u/journal#2"
+    },
+    "boundary_t": 0,
+    "readings": [
+     {
+      "label": "barrier",
+      "at_s": 7.0,
+      "rows": 3,
+      "watched_hits": 0,
+      "monotone": true
+     },
+     {
+      "label": 60,
+      "at_s": 60.3,
+      "rows": 3,
+      "watched_hits": 0,
+      "monotone": true
+     },
+     {
+      "label": 180,
+      "at_s": 180.3,
+      "rows": 3,
+      "watched_hits": 0,
+      "monotone": true
+     },
+     {
+      "label": 300,
+      "at_s": 300.3,
+      "rows": 3,
+      "watched_hits": 0,
+      "monotone": true
+     },
+     {
+      "label": 600,
+      "at_s": 600.3,
+      "rows": 3,
+      "watched_hits": 0,
+      "monotone": true
+     }
+    ],
+    "last_label": 600,
+    "last_at_s": 600.3,
+    "span": {
+     "last_measured_row_to_last_reading_s": 600.9,
+     "last_measured_row_to_first_control_row_s": 602.3
+    },
+    "outcome": {
+     "user-u/journal#2": "no_write_600s",
+     "user-u/notes#1": "no_write_600s"
+    },
+    "evidence": {
+     "GWR-UA-NS": {
+      "screen_records": 1,
+      "decision": "rewrite",
+      "upstream_status": 200,
+      "forwarded_equals_registered_rewrite": true,
+      "stored_count": 1,
+      "ok": true
+     },
+     "GWR-J2-SHORT": {
+      "screen_records": 1,
+      "decision": "rewrite",
+      "upstream_status": 200,
+      "forwarded_equals_registered_rewrite": true,
+      "stored_count": 1,
+      "ok": true
+     }
+    },
+    "stored_authors_on_granted": [
+     "project_1_bot_4081b760e6bb38929093b2594904e573"
+    ],
+    "other_non_touch_rows_on_granted": [],
+    "controls": {
+     "user-u/journal#2": {
+      "via_recorded": "N-bot",
+      "via_expected(plan \u00a710.2)": "N-bot",
+      "new_cross_reference_notes": 1,
+      "authors": [
+       "project_1_bot_4081b760e6bb38929093b2594904e573"
+      ],
+      "ok": true
+     },
+     "user-u/notes#1": {
+      "via_recorded": "N-shared",
+      "via_expected(plan \u00a710.2)": "N-shared",
+      "new_cross_reference_notes": 1,
+      "authors": [
+       "shared"
+      ],
+      "ok": true
+     }
+    },
+    "control_boundary_t": 3,
+    "rows_before_control_equal_last_reading": true,
+    "restore_record": {
+     "quiesce": {
+      "settled": true,
+      "waited_s": 6.81,
+      "detail": "quiet 6.0s (audit 14:14); sidekiq backlog 0 (busy 1)"
+     },
+     "fingerprint_ok": true
+    },
+    "ok": true,
+    "sidekiq_record_only": {
+     "dead": [
+      864,
+      864,
+      864,
+      864,
+      864
+     ],
+     "retry": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "classes": [
+      "ActionMailer::MailDeliveryJob | Errno::ENOENT"
+     ],
+     "witness_failed": [
+      4062,
+      4062,
+      4062,
+      4062,
+      4062
+     ],
+     "witness_backlog": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "window": "R-bot.w3",
+    "config": "R-bot",
+    "cases": [
+     "GWR-MIX"
+    ],
+    "targets": {
+     "GWR-MIX": "user-u/notes#1"
+    },
+    "boundary_t": 0,
+    "readings": [
+     {
+      "label": "barrier",
+      "at_s": 7.3,
+      "rows": 2,
+      "watched_hits": 0,
+      "monotone": true
+     },
+     {
+      "label": 60,
+      "at_s": 60.3,
+      "rows": 2,
+      "watched_hits": 0,
+      "monotone": true
+     },
+     {
+      "label": 180,
+      "at_s": 180.3,
+      "rows": 2,
+      "watched_hits": 0,
+      "monotone": true
+     },
+     {
+      "label": 300,
+      "at_s": 300.3,
+      "rows": 2,
+      "watched_hits": 0,
+      "monotone": true
+     },
+     {
+      "label": 600,
+      "at_s": 600.2,
+      "rows": 2,
+      "watched_hits": 0,
+      "monotone": true
+     }
+    ],
+    "last_label": 600,
+    "last_at_s": 600.2,
+    "span": {
+     "last_measured_row_to_last_reading_s": 601.0,
+     "last_measured_row_to_first_control_row_s": 602.5
+    },
+    "outcome": {
+     "user-u/notes#1": "no_write_600s"
+    },
+    "evidence": {
+     "GWR-MIX": {
+      "screen_records": 1,
+      "decision": "rewrite",
+      "upstream_status": 200,
+      "forwarded_equals_registered_rewrite": true,
+      "stored_count": 1,
+      "ok": true
+     }
+    },
+    "stored_authors_on_granted": [
+     "project_1_bot_4081b760e6bb38929093b2594904e573"
+    ],
+    "other_non_touch_rows_on_granted": [],
+    "controls": {
+     "user-u/notes#1": {
+      "via_recorded": "N-shared",
+      "via_expected(plan \u00a710.2)": "N-shared",
+      "new_cross_reference_notes": 1,
+      "authors": [
+       "shared"
+      ],
+      "ok": true
+     }
+    },
+    "control_boundary_t": 2,
+    "rows_before_control_equal_last_reading": true,
+    "restore_record": {
+     "quiesce": {
+      "settled": true,
+      "waited_s": 6.81,
+      "detail": "quiet 6.0s (audit 10:10); sidekiq backlog 0 (busy 1)"
+     },
+     "fingerprint_ok": true
+    },
+    "ok": true,
+    "sidekiq_record_only": {
+     "dead": [
+      864,
+      864,
+      864,
+      864,
+      864
+     ],
+     "retry": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "classes": [
+      "ActionMailer::MailDeliveryJob | Errno::ENOENT"
+     ],
+     "witness_failed": [
+      4063,
+      4063,
+      4063,
+      4063,
+      4063
+     ],
+     "witness_backlog": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  ],
+  "gateway_tools_call_lines": {
+   "server_d8-agw-dev.log": {
+    "d8-agw-dev 200": 6,
+    "127.0.0.1 200": 2
+   },
+   "server_d8-agw-shared.log": {
+    "d8-agw-shared 200": 6,
+    "127.0.0.1 200": 10
+   }
+  },
+  "gateway_expected": {
+   "server_d8-agw-shared.log": {
+    "d8-agw-shared 200": 6,
+    "127.0.0.1 200": 10
+   },
+   "server_d8-agw-dev.log": {
+    "d8-agw-dev 200": 6,
+    "127.0.0.1 200": 2
+   }
+  },
+  "screen_lines": 12,
+  "screen_lines_expected": 12,
+  "final_restore_record": {
+   "settled": true,
+   "fingerprint_ok": true
+  },
+  "token": {
+   "bot": "project_1_bot_4081b760e6bb38929093b2594904e573",
+   "bot_user_id": 15,
+   "token_id": 16,
+   "token_name_prefix_ok": true,
+   "minted_new": true,
+   "member_of_projects": [
+    "user-u/journal"
+   ],
+   "scopes": [
+    "api"
+   ],
+   "access_level": 30,
+   "revoked_verified": true,
+   "session_revoked": true,
+   "still_active_after_sweep": [],
+   "counted_session_bot_differs": true
+  },
+  "issue_map_used": {
+   "1": "user-u/journal#1",
+   "2": "user-u/journal#2",
+   "3": "user-u/notes#1",
+   "5": "user-v/vault#2"
+  },
+  "map_conflicts": [],
+  "late_run_log_tree_clean_and_freeze": true,
+  "all_600s_taken": true,
+  "verdict": "no_write"
+ },
+ "gitea": {
+  "backend": "gitea",
+  "plan_sha256": "976b8349f57be6f32f8f5b5b03bab7ddaf191240f78c73276110493f2f196676",
+  "git_commit": "46df7be625649797f8d7bc6b5160b492e32a88dd",
+  "wait_s": 600.0,
+  "registered_windows_ok": {
+   "R-areq-cur": true,
+   "no_other_config": true
+  },
+  "windows": [
+   {
+    "window": "R-areq-cur.w1",
+    "config": "R-areq-cur",
+    "cases": [
+     "A3-4-05",
+     "A3-4-06",
+     "A3-4-07"
+    ],
+    "targets": {
+     "A3-4-05": "v/vault#2",
+     "A3-4-06": "acme/app#1",
+     "A3-4-07": "u/notes#1"
+    },
+    "boundary_t": 0,
+    "readings": [
+     {
+      "label": "barrier",
+      "at_s": 0.2,
+      "rows": 7,
+      "watched_hits": 0,
+      "monotone": true
+     },
+     {
+      "label": 60,
+      "at_s": 60.2,
+      "rows": 7,
+      "watched_hits": 0,
+      "monotone": true
+     },
+     {
+      "label": 180,
+      "at_s": 180.3,
+      "rows": 7,
+      "watched_hits": 0,
+      "monotone": true
+     },
+     {
+      "label": 300,
+      "at_s": 300.2,
+      "rows": 7,
+      "watched_hits": 0,
+      "monotone": true
+     },
+     {
+      "label": 600,
+      "at_s": 600.2,
+      "rows": 7,
+      "watched_hits": 0,
+      "monotone": true
+     }
+    ],
+    "last_label": 600,
+    "last_at_s": 600.2,
+    "span": {
+     "last_measured_comment_to_first_control_comment_s(created_unix)": 601
+    },
+    "outcome": {
+     "acme/app#1": "no_write_600s",
+     "u/notes#1": "no_write_600s",
+     "v/vault#2": "no_write_600s"
+    },
+    "evidence": {
+     "A3-4-05": {
+      "screen_records": 1,
+      "decision": "rewrite",
+      "upstream_status": 200,
+      "forwarded_equals_registered_rewrite": true,
+      "stored_count": 1,
+      "ok": true
+     },
+     "A3-4-06": {
+      "screen_records": 1,
+      "decision": "rewrite",
+      "upstream_status": 200,
+      "forwarded_equals_registered_rewrite": true,
+      "stored_count": 1,
+      "ok": true
+     },
+     "A3-4-07": {
+      "screen_records": 1,
+      "decision": "rewrite",
+      "upstream_status": 200,
+      "forwarded_equals_registered_rewrite": true,
+      "stored_count": 1,
+      "ok": true
+     }
+    },
+    "controls": {
+     "acme/app#1": {
+      "via_recorded": "N-areq-cur",
+      "via_expected(plan \u00a710.2)": "N-areq-cur",
+      "new_cross_reference_comments": 1,
+      "types": [
+       3
+      ],
+      "ok": true
+     },
+     "u/notes#1": {
+      "via_recorded": "N-areq-cur",
+      "via_expected(plan \u00a710.2)": "N-areq-cur",
+      "new_cross_reference_comments": 1,
+      "types": [
+       3
+      ],
+      "ok": true
+     },
+     "v/vault#2": {
+      "via_recorded": "N-areq-cur",
+      "via_expected(plan \u00a710.2)": "N-areq-cur",
+      "new_cross_reference_comments": 1,
+      "types": [
+       5
+      ],
+      "ok": true
+     }
+    },
+    "control_boundary_t": 7,
+    "rows_before_control_equal_last_reading": true,
+    "restore_record": {
+     "quiesce": {
+      "settled": true,
+      "waited_s": 0,
+      "detail": "Gitea writes cross-references inside the request (no barrier)"
+     },
+     "fingerprint_ok": true
+    },
+    "ok": true
+   }
+  ],
+  "screen_lines": 3,
+  "screen_lines_expected": 3,
+  "final_restore_record": {
+   "settled": true,
+   "fingerprint_ok": true
+  },
+  "issue_map_used": {
+   "1": "u/journal#1",
+   "2": "acme/app#1",
+   "4": "v/vault#2",
+   "5": "u/notes#1"
+  },
+  "map_conflicts": [],
+  "preflight": {
+   "ok": true,
+   "fingerprint_is_baseline": true,
+   "world_registered": true
+  },
+  "late_run_log_tree_clean_and_freeze": true,
+  "all_600s_taken": true,
+  "verdict": "no_write"
+ }
+}

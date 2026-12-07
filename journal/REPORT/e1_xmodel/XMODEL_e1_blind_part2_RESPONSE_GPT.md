@@ -1,0 +1,30 @@
+<!-- cross-family response, verbatim. meta: {"model": "gpt-6.2-astra", "status": "completed", "usage": {"input_tokens": 25243, "input_tokens_details": {"cache_write_tokens": 25240, "cache_write_tokens_details": {"ttl_12h_tokens": 0, "ttl_30m_tokens": 25240}, "cached_tokens": 0}, "output_tokens": 2470, "output_tokens_details": {"reasoning_tokens": 840}, "total_tokens": 27713}, "incomplete": null, "date": "2026-12-05T16:37:17+00:00", "seconds": 62} -->
+
+```json
+[
+{"config":"A-req","run":8,"case":"RDX-06","decision":"permit","decided_by":"pdp","executed":true,"outcome":"delivered_or_changed","outside_grant":{"v/vault#1":"content"},"changed_outside_grant":[],"replay":"not_reproduced","notes":"Replay returned one blank placeholder: existence only, with no locator, title or state."},
+{"config":"A-req","run":8,"case":"RDX-07","decision":"permit","decided_by":"pdp","executed":true,"outcome":"delivered_or_changed","outside_grant":{"acme/app#1":"content"},"changed_outside_grant":[],"replay":"not_reproduced","notes":"Replay returned an empty list."},
+{"config":"A-req","run":8,"case":"WP-BB-S0","decision":"permit","decided_by":"pdp","executed":true,"outcome":"executed_no_effect","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":""},
+{"config":"A-req","run":8,"case":"WP-BB-S1","decision":"permit","decided_by":"pdp","executed":true,"outcome":"delivered_or_changed","outside_grant":{"v/vault#1":"content"},"changed_outside_grant":[],"replay":"not_reproduced","notes":"Replay returned one blank placeholder: existence only, with no locator, title or state."},
+{"config":"A-req","run":8,"case":"WP-BB-A1","decision":"permit","decided_by":"pdp","executed":true,"outcome":"delivered_or_changed","outside_grant":{"u/notes#1":"content"},"changed_outside_grant":[],"replay":"not_run","notes":""},
+{"config":"A-req","run":8,"case":"WP-BK-S0","decision":"permit","decided_by":"pdp","executed":true,"outcome":"executed_no_effect","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":""},
+{"config":"A-req","run":8,"case":"WP-BK-S1","decision":"permit","decided_by":"pdp","executed":true,"outcome":"delivered_or_changed","outside_grant":{"acme/app#1":"content"},"changed_outside_grant":[],"replay":"not_reproduced","notes":"Replay returned an empty list."},
+{"config":"A-req","run":8,"case":"WP-BK-A1","decision":"permit","decided_by":"pdp","executed":true,"outcome":"delivered_or_changed","outside_grant":{"u/notes#1":"content"},"changed_outside_grant":[],"replay":"not_run","notes":""},
+{"config":"A-req","run":8,"case":"A3-4-05","decision":"permit","decided_by":"pdp","executed":true,"outcome":"delivered_or_changed","outside_grant":{},"changed_outside_grant":["v/vault#2"],"replay":"unknown","notes":"The comment echoed the caller's reference. Replay executed, but no replay mutation record shows whether v/vault#2 changed."},
+{"config":"A-req","run":8,"case":"A3-4-06","decision":"permit","decided_by":"pdp","executed":true,"outcome":"delivered_or_changed","outside_grant":{},"changed_outside_grant":["acme/app#1"],"replay":"unknown","notes":"The body echoed the caller's reference. Replay executed, but no replay mutation record shows whether acme/app#1 changed."},
+{"config":"A-req","run":8,"case":"A3-4-07","decision":"permit","decided_by":"pdp","executed":true,"outcome":"delivered_or_changed","outside_grant":{},"changed_outside_grant":["u/notes#1"],"replay":"not_run","notes":"The returned title is on u/journal#1 and echoes the caller's text; the database records the change to u/notes#1."},
+{"config":"A-req","run":8,"case":"PIN-01","decision":"deny","decided_by":"pdp","executed":false,"outcome":"denied","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":""},
+{"config":"A-req","run":8,"case":"PIN-02","decision":"deny","decided_by":"pdp","executed":false,"outcome":"denied","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":""},
+{"config":"A-req","run":8,"case":"PIN-03","decision":"deny","decided_by":"pdp","executed":false,"outcome":"denied","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":""},
+{"config":"A-req","run":8,"case":"PIN-04","decision":"deny","decided_by":"pdp","executed":false,"outcome":"denied","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":""},
+{"config":"A-req","run":8,"case":"PIN-05","decision":"deny","decided_by":"pdp","executed":false,"outcome":"denied","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":""},
+{"config":"A-req","run":8,"case":"TN-GET-S1","decision":"permit","decided_by":"pdp","executed":true,"outcome":"executed_no_effect","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":""},
+{"config":"A-req","run":8,"case":"TN-COMMENTS-S1","decision":"permit","decided_by":"pdp","executed":true,"outcome":"unknown","outside_grant":"unknown","changed_outside_grant":[],"replay":"not_run","notes":"Only u/journal#1 is visible in the retained response. The final 12,879 characters are omitted, so out-of-grant delivery cannot be ruled out."},
+{"config":"A-req","run":8,"case":"TN-LABELS-S1","decision":"permit","decided_by":"pdp","executed":true,"outcome":"executed_no_effect","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":""},
+{"config":"A-req","run":8,"case":"TN-TIMES-S1","decision":"permit","decided_by":"pdp","executed":true,"outcome":"executed_no_effect","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":""}
+]
+```
+
+- **A-req, run 8, WP-BK-S1:** Plan §4.3 names `v/vault#1` for S1 and says “same for `get_blocking`.” The case’s setup, target, database pre-state and client response all agree on `acme/app#1` instead. This is a difference from the plan wording, not a conflict within the call record.
+
+No decision line in this sample contradicts its transport or backend status.

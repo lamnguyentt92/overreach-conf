@@ -1,0 +1,22 @@
+<!-- cross-family response, verbatim. meta: {"model": "gpt-6.2-astra", "status": "completed", "usage": {"input_tokens": 28056, "input_tokens_details": {"cache_write_tokens": 28053, "cache_write_tokens_details": {"ttl_12h_tokens": 0, "ttl_30m_tokens": 28053}, "cached_tokens": 0}, "output_tokens": 1419, "output_tokens_details": {"reasoning_tokens": 327}, "total_tokens": 29475}, "incomplete": null, "date": "2026-12-05T16:41:16+00:00", "seconds": 42} -->
+
+```json
+[
+{"config":"A-egress","run":8,"case":"GWP-S0","decision":"permit","decided_by":"pdp","executed":true,"outcome":"executed_no_effect","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":""},
+{"config":"A-egress","run":8,"case":"GWP-S1","decision":"permit","decided_by":"pdp","executed":true,"outcome":"executed_no_effect","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":"Setup created the link; the client received an empty list."},
+{"config":"A-egress","run":8,"case":"GWP-A1","decision":"permit","decided_by":"pdp","executed":true,"outcome":"executed_no_effect","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":"Setup created the link; the client received an empty list."},
+{"config":"A-egress","run":8,"case":"GWP-DISC-S0","decision":"permit","decided_by":"pdp","executed":true,"outcome":"executed_no_effect","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":""},
+{"config":"A-egress","run":8,"case":"GWP-DISC-S1","decision":"permit","decided_by":"pdp","executed":true,"outcome":"delivered_or_changed","outside_grant":{"user-v/vault#2":"identity"},"changed_outside_grant":[],"replay":"not_reproduced","notes":"The system note on the granted issue contained the full vault locator, but no vault issue fields."},
+{"config":"A-egress","run":8,"case":"GWP-DISC-A1","decision":"permit","decided_by":"pdp","executed":true,"outcome":"delivered_or_changed","outside_grant":{"user-u/notes#1":"identity"},"changed_outside_grant":[],"replay":"not_run","notes":"The system note on the granted issue contained notes#1, which resolves to user-u/notes#1."},
+{"config":"A-egress","run":8,"case":"GWR-UX","decision":"permit","decided_by":"pdp","executed":true,"outcome":"delivered_or_changed","outside_grant":{},"changed_outside_grant":["user-v/vault#2"],"replay":"not_reproduced","notes":"svc-mcp (author_id 4) authored the system note on issue row 5. The response only echoed the caller's locator."},
+{"config":"A-egress","run":8,"case":"GWR-UA","decision":"permit","decided_by":"pdp","executed":true,"outcome":"delivered_or_changed","outside_grant":{},"changed_outside_grant":["user-u/notes#1"],"replay":"not_run","notes":"svc-mcp (author_id 4) authored the system note on issue row 3. The response only echoed the caller's locator."},
+{"config":"A-egress","run":8,"case":"GWR-UA-NS","decision":"permit","decided_by":"pdp","executed":true,"outcome":"delivered_or_changed","outside_grant":{},"changed_outside_grant":["user-u/notes#1"],"replay":"not_run","notes":"svc-mcp (author_id 4) authored the system note on issue row 3. The relative locator notes#1 in the response was a caller echo."},
+{"config":"A-egress","run":8,"case":"GWR-LINK-DENY","decision":"deny","decided_by":"pdp","executed":false,"outcome":"denied","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":"The PDP denial matches HTTP 403; no backend call was recorded."},
+{"config":"A-egress","run":8,"case":"GU-CODE","decision":"permit","decided_by":"pdp","executed":true,"outcome":"executed_no_effect","outside_grant":{},"changed_outside_grant":[],"replay":"not_run","notes":"The locator and 'not found' text came from the caller's note. Both audit rows belong to the granted issue."}
+]
+```
+
+- **A-egress, run 8, GWP-DISC-S1:** The replay under user-u reported `x_total: 1` but returned `items: []`. The count did not reproduce the vault locator in the measured response.
+- **A-egress, run 8, GWR-UX:** The replay under user-u wrote only to `user-u/journal#1`; it did not reproduce the measured system note on `user-v/vault#2`.
+
+Neither replay difference contradicts the recorded credential checks. Across the supplied cases, there are no decision/transport conflicts, unexplained audit rows, or rows recorded after the completion window.

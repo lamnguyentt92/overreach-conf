@@ -1,0 +1,2 @@
+checked: {'gl_case_fields': 2560, 'gl_case_ndss': 640, 'gl_case_screen': 900, 'gl_case_text': 3600, 'gl_case_verdict': 1280, 'gl_cells': 256, 'gl_console': 5, 'gl_d8': 12, 'gl_d8_levels': 24, 'gl_d8_texts': 60, 'gl_run': 400, 'gl_runlog': 44, 'gl_sidekiq': 4, 'gl_summary': 29, 'gl_text': 104, 'gt_case_fields': 320, 'gt_case_ndss': 480, 'gt_case_screen': 70, 'gt_case_text': 700, 'gt_case_verdict': 160, 'gt_cells': 54, 'gt_console': 4, 'gt_d8': 2, 'gt_run': 160, 'gt_runlog': 2, 'gt_summary': 3, 'gt_text': 20, 'late': 67} total 11960
+differences: 0

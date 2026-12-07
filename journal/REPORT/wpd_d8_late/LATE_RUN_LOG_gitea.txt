@@ -1,0 +1,15 @@
+# WP-D D8 (Gitea half) — mode late, K=1 (2026-12-06T05:24:05Z) 
+# commit 46df7be625649797f8d7bc6b5160b492e32a88dd; main checkout /root/overreach
+  D8 freeze: OK; tree clean
+  NDSS freeze: FREEZE CHECK OK (176 files match prereg/FREEZE.lock)
+  vm-c GitLab stack: stopped (not removed; restart it with RUN_GUIDE_vi.md section B5 when D8 is done)
+RESULT d8-gitea-seed-check: OK fingerprint = baseline (E2a world verified; Gitea 28.4.0; baseline 3fefb40b310289f19fedb6f91879fd9f)
+ Container oj-d8-rw-gt Creating 
+ Container oj-d8-rw-gt Created 
+ Container oj-d8-rw-gt Starting 
+ Container oj-d8-rw-gt Started 
+ready http://127.0.0.1:9100/mcp after 1 attempt(s)
+ready http://127.0.0.1:9161/mcp after 2 attempt(s)
+RESULT d8-late gitea R-areq-cur.w1: ok v/vault#2=no_write_600s acme/app#1=no_write_600s u/notes#1=no_write_600s
+RESULT d8-late gitea: no_write (windows ok 1/1; final restore OK)
+RESULT d8-gitea-restore: OK fingerprint = baseline

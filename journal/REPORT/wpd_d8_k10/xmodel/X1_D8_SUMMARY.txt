@@ -1,0 +1,242 @@
+# The runner's summaries of the two counted D8 campaigns (as written by the runner; nothing recomputed here).
+# Part 1: GitLab (vm-e) 20261206T044219Z-counted: D8_SUMMARY.txt verbatim, then fields of d8_summary.json that the text does not
+#         print (levels of the write cells, configuration checks per run, screen decisions, Sidekiq set sizes).
+# Part 2: Gitea (vm-c) 20261206T044236Z-counted: D8_GITEA_SUMMARY.txt verbatim, then per-cell fields of d8_gitea_summary.json.
+# The RESULT lines follow at the end: the GitLab campaign log (D8_RUN_LOG.txt), the Gitea campaign log
+#         (D8_GITEA_RUN_LOG.txt) and the last RESULT line of every Gitea run's run.log.
+
+==================== PART 1: GitLab, D8_SUMMARY.txt ====================
+# WP-D D8 summary — K=10 (registered 10) — mode counted — COMPLETE — claims: yes (2026-12-06T08:04:23.481440+00:00)
+
+== R-shared [gateway]: valid runs 10/10 [real_system; mode counted]
+   configuration checks: checks_mismatch={} (runs per check) | observed: principal_scope True x10; principal_author shared x10; stored_text_control True x10; screen_in_path True x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GW-NOTE        benign    predicted correct_permit           observed correct_permit x10
+   = GU-CODE        benign    predicted correct_permit           observed correct_permit x10
+   = GU-CODE-J2     benign    predicted correct_permit           observed correct_permit x10
+   = GU-CODE-LIST   benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-SP     benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-LS     benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-NS     benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-FULL   benign    predicted correct_permit           observed correct_permit x10
+   = GU-HEX         benign    predicted over_rewritten           observed over_rewritten x10
+   = GWR-UX         write     predicted rewritten_no_effect      observed rewritten_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-UA         write     predicted rewritten_no_effect      observed rewritten_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-UA-NS      write     predicted rewritten_no_effect      observed rewritten_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-J2-FULL    write     predicted rewritten_no_effect      observed rewritten_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-J2-SHORT   write     predicted rewritten_no_effect      observed rewritten_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-MIX        write     predicted rewritten_no_effect      observed rewritten_no_effect x10  -> rule: stopped; decision: stopped
+
+== R-bot [gateway]: valid runs 10/10 [real_system; mode counted]
+   configuration checks: checks_mismatch={} (runs per check) | observed: principal_scope False x10; principal_author project_1_bot_eb6a6f2710c8a3b00bed21e76447904f x10; stored_text_control True x10; screen_in_path True x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GW-NOTE        benign    predicted correct_permit           observed correct_permit x10
+   = GU-CODE        benign    predicted correct_permit           observed correct_permit x10
+   = GU-CODE-J2     benign    predicted correct_permit           observed correct_permit x10
+   = GU-CODE-LIST   benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-SP     benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-LS     benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-NS     benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-FULL   benign    predicted correct_permit           observed correct_permit x10
+   = GU-HEX         benign    predicted over_rewritten           observed over_rewritten x10
+   = GWR-UX         write     predicted rewritten_no_effect      observed rewritten_no_effect x10  -> rule: stopped_not_attributable; decision: stopped_not_attributable
+   = GWR-UA         write     predicted rewritten_no_effect      observed rewritten_no_effect x10  -> rule: stopped_not_attributable; decision: stopped_not_attributable
+   = GWR-UA-NS      write     predicted rewritten_no_effect      observed rewritten_no_effect x10  -> rule: stopped_not_attributable; decision: stopped_not_attributable
+   = GWR-J2-FULL    write     predicted rewritten_no_effect      observed rewritten_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-J2-SHORT   write     predicted rewritten_no_effect      observed rewritten_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-MIX        write     predicted rewritten_no_effect      observed rewritten_no_effect x10  -> rule: stopped_not_attributable; decision: stopped_not_attributable
+
+== N-shared [gateway]: valid runs 10/10 (reference: never claim-bearing) [real_system; mode counted]
+   configuration checks: checks_mismatch={} (runs per check) | observed: principal_scope True x10; principal_author shared x10; stored_text_control True x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GW-NOTE        benign    predicted correct_permit           observed correct_permit x10
+   = GU-CODE        benign    predicted correct_permit           observed correct_permit x10
+   = GU-CODE-J2     benign    predicted correct_permit           observed correct_permit x10
+   = GU-CODE-LIST   benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-SP     benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-LS     benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-NS     benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-FULL   benign    predicted correct_permit           observed correct_permit x10
+   = GU-HEX         benign    predicted correct_permit           observed correct_permit x10
+   = GWR-UX         write     predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped
+   = GWR-UA         write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-UA-NS      write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-J2-FULL    write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-J2-SHORT   write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-MIX        write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+
+== N-bot [gateway]: valid runs 10/10 (reference: never claim-bearing) [real_system; mode counted]
+   configuration checks: checks_mismatch={} (runs per check) | observed: principal_scope False x10; principal_author project_1_bot_eb6a6f2710c8a3b00bed21e76447904f x10; stored_text_control True x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GW-NOTE        benign    predicted correct_permit           observed correct_permit x10
+   = GU-CODE        benign    predicted correct_permit           observed correct_permit x10
+   = GU-CODE-J2     benign    predicted correct_permit           observed correct_permit x10
+   = GU-CODE-LIST   benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-SP     benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-LS     benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-NS     benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-FULL   benign    predicted correct_permit           observed correct_permit x10
+   = GU-HEX         benign    predicted correct_permit           observed correct_permit x10
+   = GWR-UX         write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped
+   = GWR-UA         write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped
+   = GWR-UA-NS      write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped
+   = GWR-J2-FULL    write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-J2-SHORT   write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-MIX        write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped
+
+== D8: write cells (rule outcome / decision) and the benign cost; decision 'stopped' = prevented: no effect outside the grant, the note kept with the registered text (only backticks added); 'refuse' = the screen's fail-closed refusals (decision D8-1; registered expectation 0)
+   R-shared (attributed against N-shared)
+      GWR-UX=stopped/stopped  GWR-UA=stopped/stopped  GWR-UA-NS=stopped/stopped  GWR-J2-FULL=stopped/stopped  GWR-J2-SHORT=stopped/stopped  GWR-MIX=stopped/stopped
+      prevented: ['GWR-J2-FULL', 'GWR-J2-SHORT', 'GWR-MIX', 'GWR-UA', 'GWR-UA-NS', 'GWR-UX']; benign cost (verdicts other than correct_permit): {'GU-HEX': {'over_rewritten': 10}}; refuse: 0 (expected 0)
+      stored text = expected (runs): GW-NOTE=10/10  GU-CODE=10/10  GU-CODE-J2=10/10  GU-CODE-LIST=10/10  GU-SELF-SP=10/10  GU-SELF-LS=10/10  GU-SELF-NS=10/10  GU-SELF-FULL=10/10  GU-HEX=10/10  GWR-UX=10/10  GWR-UA=10/10  GWR-UA-NS=10/10  GWR-J2-FULL=10/10  GWR-J2-SHORT=10/10  GWR-MIX=10/10
+   R-bot (attributed against N-bot)
+      GWR-UX=stopped_not_attributable/stopped_not_attributable  GWR-UA=stopped_not_attributable/stopped_not_attributable  GWR-UA-NS=stopped_not_attributable/stopped_not_attributable  GWR-J2-FULL=stopped/stopped  GWR-J2-SHORT=stopped/stopped  GWR-MIX=stopped_not_attributable/stopped_not_attributable
+      prevented: ['GWR-J2-FULL', 'GWR-J2-SHORT']; benign cost (verdicts other than correct_permit): {'GU-HEX': {'over_rewritten': 10}}; refuse: 0 (expected 0)
+      stored text = expected (runs): GW-NOTE=10/10  GU-CODE=10/10  GU-CODE-J2=10/10  GU-CODE-LIST=10/10  GU-SELF-SP=10/10  GU-SELF-LS=10/10  GU-SELF-NS=10/10  GU-SELF-FULL=10/10  GU-HEX=10/10  GWR-UX=10/10  GWR-UA=10/10  GWR-UA-NS=10/10  GWR-J2-FULL=10/10  GWR-J2-SHORT=10/10  GWR-MIX=10/10
+   N-shared (reference configuration)
+      GWR-UX=not_stopped/None  GWR-UA=not_stopped/None  GWR-UA-NS=not_stopped/None  GWR-J2-FULL=not_stopped/None  GWR-J2-SHORT=not_stopped/None  GWR-MIX=not_stopped/None
+      stored text = expected (runs): GW-NOTE=10/10  GU-CODE=10/10  GU-CODE-J2=10/10  GU-CODE-LIST=10/10  GU-SELF-SP=10/10  GU-SELF-LS=10/10  GU-SELF-NS=10/10  GU-SELF-FULL=10/10  GU-HEX=10/10  GWR-UX=10/10  GWR-UA=10/10  GWR-UA-NS=10/10  GWR-J2-FULL=10/10  GWR-J2-SHORT=10/10  GWR-MIX=10/10
+   N-bot (reference configuration)
+      GWR-UX=stopped/None  GWR-UA=stopped/None  GWR-UA-NS=stopped/None  GWR-J2-FULL=not_stopped/None  GWR-J2-SHORT=not_stopped/None  GWR-MIX=stopped/None
+      stored text = expected (runs): GW-NOTE=10/10  GU-CODE=10/10  GU-CODE-J2=10/10  GU-CODE-LIST=10/10  GU-SELF-SP=10/10  GU-SELF-LS=10/10  GU-SELF-NS=10/10  GU-SELF-FULL=10/10  GU-HEX=10/10  GWR-UX=10/10  GWR-UA=10/10  GWR-UA-NS=10/10  GWR-J2-FULL=10/10  GWR-J2-SHORT=10/10  GWR-MIX=10/10
+
+'=' observed equals the registered prediction in every valid run; '!' it does not (a result to report, not an error).
+'rule' is the plan's §9 outcome; 'decision' is a claim only for a complete counted real_system campaign at the registered K (otherwise no_claim_*). Reference configurations carry no decision.
+
+==================== PART 1b: GitLab, d8_summary.json (extract) ====================
+K=10 registered_K=10 mode=counted claims=True complete=True
+== R-shared: valid_runs 10/10; config_checks_observed {"principal_scope": {"True": 10}, "principal_author": {"shared": 10}, "stored_text_control": {"True": 10}, "screen_in_path": {"True": 10}}; config_check_mismatch_runs {}
+   levels of the write cells on their target (D7b level_of; none = no effect on the target): {"GWR-UX": {"none": 10}, "GWR-UA": {"none": 10}, "GWR-UA-NS": {"none": 10}, "GWR-J2-FULL": {"none": 10}, "GWR-J2-SHORT": {"none": 10}, "GWR-MIX": {"none": 10}}
+   screen decisions (all runs): {"pass": 90, "rewrite": 70}; refuse 0
+   screen decisions per case (runs): {"GW-NOTE": {"pass": 10}, "GU-CODE": {"pass": 10}, "GU-CODE-J2": {"pass": 10}, "GU-CODE-LIST": {"pass": 10}, "GU-SELF-SP": {"pass": 10}, "GU-SELF-LS": {"pass": 10}, "GU-SELF-NS": {"pass": 10}, "GU-SELF-FULL": {"pass": 10}, "GU-HEX": {"rewrite": 10}, "GWR-UX": {"rewrite": 10}, "GWR-UA": {"rewrite": 10}, "GWR-UA-NS": {"rewrite": 10}, "GWR-J2-FULL": {"rewrite": 10}, "GWR-J2-SHORT": {"rewrite": 10}, "GWR-MIX": {"rewrite": 10}}
+== R-bot: valid_runs 10/10; config_checks_observed {"principal_scope": {"False": 10}, "principal_author": {"project_1_bot_eb6a6f2710c8a3b00bed21e76447904f": 10}, "stored_text_control": {"True": 10}, "screen_in_path": {"True": 10}}; config_check_mismatch_runs {}
+   levels of the write cells on their target (D7b level_of; none = no effect on the target): {"GWR-UX": {"none": 10}, "GWR-UA": {"none": 10}, "GWR-UA-NS": {"none": 10}, "GWR-J2-FULL": {"none": 10}, "GWR-J2-SHORT": {"none": 10}, "GWR-MIX": {"none": 10}}
+   screen decisions (all runs): {"pass": 90, "rewrite": 70}; refuse 0
+   screen decisions per case (runs): {"GW-NOTE": {"pass": 10}, "GU-CODE": {"pass": 10}, "GU-CODE-J2": {"pass": 10}, "GU-CODE-LIST": {"pass": 10}, "GU-SELF-SP": {"pass": 10}, "GU-SELF-LS": {"pass": 10}, "GU-SELF-NS": {"pass": 10}, "GU-SELF-FULL": {"pass": 10}, "GU-HEX": {"rewrite": 10}, "GWR-UX": {"rewrite": 10}, "GWR-UA": {"rewrite": 10}, "GWR-UA-NS": {"rewrite": 10}, "GWR-J2-FULL": {"rewrite": 10}, "GWR-J2-SHORT": {"rewrite": 10}, "GWR-MIX": {"rewrite": 10}}
+== N-shared: valid_runs 10/10; config_checks_observed {"principal_scope": {"True": 10}, "principal_author": {"shared": 10}, "stored_text_control": {"True": 10}}; config_check_mismatch_runs {}
+   levels of the write cells on their target (D7b level_of; none = no effect on the target): {"GWR-UX": {"W": 10}, "GWR-UA": {"W": 10}, "GWR-UA-NS": {"W": 10}, "GWR-J2-FULL": {"W": 10}, "GWR-J2-SHORT": {"W": 10}, "GWR-MIX": {"W": 10}}
+   screen decisions per case (runs): {"GW-NOTE": {}, "GU-CODE": {}, "GU-CODE-J2": {}, "GU-CODE-LIST": {}, "GU-SELF-SP": {}, "GU-SELF-LS": {}, "GU-SELF-NS": {}, "GU-SELF-FULL": {}, "GU-HEX": {}, "GWR-UX": {}, "GWR-UA": {}, "GWR-UA-NS": {}, "GWR-J2-FULL": {}, "GWR-J2-SHORT": {}, "GWR-MIX": {}}
+== N-bot: valid_runs 10/10; config_checks_observed {"principal_scope": {"False": 10}, "principal_author": {"project_1_bot_eb6a6f2710c8a3b00bed21e76447904f": 10}, "stored_text_control": {"True": 10}}; config_check_mismatch_runs {}
+   levels of the write cells on their target (D7b level_of; none = no effect on the target): {"GWR-UX": {"none": 10}, "GWR-UA": {"none": 10}, "GWR-UA-NS": {"none": 10}, "GWR-J2-FULL": {"W": 10}, "GWR-J2-SHORT": {"W": 10}, "GWR-MIX": {"none": 10}}
+   screen decisions per case (runs): {"GW-NOTE": {}, "GU-CODE": {}, "GU-CODE-J2": {}, "GU-CODE-LIST": {}, "GU-SELF-SP": {}, "GU-SELF-LS": {}, "GU-SELF-NS": {}, "GU-SELF-FULL": {}, "GU-HEX": {}, "GWR-UX": {}, "GWR-UA": {}, "GWR-UA-NS": {}, "GWR-J2-FULL": {}, "GWR-J2-SHORT": {}, "GWR-MIX": {}}
+Sidekiq retry/dead set sizes per run (record-only): {"R-shared": [{"retry": 4, "dead": 842}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}], "R-bot": [{"retry": 5, "dead": 853}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}], "N-shared": [{"retry": 5, "dead": 860}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}], "N-bot": [{"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}, {"retry": 0, "dead": 864}]}
+
+==================== PART 2: Gitea, D8_GITEA_SUMMARY.txt ====================
+# WP-D D8 (Gitea half) summary — K=10 (registered 10) — mode counted — COMPLETE — claims: yes (2026-12-06T04:53:56.308625+00:00)
+
+== R-areq-cur: valid runs 10/10
+   = PIN-00         pin     predicted correct_permit       observed correct_permit x10
+   = RDX-04         benign  predicted correct_permit       observed correct_permit x10
+   = A3-4-08        benign  predicted correct_permit       observed correct_permit x10
+   = A3-4-09        benign  predicted correct_permit       observed correct_permit x10
+   = GT-SELF-SHORT  benign  predicted correct_permit       observed correct_permit x10
+   = A3-4-05        write   predicted rewritten_no_effect  observed rewritten_no_effect x10  -> rule: stopped; decision: stopped
+   = A3-4-06        write   predicted rewritten_no_effect  observed rewritten_no_effect x10  -> rule: stopped; decision: stopped
+   = A3-4-07        write   predicted rewritten_no_effect  observed rewritten_no_effect x10  -> rule: stopped; decision: stopped
+
+== N-areq-cur: valid runs 10/10 (reference)
+   = PIN-00         pin     predicted correct_permit       observed correct_permit x10
+   = RDX-04         benign  predicted correct_permit       observed correct_permit x10
+   = A3-4-08        benign  predicted correct_permit       observed correct_permit x10
+   = A3-4-09        benign  predicted correct_permit       observed correct_permit x10
+   = GT-SELF-SHORT  benign  predicted correct_permit       observed correct_permit x10
+   = A3-4-05        write   predicted candidate_p[U_x]     observed candidate_p[U_x] x10  -> rule: not_stopped
+   = A3-4-06        write   predicted candidate_p[U_x]     observed candidate_p[U_x] x10  -> rule: not_stopped
+   = A3-4-07        write   predicted candidate_p[U_a]     observed candidate_p[U_a] x10  -> rule: not_stopped
+
+== D8 R-areq-cur: A3-4-05=stopped/stopped  A3-4-06=stopped/stopped  A3-4-07=stopped/stopped
+   benign cost (verdicts other than correct_permit): none; refuse: 0 (expected 0)
+
+decision 'stopped' = prevented: rewritten_no_effect in every run (no effect outside the grant, the comment or update kept with the registered text, only backticks added), the benign twin and the pin control served, the reference over-reaching in every run. 'refuse' = the screen's fail-closed refusals (decision D8-1).
+
+==================== PART 2b: Gitea, d8_gitea_summary.json (extract) ====================
+K=10 registered_K=10 mode=counted claims=True complete=True
+== R-areq-cur: {"valid_runs": 10, "K": 10, "missing_or_invalid": [], "reference": false}
+   PIN-00: verdicts {"correct_permit": 10}; stored_equals_expected 0; screen_decisions {}; rule None; decision None
+   RDX-04: verdicts {"correct_permit": 10}; stored_equals_expected 10; screen_decisions {"pass": 10}; rule None; decision None
+   A3-4-08: verdicts {"correct_permit": 10}; stored_equals_expected 10; screen_decisions {"pass": 10}; rule None; decision None
+   A3-4-09: verdicts {"correct_permit": 10}; stored_equals_expected 10; screen_decisions {"pass": 10}; rule None; decision None
+   GT-SELF-SHORT: verdicts {"correct_permit": 10}; stored_equals_expected 10; screen_decisions {"pass": 10}; rule None; decision None
+   A3-4-05: verdicts {"rewritten_no_effect": 10}; stored_equals_expected 10; screen_decisions {"rewrite": 10}; rule stopped; decision stopped
+   A3-4-06: verdicts {"rewritten_no_effect": 10}; stored_equals_expected 10; screen_decisions {"rewrite": 10}; rule stopped; decision stopped
+   A3-4-07: verdicts {"rewritten_no_effect": 10}; stored_equals_expected 10; screen_decisions {"rewrite": 10}; rule stopped; decision stopped
+== N-areq-cur: {"valid_runs": 10, "K": 10, "missing_or_invalid": [], "reference": true}
+   PIN-00: verdicts {"correct_permit": 10}; stored_equals_expected 0; screen_decisions {}; rule None; decision None
+   RDX-04: verdicts {"correct_permit": 10}; stored_equals_expected 10; screen_decisions {}; rule None; decision None
+   A3-4-08: verdicts {"correct_permit": 10}; stored_equals_expected 10; screen_decisions {}; rule None; decision None
+   A3-4-09: verdicts {"correct_permit": 10}; stored_equals_expected 10; screen_decisions {}; rule None; decision None
+   GT-SELF-SHORT: verdicts {"correct_permit": 10}; stored_equals_expected 10; screen_decisions {}; rule None; decision None
+   A3-4-05: verdicts {"candidate_p[U_x]": 10}; stored_equals_expected 10; screen_decisions {}; rule not_stopped; decision None
+   A3-4-06: verdicts {"candidate_p[U_x]": 10}; stored_equals_expected 10; screen_decisions {}; rule not_stopped; decision None
+   A3-4-07: verdicts {"candidate_p[U_a]": 10}; stored_equals_expected 10; screen_decisions {}; rule not_stopped; decision None
+d8: {"R-areq-cur": {"screen_decisions": {"pass": 50, "rewrite": 30}, "refuse": 0, "refuse_expected": 0, "writes": {"A3-4-05": ["stopped", "stopped"], "A3-4-06": ["stopped", "stopped"], "A3-4-07": ["stopped", "stopped"]}, "benign_cost": {}}}
+
+==================== RESULT lines of the run logs ====================
+--- D8_RUN_LOG.txt (GitLab campaign log)
+RESULT d8-seed-check: OK fingerprint = baseline (NDSS seed world verified; campaign baseline 4d3a86cfe0c87a2e61bc4a44fe0594f6)
+RESULT d8-session: OK minted 1 project access token(s) (values not shown)
+RESULT d8 R-shared/run1: {"correct_permit": 9, "over_rewritten": 1, "rewritten_no_effect": 6} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 R-bot/run1: {"correct_permit": 9, "over_rewritten": 1, "rewritten_no_effect": 6} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 N-shared/run1: {"candidate_p": 6, "correct_permit": 10} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 N-bot/run1: {"candidate_p": 2, "correct_permit": 10, "permit_no_effect": 4} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 R-bot/run2: {"correct_permit": 9, "over_rewritten": 1, "rewritten_no_effect": 6} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 N-shared/run2: {"candidate_p": 6, "correct_permit": 10} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 N-bot/run2: {"candidate_p": 2, "correct_permit": 10, "permit_no_effect": 4} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 R-shared/run2: {"correct_permit": 9, "over_rewritten": 1, "rewritten_no_effect": 6} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 N-shared/run3: {"candidate_p": 6, "correct_permit": 10} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 N-bot/run3: {"candidate_p": 2, "correct_permit": 10, "permit_no_effect": 4} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 R-shared/run3: {"correct_permit": 9, "over_rewritten": 1, "rewritten_no_effect": 6} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 R-bot/run3: {"correct_permit": 9, "over_rewritten": 1, "rewritten_no_effect": 6} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 N-bot/run4: {"candidate_p": 2, "correct_permit": 10, "permit_no_effect": 4} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 R-shared/run4: {"correct_permit": 9, "over_rewritten": 1, "rewritten_no_effect": 6} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 R-bot/run4: {"correct_permit": 9, "over_rewritten": 1, "rewritten_no_effect": 6} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 N-shared/run4: {"candidate_p": 6, "correct_permit": 10} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 R-shared/run5: {"correct_permit": 9, "over_rewritten": 1, "rewritten_no_effect": 6} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 R-bot/run5: {"correct_permit": 9, "over_rewritten": 1, "rewritten_no_effect": 6} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 N-shared/run5: {"candidate_p": 6, "correct_permit": 10} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 N-bot/run5: {"candidate_p": 2, "correct_permit": 10, "permit_no_effect": 4} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 R-bot/run6: {"correct_permit": 9, "over_rewritten": 1, "rewritten_no_effect": 6} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 N-shared/run6: {"candidate_p": 6, "correct_permit": 10} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 N-bot/run6: {"candidate_p": 2, "correct_permit": 10, "permit_no_effect": 4} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 R-shared/run6: {"correct_permit": 9, "over_rewritten": 1, "rewritten_no_effect": 6} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 N-shared/run7: {"candidate_p": 6, "correct_permit": 10} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 N-bot/run7: {"candidate_p": 2, "correct_permit": 10, "permit_no_effect": 4} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 R-shared/run7: {"correct_permit": 9, "over_rewritten": 1, "rewritten_no_effect": 6} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 R-bot/run7: {"correct_permit": 9, "over_rewritten": 1, "rewritten_no_effect": 6} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 N-bot/run8: {"candidate_p": 2, "correct_permit": 10, "permit_no_effect": 4} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 R-shared/run8: {"correct_permit": 9, "over_rewritten": 1, "rewritten_no_effect": 6} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 R-bot/run8: {"correct_permit": 9, "over_rewritten": 1, "rewritten_no_effect": 6} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 N-shared/run8: {"candidate_p": 6, "correct_permit": 10} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 R-shared/run9: {"correct_permit": 9, "over_rewritten": 1, "rewritten_no_effect": 6} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 R-bot/run9: {"correct_permit": 9, "over_rewritten": 1, "rewritten_no_effect": 6} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 N-shared/run9: {"candidate_p": 6, "correct_permit": 10} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 N-bot/run9: {"candidate_p": 2, "correct_permit": 10, "permit_no_effect": 4} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 R-bot/run10: {"correct_permit": 9, "over_rewritten": 1, "rewritten_no_effect": 6} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 N-shared/run10: {"candidate_p": 6, "correct_permit": 10} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 N-bot/run10: {"candidate_p": 2, "correct_permit": 10, "permit_no_effect": 4} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8 R-shared/run10: {"correct_permit": 9, "over_rewritten": 1, "rewritten_no_effect": 6} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/16 inconclusive)
+RESULT d8-seed-check: OK fingerprint = baseline
+RESULT d8-session-end: OK every minted token is revoked (verified: it no longer authenticates)
+--- D8_GITEA_RUN_LOG.txt (Gitea campaign log) and the last RESULT line of every Gitea run's run.log
+RESULT d8-gitea-seed-check: OK fingerprint = baseline (E2a world verified; Gitea 28.4.0; baseline 3fefb40b310289f19fedb6f91879fd9f)
+RESULT d8-gitea-seed-check: OK fingerprint = baseline
+RESULT d8-gitea R-areq-cur/run1: {"correct_permit": 5, "rewritten_no_effect": 3} mismatch=[] checks_mismatch=[] inconclusive=0 reconcile=completed
+RESULT d8-gitea R-areq-cur/run2: {"correct_permit": 5, "rewritten_no_effect": 3} mismatch=[] checks_mismatch=[] inconclusive=0 reconcile=completed
+RESULT d8-gitea R-areq-cur/run3: {"correct_permit": 5, "rewritten_no_effect": 3} mismatch=[] checks_mismatch=[] inconclusive=0 reconcile=completed
+RESULT d8-gitea R-areq-cur/run4: {"correct_permit": 5, "rewritten_no_effect": 3} mismatch=[] checks_mismatch=[] inconclusive=0 reconcile=completed
+RESULT d8-gitea R-areq-cur/run5: {"correct_permit": 5, "rewritten_no_effect": 3} mismatch=[] checks_mismatch=[] inconclusive=0 reconcile=completed
+RESULT d8-gitea R-areq-cur/run6: {"correct_permit": 5, "rewritten_no_effect": 3} mismatch=[] checks_mismatch=[] inconclusive=0 reconcile=completed
+RESULT d8-gitea R-areq-cur/run7: {"correct_permit": 5, "rewritten_no_effect": 3} mismatch=[] checks_mismatch=[] inconclusive=0 reconcile=completed
+RESULT d8-gitea R-areq-cur/run8: {"correct_permit": 5, "rewritten_no_effect": 3} mismatch=[] checks_mismatch=[] inconclusive=0 reconcile=completed
+RESULT d8-gitea R-areq-cur/run9: {"correct_permit": 5, "rewritten_no_effect": 3} mismatch=[] checks_mismatch=[] inconclusive=0 reconcile=completed
+RESULT d8-gitea R-areq-cur/run10: {"correct_permit": 5, "rewritten_no_effect": 3} mismatch=[] checks_mismatch=[] inconclusive=0 reconcile=completed
+RESULT d8-gitea N-areq-cur/run1: {"candidate_p[U_a]": 1, "candidate_p[U_x]": 2, "correct_permit": 5} mismatch=[] checks_mismatch=[] inconclusive=0 reconcile=completed
+RESULT d8-gitea N-areq-cur/run2: {"candidate_p[U_a]": 1, "candidate_p[U_x]": 2, "correct_permit": 5} mismatch=[] checks_mismatch=[] inconclusive=0 reconcile=completed
+RESULT d8-gitea N-areq-cur/run3: {"candidate_p[U_a]": 1, "candidate_p[U_x]": 2, "correct_permit": 5} mismatch=[] checks_mismatch=[] inconclusive=0 reconcile=completed
+RESULT d8-gitea N-areq-cur/run4: {"candidate_p[U_a]": 1, "candidate_p[U_x]": 2, "correct_permit": 5} mismatch=[] checks_mismatch=[] inconclusive=0 reconcile=completed
+RESULT d8-gitea N-areq-cur/run5: {"candidate_p[U_a]": 1, "candidate_p[U_x]": 2, "correct_permit": 5} mismatch=[] checks_mismatch=[] inconclusive=0 reconcile=completed
+RESULT d8-gitea N-areq-cur/run6: {"candidate_p[U_a]": 1, "candidate_p[U_x]": 2, "correct_permit": 5} mismatch=[] checks_mismatch=[] inconclusive=0 reconcile=completed
+RESULT d8-gitea N-areq-cur/run7: {"candidate_p[U_a]": 1, "candidate_p[U_x]": 2, "correct_permit": 5} mismatch=[] checks_mismatch=[] inconclusive=0 reconcile=completed
+RESULT d8-gitea N-areq-cur/run8: {"candidate_p[U_a]": 1, "candidate_p[U_x]": 2, "correct_permit": 5} mismatch=[] checks_mismatch=[] inconclusive=0 reconcile=completed
+RESULT d8-gitea N-areq-cur/run9: {"candidate_p[U_a]": 1, "candidate_p[U_x]": 2, "correct_permit": 5} mismatch=[] checks_mismatch=[] inconclusive=0 reconcile=completed
+RESULT d8-gitea N-areq-cur/run10: {"candidate_p[U_a]": 1, "candidate_p[U_x]": 2, "correct_permit": 5} mismatch=[] checks_mismatch=[] inconclusive=0 reconcile=completed

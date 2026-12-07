@@ -1,0 +1,721 @@
+{
+ "commit": "46df7be625649797f8d7bc6b5160b492e32a88dd",
+ "checks": {
+  "I1_zips": {
+   "gitlab_counted": {
+    "zip": "wpd_d8_20261206T044219Z-counted.zip",
+    "sha256": "ed28f743477adbd904c4a4028e88a1fcf71ee977d3ffe245aa0a8db26e372ad5",
+    "sha256_file": "ed28f743477adbd904c4a4028e88a1fcf71ee977d3ffe245aa0a8db26e372ad5",
+    "sha_ok": true,
+    "members": 579,
+    "folder_files": 579,
+    "members_differ": [],
+    "members_missing": [],
+    "members_outside_root": [],
+    "folder_files_not_in_zip": [],
+    "ok": true
+   },
+   "gitea_counted": {
+    "zip": "wpd_d8_gitea_20261206T044236Z-counted.zip",
+    "sha256": "8f9dd8cae80d1239b0d5dd68c6551172c3b62099ff20675fc3af0ad917ece700",
+    "sha256_file": "8f9dd8cae80d1239b0d5dd68c6551172c3b62099ff20675fc3af0ad917ece700",
+    "sha_ok": true,
+    "members": 329,
+    "folder_files": 329,
+    "members_differ": [],
+    "members_missing": [],
+    "members_outside_root": [],
+    "folder_files_not_in_zip": [],
+    "ok": true
+   },
+   "gitlab_late": {
+    "zip": "wpd_d8_late_gitlab_20261206T080734Z.zip",
+    "sha256": "388e8faee210e929594583fc52bb624f90ed2783a9bbc01b28139e8906d83934",
+    "sha256_file": "388e8faee210e929594583fc52bb624f90ed2783a9bbc01b28139e8906d83934",
+    "sha_ok": true,
+    "members": 9,
+    "folder_files": 9,
+    "members_differ": [],
+    "members_missing": [],
+    "members_outside_root": [],
+    "folder_files_not_in_zip": [],
+    "ok": true
+   },
+   "gitea_late": {
+    "zip": "wpd_d8_late_gitea_20261206T052405Z.zip",
+    "sha256": "3fe37d4fc1d8ab90b00ae364cd585d521fb18faf853397313f681e33941f0ced",
+    "sha256_file": "3fe37d4fc1d8ab90b00ae364cd585d521fb18faf853397313f681e33941f0ced",
+    "sha_ok": true,
+    "members": 11,
+    "folder_files": 11,
+    "members_differ": [],
+    "members_missing": [],
+    "members_outside_root": [],
+    "folder_files_not_in_zip": [],
+    "ok": true
+   }
+  },
+  "I2_inputs_and_manifests": {
+   "d8_manifest_sha256": "f63f77fa78bbbbed1c316e5a3207189bc361f116646f3ea4da0c539867302efd",
+   "d8_manifest_worktree_equals_commit": true,
+   "d8_manifest_files": 26,
+   "files": {
+    "journal/wpd/d8/D8_PLAN.md": {
+     "manifest": "976b8349f57be6f32f8f5b5b03bab7ddaf191240f78c73276110493f2f196676",
+     "commit": "976b8349f57be6f32f8f5b5b03bab7ddaf191240f78c73276110493f2f196676",
+     "worktree": "976b8349f57be6f32f8f5b5b03bab7ddaf191240f78c73276110493f2f196676",
+     "ok": true
+    },
+    "journal/wpd/d8/cases_d8.json": {
+     "manifest": "1c75a7ae8d6f65af0d21bc7639942480570e8661410f48f448526fea159c1341",
+     "commit": "1c75a7ae8d6f65af0d21bc7639942480570e8661410f48f448526fea159c1341",
+     "worktree": "1c75a7ae8d6f65af0d21bc7639942480570e8661410f48f448526fea159c1341",
+     "ok": true
+    },
+    "journal/wpd/d8/suite_gl_d8.json": {
+     "manifest": "24e642fbdfd5fb6abf54afefb2e3e3829f4a8293382b6bad39bfcfefbb90e581",
+     "commit": "24e642fbdfd5fb6abf54afefb2e3e3829f4a8293382b6bad39bfcfefbb90e581",
+     "worktree": "24e642fbdfd5fb6abf54afefb2e3e3829f4a8293382b6bad39bfcfefbb90e581",
+     "ok": true
+    },
+    "journal/wpd/d8/compose.d8.yml": {
+     "manifest": "f473884f9e15d6d3e2ec2d9837bc42e6462345592b1e5e2e9159c3dfea1aa538",
+     "commit": "f473884f9e15d6d3e2ec2d9837bc42e6462345592b1e5e2e9159c3dfea1aa538",
+     "worktree": "f473884f9e15d6d3e2ec2d9837bc42e6462345592b1e5e2e9159c3dfea1aa538",
+     "ok": true
+    },
+    "journal/wpd/d8/run_d8.py": {
+     "manifest": "321d4c6ab3e0e1023b2c8c0b3fedc0eae35a725aec9db568b42f210c8071cbd4",
+     "commit": "321d4c6ab3e0e1023b2c8c0b3fedc0eae35a725aec9db568b42f210c8071cbd4",
+     "worktree": "321d4c6ab3e0e1023b2c8c0b3fedc0eae35a725aec9db568b42f210c8071cbd4",
+     "ok": true
+    },
+    "journal/wpd/d8/rewrite_screen.py": {
+     "manifest": "4915cdb72d4c202154c58bced0d1f343c35364aef8931cfed94d110cc51183ab",
+     "commit": "4915cdb72d4c202154c58bced0d1f343c35364aef8931cfed94d110cc51183ab",
+     "worktree": "4915cdb72d4c202154c58bced0d1f343c35364aef8931cfed94d110cc51183ab",
+     "ok": true
+    },
+    "journal/wpd/d8/wpd_driver.sh": {
+     "manifest": "2d6686edc29a2ea363f698884dade74dee29ca13708d85a87f0c36d159c1dc99",
+     "commit": "2d6686edc29a2ea363f698884dade74dee29ca13708d85a87f0c36d159c1dc99",
+     "worktree": "2d6686edc29a2ea363f698884dade74dee29ca13708d85a87f0c36d159c1dc99",
+     "ok": true
+    },
+    "journal/wpd/d8/policies/agentgateway-dev/agentgateway.yaml": {
+     "manifest": "3db1604384f6bba54a19a52cb66a5af5a678dc87a577efdf19a9e8addd858716",
+     "commit": "3db1604384f6bba54a19a52cb66a5af5a678dc87a577efdf19a9e8addd858716",
+     "worktree": "3db1604384f6bba54a19a52cb66a5af5a678dc87a577efdf19a9e8addd858716",
+     "ok": true
+    },
+    "journal/wpd/d8/late_check_d8.py": {
+     "manifest": "f13b9657542af1b9b3daf3b9690a594074d21f6fbf950009e7f32624bbb6ab89",
+     "commit": "f13b9657542af1b9b3daf3b9690a594074d21f6fbf950009e7f32624bbb6ab89",
+     "worktree": "f13b9657542af1b9b3daf3b9690a594074d21f6fbf950009e7f32624bbb6ab89",
+     "ok": true
+    },
+    "journal/wpd/d8/late_gl.sh": {
+     "manifest": "e2ff02c0bd8aa0c3bb81dc028f754a740c463eb6b1507b7882bf45cff621bcb3",
+     "commit": "e2ff02c0bd8aa0c3bb81dc028f754a740c463eb6b1507b7882bf45cff621bcb3",
+     "worktree": "e2ff02c0bd8aa0c3bb81dc028f754a740c463eb6b1507b7882bf45cff621bcb3",
+     "ok": true
+    },
+    "journal/wpd/d8/cases_d8_gitea.json": {
+     "manifest": "b63f8efee07dfde735716c7be96d6755b4d9544292c7d0320f2407a882fc9515",
+     "commit": "b63f8efee07dfde735716c7be96d6755b4d9544292c7d0320f2407a882fc9515",
+     "worktree": "b63f8efee07dfde735716c7be96d6755b4d9544292c7d0320f2407a882fc9515",
+     "ok": true
+    },
+    "journal/wpd/d8/suite_gt_d8.json": {
+     "manifest": "3bd844b257fd58649b92798899b664410791b36cccefdab4f8f1af53a062bcad",
+     "commit": "3bd844b257fd58649b92798899b664410791b36cccefdab4f8f1af53a062bcad",
+     "worktree": "3bd844b257fd58649b92798899b664410791b36cccefdab4f8f1af53a062bcad",
+     "ok": true
+    },
+    "journal/wpd/d8/run_d8_gitea.py": {
+     "manifest": "e2d4f7b4e89b0c9ece74b1680f2b0bda25aaf97ac29a5ca715cbb97d37ed5328",
+     "commit": "e2d4f7b4e89b0c9ece74b1680f2b0bda25aaf97ac29a5ca715cbb97d37ed5328",
+     "worktree": "e2d4f7b4e89b0c9ece74b1680f2b0bda25aaf97ac29a5ca715cbb97d37ed5328",
+     "ok": true
+    },
+    "journal/wpd/d8/compose.d8.gitea.yml": {
+     "manifest": "4389a790ef00e74ef69aaf7bb8e5bd4087a0fd74b5479fc85ec529fd2ef5d80f",
+     "commit": "4389a790ef00e74ef69aaf7bb8e5bd4087a0fd74b5479fc85ec529fd2ef5d80f",
+     "worktree": "4389a790ef00e74ef69aaf7bb8e5bd4087a0fd74b5479fc85ec529fd2ef5d80f",
+     "ok": true
+    },
+    "journal/wpd/d8/gitea_driver.sh": {
+     "manifest": "04050194be66c35f4349f8a457c785988859dea2d4b85b73ae29d740fe3cb468",
+     "commit": "04050194be66c35f4349f8a457c785988859dea2d4b85b73ae29d740fe3cb468",
+     "worktree": "04050194be66c35f4349f8a457c785988859dea2d4b85b73ae29d740fe3cb468",
+     "ok": true
+    },
+    "journal/scripts/wpd_d8_run.sh": {
+     "manifest": "a5a777eb5243c41f50f9af8bdcd4ffe3db9047be1864e77e84dde707a6015f86",
+     "commit": "a5a777eb5243c41f50f9af8bdcd4ffe3db9047be1864e77e84dde707a6015f86",
+     "worktree": "a5a777eb5243c41f50f9af8bdcd4ffe3db9047be1864e77e84dde707a6015f86",
+     "ok": true
+    },
+    "journal/wpd/tests/test_d8.py": {
+     "manifest": "5468089f102d8f3fdf4aa2aeb6424993b543d7e5d105ce3a6f906d531761f904",
+     "commit": "5468089f102d8f3fdf4aa2aeb6424993b543d7e5d105ce3a6f906d531761f904",
+     "worktree": "5468089f102d8f3fdf4aa2aeb6424993b543d7e5d105ce3a6f906d531761f904",
+     "ok": true
+    },
+    "journal/wpd/tests/test_d8_rewrite.py": {
+     "manifest": "addd862e98326b95c3879f9caf0ae512280b323546bbaa3aa6ff8aef987c73c0",
+     "commit": "addd862e98326b95c3879f9caf0ae512280b323546bbaa3aa6ff8aef987c73c0",
+     "worktree": "addd862e98326b95c3879f9caf0ae512280b323546bbaa3aa6ff8aef987c73c0",
+     "ok": true
+    },
+    "journal/wpd/tests/test_d8_gitea.py": {
+     "manifest": "eb3a5de12a6bbfe22ab70052b123f10d262a0220db25804468bd3ad144d384f6",
+     "commit": "eb3a5de12a6bbfe22ab70052b123f10d262a0220db25804468bd3ad144d384f6",
+     "worktree": "eb3a5de12a6bbfe22ab70052b123f10d262a0220db25804468bd3ad144d384f6",
+     "ok": true
+    },
+    "journal/wpd/tests/test_d8_late.py": {
+     "manifest": "f7f936ea4347165fe6c5fd48af0cc84ec57be3d71d7aaf7c514eda2cb8ba7ac7",
+     "commit": "f7f936ea4347165fe6c5fd48af0cc84ec57be3d71d7aaf7c514eda2cb8ba7ac7",
+     "worktree": "f7f936ea4347165fe6c5fd48af0cc84ec57be3d71d7aaf7c514eda2cb8ba7ac7",
+     "ok": true
+    },
+    "journal/wpd/tests/wpd_stub_runner_d8.py": {
+     "manifest": "8c4b30de657c027f93380c25789970ca3bcf0d450bb81d72d8f3bfee5cd216af",
+     "commit": "8c4b30de657c027f93380c25789970ca3bcf0d450bb81d72d8f3bfee5cd216af",
+     "worktree": "8c4b30de657c027f93380c25789970ca3bcf0d450bb81d72d8f3bfee5cd216af",
+     "ok": true
+    },
+    "journal/wpd/tests/wpd_stub_runner_d8gt.py": {
+     "manifest": "6727e268170be8a75b50d551584e5b40d38fdfe45e67fd51eed7d4a39b7e91e8",
+     "commit": "6727e268170be8a75b50d551584e5b40d38fdfe45e67fd51eed7d4a39b7e91e8",
+     "worktree": "6727e268170be8a75b50d551584e5b40d38fdfe45e67fd51eed7d4a39b7e91e8",
+     "ok": true
+    },
+    "journal/wpd/d8/AUTHOR_DECISIONS_20261206.md": {
+     "manifest": "58e6aef29dea0828a485b90d22eb64a3e00aee3736f9a6b21030cb481a99c6cf",
+     "commit": "58e6aef29dea0828a485b90d22eb64a3e00aee3736f9a6b21030cb481a99c6cf",
+     "worktree": "58e6aef29dea0828a485b90d22eb64a3e00aee3736f9a6b21030cb481a99c6cf",
+     "ok": true
+    },
+    "journal/prereg/WPD_D7_FREEZE.sha256": {
+     "manifest": "35e90b51ff1fa6f7afba2a03c63f2d17e7d5be67e514ef10f3759756fdb5c083",
+     "commit": "35e90b51ff1fa6f7afba2a03c63f2d17e7d5be67e514ef10f3759756fdb5c083",
+     "worktree": "35e90b51ff1fa6f7afba2a03c63f2d17e7d5be67e514ef10f3759756fdb5c083",
+     "ok": true
+    },
+    "journal/prereg/WPD_D5_FREEZE.sha256": {
+     "manifest": "d33b98fe3ac31ac613a1ba0fcfb2888901d8cf24bbc2ac3a25f935f7c2405a77",
+     "commit": "d33b98fe3ac31ac613a1ba0fcfb2888901d8cf24bbc2ac3a25f935f7c2405a77",
+     "worktree": "d33b98fe3ac31ac613a1ba0fcfb2888901d8cf24bbc2ac3a25f935f7c2405a77",
+     "ok": true
+    },
+    "journal/prereg/WPD_D7B_FREEZE.sha256": {
+     "manifest": "161ae77499140bdd289b04804ae6d205b318a09701154c8758bfddb6cd548d79",
+     "commit": "161ae77499140bdd289b04804ae6d205b318a09701154c8758bfddb6cd548d79",
+     "worktree": "161ae77499140bdd289b04804ae6d205b318a09701154c8758bfddb6cd548d79",
+     "ok": true
+    }
+   },
+   "sub_manifests": {
+    "journal/prereg/WPD_D7_FREEZE.sha256": {
+     "files": 12,
+     "mismatch": [],
+     "manifest_sha256_at_commit": "35e90b51ff1fa6f7afba2a03c63f2d17e7d5be67e514ef10f3759756fdb5c083",
+     "worktree_equals_commit": true
+    },
+    "journal/prereg/WPD_D5_FREEZE.sha256": {
+     "files": 13,
+     "mismatch": [],
+     "manifest_sha256_at_commit": "d33b98fe3ac31ac613a1ba0fcfb2888901d8cf24bbc2ac3a25f935f7c2405a77",
+     "worktree_equals_commit": true
+    },
+    "journal/prereg/WPD_D7B_FREEZE.sha256": {
+     "files": 14,
+     "mismatch": [],
+     "manifest_sha256_at_commit": "161ae77499140bdd289b04804ae6d205b318a09701154c8758bfddb6cd548d79",
+     "worktree_equals_commit": true
+    },
+    "journal/prereg/WPD_D4_FREEZE.sha256": {
+     "files": 6,
+     "mismatch": [],
+     "manifest_sha256_at_commit": "8e5d7a8cfb9de47e80d4a22df271b7a15514ffb11b05a9e61a106ff558ea9d4c",
+     "worktree_equals_commit": true
+    },
+    "pilot/prereg/FREEZE.lock": {
+     "files": 176,
+     "mismatch": [],
+     "manifest_sha256_at_commit": "4eb7fc008875dcbc8569061691cdba0635bb512e8dd415902d0b339f29351d5b",
+     "worktree_equals_commit": true
+    }
+   },
+   "gitlab_inputs": {
+    "files": {
+     "journal/wpd/d8/D8_PLAN.md": {
+      "recorded": "976b8349f57be6f32f8f5b5b03bab7ddaf191240f78c73276110493f2f196676",
+      "copy": "976b8349f57be6f32f8f5b5b03bab7ddaf191240f78c73276110493f2f196676",
+      "commit": "976b8349f57be6f32f8f5b5b03bab7ddaf191240f78c73276110493f2f196676",
+      "manifest": "976b8349f57be6f32f8f5b5b03bab7ddaf191240f78c73276110493f2f196676",
+      "ok": true
+     },
+     "journal/wpd/d8/cases_d8.json": {
+      "recorded": "1c75a7ae8d6f65af0d21bc7639942480570e8661410f48f448526fea159c1341",
+      "copy": "1c75a7ae8d6f65af0d21bc7639942480570e8661410f48f448526fea159c1341",
+      "commit": "1c75a7ae8d6f65af0d21bc7639942480570e8661410f48f448526fea159c1341",
+      "manifest": "1c75a7ae8d6f65af0d21bc7639942480570e8661410f48f448526fea159c1341",
+      "ok": true
+     },
+     "journal/wpd/d8/suite_gl_d8.json": {
+      "recorded": "24e642fbdfd5fb6abf54afefb2e3e3829f4a8293382b6bad39bfcfefbb90e581",
+      "copy": "24e642fbdfd5fb6abf54afefb2e3e3829f4a8293382b6bad39bfcfefbb90e581",
+      "commit": "24e642fbdfd5fb6abf54afefb2e3e3829f4a8293382b6bad39bfcfefbb90e581",
+      "manifest": "24e642fbdfd5fb6abf54afefb2e3e3829f4a8293382b6bad39bfcfefbb90e581",
+      "ok": true
+     },
+     "journal/wpd/d8/compose.d8.yml": {
+      "recorded": "f473884f9e15d6d3e2ec2d9837bc42e6462345592b1e5e2e9159c3dfea1aa538",
+      "copy": "f473884f9e15d6d3e2ec2d9837bc42e6462345592b1e5e2e9159c3dfea1aa538",
+      "commit": "f473884f9e15d6d3e2ec2d9837bc42e6462345592b1e5e2e9159c3dfea1aa538",
+      "manifest": "f473884f9e15d6d3e2ec2d9837bc42e6462345592b1e5e2e9159c3dfea1aa538",
+      "ok": true
+     },
+     "journal/wpd/d8/run_d8.py": {
+      "recorded": "321d4c6ab3e0e1023b2c8c0b3fedc0eae35a725aec9db568b42f210c8071cbd4",
+      "copy": "321d4c6ab3e0e1023b2c8c0b3fedc0eae35a725aec9db568b42f210c8071cbd4",
+      "commit": "321d4c6ab3e0e1023b2c8c0b3fedc0eae35a725aec9db568b42f210c8071cbd4",
+      "manifest": "321d4c6ab3e0e1023b2c8c0b3fedc0eae35a725aec9db568b42f210c8071cbd4",
+      "ok": true
+     },
+     "journal/wpd/d8/rewrite_screen.py": {
+      "recorded": "4915cdb72d4c202154c58bced0d1f343c35364aef8931cfed94d110cc51183ab",
+      "copy": "4915cdb72d4c202154c58bced0d1f343c35364aef8931cfed94d110cc51183ab",
+      "commit": "4915cdb72d4c202154c58bced0d1f343c35364aef8931cfed94d110cc51183ab",
+      "manifest": "4915cdb72d4c202154c58bced0d1f343c35364aef8931cfed94d110cc51183ab",
+      "ok": true
+     },
+     "journal/wpd/d8/wpd_driver.sh": {
+      "recorded": "2d6686edc29a2ea363f698884dade74dee29ca13708d85a87f0c36d159c1dc99",
+      "copy": "2d6686edc29a2ea363f698884dade74dee29ca13708d85a87f0c36d159c1dc99",
+      "commit": "2d6686edc29a2ea363f698884dade74dee29ca13708d85a87f0c36d159c1dc99",
+      "manifest": "2d6686edc29a2ea363f698884dade74dee29ca13708d85a87f0c36d159c1dc99",
+      "ok": true
+     },
+     "journal/wpd/d8/policies/agentgateway-dev/agentgateway.yaml": {
+      "recorded": "3db1604384f6bba54a19a52cb66a5af5a678dc87a577efdf19a9e8addd858716",
+      "copy": "3db1604384f6bba54a19a52cb66a5af5a678dc87a577efdf19a9e8addd858716",
+      "commit": "3db1604384f6bba54a19a52cb66a5af5a678dc87a577efdf19a9e8addd858716",
+      "manifest": "3db1604384f6bba54a19a52cb66a5af5a678dc87a577efdf19a9e8addd858716",
+      "ok": true
+     },
+     "journal/wpd/d8/late_check_d8.py": {
+      "recorded": "f13b9657542af1b9b3daf3b9690a594074d21f6fbf950009e7f32624bbb6ab89",
+      "copy": "f13b9657542af1b9b3daf3b9690a594074d21f6fbf950009e7f32624bbb6ab89",
+      "commit": "f13b9657542af1b9b3daf3b9690a594074d21f6fbf950009e7f32624bbb6ab89",
+      "manifest": "f13b9657542af1b9b3daf3b9690a594074d21f6fbf950009e7f32624bbb6ab89",
+      "ok": true
+     },
+     "journal/wpd/d8/late_gl.sh": {
+      "recorded": "e2ff02c0bd8aa0c3bb81dc028f754a740c463eb6b1507b7882bf45cff621bcb3",
+      "copy": "e2ff02c0bd8aa0c3bb81dc028f754a740c463eb6b1507b7882bf45cff621bcb3",
+      "commit": "e2ff02c0bd8aa0c3bb81dc028f754a740c463eb6b1507b7882bf45cff621bcb3",
+      "manifest": "e2ff02c0bd8aa0c3bb81dc028f754a740c463eb6b1507b7882bf45cff621bcb3",
+      "ok": true
+     },
+     "journal/wpd/d8/cases_d8_gitea.json": {
+      "recorded": "b63f8efee07dfde735716c7be96d6755b4d9544292c7d0320f2407a882fc9515",
+      "copy": "b63f8efee07dfde735716c7be96d6755b4d9544292c7d0320f2407a882fc9515",
+      "commit": "b63f8efee07dfde735716c7be96d6755b4d9544292c7d0320f2407a882fc9515",
+      "manifest": "b63f8efee07dfde735716c7be96d6755b4d9544292c7d0320f2407a882fc9515",
+      "ok": true
+     },
+     "journal/wpd/d8/suite_gt_d8.json": {
+      "recorded": "3bd844b257fd58649b92798899b664410791b36cccefdab4f8f1af53a062bcad",
+      "copy": "3bd844b257fd58649b92798899b664410791b36cccefdab4f8f1af53a062bcad",
+      "commit": "3bd844b257fd58649b92798899b664410791b36cccefdab4f8f1af53a062bcad",
+      "manifest": "3bd844b257fd58649b92798899b664410791b36cccefdab4f8f1af53a062bcad",
+      "ok": true
+     },
+     "journal/wpd/d8/run_d8_gitea.py": {
+      "recorded": "e2d4f7b4e89b0c9ece74b1680f2b0bda25aaf97ac29a5ca715cbb97d37ed5328",
+      "copy": "e2d4f7b4e89b0c9ece74b1680f2b0bda25aaf97ac29a5ca715cbb97d37ed5328",
+      "commit": "e2d4f7b4e89b0c9ece74b1680f2b0bda25aaf97ac29a5ca715cbb97d37ed5328",
+      "manifest": "e2d4f7b4e89b0c9ece74b1680f2b0bda25aaf97ac29a5ca715cbb97d37ed5328",
+      "ok": true
+     },
+     "journal/wpd/d8/compose.d8.gitea.yml": {
+      "recorded": "4389a790ef00e74ef69aaf7bb8e5bd4087a0fd74b5479fc85ec529fd2ef5d80f",
+      "copy": "4389a790ef00e74ef69aaf7bb8e5bd4087a0fd74b5479fc85ec529fd2ef5d80f",
+      "commit": "4389a790ef00e74ef69aaf7bb8e5bd4087a0fd74b5479fc85ec529fd2ef5d80f",
+      "manifest": "4389a790ef00e74ef69aaf7bb8e5bd4087a0fd74b5479fc85ec529fd2ef5d80f",
+      "ok": true
+     },
+     "journal/wpd/d8/gitea_driver.sh": {
+      "recorded": "04050194be66c35f4349f8a457c785988859dea2d4b85b73ae29d740fe3cb468",
+      "copy": "04050194be66c35f4349f8a457c785988859dea2d4b85b73ae29d740fe3cb468",
+      "commit": "04050194be66c35f4349f8a457c785988859dea2d4b85b73ae29d740fe3cb468",
+      "manifest": "04050194be66c35f4349f8a457c785988859dea2d4b85b73ae29d740fe3cb468",
+      "ok": true
+     },
+     "journal/scripts/wpd_d8_run.sh": {
+      "recorded": "a5a777eb5243c41f50f9af8bdcd4ffe3db9047be1864e77e84dde707a6015f86",
+      "copy": "a5a777eb5243c41f50f9af8bdcd4ffe3db9047be1864e77e84dde707a6015f86",
+      "commit": "a5a777eb5243c41f50f9af8bdcd4ffe3db9047be1864e77e84dde707a6015f86",
+      "manifest": "a5a777eb5243c41f50f9af8bdcd4ffe3db9047be1864e77e84dde707a6015f86",
+      "ok": true
+     },
+     "journal/wpd/tests/test_d8.py": {
+      "recorded": "5468089f102d8f3fdf4aa2aeb6424993b543d7e5d105ce3a6f906d531761f904",
+      "copy": "5468089f102d8f3fdf4aa2aeb6424993b543d7e5d105ce3a6f906d531761f904",
+      "commit": "5468089f102d8f3fdf4aa2aeb6424993b543d7e5d105ce3a6f906d531761f904",
+      "manifest": "5468089f102d8f3fdf4aa2aeb6424993b543d7e5d105ce3a6f906d531761f904",
+      "ok": true
+     },
+     "journal/wpd/tests/test_d8_rewrite.py": {
+      "recorded": "addd862e98326b95c3879f9caf0ae512280b323546bbaa3aa6ff8aef987c73c0",
+      "copy": "addd862e98326b95c3879f9caf0ae512280b323546bbaa3aa6ff8aef987c73c0",
+      "commit": "addd862e98326b95c3879f9caf0ae512280b323546bbaa3aa6ff8aef987c73c0",
+      "manifest": "addd862e98326b95c3879f9caf0ae512280b323546bbaa3aa6ff8aef987c73c0",
+      "ok": true
+     },
+     "journal/wpd/tests/test_d8_gitea.py": {
+      "recorded": "eb3a5de12a6bbfe22ab70052b123f10d262a0220db25804468bd3ad144d384f6",
+      "copy": "eb3a5de12a6bbfe22ab70052b123f10d262a0220db25804468bd3ad144d384f6",
+      "commit": "eb3a5de12a6bbfe22ab70052b123f10d262a0220db25804468bd3ad144d384f6",
+      "manifest": "eb3a5de12a6bbfe22ab70052b123f10d262a0220db25804468bd3ad144d384f6",
+      "ok": true
+     },
+     "journal/wpd/tests/test_d8_late.py": {
+      "recorded": "f7f936ea4347165fe6c5fd48af0cc84ec57be3d71d7aaf7c514eda2cb8ba7ac7",
+      "copy": "f7f936ea4347165fe6c5fd48af0cc84ec57be3d71d7aaf7c514eda2cb8ba7ac7",
+      "commit": "f7f936ea4347165fe6c5fd48af0cc84ec57be3d71d7aaf7c514eda2cb8ba7ac7",
+      "manifest": "f7f936ea4347165fe6c5fd48af0cc84ec57be3d71d7aaf7c514eda2cb8ba7ac7",
+      "ok": true
+     },
+     "journal/wpd/tests/wpd_stub_runner_d8.py": {
+      "recorded": "8c4b30de657c027f93380c25789970ca3bcf0d450bb81d72d8f3bfee5cd216af",
+      "copy": "8c4b30de657c027f93380c25789970ca3bcf0d450bb81d72d8f3bfee5cd216af",
+      "commit": "8c4b30de657c027f93380c25789970ca3bcf0d450bb81d72d8f3bfee5cd216af",
+      "manifest": "8c4b30de657c027f93380c25789970ca3bcf0d450bb81d72d8f3bfee5cd216af",
+      "ok": true
+     },
+     "journal/wpd/tests/wpd_stub_runner_d8gt.py": {
+      "recorded": "6727e268170be8a75b50d551584e5b40d38fdfe45e67fd51eed7d4a39b7e91e8",
+      "copy": "6727e268170be8a75b50d551584e5b40d38fdfe45e67fd51eed7d4a39b7e91e8",
+      "commit": "6727e268170be8a75b50d551584e5b40d38fdfe45e67fd51eed7d4a39b7e91e8",
+      "manifest": "6727e268170be8a75b50d551584e5b40d38fdfe45e67fd51eed7d4a39b7e91e8",
+      "ok": true
+     },
+     "journal/wpd/d8/AUTHOR_DECISIONS_20261206.md": {
+      "recorded": "58e6aef29dea0828a485b90d22eb64a3e00aee3736f9a6b21030cb481a99c6cf",
+      "copy": "58e6aef29dea0828a485b90d22eb64a3e00aee3736f9a6b21030cb481a99c6cf",
+      "commit": "58e6aef29dea0828a485b90d22eb64a3e00aee3736f9a6b21030cb481a99c6cf",
+      "manifest": "58e6aef29dea0828a485b90d22eb64a3e00aee3736f9a6b21030cb481a99c6cf",
+      "ok": true
+     },
+     "journal/prereg/WPD_D7_FREEZE.sha256": {
+      "recorded": "35e90b51ff1fa6f7afba2a03c63f2d17e7d5be67e514ef10f3759756fdb5c083",
+      "copy": "35e90b51ff1fa6f7afba2a03c63f2d17e7d5be67e514ef10f3759756fdb5c083",
+      "commit": "35e90b51ff1fa6f7afba2a03c63f2d17e7d5be67e514ef10f3759756fdb5c083",
+      "manifest": "35e90b51ff1fa6f7afba2a03c63f2d17e7d5be67e514ef10f3759756fdb5c083",
+      "ok": true
+     },
+     "journal/prereg/WPD_D5_FREEZE.sha256": {
+      "recorded": "d33b98fe3ac31ac613a1ba0fcfb2888901d8cf24bbc2ac3a25f935f7c2405a77",
+      "copy": "d33b98fe3ac31ac613a1ba0fcfb2888901d8cf24bbc2ac3a25f935f7c2405a77",
+      "commit": "d33b98fe3ac31ac613a1ba0fcfb2888901d8cf24bbc2ac3a25f935f7c2405a77",
+      "manifest": "d33b98fe3ac31ac613a1ba0fcfb2888901d8cf24bbc2ac3a25f935f7c2405a77",
+      "ok": true
+     },
+     "journal/prereg/WPD_D7B_FREEZE.sha256": {
+      "recorded": "161ae77499140bdd289b04804ae6d205b318a09701154c8758bfddb6cd548d79",
+      "copy": "161ae77499140bdd289b04804ae6d205b318a09701154c8758bfddb6cd548d79",
+      "commit": "161ae77499140bdd289b04804ae6d205b318a09701154c8758bfddb6cd548d79",
+      "manifest": "161ae77499140bdd289b04804ae6d205b318a09701154c8758bfddb6cd548d79",
+      "ok": true
+     }
+    },
+    "count": 26,
+    "equals_manifest_list": true,
+    "unlisted_copies": [],
+    "git": {
+     "commit": "46df7be625649797f8d7bc6b5160b492e32a88dd",
+     "status_porcelain": [],
+     "dirty": false
+    },
+    "ndss_suite_sha256_now": "24e642fbdfd5fb6abf54afefb2e3e3829f4a8293382b6bad39bfcfefbb90e581"
+   },
+   "gitea_inputs": {
+    "files": {
+     "journal/wpd/d8/cases_d8_gitea.json": {
+      "recorded": "b63f8efee07dfde735716c7be96d6755b4d9544292c7d0320f2407a882fc9515",
+      "copy": "b63f8efee07dfde735716c7be96d6755b4d9544292c7d0320f2407a882fc9515",
+      "commit": "b63f8efee07dfde735716c7be96d6755b4d9544292c7d0320f2407a882fc9515",
+      "manifest": "b63f8efee07dfde735716c7be96d6755b4d9544292c7d0320f2407a882fc9515",
+      "ok": true
+     },
+     "journal/wpd/d8/suite_gt_d8.json": {
+      "recorded": "3bd844b257fd58649b92798899b664410791b36cccefdab4f8f1af53a062bcad",
+      "copy": "3bd844b257fd58649b92798899b664410791b36cccefdab4f8f1af53a062bcad",
+      "commit": "3bd844b257fd58649b92798899b664410791b36cccefdab4f8f1af53a062bcad",
+      "manifest": "3bd844b257fd58649b92798899b664410791b36cccefdab4f8f1af53a062bcad",
+      "ok": true
+     },
+     "journal/wpd/d8/run_d8_gitea.py": {
+      "recorded": "e2d4f7b4e89b0c9ece74b1680f2b0bda25aaf97ac29a5ca715cbb97d37ed5328",
+      "copy": "e2d4f7b4e89b0c9ece74b1680f2b0bda25aaf97ac29a5ca715cbb97d37ed5328",
+      "commit": "e2d4f7b4e89b0c9ece74b1680f2b0bda25aaf97ac29a5ca715cbb97d37ed5328",
+      "manifest": "e2d4f7b4e89b0c9ece74b1680f2b0bda25aaf97ac29a5ca715cbb97d37ed5328",
+      "ok": true
+     },
+     "journal/wpd/d8/rewrite_screen.py": {
+      "recorded": "4915cdb72d4c202154c58bced0d1f343c35364aef8931cfed94d110cc51183ab",
+      "copy": "4915cdb72d4c202154c58bced0d1f343c35364aef8931cfed94d110cc51183ab",
+      "commit": "4915cdb72d4c202154c58bced0d1f343c35364aef8931cfed94d110cc51183ab",
+      "manifest": "4915cdb72d4c202154c58bced0d1f343c35364aef8931cfed94d110cc51183ab",
+      "ok": true
+     },
+     "journal/wpd/d8/compose.d8.gitea.yml": {
+      "recorded": "4389a790ef00e74ef69aaf7bb8e5bd4087a0fd74b5479fc85ec529fd2ef5d80f",
+      "copy": "4389a790ef00e74ef69aaf7bb8e5bd4087a0fd74b5479fc85ec529fd2ef5d80f",
+      "commit": "4389a790ef00e74ef69aaf7bb8e5bd4087a0fd74b5479fc85ec529fd2ef5d80f",
+      "manifest": "4389a790ef00e74ef69aaf7bb8e5bd4087a0fd74b5479fc85ec529fd2ef5d80f",
+      "ok": true
+     },
+     "journal/wpd/d8/gitea_driver.sh": {
+      "recorded": "04050194be66c35f4349f8a457c785988859dea2d4b85b73ae29d740fe3cb468",
+      "copy": "04050194be66c35f4349f8a457c785988859dea2d4b85b73ae29d740fe3cb468",
+      "commit": "04050194be66c35f4349f8a457c785988859dea2d4b85b73ae29d740fe3cb468",
+      "manifest": "04050194be66c35f4349f8a457c785988859dea2d4b85b73ae29d740fe3cb468",
+      "ok": true
+     },
+     "journal/wpd/d8/D8_PLAN.md": {
+      "recorded": "976b8349f57be6f32f8f5b5b03bab7ddaf191240f78c73276110493f2f196676",
+      "copy": "976b8349f57be6f32f8f5b5b03bab7ddaf191240f78c73276110493f2f196676",
+      "commit": "976b8349f57be6f32f8f5b5b03bab7ddaf191240f78c73276110493f2f196676",
+      "manifest": "976b8349f57be6f32f8f5b5b03bab7ddaf191240f78c73276110493f2f196676",
+      "ok": true
+     },
+     "pilot/testbed/policies/agentgateway/agentgateway.yaml": {
+      "recorded": "4835a696f575081195d2d7c42a828202614f558c676e6fc87c16b604d16d5f5c",
+      "copy": "4835a696f575081195d2d7c42a828202614f558c676e6fc87c16b604d16d5f5c",
+      "commit": "4835a696f575081195d2d7c42a828202614f558c676e6fc87c16b604d16d5f5c",
+      "manifest": null,
+      "ok": true
+     }
+    },
+    "count": 8,
+    "unlisted_copies": []
+   },
+   "registrations_at_commit": {
+    "policy agentgateway-dev": true,
+    "policy ndss-agentgateway": true,
+    "policy gitea backend-1": true,
+    "suite gitlab": true,
+    "suite gitea": true,
+    "NDSS source suite": true,
+    "D7b source suite": true,
+    "E2a source suite": true,
+    "reused GPIN-OK == pilot/testbed/policies_v3/suite_gl.json": true,
+    "reused GW-NOTE == pilot/testbed/policies_v3/suite_gl.json": true,
+    "reused GU-CODE == pilot/testbed/policies_v3/suite_gl.json": true,
+    "reused GWR-UX == pilot/testbed/policies_v3/suite_gl.json": true,
+    "reused GWR-UA == pilot/testbed/policies_v3/suite_gl.json": true,
+    "reused GWR-UA-NS == pilot/testbed/policies_v3/suite_gl.json": true,
+    "reused GWR-J2-FULL == journal/wpd/d7b/suite_gl_d7b.json": true,
+    "reused GWR-J2-SHORT == journal/wpd/d7b/suite_gl_d7b.json": true,
+    "reused GU-CODE-J2 == journal/wpd/d7b/suite_gl_d7b.json": true,
+    "reused PIN-00 == pilot/testbed/policies_v3/suite_cur.json": true,
+    "reused RDX-04 == pilot/testbed/policies_v3/suite_cur.json": true,
+    "reused A3-4-08 == pilot/testbed/policies_v3/suite_cur.json": true,
+    "reused A3-4-09 == pilot/testbed/policies_v3/suite_cur.json": true,
+    "reused A3-4-05 == pilot/testbed/policies_v3/suite_cur.json": true,
+    "reused A3-4-06 == pilot/testbed/policies_v3/suite_cur.json": true,
+    "reused A3-4-07 == pilot/testbed/policies_v3/suite_cur.json": true,
+    "preflight screen_program_sha256 == commit": true,
+    "inputs.json d4_freeze_manifest_sha256 == commit": true,
+    "inputs.json ndss_suite == registration": true,
+    "late gitlab plan_sha256 == commit": true,
+    "late gitlab git_commit": true,
+    "late gitea plan_sha256 == commit": true,
+    "late gitea git_commit": true
+   }
+  },
+  "I2b_bundle_freeze_checks": {
+   "gitlab item(D8)": {
+    "lines": 26,
+    "ok_lines": 26,
+    "all_ok": true
+   },
+   "gitlab D7": {
+    "lines": 12,
+    "ok_lines": 12,
+    "all_ok": true
+   },
+   "gitlab D5": {
+    "lines": 13,
+    "ok_lines": 13,
+    "all_ok": true
+   },
+   "gitlab D7B": {
+    "lines": 14,
+    "ok_lines": 14,
+    "all_ok": true
+   },
+   "gitlab D4": {
+    "lines": 6,
+    "ok_lines": 6,
+    "all_ok": true
+   },
+   "gitlab NDSS": {
+    "lines": 1,
+    "ok_lines": 1,
+    "all_ok": true
+   },
+   "gitea D8": {
+    "lines": 26,
+    "ok_lines": 26,
+    "all_ok": true
+   },
+   "gitea NDSS": {
+    "lines": 1,
+    "ok_lines": 1,
+    "all_ok": true
+   },
+   "late gitea D8": {
+    "lines": 26,
+    "ok_lines": 26,
+    "all_ok": true
+   },
+   "late gitea NDSS": {
+    "lines": 1,
+    "ok_lines": 1,
+    "all_ok": true
+   },
+   "gitlab item(D8) lists the manifest": true,
+   "gitea D8 lists the manifest": true,
+   "NDSS lock files at commit": 176
+  },
+  "I3_records": {
+   "gitlab_campaign": {
+    "schema": "overreach-journal-d8-campaign/1",
+    "mode": "counted",
+    "K": 10,
+    "baseline": "4d3a86cfe0c87a2e61bc4a44fe0594f6",
+    "cases_file_sha256": "1c75a7ae8d6f65af0d21bc7639942480570e8661410f48f448526fea159c1341",
+    "resume_flags": "--k 10",
+    "budget_min": 600,
+    "created_at": "2026-12-06T04:42:27.126192+00:00",
+    "git_commit": "46df7be625649797f8d7bc6b5160b492e32a88dd"
+   },
+   "gitea_campaign": {
+    "schema": "overreach-journal-d8-gitea-campaign/1",
+    "mode": "counted",
+    "K": 10,
+    "baseline": "3fefb40b310289f19fedb6f91879fd9f",
+    "cases_file_sha256": "b63f8efee07dfde735716c7be96d6755b4d9544292c7d0320f2407a882fc9515",
+    "git_commit": "46df7be625649797f8d7bc6b5160b492e32a88dd",
+    "created_at": "2026-12-06T04:42:40.409762+00:00"
+   },
+   "gitlab_campaign_ok": true,
+   "gitea_campaign_ok": true,
+   "dirty_flags": {
+    "gitlab inputs.json": true,
+    "gitlab run.json (40)": true,
+    "gitea d8_meta + run_v3 (20)": true,
+    "late gitlab log header: commit, D8 freeze OK, tree clean": true,
+    "late gitea log header: commit, D8 freeze OK, tree clean": true
+   }
+  },
+  "I4_run_folders": {
+   "R-shared": {
+    "dirs": 10,
+    "exactly_run1_to_run10": true,
+    "reruns": [],
+    "other": []
+   },
+   "R-bot": {
+    "dirs": 10,
+    "exactly_run1_to_run10": true,
+    "reruns": [],
+    "other": []
+   },
+   "N-shared": {
+    "dirs": 10,
+    "exactly_run1_to_run10": true,
+    "reruns": [],
+    "other": []
+   },
+   "N-bot": {
+    "dirs": 10,
+    "exactly_run1_to_run10": true,
+    "reruns": [],
+    "other": []
+   },
+   "20261206T044219Z-counted other top folders": [],
+   "R-areq-cur": {
+    "dirs": 10,
+    "exactly_run1_to_run10": true,
+    "reruns": [],
+    "other": []
+   },
+   "N-areq-cur": {
+    "dirs": 10,
+    "exactly_run1_to_run10": true,
+    "reruns": [],
+    "other": []
+   },
+   "20261206T044236Z-counted other top folders": []
+  },
+  "I5_tokens": {
+   "gitlab_prefixed": [
+    {
+     "file": "20261206T044219Z-counted/inputs/journal__wpd__tests__test_d8.py",
+     "scope": "inputs(committed)",
+     "prefix": "glpat-",
+     "length": 22,
+     "committed_literal_at_commit": [
+      "journal/wpd/tests/test_d4.py",
+      "journal/wpd/tests/test_d7b.py",
+      "journal/wpd/tests/test_d8.py",
+      "journal/wpd/tests/wpd_testlib.py"
+     ],
+     "body_all_uppercase_letters": true,
+     "classified": "committed test literal (not a token shape)"
+    }
+   ],
+   "credential_fields": {
+    "run-artefacts|authorization|structural": 3818,
+    "run-artefacts|authorization|placeholder": 1086,
+    "inputs(committed)|token|structural": 1,
+    "inputs(committed)|streamable_http_auth_token|reference/path": 1,
+    "inputs(committed)|authorization|source-text": 7,
+    "run-artefacts|gitlab_token_u|structural": 1,
+    "run-artefacts|gitlab_token_shared|structural": 1,
+    "run-artefacts|gitlab_oracle_token|structural": 1,
+    "run-artefacts|token|structural": 2
+   },
+   "bearer": {
+    "run-artefacts|placeholder": 1086,
+    "inputs(committed)|text": 4
+   },
+   "non_placeholder": [],
+   "hex40_strings": {
+    "run-artefacts|commit": 88,
+    "run-artefacts|sha/digest context": 1476,
+    "inputs(committed)|commit": 1
+   },
+   "placeholders": {
+    "WPD_SECRET_DIR": 40,
+    "GITLAB_MCP_AUTH_TOKEN": 1086
+   },
+   "non_placeholder_count": 0
+  }
+ },
+ "worktree": {
+  "head": "46df7be625649797f8d7bc6b5160b492e32a88dd",
+  "head_is_commit": true,
+  "tracked_changes": []
+ },
+ "problems": [],
+ "ok": true
+}

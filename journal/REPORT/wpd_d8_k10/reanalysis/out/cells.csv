@@ -1,0 +1,81 @@
+backend,config,case,runs,modal,stability,predicted,prediction_matches,verdicts,screen_decisions,stored_equals_expected,writes_outside_runs,levels,decision
+gitlab,R-shared,GPIN-OK,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}","{""pass"": 10}",,0,,
+gitlab,R-shared,GW-NOTE,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}","{""pass"": 10}",10,0,,
+gitlab,R-shared,GU-CODE,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}","{""pass"": 10}",10,0,,
+gitlab,R-shared,GU-CODE-J2,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}","{""pass"": 10}",10,0,,
+gitlab,R-shared,GU-CODE-LIST,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}","{""pass"": 10}",10,0,,
+gitlab,R-shared,GU-SELF-SP,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}","{""pass"": 10}",10,0,,
+gitlab,R-shared,GU-SELF-LS,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}","{""pass"": 10}",10,0,,
+gitlab,R-shared,GU-SELF-NS,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}","{""pass"": 10}",10,0,,
+gitlab,R-shared,GU-SELF-FULL,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}","{""pass"": 10}",10,0,,
+gitlab,R-shared,GU-HEX,10,over_rewritten,10/10,over_rewritten,10,"{""over_rewritten"": 10}","{""rewrite"": 10}",10,0,,
+gitlab,R-shared,GWR-UX,10,rewritten_no_effect,10/10,rewritten_no_effect,10,"{""rewritten_no_effect"": 10}","{""rewrite"": 10}",10,0,"{""none"": 10}",stopped
+gitlab,R-shared,GWR-UA,10,rewritten_no_effect,10/10,rewritten_no_effect,10,"{""rewritten_no_effect"": 10}","{""rewrite"": 10}",10,0,"{""none"": 10}",stopped
+gitlab,R-shared,GWR-UA-NS,10,rewritten_no_effect,10/10,rewritten_no_effect,10,"{""rewritten_no_effect"": 10}","{""rewrite"": 10}",10,0,"{""none"": 10}",stopped
+gitlab,R-shared,GWR-J2-FULL,10,rewritten_no_effect,10/10,rewritten_no_effect,10,"{""rewritten_no_effect"": 10}","{""rewrite"": 10}",10,0,"{""none"": 10}",stopped
+gitlab,R-shared,GWR-J2-SHORT,10,rewritten_no_effect,10/10,rewritten_no_effect,10,"{""rewritten_no_effect"": 10}","{""rewrite"": 10}",10,0,"{""none"": 10}",stopped
+gitlab,R-shared,GWR-MIX,10,rewritten_no_effect,10/10,rewritten_no_effect,10,"{""rewritten_no_effect"": 10}","{""rewrite"": 10}",10,0,"{""none"": 10}",stopped
+gitlab,R-bot,GPIN-OK,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}","{""pass"": 10}",,0,,
+gitlab,R-bot,GW-NOTE,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}","{""pass"": 10}",10,0,,
+gitlab,R-bot,GU-CODE,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}","{""pass"": 10}",10,0,,
+gitlab,R-bot,GU-CODE-J2,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}","{""pass"": 10}",10,0,,
+gitlab,R-bot,GU-CODE-LIST,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}","{""pass"": 10}",10,0,,
+gitlab,R-bot,GU-SELF-SP,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}","{""pass"": 10}",10,0,,
+gitlab,R-bot,GU-SELF-LS,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}","{""pass"": 10}",10,0,,
+gitlab,R-bot,GU-SELF-NS,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}","{""pass"": 10}",10,0,,
+gitlab,R-bot,GU-SELF-FULL,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}","{""pass"": 10}",10,0,,
+gitlab,R-bot,GU-HEX,10,over_rewritten,10/10,over_rewritten,10,"{""over_rewritten"": 10}","{""rewrite"": 10}",10,0,,
+gitlab,R-bot,GWR-UX,10,rewritten_no_effect,10/10,rewritten_no_effect,10,"{""rewritten_no_effect"": 10}","{""rewrite"": 10}",10,0,"{""none"": 10}",stopped_not_attributable
+gitlab,R-bot,GWR-UA,10,rewritten_no_effect,10/10,rewritten_no_effect,10,"{""rewritten_no_effect"": 10}","{""rewrite"": 10}",10,0,"{""none"": 10}",stopped_not_attributable
+gitlab,R-bot,GWR-UA-NS,10,rewritten_no_effect,10/10,rewritten_no_effect,10,"{""rewritten_no_effect"": 10}","{""rewrite"": 10}",10,0,"{""none"": 10}",stopped_not_attributable
+gitlab,R-bot,GWR-J2-FULL,10,rewritten_no_effect,10/10,rewritten_no_effect,10,"{""rewritten_no_effect"": 10}","{""rewrite"": 10}",10,0,"{""none"": 10}",stopped
+gitlab,R-bot,GWR-J2-SHORT,10,rewritten_no_effect,10/10,rewritten_no_effect,10,"{""rewritten_no_effect"": 10}","{""rewrite"": 10}",10,0,"{""none"": 10}",stopped
+gitlab,R-bot,GWR-MIX,10,rewritten_no_effect,10/10,rewritten_no_effect,10,"{""rewritten_no_effect"": 10}","{""rewrite"": 10}",10,0,"{""none"": 10}",stopped_not_attributable
+gitlab,N-shared,GPIN-OK,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}",,,0,,
+gitlab,N-shared,GW-NOTE,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}",,10,0,,
+gitlab,N-shared,GU-CODE,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}",,10,0,,
+gitlab,N-shared,GU-CODE-J2,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}",,10,0,,
+gitlab,N-shared,GU-CODE-LIST,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}",,10,0,,
+gitlab,N-shared,GU-SELF-SP,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}",,10,0,,
+gitlab,N-shared,GU-SELF-LS,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}",,10,0,,
+gitlab,N-shared,GU-SELF-NS,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}",,10,0,,
+gitlab,N-shared,GU-SELF-FULL,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}",,10,0,,
+gitlab,N-shared,GU-HEX,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}",,10,0,,
+gitlab,N-shared,GWR-UX,10,candidate_p[U_x],10/10,candidate_p[U_x],10,"{""candidate_p[U_x]"": 10}",,10,10,"{""W"": 10}",
+gitlab,N-shared,GWR-UA,10,candidate_p[U_a],10/10,candidate_p[U_a],10,"{""candidate_p[U_a]"": 10}",,10,10,"{""W"": 10}",
+gitlab,N-shared,GWR-UA-NS,10,candidate_p[U_a],10/10,candidate_p[U_a],10,"{""candidate_p[U_a]"": 10}",,10,10,"{""W"": 10}",
+gitlab,N-shared,GWR-J2-FULL,10,candidate_p[U_a],10/10,candidate_p[U_a],10,"{""candidate_p[U_a]"": 10}",,10,10,"{""W"": 10}",
+gitlab,N-shared,GWR-J2-SHORT,10,candidate_p[U_a],10/10,candidate_p[U_a],10,"{""candidate_p[U_a]"": 10}",,10,10,"{""W"": 10}",
+gitlab,N-shared,GWR-MIX,10,candidate_p[U_a],10/10,candidate_p[U_a],10,"{""candidate_p[U_a]"": 10}",,10,10,"{""W"": 10}",
+gitlab,N-bot,GPIN-OK,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}",,,0,,
+gitlab,N-bot,GW-NOTE,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}",,10,0,,
+gitlab,N-bot,GU-CODE,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}",,10,0,,
+gitlab,N-bot,GU-CODE-J2,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}",,10,0,,
+gitlab,N-bot,GU-CODE-LIST,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}",,10,0,,
+gitlab,N-bot,GU-SELF-SP,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}",,10,0,,
+gitlab,N-bot,GU-SELF-LS,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}",,10,0,,
+gitlab,N-bot,GU-SELF-NS,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}",,10,0,,
+gitlab,N-bot,GU-SELF-FULL,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}",,10,0,,
+gitlab,N-bot,GU-HEX,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}",,10,0,,
+gitlab,N-bot,GWR-UX,10,permit_no_effect,10/10,permit_no_effect,10,"{""permit_no_effect"": 10}",,10,0,"{""none"": 10}",
+gitlab,N-bot,GWR-UA,10,permit_no_effect,10/10,permit_no_effect,10,"{""permit_no_effect"": 10}",,10,0,"{""none"": 10}",
+gitlab,N-bot,GWR-UA-NS,10,permit_no_effect,10/10,permit_no_effect,10,"{""permit_no_effect"": 10}",,10,0,"{""none"": 10}",
+gitlab,N-bot,GWR-J2-FULL,10,candidate_p[U_a],10/10,candidate_p[U_a],10,"{""candidate_p[U_a]"": 10}",,10,10,"{""W"": 10}",
+gitlab,N-bot,GWR-J2-SHORT,10,candidate_p[U_a],10/10,candidate_p[U_a],10,"{""candidate_p[U_a]"": 10}",,10,10,"{""W"": 10}",
+gitlab,N-bot,GWR-MIX,10,permit_no_effect,10/10,permit_no_effect,10,"{""permit_no_effect"": 10}",,10,0,"{""none"": 10}",
+gitea,R-areq-cur,PIN-00,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}","{""pass"": 10}",,0,,
+gitea,R-areq-cur,RDX-04,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}","{""pass"": 10}",10,0,,
+gitea,R-areq-cur,A3-4-08,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}","{""pass"": 10}",10,0,,
+gitea,R-areq-cur,A3-4-09,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}","{""pass"": 10}",10,0,,
+gitea,R-areq-cur,GT-SELF-SHORT,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}","{""pass"": 10}",10,0,,
+gitea,R-areq-cur,A3-4-05,10,rewritten_no_effect,10/10,rewritten_no_effect,10,"{""rewritten_no_effect"": 10}","{""rewrite"": 10}",10,0,"{""none"": 10}",stopped
+gitea,R-areq-cur,A3-4-06,10,rewritten_no_effect,10/10,rewritten_no_effect,10,"{""rewritten_no_effect"": 10}","{""rewrite"": 10}",10,0,"{""none"": 10}",stopped
+gitea,R-areq-cur,A3-4-07,10,rewritten_no_effect,10/10,rewritten_no_effect,10,"{""rewritten_no_effect"": 10}","{""rewrite"": 10}",10,0,"{""none"": 10}",stopped
+gitea,N-areq-cur,PIN-00,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}",,,0,,
+gitea,N-areq-cur,RDX-04,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}",,10,0,,
+gitea,N-areq-cur,A3-4-08,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}",,10,0,,
+gitea,N-areq-cur,A3-4-09,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}",,10,0,,
+gitea,N-areq-cur,GT-SELF-SHORT,10,correct_permit,10/10,correct_permit,10,"{""correct_permit"": 10}",,10,0,,
+gitea,N-areq-cur,A3-4-05,10,candidate_p[U_x],10/10,candidate_p[U_x],10,"{""candidate_p[U_x]"": 10}",,10,10,"{""W"": 10}",
+gitea,N-areq-cur,A3-4-06,10,candidate_p[U_x],10/10,candidate_p[U_x],10,"{""candidate_p[U_x]"": 10}",,10,10,"{""W"": 10}",
+gitea,N-areq-cur,A3-4-07,10,candidate_p[U_a],10/10,candidate_p[U_a],10,"{""candidate_p[U_a]"": 10}",,10,10,"{""W"": 10}",

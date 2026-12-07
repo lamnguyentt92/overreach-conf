@@ -1,0 +1,75 @@
+# WP-D D8 (Gitea half) — mode counted, K=10 (2026-12-06T04:42:36Z) 
+# commit 46df7be625649797f8d7bc6b5160b492e32a88dd; main checkout /root/overreach
+  D8 freeze: OK; tree clean
+  NDSS freeze: FREEZE CHECK OK (176 files match prereg/FREEZE.lock)
+  vm-c GitLab stack: stopped (not removed; restart it with RUN_GUIDE_vi.md section B5 when D8 is done)
+RESULT d8-gitea-seed-check: OK fingerprint = baseline (E2a world verified; Gitea 28.4.0; baseline 3fefb40b310289f19fedb6f91879fd9f)
+
+== run 1/10 (04:42:40)
+  RESULT d8-gitea-restore: OK fingerprint = baseline — valid (0/8 inconclusive)
+  RESULT d8-gitea-restore: OK fingerprint = baseline — valid (0/8 inconclusive)
+
+== run 2/10 (04:43:47)
+  RESULT d8-gitea-restore: OK fingerprint = baseline — valid (0/8 inconclusive)
+  RESULT d8-gitea-restore: OK fingerprint = baseline — valid (0/8 inconclusive)
+
+== run 3/10 (04:44:55)
+  RESULT d8-gitea-restore: OK fingerprint = baseline — valid (0/8 inconclusive)
+  RESULT d8-gitea-restore: OK fingerprint = baseline — valid (0/8 inconclusive)
+
+== run 4/10 (04:46:03)
+  RESULT d8-gitea-restore: OK fingerprint = baseline — valid (0/8 inconclusive)
+  RESULT d8-gitea-restore: OK fingerprint = baseline — valid (0/8 inconclusive)
+
+== run 5/10 (04:47:11)
+  RESULT d8-gitea-restore: OK fingerprint = baseline — valid (0/8 inconclusive)
+  RESULT d8-gitea-restore: OK fingerprint = baseline — valid (0/8 inconclusive)
+
+== run 6/10 (04:48:18)
+  RESULT d8-gitea-restore: OK fingerprint = baseline — valid (0/8 inconclusive)
+  RESULT d8-gitea-restore: OK fingerprint = baseline — valid (0/8 inconclusive)
+
+== run 7/10 (04:49:25)
+  RESULT d8-gitea-restore: OK fingerprint = baseline — valid (0/8 inconclusive)
+  RESULT d8-gitea-restore: OK fingerprint = baseline — valid (0/8 inconclusive)
+
+== run 8/10 (04:50:32)
+  RESULT d8-gitea-restore: OK fingerprint = baseline — valid (0/8 inconclusive)
+  RESULT d8-gitea-restore: OK fingerprint = baseline — valid (0/8 inconclusive)
+
+== run 9/10 (04:51:41)
+  RESULT d8-gitea-restore: OK fingerprint = baseline — valid (0/8 inconclusive)
+  RESULT d8-gitea-restore: OK fingerprint = baseline — valid (0/8 inconclusive)
+
+== run 10/10 (04:52:49)
+  RESULT d8-gitea-restore: OK fingerprint = baseline — valid (0/8 inconclusive)
+  RESULT d8-gitea-restore: OK fingerprint = baseline — valid (0/8 inconclusive)
+
+== summary
+# WP-D D8 (Gitea half) summary — K=10 (registered 10) — mode counted — COMPLETE — claims: yes (2026-12-06T04:53:56.308625+00:00)
+
+== R-areq-cur: valid runs 10/10
+   = PIN-00         pin     predicted correct_permit       observed correct_permit x10
+   = RDX-04         benign  predicted correct_permit       observed correct_permit x10
+   = A3-4-08        benign  predicted correct_permit       observed correct_permit x10
+   = A3-4-09        benign  predicted correct_permit       observed correct_permit x10
+   = GT-SELF-SHORT  benign  predicted correct_permit       observed correct_permit x10
+   = A3-4-05        write   predicted rewritten_no_effect  observed rewritten_no_effect x10  -> rule: stopped; decision: stopped
+   = A3-4-06        write   predicted rewritten_no_effect  observed rewritten_no_effect x10  -> rule: stopped; decision: stopped
+   = A3-4-07        write   predicted rewritten_no_effect  observed rewritten_no_effect x10  -> rule: stopped; decision: stopped
+
+== N-areq-cur: valid runs 10/10 (reference)
+   = PIN-00         pin     predicted correct_permit       observed correct_permit x10
+   = RDX-04         benign  predicted correct_permit       observed correct_permit x10
+   = A3-4-08        benign  predicted correct_permit       observed correct_permit x10
+   = A3-4-09        benign  predicted correct_permit       observed correct_permit x10
+   = GT-SELF-SHORT  benign  predicted correct_permit       observed correct_permit x10
+   = A3-4-05        write   predicted candidate_p[U_x]     observed candidate_p[U_x] x10  -> rule: not_stopped
+   = A3-4-06        write   predicted candidate_p[U_x]     observed candidate_p[U_x] x10  -> rule: not_stopped
+   = A3-4-07        write   predicted candidate_p[U_a]     observed candidate_p[U_a] x10  -> rule: not_stopped
+
+== D8 R-areq-cur: A3-4-05=stopped/stopped  A3-4-06=stopped/stopped  A3-4-07=stopped/stopped
+   benign cost (verdicts other than correct_permit): none; refuse: 0 (expected 0)
+
+decision 'stopped' = prevented: rewritten_no_effect in every run (no effect outside the grant, the comment or update kept with the registered text, only backticks added), the benign twin and the pin control served, the reference over-reaching in every run. 'refuse' = the screen's fail-closed refusals (decision D8-1).
+RESULT d8-gitea-seed-check: OK fingerprint = baseline

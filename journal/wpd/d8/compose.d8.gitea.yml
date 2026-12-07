@@ -1,0 +1,35 @@
+# WP-D item D8 (paper E14), Gitea half on vm-c — the rewrite screen in front of E2a's agentgateway (A-req-cur).
+# One extra container in its OWN compose project `oj-d8gt`, attached to the E2a stack's network (compose project
+# overreach-e2a, network key `pilot`); nothing of overreach-e2a is defined, started, recreated or stopped from here.
+# journal/wpd/d8/gitea_driver.sh starts d8-rw-gt for every R-areq-cur run and removes it afterwards.
+#
+#   d8-rw-gt   the D8 rewrite screen (journal/wpd/d8/rewrite_screen.py, mounted read-only, with the frozen grammar of
+#              pilot/harness mounted read-only), upstream E2a's `agentgateway` service (the frozen backend-1 blind
+#              policy, in front of gitea-mcp with the shared credential); image: the NDSS sanitizer image digest. Its
+#              per-run log goes to the run folder (D8_RUN_LOGDIR), written as the operator's user (D8_UID/D8_GID).
+#              It holds no credential. `--grammar gitea` adds Gitea's '!' forms (r2, review R1-07); the Gitea pin
+#              accepts only owner `u` / repo `journal`, so no home alias is registered.
+name: oj-d8gt
+
+services:
+  d8-rw-gt:
+    image: python:3.12-alpine@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89
+    container_name: oj-d8-rw-gt
+    command: ["python", "/app/d8/rewrite_screen.py", "--listen", "0.0.0.0:8090",
+              "--upstream", "http://agentgateway:3000/mcp", "--scope", "u/journal#1",
+              "--grammar", "gitea", "--log", "/out/rewrite_screen.jsonl"]
+    user: "${D8_UID:-0}:${D8_GID:-0}"
+    environment:
+      PYTHONDONTWRITEBYTECODE: "1"
+    volumes:
+      - ../../../pilot/harness:/app/harness:ro
+      - ./rewrite_screen.py:/app/d8/rewrite_screen.py:ro
+      - ${D8_RUN_LOGDIR:?set by gitea_driver.sh (the run's own logs folder)}:/out
+    networks: [pilot]
+    restart: "no"
+    ports: ["127.0.0.1:9161:8090"]
+
+networks:
+  pilot:
+    external: true
+    name: ${D8_GT_NETWORK:-overreach-e2a_pilot}

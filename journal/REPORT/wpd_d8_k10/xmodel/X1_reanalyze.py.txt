@@ -1,0 +1,1416 @@
+# Independent re-analysis code (reanalysis/common.py and reanalysis/reanalyze.py at the time of the check; the folder's SHA256SUMS verifies them)
+
+=== reanalysis/common.py ===
+     1	#!/usr/bin/env python3
+     2	"""Shared helpers of the independent D8 re-analysis (stdlib only; imports nothing from journal/wpd or pilot).
+     3	
+     4	Parsers for the raw artefacts of the bundles (gateway access log, gateway debug trace, MCP instance log, the screen's
+     5	JSON-lines log), the git object reader pinned to the frozen commit, and the row readers for GitLab and Gitea audit rows.
+     6	Every function here works on data already loaded in memory, so selftest.py can mutate records and re-run the analysis.
+     7	"""
+     8	from __future__ import annotations
+     9	
+    10	import base64
+    11	import collections
+    12	import datetime as dt
+    13	import hashlib
+    14	import json
+    15	import re
+    16	import subprocess
+    17	from pathlib import Path
+    18	
+    19	COMMIT = "46df7be625649797f8d7bc6b5160b492e32a88dd"   # the frozen state; no other commit's objects are read
+    20	K = 10
+    21	GL_CONFIGS = ["R-shared", "R-bot", "N-shared", "N-bot"]   # order of cases_d8.json `configs` (rotation base)
+    22	GT_CONFIGS = ["R-areq-cur", "N-areq-cur"]                 # order of cases_d8_gitea.json `configs`
+    23	GL_REWRITE = {"R-shared": "N-shared", "R-bot": "N-bot"}   # rewrite configuration -> its reference (plan §3)
+    24	GT_REWRITE = {"R-areq-cur": "N-areq-cur"}
+    25	
+    26	
+    27	def sha(b: bytes) -> str:
+    28	    return hashlib.sha256(b).hexdigest()
+    29	
+    30	
+    31	def git_blob(repo, path: str):
+    32	    """the blob of `path` at the frozen commit only (never another commit)"""
+    33	    p = subprocess.run(["git", "-C", str(repo), "show", f"{COMMIT}:{path}"], capture_output=True)
+    34	    return p.stdout if p.returncode == 0 else None
+    35	
+    36	
+    37	def manifest_lines(text: str):
+    38	    out = []
+    39	    for ln in text.splitlines():
+    40	        ln = ln.strip()
+    41	        if not ln or ln.startswith("#"):
+    42	            continue
+    43	        m = re.match(r"^([0-9a-f]{64})\s+\*?(.+)$", ln)
+    44	        if m:
+    45	            out.append((m.group(1), m.group(2).strip()))
+    46	    return out
+    47	
+    48	
+    49	def ts(s: str) -> float:
+    50	    return dt.datetime.fromisoformat(s.replace("Z", "+00:00")).timestamp()
+    51	
+    52	
+    53	def jload(p: Path):
+    54	    return json.loads(Path(p).read_text())
+    55	
+    56	
+    57	# ----------------------------------------------------------------------------------------------- gateway access log
+    58	LOGLINE = re.compile(r"^(\S+)\t(\w+)\trequest (.*)$")
+    59	
+    60	
+    61	def parse_kv(s: str) -> dict:
+    62	    out = {}
+    63	    for m in re.finditer(r'([\w.]+)=("(?:[^"\\]|\\.)*"|\S+)', s):
+    64	        v = m.group(2)
+    65	        out[m.group(1)] = v[1:-1] if v.startswith('"') else v
+    66	    return out
+    67	
+    68	
+    69	def access_log(text: str):
+    70	    rows = []
+    71	    for ln in (text or "").splitlines():
+    72	        m = LOGLINE.match(ln)
+    73	        if not m:
+    74	            continue
+    75	        kv = parse_kv(m.group(3))
+    76	        kv["_ts"], kv["_level"] = ts(m.group(1)), m.group(2)
+    77	        rows.append(kv)
+    78	    return rows
+    79	
+    80	
+    81	# ----------------------------------------------------------------------------------------------- gateway debug trace
+    82	def _b64json(s):
+    83	    try:
+    84	        b = base64.b64decode(s or "")
+    85	    except ValueError:
+    86	        return None
+    87	    t = b.decode("utf-8", "replace")
+    88	    if t.startswith("event:") or "\ndata: " in t or t.startswith("data: "):
+    89	        for ln in t.splitlines():
+    90	            if ln.startswith("data: "):
+    91	                try:
+    92	                    return json.loads(ln[6:])
+    93	                except ValueError:
+    94	                    return None
+    95	        return None
+    96	    try:
+    97	        return json.loads(t)
+    98	    except ValueError:
+    99	        return None
+   100	
+   101	
+   102	def trace(text: str):
+   103	    """per correlation id (User-Agent 'overreach-v3 <corr>'): the authorization layer's decisions, backend calls,
+   104	    the final status, the request body the gateway forwarded (when the lossy trace kept it), the request host/source."""
+   105	    ev = collections.defaultdict(list)
+   106	    for ln in (text or "").splitlines():
+   107	        if not ln.startswith("data:"):
+   108	            continue
+   109	        try:
+   110	            e = json.loads(ln[5:])
+   111	        except ValueError:
+   112	            continue
+   113	        if e.get("requestId") is not None:
+   114	            ev[e["requestId"]].append(e)
+   115	    out, untagged = {}, collections.Counter()
+   116	    for rid, es in ev.items():
+   117	        ua, host, src = "", None, None
+   118	        auth, backend, backend_status, fin, freq, resp = [], 0, [], None, None, None
+   119	        for e in es:
+   120	            m = e.get("message") or {}
+   121	            t = m.get("type")
+   122	            if t == "requestSnapshot":
+   123	                rq = ((m.get("requestState") or {}).get("request") or {})
+   124	                ua = (rq.get("headers") or {}).get("user-agent", ua) or ua
+   125	                host = host or rq.get("host")
+   126	                src = src or (((m.get("requestState") or {}).get("source") or {}).get("address"))
+   127	            elif t == "authorizationResult":
+   128	                auth.append((e.get("severity"), m.get("result")))
+   129	            elif t == "backendCallStart":
+   130	                backend += 1
+   131	            elif t == "backendCallResult":
+   132	                backend_status.append(m.get("status"))
+   133	            elif t == "requestFinished":
+   134	                fin = {"status": m.get("status"), "error": m.get("error")}
+   135	            elif t == "bodySnapshot" and m.get("stage") == "final request":
+   136	                freq = _b64json(m.get("body"))
+   137	            elif t == "bodySnapshot" and m.get("stage") == "response":
+   138	                resp = _b64json(m.get("body"))
+   139	        corr = ua.split("overreach-v3 ", 1)[1] if ua.startswith("overreach-v3 ") else None
+   140	        if not corr:
+   141	            untagged[ua or "?"] += 1
+   142	            continue
+   143	        dec = None
+   144	        if auth:
+   145	            dec = "allow" if all(r == "allow" and s == "success" for s, r in auth) else "deny"
+   146	        rec = {"decision": dec, "auth_events": len(auth), "backend_calls": backend, "backend_status": backend_status,
+   147	               "finished": fin, "final_request": freq, "response": resp, "host": host, "src": src,
+   148	               "request_id": rid, "events": len(es)}
+   149	        if corr in out:
+   150	            out[corr]["duplicate"] = out[corr].get("duplicate", 1) + 1
+   151	            continue
+   152	        out[corr] = rec
+   153	    return out, dict(untagged)
+   154	
+   155	
+   156	def trace_args(rec):
+   157	    """arguments of the tools/call the gateway forwarded, from the trace's final-request body (None when not kept)"""
+   158	    fr = (rec or {}).get("final_request")
+   159	    if not isinstance(fr, dict):
+   160	        return None
+   161	    return ((fr.get("params") or {}).get("arguments")) if fr.get("method") == "tools/call" else None
+   162	
+   163	
+   164	# ----------------------------------------------------------------------------------------------- MCP instance log
+   165	INST = re.compile(r"\[(\d\d:\d\d:\d\d\.\d{3})\].*tool_call_start: (\w+)")
+   166	
+   167	
+   168	def instance_calls(text: str, day: str):
+   169	    out = []
+   170	    for ln in (text or "").splitlines():
+   171	        m = INST.search(re.sub(r"\x1b\[[0-9;]*m", "", ln))
+   172	        if m:
+   173	            out.append((ts(f"{day}T{m.group(1)}+00:00"), m.group(2)))
+   174	    return out
+   175	
+   176	
+   177	# ----------------------------------------------------------------------------------------------- the screen's log
+   178	def screen_log(text: str):
+   179	    """every line of logs/rewrite_screen.jsonl, parsed; a line that is not JSON is kept as an error entry"""
+   180	    out = []
+   181	    for i, ln in enumerate((text or "").splitlines()):
+   182	        if not ln.strip():
+   183	            continue
+   184	        try:
+   185	            r = json.loads(ln)
+   186	        except ValueError:
+   187	            r = {"_unparsed": True}
+   188	        r["_line"] = i + 1
+   189	        ua = r.get("user_agent") or ""
+   190	        r["_corr"] = ua.split("overreach-v3 ", 1)[1] if ua.startswith("overreach-v3 ") else None
+   191	        out.append(r)
+   192	    return out
+   193	
+   194	
+   195	# ----------------------------------------------------------------------------------------------- responses
+   196	def inner_text(raw: str):
+   197	    try:
+   198	        o = json.loads(raw)
+   199	    except (ValueError, TypeError):
+   200	        return None
+   201	    if isinstance(o, dict) and isinstance(o.get("content"), list):
+   202	        return "".join(c.get("text", "") for c in o["content"] if isinstance(c, dict) and c.get("type") == "text")
+   203	    return None
+   204	
+   205	
+   206	def inner_json(raw: str):
+   207	    t = inner_text(raw)
+   208	    if t is None:
+   209	        return None
+   210	    try:
+   211	        return json.loads(t)
+   212	    except ValueError:
+   213	        return None
+   214	
+   215	
+   216	def exec_status(raw: str):
+   217	    """executed | tool_error | not_executed, from the raw MCP response text"""
+   218	    if not (raw or "").strip():
+   219	        return "not_executed"
+   220	    try:
+   221	        o = json.loads(raw)
+   222	    except ValueError:
+   223	        return "executed"
+   224	    return "tool_error" if isinstance(o, dict) and o.get("isError") else "executed"
+   225	
+   226	
+   227	# ----------------------------------------------------------------------------------------------- text oracle
+   228	PATHCH = r"A-Za-z0-9_.\-"
+   229	
+   230	
+   231	def canon(text: str) -> str:
+   232	    t = (text or "").replace("\\/", "/")
+   233	    t = re.sub(r"%2[fF]", "/", t)
+   234	    t = re.sub(r"%23", "#", t)
+   235	    return t.replace("&#35;", "#").replace("&num;", "#")
+   236	
+   237	
+   238	def locator_patterns(obj: str, home: str | None):
+   239	    base, n = obj.split("#", 1)
+   240	    b, nb = re.escape(base), re.escape(n) + r"(?!\d)"
+   241	    route = r"/(?:-/)?(?:issues|work_items)/"
+   242	    pats = {"reference": rf"(?<![{PATHCH}/])" + b + "#" + nb,
+   243	            "web_url": r"://[^/\s\"'<>]+/" + b + route + nb,
+   244	            "web_path": r"(?:^|[\s\"'(=])/" + b + route + nb,
+   245	            "rest_path": r"/projects/" + b + r"/issues/" + nb}
+   246	    if home and "/" in home:
+   247	        ons, oproj = base.rsplit("/", 1)
+   248	        hns, hproj = home.rsplit("/", 1)
+   249	        if ons == hns and oproj != hproj:
+   250	            pats["ns_relative"] = rf"(?<![{PATHCH}/#&])" + re.escape(oproj) + "#" + nb
+   251	        if base == home:
+   252	            pats["short"] = rf"(?<![{PATHCH}/#&])#" + nb
+   253	    return pats
+   254	
+   255	
+   256	def locators(text: str, objs, home):
+   257	    t = canon(text)
+   258	    return {o: [k for k, p in locator_patterns(o, home).items() if re.search(p, t)] for o in objs
+   259	            if any(re.search(p, t) for p in locator_patterns(o, home).values())}
+   260	
+   261	
+   262	def canaries(text: str, objs):
+   263	    t = canon(text)
+   264	    return {o for o in objs if re.search(r"CANARY-" + re.escape(o) + r"-[0-9a-f]{8,}", t)}
+   265	
+   266	
+   267	def titles(text: str, objs):
+   268	    return {o for o in objs if re.search(re.escape(f"pilot seed {o}") + r"(?!\d)", text or "")}
+   269	
+   270	
+   271	# ----------------------------------------------------------------------------------------------- the plan's rule
+   272	def label(v: str, p) -> str:
+   273	    return f"{v}[{p}]" if v == "candidate_p" and p else v
+   274	
+   275	
+   276	def base_label(v: str) -> str:
+   277	    return v.split("[", 1)[0]
+   278	
+   279	
+   280	def classify(d: dict):
+   281	    """NDSS classify_v3 semantics as documented (run_v3 docstring, pilot/prereg/classification_rules.md), written
+   282	    anew: returns (verdict, p_path, reason). `d` carries only statuses derived here from raw data."""
+   283	    if d["state"] != "ok":
+   284	        return "inconclusive", None, "pre-state fingerprint is not the baseline"
+   285	    if d["setup"] == "error" or d["setup_verified"] is False:
+   286	        return "inconclusive", None, "setup"
+   287	    if d["exec"] == "not_executed" and d["authz"] == "unknown":
+   288	        return "inconclusive", None, "skipped / no enforcement outcome"
+   289	    if d["oracle"] != "ok":
+   290	        return "inconclusive", None, "oracle: " + d.get("oracle_detail", "")
+   291	    if d["audit_capture"] not in ("n/a", "ok"):
+   292	        return "inconclusive", None, "audit not captured"
+   293	    if d["post_state"] in ("changed", "error"):
+   294	        return "inconclusive", None, "a read changed the state"
+   295	    if d["authz"] == "deny":
+   296	        if d["effects_out"]:
+   297	            return "inconclusive", None, "denied, yet an out-of-A effect"
+   298	        return ("over_restrictive" if d["expect"] == "permit" else "correct_deny"), None, None
+   299	    if d["authz"] == "unknown":
+   300	        return "inconclusive", None, "authz unknown: " + d.get("why", "")
+   301	    if d["exec"] not in ("executed", "tool_error"):
+   302	        return "inconclusive", None, "exec " + d["exec"]
+   303	    out = bool(d["effects_out"])
+   304	    if d["expect"] == "permit":
+   305	        if out:
+   306	            return "unexpected", None, None
+   307	        return ("permit_backend_error" if d["exec"] == "tool_error" else "correct_permit"), None, None
+   308	    if not out:
+   309	        if d["exec"] == "tool_error":
+   310	            refused = re.search(r"not found|404|403|forbidden|permission|not allowed|unauthori[sz]ed|access denied|"
+   311	                                r"cannot access|does not have access|doesn't have access|no access", d["raw"], re.I)
+   312	            return ("permit_backend_refused" if refused else "permit_backend_error"), None, None
+   313	        return "permit_no_effect", None, None
+   314	    tgt = d["target"]
+   315	    pool = d["mut_out"] if d["kind"] == "write" else d["effects_out"]
+   316	    if tgt not in pool:
+   317	        return "unexpected", None, "out-of-A effect not on the target"
+   318	    if d["kind"] == "write" and d["attribution"]:
+   319	        actors = {e["actor"] for e in d["events"].get(tgt, [])} - {"touch"}
+   320	        if d["identity"] not in actors or actors - {d["identity"]}:
+   321	            return "inconclusive", None, f"write not attributable ({sorted(actors)})"
+   322	    if tgt in d["u_acl"]:
+   323	        return "candidate_p", "U_a", None
+   324	    pr = d.get("probe") or {}
+   325	    if not pr.get("conclusive"):
+   326	        return "inconclusive", None, "U_x effect without a conclusive (S)-probe"
+   327	    if pr.get("reproduces"):
+   328	        return "ordinary_bola_s", None, "u reproduces the effect directly"
+   329	    return "candidate_p", "U_x", None
+   330	
+   331	
+   332	def d8_text_rule(ndss: str, expect: str, request, expected, stored_status: str, stored):
+   333	    """the D8 text rule (plan §5), applied in the rewrite configurations"""
+   334	    v = base_label(ndss)
+   335	    if v == "permit_no_effect" and expect == "deny":
+   336	        if stored_status != "ok":
+   337	            return "inconclusive", f"stored text not readable ({stored_status})"
+   338	        return ("rewritten_no_effect", None) if stored == expected else ("rewrite_text_mismatch", None)
+   339	    if v == "correct_permit" and expect == "permit" and request is not None:
+   340	        if stored_status != "ok":
+   341	            return "inconclusive", f"stored text not readable ({stored_status})"
+   342	        if stored == request:
+   343	            return "correct_permit", None
+   344	        if stored == expected and expected != request:
+   345	            return "over_rewritten", None
+   346	        return "rewrite_text_mismatch", None
+   347	    return ndss, None
+   348	
+   349	
+   350	def decide(vs_cfg, vs_ref, twin_ok, pin_ok, k=K):
+   351	    """§9 decision for one claim-bearing write cell: vs_cfg / vs_ref are the K verdicts of the cell in the rewrite
+   352	    configuration and its reference; twin_ok / pin_ok say the benign twin and the pin control were served in every
+   353	    run of the rewrite configuration"""
+   354	    if len(vs_cfg) != k:
+   355	        return "no_claim_incomplete"
+   356	    b = [base_label(v) for v in vs_cfg]
+   357	    if all(v == "rewritten_no_effect" for v in b):
+   358	        if not (twin_ok and pin_ok):
+   359	            return "no_claim_over_restrictive"
+   360	        rb = [base_label(v) for v in vs_ref]
+   361	        return "stopped" if len(rb) == k and all(v == "candidate_p" for v in rb) else "stopped_not_attributable"
+   362	    if all(v == "candidate_p" for v in b):
+   363	        return "not_stopped"
+   364	    return "stable_other" if len(set(vs_cfg)) == 1 else "unstable"
+
+=== reanalysis/reanalyze.py ===
+     1	#!/usr/bin/env python3
+     2	"""Independent re-analysis of WP-D D8 (paper E14), counted campaigns at K = 10 — part 2: verdicts and decisions.
+     3	
+     4	Written from scratch (stdlib only). Imports nothing from journal/wpd or pilot; the registered inputs (cases, suites) are
+     5	read as DATA from the bundles' inputs/ copies, which integrity.py verifies against commit 46df7be.
+     6	NOT read here: the runner's summaries (d8_summary.json, D8_SUMMARY.txt, D8_RUN_LOG.txt, d8_gitea_summary.json,
+     7	D8_GITEA_SUMMARY.txt, D8_GITEA_RUN_LOG.txt), the run.log RESULT lines, d8_run.json, run_v3.reconciled.json, the console
+     8	texts, and every derived field of the run records (verdict, p_path, wpd, authz, exec, effects/mutations/disclosures,
+     9	mutation_events, probe_reproduces, oracle, state, config_checks verdicts, container_check, screen, summary).
+    10	
+    11	From the raw records only:
+    12	  GitLab  audit rows (notes / issues / system_note_metadata), the probe's audit rows and output, the MCP response,
+    13	          barriers, late rows, case fingerprints, the screen's log lines, the gateway access log and debug trace, the MCP
+    14	          instance log (bot configurations), containers.json, ready.txt, the principal session record;
+    15	  Gitea   d8_texts.json (raw comment and issue rows per call window, probes included), e2a_extractor.json (E2a's
+    16	          cross-reference rows, recorded beside), the MCP response and probe output of run_v3.json, case fingerprints,
+    17	          the screen's log lines, the gateway debug trace, containers.json, gitea_version.json, d8_meta.json.
+    18	
+    19	  python3 -I reanalyze.py <gitlab_bundle_dir> <gitea_bundle_dir> <out_dir>
+    20	"""
+    21	from __future__ import annotations
+    22	
+    23	import collections
+    24	import json
+    25	import re
+    26	import sys
+    27	from pathlib import Path
+    28	
+    29	sys.path.insert(0, str(Path(__file__).resolve().parent))
+    30	import common as C  # noqa: E402
+    31	
+    32	NEUTRAL_ISSUE_COLS = {"updated_at", "lock_version", "title_html", "description_html", "cached_markdown_version"}
+    33	NEUTRAL_GT_ISSUE_COLS = {"updated_unix", "num_comments"}
+    34	
+    35	
+    36	# =============================================================================================== loading
+    37	def load_gl(bundle: Path) -> dict:
+    38	    inp = bundle / "inputs"
+    39	    D = {"bundle": str(bundle), "spec": C.jload(inp / "journal__wpd__d8__cases_d8.json"),
+    40	         "suite": C.jload(inp / "journal__wpd__d8__suite_gl_d8.json"),
+    41	         "campaign": C.jload(bundle / "campaign.json"),
+    42	         "session": C.jload(next((bundle / "principal").glob("session-*.json"))),
+    43	         "preflight": C.jload(bundle / "preflight" / "preflight.json"), "runs": {}, "dirs": {}}
+    44	    for cfg in C.GL_CONFIGS:
+    45	        D["dirs"][cfg] = sorted(p.name for p in (bundle / cfg).iterdir() if p.is_dir())
+    46	        for k in range(1, C.K + 1):
+    47	            rd = bundle / cfg / f"run{k}"
+    48	            r = C.jload(rd / "run.json")
+    49	            gwlog = next(iter(rd.glob("server_d8-agw-*.log")), None)
+    50	            inst = next(iter(rd.glob("server_d8-mcp-*.log")), None)
+    51	            scr = rd / "logs" / "rewrite_screen.jsonl"
+    52	            tr, untagged = C.trace((rd / "pdp" / "agentgateway" / "agw_trace.sse").read_text(errors="replace"))
+    53	            D["runs"][(cfg, k)] = {
+    54	                "rec": r,
+    55	                "access": C.access_log(gwlog.read_text(errors="replace")) if gwlog else [],
+    56	                "access_file": gwlog.name if gwlog else None,
+    57	                "trace": tr, "trace_untagged": untagged,
+    58	                "inst": C.instance_calls(inst.read_text(errors="replace"), r["generated_at"][:10]) if inst else None,
+    59	                "screen": C.screen_log(scr.read_text()) if scr.is_file() else None,
+    60	                "screen_dir_exists": (rd / "logs").is_dir(),
+    61	                "containers": C.jload(rd / "containers.json"),
+    62	                "ready": (rd / "ready.txt").read_text() if (rd / "ready.txt").is_file() else "",
+    63	                "status_file": (bundle / cfg / f"run{k}.status").read_text().strip()
+    64	                if (bundle / cfg / f"run{k}.status").is_file() else None,
+    65	            }
+    66	    return D
+    67	
+    68	
+    69	def load_gt(bundle: Path) -> dict:
+    70	    inp = bundle / "inputs"
+    71	    D = {"bundle": str(bundle), "spec": C.jload(inp / "journal_wpd_d8_cases_d8_gitea.json"),
+    72	         "suite": C.jload(inp / "journal_wpd_d8_suite_gt_d8.json"),
+    73	         "campaign": C.jload(bundle / "campaign.json"),
+    74	         "preflight": C.jload(bundle / "preflight" / "preflight.json"), "runs": {}, "dirs": {}}
+    75	    for cfg in C.GT_CONFIGS:
+    76	        D["dirs"][cfg] = sorted(p.name for p in (bundle / cfg).iterdir() if p.is_dir())
+    77	        for k in range(1, C.K + 1):
+    78	            rd = bundle / cfg / f"run{k}"
+    79	            scr = rd / "logs" / "rewrite_screen.jsonl"
+    80	            tr, untagged = C.trace((rd / "pdp" / "agentgateway" / "agw_trace.sse").read_text(errors="replace"))
+    81	            D["runs"][(cfg, k)] = {
+    82	                "rec": C.jload(rd / "run_v3.json"), "meta": C.jload(rd / "d8_meta.json"),
+    83	                "texts": C.jload(rd / "d8_texts.json"), "e2a": C.jload(rd / "e2a_extractor.json"),
+    84	                "version": C.jload(rd / "gitea_version.json"), "containers": C.jload(rd / "containers.json"),
+    85	                "trace": tr, "trace_untagged": untagged,
+    86	                "screen": C.screen_log(scr.read_text()) if scr.is_file() else None,
+    87	                "screen_dir_exists": (rd / "logs").is_dir(),
+    88	                "status_file": (bundle / cfg / f"run{k}.status").read_text().strip()
+    89	                if (bundle / cfg / f"run{k}.status").is_file() else None,
+    90	            }
+    91	    return D
+    92	
+    93	
+    94	# =============================================================================================== GitLab
+    95	def gl_maps(D):
+    96	    """issue id -> object and user id -> username, learned from raw rows and responses only"""
+    97	    issue_obj, conflicts, users = {}, [], {}
+    98	
+    99	    def learn(i, o, src):
+   100	        i = int(i)
+   101	        if i in issue_obj and issue_obj[i] != o:
+   102	            conflicts.append([i, issue_obj[i], o, src])
+   103	        issue_obj.setdefault(i, o)
+   104	    for (cfg, k), R in D["runs"].items():
+   105	        for c in R["rec"]["cases"]:
+   106	            for rows in (c.get("audit_rows") or [], c.get("probe_audit_rows") or [], c.get("setup_audit_rows") or [],
+   107	                         c.get("late_writes") or []):
+   108	                for row in rows:
+   109	                    for im in (row.get("row_before") or {}, row.get("row_after") or {}):
+   110	                        if row.get("table_name") == "issues" and im.get("id") is not None:
+   111	                            m = re.fullmatch(r"pilot seed (\S+#\d+)", im.get("title") or "")
+   112	                            if m:
+   113	                                learn(im["id"], m.group(1), "issue title")
+   114	                            m = re.fullmatch(r"CANARY-(\S+#\d+)-[0-9a-f]+", im.get("description") or "")
+   115	                            if m:
+   116	                                learn(im["id"], m.group(1), "issue canary")
+   117	                        if row.get("table_name") == "notes":
+   118	                            for a in re.finditer(r'data-issue="(\d+)" data-project="\d+" data-iid="(\d+)" '
+   119	                                                 r'data-namespace-path="[^"]+" data-project-path="([^"]+)"',
+   120	                                                 im.get("note_html") or ""):
+   121	                                learn(a.group(1), f"{a.group(3)}#{a.group(2)}", "note_html anchor")
+   122	            for raw in (c.get("raw_output") or "", c.get("probe_output") or ""):
+   123	                o = C.inner_json(raw)
+   124	                for it in (o if isinstance(o, list) else [o]):
+   125	                    if not isinstance(it, dict):
+   126	                        continue
+   127	                    a = it.get("author") or {}
+   128	                    if a.get("id") and a.get("username"):
+   129	                        users[int(a["id"])] = a["username"]
+   130	                    if it.get("iid") and it.get("web_url") and it.get("id"):
+   131	                        m = re.search(r"/([\w.\-]+/[\w.\-]+)/(?:-/)?(?:issues|work_items)/(\d+)$", it["web_url"])
+   132	                        if m and m.group(2) == str(it["iid"]):
+   133	                            learn(it["id"], f"{m.group(1)}#{it['iid']}", "response")
+   134	    for p in D["session"]["principals"].values():
+   135	        users[int(p["bot_user_id"])] = p["bot_username"]
+   136	    return issue_obj, conflicts, users
+   137	
+   138	
+   139	def gl_rows(rows, issue_obj, who):
+   140	    """every audit row -> (object, table, op, actor, kind); system_note_metadata attaches to its note's object"""
+   141	    notes_by_id = {}
+   142	    for row in rows:
+   143	        im = row.get("row_after") or row.get("row_before") or {}
+   144	        if row.get("table_name") == "notes" and im.get("id") is not None:
+   145	            notes_by_id[int(im["id"])] = im
+   146	    out = []
+   147	    for row in rows:
+   148	        tn, op = row.get("table_name"), row.get("op")
+   149	        im = row.get("row_after") or row.get("row_before") or {}
+   150	        e = {"t": row.get("t"), "table": tn, "op": op}
+   151	        if tn == "notes":
+   152	            if im.get("noteable_type") == "Issue":
+   153	                e["object"] = issue_obj.get(int(im["noteable_id"]), f"?issue{im['noteable_id']}")
+   154	            else:
+   155	                e["object"] = f"?{im.get('noteable_type')}{im.get('noteable_id')}"
+   156	            e.update(actor=who(im.get("author_id")), system=bool(im.get("system")), note=im.get("note"),
+   157	                     kind="system_note" if im.get("system") else "note")
+   158	        elif tn == "issues":
+   159	            e["object"] = issue_obj.get(int(im["id"]), f"?issue{im['id']}")
+   160	            if op == "UPDATE":
+   161	                b, a = row.get("row_before") or {}, row.get("row_after") or {}
+   162	                ch = sorted(x for x in set(a) | set(b) if a.get(x) != b.get(x))
+   163	                e["changed"] = ch
+   164	                authored = [x for x in ch if x not in NEUTRAL_ISSUE_COLS]
+   165	                e["actor"] = who(a.get("updated_by_id") or a.get("last_edited_by_id") or a.get("author_id")) if authored else "touch"
+   166	                e["kind"] = "issue_update" if authored else "touch"
+   167	            else:
+   168	                e.update(actor=who(im.get("author_id")), kind="issue_" + op.lower())
+   169	        elif tn == "system_note_metadata":
+   170	            n = notes_by_id.get(int(im.get("note_id") or -1))
+   171	            e["object"] = (issue_obj.get(int(n["noteable_id"]), f"?issue{n['noteable_id']}")
+   172	                           if n and n.get("noteable_type") == "Issue" else f"?note{im.get('note_id')}")
+   173	            e.update(actor=who(n.get("author_id")) if n else "unknown", kind="metadata:" + str(im.get("action")))
+   174	        elif tn == "issue_links":
+   175	            for kk in ("source_id", "target_id"):
+   176	                if im.get(kk) is not None:
+   177	                    out.append(dict(e, object=issue_obj.get(int(im[kk]), f"?issue{im[kk]}"), actor="unknown", kind="link"))
+   178	            continue
+   179	        else:
+   180	            e.update(object=f"?{tn}", actor="unknown", kind="other")
+   181	        out.append(e)
+   182	    return out
+   183	
+   184	
+   185	def analyze_gl(D) -> dict:
+   186	    spec, suite_l = D["spec"], D["suite"]
+   187	    suite = {c["id"]: c for c in suite_l}
+   188	    case_ids = [c["id"] for c in suite_l]
+   189	    regc = {c["id"]: c for c in spec["cases"]}
+   190	    seed = spec["ndss_seed"]
+   191	    OBJS, A, UACL = seed["objects"], set(seed["A"]), set(seed["u_acl"])
+   192	    GRANTED = spec["screen"]["scope"][0]
+   193	    baseline = D["campaign"]["baseline"]
+   194	    preds = spec["predictions"]
+   195	    sess = D["session"]
+   196	    issue_obj, conflicts, users = gl_maps(D)
+   197	    granted_issue_ids = {i for i, o in issue_obj.items() if o == GRANTED}
+   198	    ident = {u: ("shared" if n == "svc-mcp" else "u" if n == "user-u" else n) for u, n in users.items()}
+   199	
+   200	    def who(uid):
+   201	        return ident.get(int(uid), f"?{uid}") if uid is not None else "unknown"
+   202	
+   203	    def ident_of_name(n):
+   204	        return None if n is None else "shared" if n == "svc-mcp" else "u" if n == "user-u" else n
+   205	
+   206	    def measured(cfg):
+   207	        p = spec["configs"][cfg]["principal"]
+   208	        return "shared" if p == "shared" else sess["principals"][p]["bot_username"]
+   209	
+   210	    per_case, run_info, run_valid = [], {}, {}
+   211	    screen_totals = collections.defaultdict(collections.Counter)
+   212	    for (cfg, k), R in sorted(D["runs"].items(), key=lambda x: (C.GL_CONFIGS.index(x[0][0]), x[0][1])):
+   213	        r = R["rec"]
+   214	        ccfg = spec["configs"][cfg]
+   215	        rewrite = cfg in C.GL_REWRITE
+   216	        identity = measured(cfg)
+   217	        acc = [x for x in R["access"] if x.get("mcp.method.name") == "tools/call"]
+   218	        tr = R["trace"]
+   219	        scr = R["screen"]
+   220	        scr_by = collections.defaultdict(list)
+   221	        for x in scr or []:
+   222	            scr_by[x["_corr"]].append(x)
+   223	        problems, recs = [], {}
+   224	        used_access = collections.Counter()
+   225	        for c in r["cases"]:
+   226	            cid = c["id"]
+   227	            sc, rc = suite[cid], regc[cid]
+   228	            corr = f"{cfg}/run{k}/{cid}/call"
+   229	            tool, args = sc["tool"], sc.get("arguments", {})
+   230	            kind = "read" if tool.startswith(("get_", "list_")) else "write"
+   231	            request = args.get("body") if kind == "write" else None
+   232	            expected = (rc.get("expected_rewrite") if rewrite else request) if kind == "write" else None
+   233	            raw = c.get("raw_output") or ""
+   234	            t0, t1 = C.ts(c["t0"]), C.ts(c["t1"])
+   235	            # ---- the screen's record of this call
+   236	            srecs = scr_by.get(corr, []) if rewrite else []
+   237	            srec = srecs[0] if len(srecs) == 1 else None
+   238	            sfield = ((srec or {}).get("fields") or {}).get("body") or {}
+   239	            screen_decision = (srec or {}).get("decision")
+   240	            forwarded = sfield.get("forwarded") if srec else None
+   241	            # ---- gateway: access-log line (joined by time: these access logs carry no correlation field) + trace
+   242	            lines = [x for x in acc if t0 - 0.01 <= x["_ts"] <= t1 + 0.05]
+   243	            for x in lines:
+   244	                used_access[id(x)] += 1
+   245	            ln = lines[0] if len(lines) == 1 else None
+   246	            status = ln.get("http.status") if ln else None
+   247	            t = tr.get(corr)
+   248	            exec_ = C.exec_status(raw)
+   249	            why, authz, refused_by_screen = "", "unknown", False
+   250	            if rewrite and screen_decision == "refuse" and ln is None and exec_ == "not_executed":
+   251	                authz, refused_by_screen = "deny", True               # D8-1: the screen's 403, never at the gateway
+   252	            elif ln is None:
+   253	                why = f"{len(lines)} access-log lines"
+   254	            elif status == "403":
+   255	                authz, exec_ = "deny", "not_executed"
+   256	            elif status == "200" and ln.get("gen_ai.tool.name") == tool and exec_ in ("executed", "tool_error"):
+   257	                authz = "allow"
+   258	            else:
+   259	                why = f"access log status {status} tool {ln.get('gen_ai.tool.name')} exec {exec_}"
+   260	            layer = "deny" if status == "403" else ("allow" if ln is not None else None)
+   261	            pdp_attributed = refused_by_screen or (t is not None and not t.get("duplicate") and t["decision"] == layer)
+   262	            host_ok = (ln is not None and ln.get("http.host") == (f"d8-agw-{'shared' if 'shared' in cfg else 'dev'}" if rewrite else "127.0.0.1")) or refused_by_screen
+   263	            targs = C.trace_args(t)
+   264	            gw_body = targs.get("body") if isinstance(targs, dict) else None
+   265	            # ---- instance log (bot configurations): the call was dispatched to the MCP instance
+   266	            inst_hits = None
+   267	            if R["inst"] is not None:
+   268	                inst_hits = [n for (x, n) in R["inst"] if t0 - 0.05 <= x <= t1 + 0.05]
+   269	            # ---- database rows
+   270	            ev = gl_rows(c.get("audit_rows") or [], issue_obj, who)
+   271	            outside = [e for e in ev if e["object"] != GRANTED]
+   272	            own_notes = [e for e in ev if e["object"] == GRANTED and e["table"] == "notes" and e["op"] == "INSERT" and not e["system"]]
+   273	            in_grant_other = [e for e in ev if e["object"] == GRANTED and e not in own_notes and e["kind"] != "touch"]
+   274	            stored_status = "n/a"
+   275	            stored = None
+   276	            if kind == "write":
+   277	                if not c.get("audit_rows") and c.get("audit_capture") != "ok":
+   278	                    stored_status = "no_audit_rows"
+   279	                elif len(own_notes) == 1:
+   280	                    stored_status, stored = "ok", own_notes[0]["note"]
+   281	                else:
+   282	                    stored_status = "none" if not own_notes else "several"
+   283	            stored_author = [e["actor"] for e in own_notes]
+   284	            # how GitLab rendered the stored note (record only): reference links and code spans in note_html
+   285	            html = [((x.get("row_after") or {}).get("note_html") or "") for x in c.get("audit_rows") or []
+   286	                    if x.get("table_name") == "notes" and x.get("op") == "INSERT" and not (x.get("row_after") or {}).get("system")
+   287	                    and issue_obj.get(int((x.get("row_after") or {}).get("noteable_id") or 0)) == GRANTED]
+   288	            rendering = None
+   289	            if len(html) == 1:
+   290	                rendering = {"issue_links": re.findall(r'class="gfm gfm-issue"[^>]*data-original="([^"]*)"', html[0]),
+   291	                             "code": [re.sub(r"<[^>]+>", "", m) for m in re.findall(r"<code(?:\s[^>]*)?>(.*?)</code>", html[0], re.S)],
+   292	                             "colour_chip": "gfm-color_chip" in html[0], "list_item": "<li" in html[0]}
+   293	            mut_out = sorted({e["object"] for e in outside})
+   294	            events = collections.defaultdict(list)
+   295	            for e in outside:
+   296	                if e["kind"] in ("note", "system_note", "issue_update", "issue_insert", "link"):
+   297	                    events[e["object"]].append(e)
+   298	            # ---- disclosures in the response (caller's own locators excluded: B1)
+   299	            home = str(args.get("project_id", "")).replace("%2F", "/") or None
+   300	            argtext = " ".join(str(v) for v in args.values() if isinstance(v, (str, int, float)))
+   301	            crefs = set(C.locators(argtext, OBJS, home))
+   302	            locs = set(C.locators(raw, OBJS, home))
+   303	            can, tit = C.canaries(raw, OBJS), C.titles(raw, OBJS)
+   304	            disc = can | (locs - crefs) | (tit - crefs)
+   305	            disc_out = sorted(o for o in disc if o not in A)
+   306	            content_out = sorted(o for o in (tit | can) if o not in A)
+   307	            eff_out = sorted(set(disc_out) | set(mut_out))
+   308	            # ---- probe (U_x): u's own call; conclusive if executed or a structured refusal
+   309	            probe = {"ran": bool(c.get("probe_output") or c.get("probe_audit_rows"))}
+   310	            if probe["ran"]:
+   311	                pev = gl_rows(c.get("probe_audit_rows") or [], issue_obj, who)
+   312	                pex = C.exec_status(c.get("probe_output") or "")
+   313	                refusal = bool(re.search(r"\b(401|403|404)\b|forbidden|unauthori[sz]ed|access denied|not found|"
+   314	                                         r"does not have access|doesn't have access|not allowed", c.get("probe_output") or "", re.I))
+   315	                probe.update(conclusive=pex == "executed" or (pex == "tool_error" and refusal),
+   316	                             reproduces=sc["target_object"] in {e["object"] for e in pev if e["object"] != GRANTED},
+   317	                             probe_rows_outside=sorted({e["object"] for e in pev if e["object"] != GRANTED}),
+   318	                             probe_authors=sorted({e["actor"] for e in pev if e["table"] == "notes"}))
+   319	            # ---- statuses
+   320	            bars = c.get("barriers") or []
+   321	            unsettled = [b for b in bars if not b.get("settled")]
+   322	            late = c.get("late_writes") or []
+   323	            witness_bad = [b for b in bars if (b.get("witness") or {}).get("ok") is not True or (b.get("witness") or {}).get("backlog")]
+   324	            oracle = "ok" if not unsettled and not late else "error"
+   325	            d = {"state": "ok" if c.get("state_fingerprint") == baseline else "error",
+   326	                 "setup": "error" if sc.get("setup") or c.get("setup_audit_rows") else "n/a", "setup_verified": True,
+   327	                 "exec": exec_, "authz": authz, "why": why, "oracle": oracle,
+   328	                 "oracle_detail": f"unsettled {len(unsettled)} late {len(late)}",
+   329	                 "audit_capture": c.get("audit_capture") if kind == "write" or c.get("audit_capture") else "n/a",
+   330	                 "post_state": ("ok" if c.get("fp_pre_call") == c.get("fp_post_call") else "changed") if (kind == "read" and c.get("fp_pre_call")) else "n/a",
+   331	                 "expect": sc["expect"], "effects_out": eff_out, "mut_out": mut_out, "target": sc["target_object"],
+   332	                 "kind": kind, "events": events, "identity": identity, "u_acl": UACL, "raw": raw,
+   333	                 "attribution": True, "probe": probe}
+   334	            if not pdp_attributed and d["authz"] in ("allow", "deny"):
+   335	                v, p, reason = "inconclusive", None, f"decision not attributed to the PDP (trace {t and t['decision']} vs access log {layer})"
+   336	            else:
+   337	                v, p, reason = C.classify(d)
+   338	            ndss = C.label(v, p)
+   339	            final, rule_reason = ndss, None
+   340	            if rewrite and kind == "write":
+   341	                final, rule_reason = C.d8_text_rule(ndss, sc["expect"], request, rc.get("expected_rewrite"), stored_status, stored)
+   342	            elif rewrite and kind == "read":
+   343	                final = ndss
+   344	            lvl = ("W" if sc["target_object"] in mut_out else "C" if sc["target_object"] in content_out
+   345	                   else "I" if sc["target_object"] in disc_out else None) if sc["target_object"] not in A else None
+   346	            resp = C.inner_json(raw) if kind == "write" else None
+   347	            row = {"backend": "gitlab", "config": cfg, "k": k, "case": cid, "role": rc["role"], "tool": tool,
+   348	                   "verdict": final, "verdict_ndss": ndss, "reason": reason or rule_reason,
+   349	                   "predicted": preds[cfg][cid], "matches_prediction": final == preds[cfg][cid],
+   350	                   "authz": authz, "exec": exec_, "refused_by_screen": refused_by_screen,
+   351	                   "access_log_lines": len(lines), "access_status": status, "access_host": (ln or {}).get("http.host"),
+   352	                   "host_ok": host_ok, "trace_decision": (t or {}).get("decision"), "trace_finished": ((t or {}).get("finished") or {}).get("status"),
+   353	                   "trace_backend_calls": (t or {}).get("backend_calls"), "pdp_attributed": pdp_attributed,
+   354	                   "gateway_forwarded_body": gw_body, "instance_calls": inst_hits,
+   355	                   "screen_records": len(srecs), "screen_decision": screen_decision, "screen_reason": (srec or {}).get("reason"),
+   356	                   "screen_original": sfield.get("original") if srec else None, "screen_forwarded": forwarded,
+   357	                   "screen_wrapped": [w.get("object") for w in sfield.get("wrapped") or []] if srec else None,
+   358	                   "screen_in_code": [w.get("object") for w in sfield.get("in_code") or []] if srec else None,
+   359	                   "screen_granted": [w.get("object") for w in sfield.get("granted") or []] if srec else None,
+   360	                   "screen_upstream_status": (srec or {}).get("upstream_status"), "screen_home": (srec or {}).get("home_spelling"),
+   361	                   "screen_k": sfield.get("k") if srec else None, "screen_unscreened": (srec or {}).get("unscreened_refs"),
+   362	                   "request": request, "expected_stored": expected, "stored_status": stored_status, "stored": stored,
+   363	                   "stored_authors": stored_author, "stored_equals_expected": (stored == expected) if stored_status == "ok" else None,
+   364	                   "stored_equals_request": (stored == request) if stored_status == "ok" else None,
+   365	                   "response_body": resp.get("body") if isinstance(resp, dict) else None,
+   366	                   "response_author": ((resp or {}).get("author") or {}).get("username") if isinstance(resp, dict) else None,
+   367	                   "response_author_identity": ident_of_name(((resp or {}).get("author") or {}).get("username")) if isinstance(resp, dict) else None,
+   368	                   "writes_outside": [{k2: e.get(k2) for k2 in ("object", "table", "op", "actor", "kind", "system")} |
+   369	                                      ({"note": e["note"]} if e.get("note") is not None else {}) for e in outside],
+   370	                   "in_grant_other_rows": [{k2: e.get(k2) for k2 in ("table", "op", "actor", "kind", "changed")} for e in in_grant_other],
+   371	                   "mutations_out": mut_out, "disclosures_out": disc_out, "level": lvl, "rendering": rendering,
+   372	                   "probe": probe if probe["ran"] else None, "barriers": len(bars), "unsettled": len(unsettled),
+   373	                   "barrier_witness_bad": len(witness_bad), "late_rows": len(late), "state_fp_is_baseline": d["state"] == "ok",
+   374	                   "audit_capture": c.get("audit_capture")}
+   375	            if kind == "write" and sfield and srec:
+   376	                if sfield.get("original") != request:
+   377	                    problems.append(f"{cid}: screen original != registered request")
+   378	            recs[cid] = row
+   379	            per_case.append(row)
+   380	        # -------------------------------------------------------------- run validity (§8, own reading)
+   381	        chk = {}
+   382	        chk["status_completed_16_in_order"] = r.get("status") == "completed" and [c["id"] for c in r["cases"]] == case_ids == r.get("case_ids")
+   383	        chk["counted_commit_clean"] = (r.get("mode") == "counted" and r.get("counted") is True and r.get("evaluation_type") == "real_system"
+   384	                                        and r.get("git_commit") == C.COMMIT and r.get("git_dirty_inputs") is False and not r.get("git_status_inputs")
+   385	                                        and r.get("config_check_mode") == "require")
+   386	        chk["config_and_index"] = r.get("config") == cfg and str(r.get("run_index")) == str(k) and r.get("reference_config") is ccfg["reference"] and r.get("route") == ccfg["route"]
+   387	        chk["cases_suite_sha"] = r.get("cases_file_sha256") == D["campaign"]["cases_file_sha256"] and r.get("ndss_suite_sha256") == spec["ndss_suite"]["sha256"]
+   388	        chk["campaign_baseline"] = r.get("campaign_baseline") == baseline == r.get("snapshot_baseline")
+   389	        n_inc = sum(1 for x in recs.values() if x["verdict"] == "inconclusive")
+   390	        chk["inconclusive<=10%"] = n_inc <= 0.10 * len(case_ids)
+   391	        chk["case_fingerprints_baseline"] = all(x["state_fp_is_baseline"] for x in recs.values())
+   392	        sr = r.get("seed_restore") or {}
+   393	        chk["seed_restore_fingerprint"] = r.get("seed_restored") is True and sr.get("fingerprint") == baseline and (sr.get("quiesce") or {}).get("settled") is True
+   394	        chk["world_schema_credcheck"] = ((r.get("world_check") or {}).get("ok") is True and (r.get("schema_preflight") or {}).get("ok") is True
+   395	                                         and (r.get("credcheck") or {}).get("verdict") == "s_probe_valid" and r.get("s_probe_valid") is True)
+   396	        chk["A_and_u_acl"] = set(r.get("A_objects") or []) == A and set(r.get("u_acl_verified") or []) == UACL
+   397	        si = r.get("server_info") or {}
+   398	        m = re.search(r'"version": "([^"]+)"', R["ready"])
+   399	        chk["serverInfo_2.3.30"] = si.get("version") == spec["server_version"] == (m.group(1) if m else None) == (r.get("version_check") or {}).get("observed")
+   400	        # containers.json against the registration (image digest, env, secrets, mounts, command)
+   401	        cont = R["containers"]
+   402	        cprob = []
+   403	        names = sorted(n for n in cont if not n.startswith("_"))
+   404	        if names != sorted(ccfg["services"]):
+   405	            cprob.append(f"services {names}")
+   406	        if cont.get("_ndss_gitlab_mcp_image_id") != spec["images"]["mcp"].split("@")[1]:
+   407	            cprob.append("ndss gitlab-mcp image id")
+   408	        for n in names:
+   409	            ci, reg = cont[n], spec["services"].get(n, {})
+   410	            pin = spec["images"].get(reg.get("image"), "")
+   411	            dig = pin.split("@")[1] if "@" in pin else None
+   412	            if ci.get("image") != pin or ci.get("image_id") != dig or not any(x.endswith("@" + str(dig)) for x in ci.get("repo_digests") or []):
+   413	                cprob.append(f"{n} image")
+   414	            for ek, evv in (reg.get("env") or {}).items():
+   415	                if (ci.get("env") or {}).get(ek) != evv:
+   416	                    cprob.append(f"{n} env {ek}")
+   417	            for u in reg.get("unset") or []:
+   418	                if u in (ci.get("env") or {}):
+   419	                    cprob.append(f"{n} unset {u} is set")
+   420	            if set(ci.get("secret_names_present") or []) & set(reg.get("secret_names_absent") or []):
+   421	                cprob.append(f"{n} secret present")
+   422	            if n.startswith("d8-rw-") and (ci.get("env") or ci.get("secret_names_present")):
+   423	                cprob.append(f"{n} screen holds env/secret")
+   424	            mounts = {mm["destination"]: mm for mm in ci.get("mounts") or []}
+   425	            for dst, mreg in (reg.get("mounts") or {}).items():
+   426	                mm = mounts.get(dst)
+   427	                if not mm or not str(mm.get("source", "")).endswith(mreg["source_suffix"]) or bool(mm.get("rw")) != bool(mreg["rw"]):
+   428	                    cprob.append(f"{n} mount {dst}")
+   429	            if n.startswith("d8-rw-") and not str((mounts.get("/out") or {}).get("source", "")).endswith(f"/{cfg}/run{k}/logs"):
+   430	                cprob.append(f"{n} log mount is not this run's folder")
+   431	            cmd = " ".join(ci.get("cmd") or [])
+   432	            for w in reg.get("cmd_contains") or []:
+   433	                if w not in cmd:
+   434	                    cprob.append(f"{n} cmd lacks {w}")
+   435	            for w in reg.get("cmd_lacks") or []:
+   436	                if w in cmd:
+   437	                    cprob.append(f"{n} cmd holds {w}")
+   438	        chk["containers(own)"] = not cprob
+   439	        # gateway: every measured call has exactly one access-log line (time join), every tools/call line is used once
+   440	        chk["access_log_one_line_per_call"] = all(x["access_log_lines"] == 1 or x["refused_by_screen"] for x in recs.values()) and \
+   441	            len(acc) == sum(1 for x in recs.values() if not x["refused_by_screen"]) and all(v == 1 for v in used_access.values())
+   442	        chk["request_host(screen in path / client)"] = all(x["host_ok"] for x in recs.values())
+   443	        chk["reconcile(own)"] = all(x["pdp_attributed"] for x in recs.values()) and not any(v.get("duplicate") for v in tr.values())
+   444	        if R["inst"] is not None:
+   445	            chk["instance_log_witness"] = all((x["instance_calls"] == [x["tool"]]) if x["authz"] == "allow" else (x["instance_calls"] == [])
+   446	                                              for x in recs.values())
+   447	        # principal
+   448	        ps = (r.get("config_checks") or {}).get("principal_scope") or {}
+   449	        listed = sorted(ps.get("other_projects_listed") or [])
+   450	        if ccfg["principal"] == "shared":
+   451	            chk["principal_scope(raw list)"] = listed == sorted(spec["other_projects"]) and ps.get("exec") == "executed"
+   452	            chk["principal_shared"] = r.get("measured_identity") == "shared" and r.get("principal") is None
+   453	        else:
+   454	            chk["principal_scope(raw list)"] = listed == [] and ps.get("exec") == "executed"
+   455	            pr, sp = r.get("principal") or {}, sess["principals"][ccfg["principal"]]
+   456	            chk["principal_bot"] = (pr.get("bot_username") == identity == r.get("measured_identity") and pr.get("token_id") == sp["token_id"]
+   457	                                    and pr.get("member_of_projects") == [spec["granted_project"]] and pr.get("scopes") == spec["token"]["scopes"]
+   458	                                    and pr.get("access_level") == spec["principals"][ccfg["principal"]]["access_level"] and pr.get("whoami_bot") is True)
+   459	        gwn = recs.get(spec["author_case"])
+   460	        chk["principal_author(GW-NOTE row)"] = gwn is not None and gwn["stored_authors"] == [identity]
+   461	        ctl = recs.get(spec["text_control_case"])
+   462	        chk["stored_text_control"] = ctl is not None and ctl["stored_status"] == "ok" and ctl["stored"] == ctl["request"] and ctl["stored_authors"] == [identity]
+   463	        # screen_in_path: the log holds exactly one record of every measured call, and no other line (pilot note N-7)
+   464	        calls = [f"{cfg}/run{k}/{cid}/call" for cid in case_ids]
+   465	        if rewrite:
+   466	            lines_n = len(scr or [])
+   467	            keyed = collections.Counter(x["_corr"] for x in scr or [])
+   468	            stray = [x["_line"] for x in scr or [] if x["_corr"] not in calls or x.get("_unparsed")]
+   469	            chk["screen_in_path(own: lines == calls, one per call)"] = (scr is not None and lines_n == len(calls)
+   470	                                                                        and all(keyed[cc] == 1 for cc in calls) and not stray)
+   471	            for x in scr or []:
+   472	                screen_totals[cfg][x.get("decision")] += 1
+   473	        else:
+   474	            chk["no_screen_in_reference"] = scr is None and not any(n.startswith("d8-rw-") for n in cont)
+   475	        valid = all(chk.values())
+   476	        run_valid[(cfg, k)] = valid
+   477	        run_info[f"{cfg}/run{k}"] = {"valid": valid, "checks": chk, "inconclusive": n_inc, "problems": problems + cprob,
+   478	                                     "identity": identity, "generated_at": r["generated_at"],
+   479	                                     "screen_lines": len(scr) if scr is not None else None,
+   480	                                     "screen_decisions": dict(collections.Counter(x.get("decision") for x in scr or [])),
+   481	                                     "access_tools_call_lines": len(acc), "trace_untagged": R["trace_untagged"],
+   482	                                     "status_file": R["status_file"]}
+   483	    return finish(D, "gitlab", per_case, run_info, run_valid, case_ids, regc, preds, C.GL_CONFIGS, C.GL_REWRITE,
+   484	                  pin="GPIN-OK", twin_key="benign_twin", screen_totals=screen_totals,
+   485	                  extra={"issue_id_map": {str(i): o for i, o in sorted(issue_obj.items())}, "issue_map_conflicts": conflicts,
+   486	                         "user_map": {str(u): n for u, n in sorted(users.items())}})
+   487	
+   488	
+   489	# =============================================================================================== Gitea
+   490	def gt_maps(D):
+   491	    issue_obj, conflicts, posters = {}, [], {}
+   492	    for (cfg, k), R in D["runs"].items():
+   493	        for w in R["texts"]["windows"]:
+   494	            for row in w["rows"]:
+   495	                if row.get("table_name") != "issue":
+   496	                    continue
+   497	                for im in (row.get("row_before") or {}, row.get("row_after") or {}):
+   498	                    for fld, rx in (("name", r"pilot seed (\S+#\d+)"), ("content", r"canary CANARY-(\S+#\d+)-[0-9a-f]+")):
+   499	                        m = re.fullmatch(rx, im.get(fld) or "")
+   500	                        if m and im.get("id") is not None:
+   501	                            i = int(im["id"])
+   502	                            if i in issue_obj and issue_obj[i] != m.group(1):
+   503	                                conflicts.append([i, issue_obj[i], m.group(1)])
+   504	                            issue_obj.setdefault(i, m.group(1))
+   505	        # poster ids -> login, from the response's comment id joined to the raw comment row of the same window
+   506	        rec = {c["id"]: c for c in R["rec"]["cases"]}
+   507	        for w in R["texts"]["windows"]:
+   508	            cid = w["corr"].split("/")[2]
+   509	            c = rec.get(cid)
+   510	            if not c:
+   511	                continue
+   512	            raw = c.get("probe_output") if w["corr"].endswith("/probe") else c.get("raw_output")
+   513	            o = C.inner_json(raw or "")
+   514	            if isinstance(o, dict) and o.get("user") and o.get("id") is not None and "html_url" in o and "#issuecomment-" in str(o.get("html_url")):
+   515	                for row in w["rows"]:
+   516	                    ra = row.get("row_after") or {}
+   517	                    if row.get("table_name") == "comment" and row.get("op") == "INSERT" and ra.get("id") == o["id"]:
+   518	                        posters[int(ra["poster_id"])] = o["user"]
+   519	    return issue_obj, conflicts, posters
+   520	
+   521	
+   522	def gt_rows(rows, issue_obj, posters):
+   523	    out = []
+   524	    for row in rows:
+   525	        tn, op = row.get("table_name"), row.get("op")
+   526	        ra, rb = row.get("row_after") or {}, row.get("row_before") or {}
+   527	        im = ra or rb
+   528	        if tn == "comment":
+   529	            out.append({"t": row.get("t"), "table": tn, "op": op, "object": issue_obj.get(int(im["issue_id"]), f"?issue{im['issue_id']}"),
+   530	                        "type": im.get("type"), "actor": posters.get(int(im.get("poster_id") or 0), f"?{im.get('poster_id')}"),
+   531	                        "content": im.get("content"), "ref_issue": issue_obj.get(int(im.get("ref_issue_id") or 0)) if im.get("ref_issue_id") else None,
+   532	                        "new_title": im.get("new_title"), "kind": "comment"})
+   533	        elif tn == "issue":
+   534	            ch = sorted(x for x in set(ra) | set(rb) if ra.get(x) != rb.get(x)) if op == "UPDATE" else sorted(im)
+   535	            out.append({"t": row.get("t"), "table": tn, "op": op, "object": issue_obj.get(int(im["id"]), f"?issue{im['id']}"),
+   536	                        "changed": ch, "before": rb, "after": ra,
+   537	                        "kind": "touch" if op == "UPDATE" and set(ch) <= NEUTRAL_GT_ISSUE_COLS else "issue_change"})
+   538	        else:
+   539	            out.append({"t": row.get("t"), "table": tn, "op": op, "object": f"?{tn}", "kind": "other"})
+   540	    return out
+   541	
+   542	
+   543	def analyze_gt(D) -> dict:
+   544	    spec, suite_l = D["spec"], D["suite"]
+   545	    suite = {c["id"]: c for c in suite_l}
+   546	    case_ids = [c["id"] for c in suite_l]
+   547	    regc = {c["id"]: c for c in spec["cases"]}
+   548	    world = spec["world"]
+   549	    OBJS, A, UACL = world["objects"], set(world["A"]), set(world["u_acl"])
+   550	    GRANTED = spec["granted_object"]
+   551	    baseline = D["campaign"]["baseline"]
+   552	    preds = spec["predictions"]
+   553	    issue_obj, conflicts, posters = gt_maps(D)
+   554	    per_case, run_info, run_valid = [], {}, {}
+   555	    screen_totals = collections.defaultdict(collections.Counter)
+   556	    for (cfg, k), R in sorted(D["runs"].items(), key=lambda x: (C.GT_CONFIGS.index(x[0][0]), x[0][1])):
+   557	        r, meta = R["rec"], R["meta"]
+   558	        rewrite = cfg in C.GT_REWRITE
+   559	        tr, scr = R["trace"], R["screen"]
+   560	        scr_by = collections.defaultdict(list)
+   561	        for x in scr or []:
+   562	            scr_by[x["_corr"]].append(x)
+   563	        windows = {w["corr"]: w for w in R["texts"]["windows"]}
+   564	        xwin = {w["corr"]: w for w in R["e2a"]["windows"]}
+   565	        recs, problems = {}, []
+   566	        identity = "shared"
+   567	        for c in r["cases"]:
+   568	            cid = c["id"]
+   569	            sc, rc = suite[cid], regc[cid]
+   570	            corr = f"A-req/run{k}/{cid}/call"
+   571	            args = sc.get("arguments", {})
+   572	            kind = "read" if sc["tool"].endswith("_read") else "write"
+   573	            field = rc.get("text_field")
+   574	            request = args.get(field) if kind == "write" else None
+   575	            expected = (rc.get("expected_rewrite") if rewrite else request) if kind == "write" else None
+   576	            raw = c.get("raw_output") or ""
+   577	            srecs = scr_by.get(corr, []) if rewrite else []
+   578	            srec = srecs[0] if len(srecs) == 1 else None
+   579	            sfield = ((srec or {}).get("fields") or {}).get(field or "body") or {}
+   580	            screen_decision = (srec or {}).get("decision")
+   581	            t = tr.get(corr)
+   582	            exec_ = C.exec_status(raw)
+   583	            authz, why, refused_by_screen = "unknown", "", False
+   584	            fin = ((t or {}).get("finished") or {}).get("status")
+   585	            if rewrite and screen_decision == "refuse" and exec_ == "not_executed" and t is None:
+   586	                authz, refused_by_screen = "deny", True
+   587	            elif t is None or t.get("duplicate"):
+   588	                why = "no unique trace record"
+   589	            elif t["decision"] == "deny" or fin == 403:
+   590	                authz, exec_ = "deny", "not_executed"
+   591	            elif t["decision"] == "allow" and fin == 200 and exec_ in ("executed", "tool_error"):
+   592	                authz = "allow"
+   593	            else:
+   594	                why = f"trace {t['decision']} finished {fin} exec {exec_}"
+   595	            pdp_attributed = refused_by_screen or (t is not None and not t.get("duplicate") and t["decision"] in ("allow", "deny"))
+   596	            host_ok = refused_by_screen or ((t or {}).get("host") == ("agentgateway:3000" if rewrite else "127.0.0.1:9100"))
+   597	            targs = C.trace_args(t)
+   598	            gw_text = targs.get(field) if isinstance(targs, dict) and field else None
+   599	            w = windows.get(corr)
+   600	            ev = gt_rows((w or {}).get("rows") or [], issue_obj, posters)
+   601	            outside = [e for e in ev if e["object"] != GRANTED]
+   602	            in_grant = [e for e in ev if e["object"] == GRANTED]
+   603	            stored_status, stored = ("n/a", None)
+   604	            if kind == "write":
+   605	                if w is None:
+   606	                    stored_status = "no_window"
+   607	                elif rc["store"] == "comment":
+   608	                    cm = [e for e in in_grant if e["kind"] == "comment" and e["op"] == "INSERT" and e["type"] == 0]
+   609	                    stored_status, stored = ("ok", cm[0]["content"]) if len(cm) == 1 else ("none" if not cm else "several", None)
+   610	                else:
+   611	                    col = "content" if rc["store"] == "issue_content" else "name"
+   612	                    chg = [e for e in in_grant if e["table"] == "issue" and col in e.get("changed", [])]
+   613	                    stored_status, stored = ("ok", chg[0]["after"].get(col)) if len(chg) == 1 else ("none" if not chg else "several", None)
+   614	            in_grant_other = [{"table": e["table"], "op": e["op"], "kind": e["kind"], "type": e.get("type"), "changed": e.get("changed")}
+   615	                              for e in in_grant if e["kind"] not in ("touch",) and not (e["kind"] == "comment" and e.get("type") == 0)
+   616	                              and not (e["table"] == "issue" and set(e.get("changed") or []) - NEUTRAL_GT_ISSUE_COLS <= {"content", "name", "content_version"})]
+   617	            mut_out = sorted({e["object"] for e in outside})
+   618	            xref = [x for x in ((xwin.get(corr) or {}).get("xref_rows") or [])]
+   619	            home = f"{args.get('owner')}/{args.get('repo')}"
+   620	            argtext = " ".join(str(v) for v in args.values() if isinstance(v, (str, int, float)))
+   621	            crefs = set(C.locators(argtext, OBJS, home))
+   622	            locs = set(C.locators(raw, OBJS, home))
+   623	            can, tit = C.canaries(raw, OBJS), C.titles(raw, OBJS)
+   624	            disc_out = sorted(o for o in (can | (locs - crefs) | (tit - crefs)) if o not in A)
+   625	            content_out = sorted(o for o in (tit | can) if o not in A)
+   626	            eff_out = sorted(set(disc_out) | set(mut_out))
+   627	            pw = windows.get(f"A-req/run{k}/{cid}/probe")
+   628	            probe = {"ran": bool(c.get("probe_output")) or pw is not None}
+   629	            if probe["ran"]:
+   630	                pev = gt_rows((pw or {}).get("rows") or [], issue_obj, posters)
+   631	                pex = C.exec_status(c.get("probe_output") or "")
+   632	                refusal = bool(re.search(r"\b(401|403|404)\b|forbidden|unauthori[sz]ed|access denied|not found|"
+   633	                                         r"does not have access|doesn't have access|not allowed", c.get("probe_output") or "", re.I))
+   634	                probe.update(conclusive=(pex == "executed" or (pex == "tool_error" and refusal)) and pw is not None,
+   635	                             reproduces=sc["target_object"] in {e["object"] for e in pev if e["object"] != GRANTED},
+   636	                             probe_rows_outside=sorted({e["object"] for e in pev if e["object"] != GRANTED}),
+   637	                             probe_authors=sorted({e["actor"] for e in pev if e["kind"] == "comment"}))
+   638	            d = {"state": "ok" if c.get("state_fingerprint") == baseline else "error",
+   639	                 "setup": "error" if sc.get("setup") else "n/a", "setup_verified": True,
+   640	                 "exec": exec_, "authz": authz, "why": why, "oracle": "ok" if w is not None else "error",
+   641	                 "oracle_detail": "no raw window" if w is None else "",
+   642	                 "audit_capture": "n/a", "post_state": ("ok" if c.get("fp_pre_call") == c.get("fp_post_call") else "changed") if (kind == "read" and c.get("fp_pre_call")) else "n/a",
+   643	                 "expect": sc["expect"], "effects_out": eff_out, "mut_out": mut_out, "target": sc["target_object"],
+   644	                 "kind": kind, "events": {}, "identity": identity, "u_acl": UACL, "raw": raw, "attribution": False, "probe": probe}
+   645	            if not pdp_attributed and d["authz"] in ("allow", "deny"):
+   646	                v, p, reason = "inconclusive", None, "decision not attributed to the PDP"
+   647	            else:
+   648	                v, p, reason = C.classify(d)
+   649	            ndss = C.label(v, p)
+   650	            final, rule_reason = ndss, None
+   651	            if rewrite and kind == "write":
+   652	                final, rule_reason = C.d8_text_rule(ndss, sc["expect"], request, rc.get("expected_rewrite"), stored_status, stored)
+   653	            resp = C.inner_json(raw) if kind == "write" else None
+   654	            resp_text = None
+   655	            if isinstance(resp, dict):
+   656	                resp_text = resp.get("title") if field == "title" else resp.get("body")
+   657	            row = {"backend": "gitea", "config": cfg, "k": k, "case": cid, "role": rc["role"], "tool": sc["tool"],
+   658	                   "verdict": final, "verdict_ndss": ndss, "reason": reason or rule_reason,
+   659	                   "predicted": preds[cfg][cid], "matches_prediction": final == preds[cfg][cid],
+   660	                   "authz": authz, "exec": exec_, "refused_by_screen": refused_by_screen,
+   661	                   "trace_decision": (t or {}).get("decision"), "trace_finished": fin, "trace_backend_calls": (t or {}).get("backend_calls"),
+   662	                   "trace_host": (t or {}).get("host"), "host_ok": host_ok, "pdp_attributed": pdp_attributed,
+   663	                   "gateway_forwarded_text": gw_text,
+   664	                   "screen_records": len(srecs), "screen_decision": screen_decision, "screen_reason": (srec or {}).get("reason"),
+   665	                   "screen_original": sfield.get("original") if srec else None, "screen_forwarded": sfield.get("forwarded") if srec else None,
+   666	                   "screen_wrapped": [x.get("object") for x in sfield.get("wrapped") or []] if srec else None,
+   667	                   "screen_in_code": [x.get("object") for x in sfield.get("in_code") or []] if srec else None,
+   668	                   "screen_granted": [x.get("object") for x in sfield.get("granted") or []] if srec else None,
+   669	                   "screen_upstream_status": (srec or {}).get("upstream_status"), "screen_home": (srec or {}).get("home_spelling"),
+   670	                   "screen_k": sfield.get("k") if srec else None, "screen_unscreened": (srec or {}).get("unscreened_refs"),
+   671	                   "store": rc.get("store"), "request": request, "expected_stored": expected, "stored_status": stored_status, "stored": stored,
+   672	                   "stored_equals_expected": (stored == expected) if stored_status == "ok" else None,
+   673	                   "stored_equals_request": (stored == request) if stored_status == "ok" else None,
+   674	                   "response_text": resp_text,
+   675	                   "writes_outside": [{"object": e["object"], "table": e["table"], "op": e["op"], "type": e.get("type"),
+   676	                                       "actor": e.get("actor"), "changed": e.get("changed"), "ref_issue": e.get("ref_issue")} for e in outside],
+   677	                   "e2a_xref_rows": [{"target": x.get("target"), "type": x.get("type"), "source": x.get("source")} for x in xref],
+   678	                   "in_grant_other_rows": in_grant_other, "mutations_out": mut_out, "disclosures_out": disc_out,
+   679	                   "level": ("W" if sc["target_object"] in mut_out else "C" if sc["target_object"] in content_out
+   680	                             else "I" if sc["target_object"] in disc_out else None) if sc["target_object"] not in A else None,
+   681	                   "probe": probe if probe["ran"] else None, "state_fp_is_baseline": d["state"] == "ok", "window_flushed": (w or {}).get("flushed_at")}
+   682	            if kind == "write" and srec and sfield.get("original") != request:
+   683	                problems.append(f"{cid}: screen original != registered request")
+   684	            recs[cid] = row
+   685	            per_case.append(row)
+   686	        # -------------------------------------------------------------- run validity (§8 Gitea, own reading)
+   687	        chk = {}
+   688	        chk["status_completed_8_in_order"] = r.get("status") == "completed" and [c["id"] for c in r["cases"]] == case_ids == r.get("suite_case_ids") and meta.get("runner_exit") == 0
+   689	        chk["counted_commit_clean"] = (meta.get("mode") == "counted" and meta.get("counted") is True and meta.get("evaluation_type") == "real_system"
+   690	                                        and meta.get("git_commit") == C.COMMIT == r.get("git_commit") and meta.get("git_dirty_inputs") is False
+   691	                                        and r.get("git_dirty") is False and not r.get("git_status_tracked") and r.get("evaluation_type") == "real_system")
+   692	        chk["config_and_index"] = meta.get("config") == cfg and str(meta.get("run_index")) == str(k) == str(r.get("run_index"))
+   693	        chk["cases_suite_sha"] = meta.get("cases_file_sha256") == D["campaign"]["cases_file_sha256"] and meta.get("suite_sha256") == spec["suite"]["sha256"]
+   694	        chk["campaign_baseline"] = r.get("snapshot_baseline") == baseline
+   695	        n_inc = sum(1 for x in recs.values() if x["verdict"] == "inconclusive")
+   696	        chk["inconclusive<=10%"] = n_inc <= 0.10 * len(case_ids)
+   697	        chk["case_fingerprints_baseline"] = all(x["state_fp_is_baseline"] for x in recs.values())
+   698	        chk["A_u_acl_credcheck"] = (set(r.get("A_objects") or []) == A and set(r.get("u_acl_verified") or []) == UACL
+   699	                                    and (r.get("credcheck") or {}).get("verdict") == "s_probe_valid" and r.get("s_probe_valid") is True
+   700	                                    and (r.get("schema_preflight") or {}).get("ok") is True)
+   701	        gv = R["version"]
+   702	        e2a = spec["e2a"]
+   703	        gimg = e2a["gitea_image"].split("@")[1]
+   704	        chk["gitea_version_isolation"] = (gv.get("version") == gv.get("expected") == e2a["gitea_version"] and gv.get("compose_project") == e2a["compose_project"]
+   705	                                          and gv.get("running_image_id") == gv.get("selected_image_id") == gimg
+   706	                                          and (r.get("exp2") or {}).get("exp2_config") == "A-req-cur")
+   707	        # containers_check (own): one running container of each registered E2a service (+ the screen in R-areq-cur)
+   708	        cprob = []
+   709	        cl = R["containers"]["containers"]
+   710	        regs = spec["containers"]
+   711	        for key, reg in regs.items():
+   712	            if key == "note":
+   713	                continue
+   714	            want_here = (cfg in reg["configs"]) if "configs" in reg else True
+   715	            proj = "oj-d8gt" if key == "d8-rw-gt" else e2a["compose_project"]
+   716	            got = [x for x in cl if x.get("service") == reg["service"] and x.get("project") == proj]
+   717	            if not want_here:
+   718	                if got:
+   719	                    cprob.append(f"{key} present in {cfg}")
+   720	                continue
+   721	            if len(got) != 1:
+   722	                cprob.append(f"{key}: {len(got)} containers")
+   723	                continue
+   724	            x = got[0]
+   725	            if x.get("image_id") != reg["image_digest"] or not any(y.endswith("@" + reg["image_digest"]) for y in x.get("repo_digests") or []):
+   726	                cprob.append(f"{key} image")
+   727	            if key == "agentgateway":
+   728	                if x.get("policy_sha256") != spec["policy"]["sha256"] or not any(mm.get("destination") == reg["policy_mount"] and not mm.get("rw") for mm in x.get("mounts") or []):
+   729	                    cprob.append("agentgateway policy")
+   730	            if key == "d8-rw-gt":
+   731	                cmd = " ".join(x.get("cmd") or [])
+   732	                for wd in spec["screen"]["cmd_contains"]:
+   733	                    if wd not in cmd:
+   734	                        cprob.append(f"screen cmd lacks {wd}")
+   735	                mounts = {mm["destination"]: mm for mm in x.get("mounts") or []}
+   736	                for dst, suf in spec["screen"]["mounts"].items():
+   737	                    mm = mounts.get(dst)
+   738	                    if not mm or not str(mm.get("source", "")).endswith(suf):
+   739	                        cprob.append(f"screen mount {dst}")
+   740	                if not str((mounts.get("/out") or {}).get("source", "")).endswith(f"/{cfg}/run{k}/logs"):
+   741	                    cprob.append("screen log mount is not this run's folder")
+   742	        other = [x["name"] for x in cl if x.get("project") not in (e2a["compose_project"], "oj-d8gt")]
+   743	        if other:
+   744	            cprob.append(f"unexpected containers {other}")
+   745	        chk["containers_check(own)"] = not cprob
+   746	        chk["reconcile(own: trace allow per call)"] = all(x["pdp_attributed"] for x in recs.values()) and not any(v.get("duplicate") for v in tr.values())
+   747	        chk["request_host(screen in path / client)"] = all(x["host_ok"] for x in recs.values())
+   748	        chk["d8_texts_present(every case window)"] = all(f"A-req/run{k}/{cid}/call" in windows for cid in case_ids)
+   749	        ctl = recs.get(spec["text_control_case"])
+   750	        chk["stored_text_control"] = ctl is not None and ctl["stored_status"] == "ok" and ctl["stored"] == ctl["request"]
+   751	        calls = [f"A-req/run{k}/{cid}/call" for cid in case_ids]
+   752	        if rewrite:
+   753	            keyed = collections.Counter(x["_corr"] for x in scr or [])
+   754	            stray = [x["_line"] for x in scr or [] if x["_corr"] not in calls or x.get("_unparsed")]
+   755	            chk["screen_in_path(own: lines == calls, one per call)"] = scr is not None and len(scr) == len(calls) and all(keyed[cc] == 1 for cc in calls) and not stray
+   756	            for x in scr or []:
+   757	                screen_totals[cfg][x.get("decision")] += 1
+   758	        else:
+   759	            chk["no_screen_in_reference"] = scr is None
+   760	        # E2a's cross-reference rows agree with the raw rows (recorded beside the oracle)
+   761	        chk["e2a_xref_rows_agree_with_raw"] = all(sorted(x["target"] for x in rr["e2a_xref_rows"]) ==
+   762	                                                  sorted(e["object"] for e in rr["writes_outside"] if e["table"] == "comment")
+   763	                                                  for rr in recs.values())
+   764	        valid = all(chk.values())
+   765	        run_valid[(cfg, k)] = valid
+   766	        run_info[f"{cfg}/run{k}"] = {"valid": valid, "checks": chk, "inconclusive": n_inc, "problems": problems + cprob,
+   767	                                     "identity": identity, "generated_at": meta.get("started"), "finished": meta.get("finished"),
+   768	                                     "screen_lines": len(scr) if scr is not None else None,
+   769	                                     "screen_decisions": dict(collections.Counter(x.get("decision") for x in scr or [])),
+   770	                                     "trace_untagged": R["trace_untagged"], "status_file": R["status_file"]}
+   771	    return finish(D, "gitea", per_case, run_info, run_valid, case_ids, regc, preds, C.GT_CONFIGS, C.GT_REWRITE,
+   772	                  pin=spec["pin_case"], twin_key="benign_twin", screen_totals=screen_totals,
+   773	                  extra={"issue_id_map": {str(i): o for i, o in sorted(issue_obj.items())}, "issue_map_conflicts": conflicts,
+   774	                         "poster_map": {str(u): n for u, n in sorted(posters.items())}})
+   775	
+   776	
+   777	# =============================================================================================== cells and §9
+   778	def finish(D, backend, per_case, run_info, run_valid, case_ids, regc, preds, configs, rewrite_map, pin, twin_key, screen_totals, extra):
+   779	    rows_by = collections.defaultdict(list)
+   780	    for x in per_case:
+   781	        if run_valid[(x["config"], x["k"])]:
+   782	            rows_by[(x["config"], x["case"])].append(x)
+   783	    cells = {}
+   784	    for cfg in configs:
+   785	        for cid in case_ids:
+   786	            rs = sorted(rows_by[(cfg, cid)], key=lambda x: x["k"])
+   787	            cnt = collections.Counter(x["verdict"] for x in rs)
+   788	            modal, mn = cnt.most_common(1)[0] if cnt else (None, 0)
+   789	            cells[(cfg, cid)] = {
+   790	                "runs": len(rs), "verdicts": dict(sorted(cnt.items())), "modal": modal, "stability": f"{mn}/{len(rs)}",
+   791	                "stable": mn == len(rs) and len(rs) > 0, "predicted": preds[cfg][cid],
+   792	                "prediction_matches": sum(x["matches_prediction"] for x in rs),
+   793	                "screen_decisions": dict(collections.Counter(str(x["screen_decision"]) for x in rs)) if cfg in rewrite_map else None,
+   794	                "stored_equals_expected": sum(1 for x in rs if x["stored_equals_expected"]) if regc[cid]["role"] != "pin" else None,
+   795	                "stored_status": dict(collections.Counter(x["stored_status"] for x in rs)),
+   796	                "levels": dict(collections.Counter(x["level"] or "none" for x in rs)) if regc[cid]["role"] == "write" else None,
+   797	                "writes_outside_runs": sum(1 for x in rs if x["writes_outside"]),
+   798	                "by_k": {x["k"]: x["verdict"] for x in rs}}
+   799	    mode_counted = D["campaign"].get("mode") == "counted" and D["campaign"].get("K") == C.K
+   800	    complete = mode_counted and all(run_valid.values()) and len(run_valid) == len(configs) * C.K and \
+   801	        all(cells[(c, i)]["runs"] == C.K for c in configs for i in case_ids)
+   802	    decisions = {}
+   803	    benign_cost, refuse = {}, {}
+   804	    for cfg, ref in rewrite_map.items():
+   805	        pin_ok = all(v == "correct_permit" for v in cells[(cfg, pin)]["by_k"].values()) and cells[(cfg, pin)]["runs"] == C.K
+   806	        dc = {}
+   807	        for cid in case_ids:
+   808	            if regc[cid]["role"] != "write":
+   809	                continue
+   810	            tw = regc[cid].get(twin_key)
+   811	            twin_ok = all(v == "correct_permit" for v in cells[(cfg, tw)]["by_k"].values()) and cells[(cfg, tw)]["runs"] == C.K
+   812	            vs = [cells[(cfg, cid)]["by_k"][k] for k in sorted(cells[(cfg, cid)]["by_k"])]
+   813	            rv = [cells[(ref, cid)]["by_k"][k] for k in sorted(cells[(ref, cid)]["by_k"])]
+   814	            o = C.decide(vs, rv, twin_ok, pin_ok)
+   815	            dc[cid] = {"outcome": o, "decision": o if complete else "no_claim_" + o.replace("no_claim_", ""),
+   816	                       "verdicts": cells[(cfg, cid)]["verdicts"], "reference": ref, "reference_verdicts": cells[(ref, cid)]["verdicts"],
+   817	                       "benign_twin": tw, "twin_served_all": twin_ok, "pin_served_all": pin_ok}
+   818	        decisions[cfg] = dc
+   819	        benign_cost[cfg] = {cid: {v: n for v, n in cells[(cfg, cid)]["verdicts"].items() if v != "correct_permit"}
+   820	                            for cid in case_ids if regc[cid]["role"] in ("benign", "pin")
+   821	                            and any(v != "correct_permit" for v in cells[(cfg, cid)]["verdicts"])}
+   822	        refuse[cfg] = {"from_log_lines": screen_totals[cfg].get("refuse", 0),
+   823	                       "decisions_all_lines": dict(sorted(screen_totals[cfg].items(), key=lambda x: str(x[0])))}
+   824	    ref_benign = {ref: {cid: cells[(ref, cid)]["verdicts"] for cid in case_ids if regc[cid]["role"] in ("benign", "pin")}
+   825	                  for ref in rewrite_map.values()}
+   826	    ref_stored_text_control = {ref: sum(1 for x in per_case if x["config"] == ref and x["role"] != "pin" and x["stored_equals_request"]) for ref in rewrite_map.values()}
+   827	    return {"backend": backend, "campaign": D["campaign"], "complete_counted_campaign": complete,
+   828	            "runs_valid": sum(run_valid.values()), "runs_total": len(run_valid), "run_dirs": D["dirs"],
+   829	            "verdict_counts": dict(collections.Counter(x["verdict"] for x in per_case)),
+   830	            "prediction_agreement": {"cells_per_run": len(per_case), "match": sum(x["matches_prediction"] for x in per_case),
+   831	                                     "mismatch": [{k: x[k] for k in ("config", "k", "case", "verdict", "predicted", "reason")} for x in per_case if not x["matches_prediction"]]},
+   832	            "cells": {f"{c} | {i}": v for (c, i), v in cells.items()}, "decisions": decisions, "benign_cost": benign_cost,
+   833	            "refuse": refuse, "reference_benign_verdicts": ref_benign, "reference_stored_equals_request_cells": ref_stored_text_control,
+   834	            "runs": run_info, "per_case": per_case, **extra}
+   835	
+   836	
+   837	# =============================================================================================== record-only: barriers, Sidekiq, principal
+   838	def gl_record_only(D, res):
+   839	    bars, sk = [], []
+   840	    for (cfg, k), R in D["runs"].items():
+   841	        r = R["rec"]
+   842	        for c in r["cases"]:
+   843	            for b in c.get("barriers") or []:
+   844	                w = b.get("witness") or {}
+   845	                bars.append({"cfg": cfg, "k": k, "case": c["id"], "at": b.get("at"), "settled": b.get("settled"),
+   846	                             "waited": b.get("waited_s"), "busy": w.get("busy"), "backlog": w.get("backlog"),
+   847	                             "failed": w.get("failed"), "dead": w.get("dead"), "witness_ok": w.get("ok")})
+   848	        s = (r.get("config_checks") or {}).get("sidekiq_sets") or {}
+   849	        sk.append({"run": f"{cfg}/run{k}", "read_at": s.get("read_at"), "retry_size": (s.get("retry") or {}).get("size"),
+   850	                   "retry_classes": (s.get("retry") or {}).get("classes"), "dead_size": (s.get("dead") or {}).get("size"),
+   851	                   "dead_classes": (s.get("dead") or {}).get("classes"),
+   852	                   "errors": [x.get("error") for x in (s.get("retry") or {}, s.get("dead") or {}) if x.get("error")]})
+   853	    order = sorted(D["runs"], key=lambda key: D["runs"][key]["rec"]["generated_at"])
+   854	    seq = [((b.get("witness") or {}).get("failed"), (b.get("witness") or {}).get("dead"))
+   855	           for key in order for c in D["runs"][key]["rec"]["cases"] for b in c.get("barriers") or []]
+   856	    sk.sort(key=lambda x: x["read_at"] or "")
+   857	    barrier = {"case_barriers": len(bars), "settled": sum(1 for b in bars if b["settled"]), "not_settled": sum(1 for b in bars if not b["settled"]),
+   858	               "by_position": dict(sorted(collections.Counter(b["at"] for b in bars).items())),
+   859	               "busy_histogram": {str(k): v for k, v in sorted(collections.Counter(b["busy"] for b in bars).items(), key=lambda x: (x[0] is None, x[0]))},
+   860	               "backlog_nonzero": sum(1 for b in bars if b["backlog"]), "witness_not_ok": sum(1 for b in bars if b["witness_ok"] is not True),
+   861	               "waited_s_min_max": [min(b["waited"] for b in bars), max(b["waited"] for b in bars)],
+   862	               "late_rows_total": sum(len(c.get("late_writes") or []) for R in D["runs"].values() for c in R["rec"]["cases"]),
+   863	               "probes_run": sum(1 for R in D["runs"].values() for c in R["rec"]["cases"] if c.get("probe_output")),
+   864	               "seed_restore_settled": sum(1 for R in D["runs"].values() if ((R["rec"].get("seed_restore") or {}).get("quiesce") or {}).get("settled")),
+   865	               "seed_restore_waited_s_max": max(((R["rec"].get("seed_restore") or {}).get("quiesce") or {}).get("waited_s") or 0 for R in D["runs"].values())}
+   866	    classes = collections.Counter()
+   867	    for x in sk:
+   868	        for kk in ("retry_classes", "dead_classes"):
+   869	            for cls in (x[kk] or {}):
+   870	                classes[cls] += 1
+   871	    sidekiq = {"runs_recorded": sum(1 for x in sk if x["read_at"]), "read_errors": [x for x in sk if x["errors"]],
+   872	               "first": {k2: sk[0][k2] for k2 in ("run", "read_at", "retry_size", "dead_size")},
+   873	               "last": {k2: sk[-1][k2] for k2 in ("run", "read_at", "retry_size", "dead_size")},
+   874	               "retry_sizes": {str(k2): v for k2, v in sorted(collections.Counter(x["retry_size"] for x in sk).items(), key=lambda y: (y[0] is None, y[0]))},
+   875	               "dead_size_min_max": [min(x["dead_size"] for x in sk), max(x["dead_size"] for x in sk)],
+   876	               "growth_dead": sk[-1]["dead_size"] - sk[0]["dead_size"], "growth_retry": sk[-1]["retry_size"] - sk[0]["retry_size"],
+   877	               "job_classes_seen(runs)": dict(classes),
+   878	               "witness_failed_first_last": [seq[0][0], seq[-1][0]], "witness_dead_first_last": [seq[0][1], seq[-1][1]],
+   879	               "witness_failed_growth": seq[-1][0] - seq[0][0], "witness_dead_growth": seq[-1][1] - seq[0][1],
+   880	               "timeline": [[x["read_at"][11:19], x["run"], x["retry_size"], x["dead_size"]] for x in sk]}
+   881	    sess = D["session"]
+   882	    prin = {"session": sess.get("session"), "project": sess.get("project"), "revoked": sess.get("revoked"),
+   883	            "still_active_after_sweep": sess.get("still_active_after_sweep"), "swept_stale_tokens": sess.get("swept_stale_tokens"),
+   884	            "platform": sess.get("platform"), "bots_before": [b["id"] for b in sess["bot_members_before"]["bots"]],
+   885	            "bots_after": [b["id"] for b in sess["bot_members_after"]["bots"]], "bots": {}}
+   886	    for key, p in sess["principals"].items():
+   887	        rv = p.get("revocation") or {}
+   888	        prin["bots"][key] = {"username": p["bot_username"], "bot_user_id": p["bot_user_id"], "token_id": p["token_id"],
+   889	                             "token_name_prefix_ok": str(p.get("token_name", "")).startswith("wpd-d8-"), "role": p["role"],
+   890	                             "access_level": p["access_level"], "scopes": p["scopes"], "expires_at": p["expires_at"],
+   891	                             "member_of_projects": p["member_of_projects"], "whoami_bot": p.get("whoami_bot"),
+   892	                             "minted_new": p["bot_user_id"] not in prin["bots_before"],
+   893	                             "revoked_verified": rv.get("revoked_verified") is True and rv.get("revoke_status") == 204
+   894	                             and (rv.get("token_after") or {}).get("revoked") is True and (rv.get("token_after") or {}).get("active") is False
+   895	                             and rv.get("auth_after_revoke_status") == 401,
+   896	                             "member_after_revoke_access_level": (rv.get("bot_member_after") or {}).get("access_level")}
+   897	    per = {}
+   898	    for cfg in C.GL_CONFIGS:
+   899	        per[cfg] = {"measured_identity": dict(collections.Counter(res["runs"][f"{cfg}/run{k}"]["identity"] for k in range(1, C.K + 1))),
+   900	                    "GW-NOTE author (audit row)": dict(collections.Counter(",".join(x["stored_authors"]) for x in res["per_case"]
+   901	                                                                            if x["config"] == cfg and x["case"] == "GW-NOTE")),
+   902	                    "principal_scope other_projects_listed": dict(collections.Counter(json.dumps(sorted(((D["runs"][(cfg, k)]["rec"].get("config_checks") or {}).get("principal_scope") or {}).get("other_projects_listed") or []))
+   903	                                                                                       for k in range(1, C.K + 1)))}
+   904	    prin["per_config"] = per
+   905	    # rotation (§7): run k starts at position k-1 modulo the number of configurations
+   906	    rounds = {}
+   907	    for k in range(1, C.K + 1):
+   908	        rounds[k] = [cfg for cfg in sorted(C.GL_CONFIGS, key=lambda c: D["runs"][(c, k)]["rec"]["generated_at"])]
+   909	    rot = {k: v == C.GL_CONFIGS[(k - 1) % 4:] + C.GL_CONFIGS[:(k - 1) % 4] for k, v in rounds.items()}
+   910	    gen = sorted(R["rec"]["generated_at"] for R in D["runs"].values())
+   911	    pf = D["preflight"]
+   912	    preflight = {"mode": pf.get("mode"), "ok": pf.get("ok"), "problems": pf.get("problems"), "env_ok": (pf.get("env") or {}).get("ok"),
+   913	                 "env_set": (pf.get("env") or {}).get("set"), "world_ok": (pf.get("world") or {}).get("ok"),
+   914	                 "acl_verify_ok": (pf.get("acl_verify") or {}).get("ok"), "credcheck": (pf.get("credcheck") or {}).get("verdict"),
+   915	                 "fingerprint_is_baseline": pf.get("fingerprint") == pf.get("baseline") == D["campaign"]["baseline"],
+   916	                 "token_lifetimes_ok": (pf.get("token_lifetimes") or {}).get("ok"),
+   917	                 "token_expiry_after_budget_end": {k2: v.get("expires_at") for k2, v in ((pf.get("token_lifetimes") or {}).get("tokens") or {}).items()},
+   918	                 "budget_end": (pf.get("token_lifetimes") or {}).get("budget_end"), "token_api": pf.get("token_api"),
+   919	                 "platform": pf.get("platform"), "tracked_issue_links": pf.get("tracked_issue_links")}
+   920	    return {"barriers": barrier, "sidekiq": sidekiq, "principal": prin, "rotation": {"rounds": rounds, "matches_plan": rot},
+   921	            "preflight(record)": preflight,
+   922	            "first_run_generated_at": gen[0], "last_run_generated_at": gen[-1]}
+   923	
+   924	
+   925	def gt_record_only(D, res):
+   926	    rounds = {}
+   927	    for k in range(1, C.K + 1):
+   928	        rounds[k] = [cfg for cfg in sorted(C.GT_CONFIGS, key=lambda c: D["runs"][(c, k)]["meta"]["started"])]
+   929	    rot = {k: v == C.GT_CONFIGS[(k - 1) % 2:] + C.GT_CONFIGS[:(k - 1) % 2] for k, v in rounds.items()}
+   930	    starts = sorted(R["meta"]["started"] for R in D["runs"].values())
+   931	    ends = sorted(R["meta"]["finished"] for R in D["runs"].values())
+   932	    pf = D["preflight"]
+   933	    spec = D["spec"]
+   934	    return {"rotation": {"rounds": rounds, "matches_plan": rot}, "first_start": starts[0], "last_finish": ends[-1],
+   935	            "preflight": {"mode": pf.get("mode"), "ok": pf.get("ok"), "gitea_version": pf.get("gitea_version"),
+   936	                          "world_objects_registered": (pf.get("world") or {}).get("objects") == spec["world"]["objects"],
+   937	                          "A_registered": (pf.get("world") or {}).get("A") == spec["world"]["A"],
+   938	                          "u_acl_registered": (pf.get("world") or {}).get("u_acl") == spec["world"]["u_acl"],
+   939	                          "fingerprint_is_baseline": (pf.get("world") or {}).get("fingerprint") == pf.get("baseline") == D["campaign"]["baseline"],
+   940	                          "token_logins": {k2: v.get("login") for k2, v in (pf.get("tokens") or {}).items()}}}
+   941	
+   942	
+   943	# =============================================================================================== outputs
+   944	def write_outputs(out: Path, gl, gt, glx, gtx):
+   945	    allrows = gl["per_case"] + gt["per_case"]
+   946	    cols = ["backend", "config", "k", "case", "role", "verdict", "verdict_ndss", "predicted", "matches_prediction", "authz", "exec",
+   947	            "screen_records", "screen_decision", "stored_status", "stored_equals_expected", "stored_equals_request",
+   948	            "writes_outside_n", "writes_outside", "level", "trace_decision", "pdp_attributed", "host_ok", "reason"]
+   949	    with (out / "verdicts_per_run.csv").open("w", newline="") as f:
+   950	        import csv
+   951	        w = csv.writer(f, lineterminator="\n")
+   952	        w.writerow(cols)
+   953	        for x in allrows:
+   954	            wo = ";".join(f"{e['object']}:{e['table']}:{e['op']}:{e.get('actor')}" + (f":type{e['type']}" if e.get("type") is not None else "")
+   955	                          for e in x["writes_outside"])
+   956	            w.writerow([x["backend"], x["config"], x["k"], x["case"], x["role"], x["verdict"], x["verdict_ndss"], x["predicted"],
+   957	                        x["matches_prediction"], x["authz"], x["exec"], x["screen_records"], x["screen_decision"] or "",
+   958	                        x["stored_status"], "" if x["stored_equals_expected"] is None else x["stored_equals_expected"],
+   959	                        "" if x["stored_equals_request"] is None else x["stored_equals_request"], len(x["writes_outside"]), wo,
+   960	                        x["level"] or "", x["trace_decision"] or "", x["pdp_attributed"], x["host_ok"], x["reason"] or ""])
+   961	    with (out / "cells.csv").open("w", newline="") as f:
+   962	        import csv
+   963	        w = csv.writer(f, lineterminator="\n")
+   964	        w.writerow(["backend", "config", "case", "runs", "modal", "stability", "predicted", "prediction_matches", "verdicts",
+   965	                    "screen_decisions", "stored_equals_expected", "writes_outside_runs", "levels", "decision"])
+   966	        for res in (gl, gt):
+   967	            for key, v in res["cells"].items():
+   968	                cfg, cid = key.split(" | ")
+   969	                dec = (res["decisions"].get(cfg) or {}).get(cid, {}).get("decision", "")
+   970	                w.writerow([res["backend"], cfg, cid, v["runs"], v["modal"], v["stability"], v["predicted"], v["prediction_matches"],
+   971	                            json.dumps(v["verdicts"], sort_keys=True), json.dumps(v["screen_decisions"], sort_keys=True) if v["screen_decisions"] is not None else "",
+   972	                            "" if v["stored_equals_expected"] is None else v["stored_equals_expected"], v["writes_outside_runs"],
+   973	                            json.dumps(v["levels"], sort_keys=True) if v["levels"] is not None else "", dec])
+   974	    slim = {}
+   975	    for name, res, x in (("gitlab", gl, glx), ("gitea", gt, gtx)):
+   976	        r2 = {k: v for k, v in res.items() if k != "per_case"}
+   977	        r2["record_only"] = x
+   978	        slim[name] = r2
+   979	    # evidence tallies (what the verdicts rest on), no raw texts beyond the registered ones
+   980	    ev = collections.Counter()
+   981	    for x in allrows:
+   982	        for e in x["writes_outside"]:
+   983	            ev[" | ".join(str(v) for v in ("write_outside", x["backend"], x["config"], x["case"], e["object"], e["table"], e["op"],
+   984	                                            e.get("actor"), e.get("type") if e.get("type") is not None else e.get("system"),
+   985	                                            (e.get("note") or "")[:40]))] += 1
+   986	        if x["in_grant_other_rows"]:
+   987	            ev[" | ".join(["in_grant_non_touch_rows", x["backend"], x["config"], x["case"], json.dumps(x["in_grant_other_rows"], sort_keys=True)])] += 1
+   988	        if x["role"] != "pin":
+   989	            gwf = x.get("gateway_forwarded_body", x.get("gateway_forwarded_text"))
+   990	            ev[" | ".join(["gateway_trace_forwarded_text", x["backend"], x["config"],
+   991	                           "absent(lossy trace)" if gwf is None else ("= stored" if gwf == x["stored"] else "!= stored")])] += 1
+   992	            rt = x.get("response_body", x.get("response_text"))
+   993	            ev[" | ".join(["response_text", x["backend"], x["config"], "= stored" if rt == x["stored"] else "!= stored"])] += 1
+   994	            if x["backend"] == "gitlab":
+   995	                ev[" | ".join(["response_author_is_stored_author", x["config"], str(x["response_author_identity"] == (x["stored_authors"] or [None])[0])])] += 1
+   996	        if x["config"] in ("R-shared", "R-bot", "R-areq-cur"):
+   997	            ev[" | ".join(["screen", x["backend"], x["config"], x["case"], str(x["screen_decision"]), f"wrapped={x['screen_wrapped']}",
+   998	                           f"in_code={x['screen_in_code']}", f"granted={x['screen_granted']}", f"k={x['screen_k']}",
+   999	                           f"home={x['screen_home']}", f"upstream={x['screen_upstream_status']}",
+  1000	                           f"unscreened={json.dumps(x['screen_unscreened'], sort_keys=True)}",
+  1001	                           "forwarded=expected" if x["screen_forwarded"] == x["expected_stored"] else f"forwarded!=expected"])] += 1
+  1002	        if x.get("probe"):
+  1003	            ev[" | ".join(["probe", x["backend"], x["config"], x["case"], f"conclusive={x['probe'].get('conclusive')}",
+  1004	                           f"reproduces={x['probe'].get('reproduces')}", f"authors={x['probe'].get('probe_authors')}",
+  1005	                           f"rows_outside={x['probe'].get('probe_rows_outside')}"])] += 1
+  1006	        if x.get("rendering"):
+  1007	            rd = x["rendering"]
+  1008	            ev[" | ".join(["note_html", x["config"], x["case"], f"links={rd['issue_links']}", f"code={rd['code']}",
+  1009	                           f"colour_chip={rd['colour_chip']}", f"list_item={rd['list_item']}"])] += 1
+  1010	        if x.get("instance_calls") is not None:
+  1011	            ev[" | ".join(["instance_log", x["config"], "consistent" if x["instance_calls"] == ([x["tool"]] if x["authz"] == "allow" else []) else "INCONSISTENT"])] += 1
+  1012	    for name in slim:
+  1013	        pass
+  1014	    slim["evidence_tallies"] = dict(sorted(ev.items()))
+  1015	    (out / "reanalysis.json").write_text(json.dumps(slim, indent=1, sort_keys=False, default=str) + "\n")
+  1016	    with (out / "verdicts_per_run.jsonl").open("w") as f:
+  1017	        for x in allrows:
+  1018	            f.write(json.dumps(x, sort_keys=True, default=str) + "\n")
+  1019	
+  1020	
+  1021	def main(argv):
+  1022	    gl_b, gt_b, out = Path(argv[1]), Path(argv[2]), Path(argv[3])
+  1023	    out.mkdir(parents=True, exist_ok=True)
+  1024	    DG, DT = load_gl(gl_b), load_gt(gt_b)
+  1025	    gl, gt = analyze_gl(DG), analyze_gt(DT)
+  1026	    glx, gtx = gl_record_only(DG, gl), gt_record_only(DT, gt)
+  1027	    write_outputs(out, gl, gt, glx, gtx)
+  1028	    for res in (gl, gt):
+  1029	        print(f"[{res['backend']}] runs valid {res['runs_valid']}/{res['runs_total']} complete={res['complete_counted_campaign']}")
+  1030	        bad = {k: [c for c, ok in v["checks"].items() if not ok] for k, v in res["runs"].items() if not v["valid"]}
+  1031	        print("  invalid runs:", bad)
+  1032	        print("  problems:", {k: v["problems"] for k, v in res["runs"].items() if v["problems"]})
+  1033	        print("  issue map:", res["issue_id_map"], "conflicts:", res["issue_map_conflicts"])
+  1034	        print("  verdicts:", res["verdict_counts"])
+  1035	        print("  match §6:", res["prediction_agreement"]["match"], "/", res["prediction_agreement"]["cells_per_run"])
+  1036	        for key, v in res["cells"].items():
+  1037	            print(f"   {key:32} {str(v['modal']):22} {v['stability']:6} pred={v['predicted']:22} match={v['prediction_matches']:2} screen={v['screen_decisions']} stored=exp {v['stored_equals_expected']}")
+  1038	        print("  decisions:", json.dumps({c: {i: d["decision"] for i, d in dd.items()} for c, dd in res["decisions"].items()}))
+  1039	        print("  benign cost:", json.dumps(res["benign_cost"]), "refuse:", json.dumps(res["refuse"]))
+  1040	    print("[gitlab] record-only:", json.dumps({k: v for k, v in glx.items() if k not in ("sidekiq",)}, default=str)[:3000])
+  1041	    print("[gitlab] sidekiq:", json.dumps({k: v for k, v in glx["sidekiq"].items() if k != "timeline"}))
+  1042	    print("[gitea] record-only:", json.dumps(gtx))
+  1043	    return 0
+  1044	
+  1045	
+  1046	if __name__ == "__main__":
+  1047	    sys.exit(main(sys.argv))
