@@ -14,8 +14,8 @@ identifiers:
     value: 10.5281/zenodo.24422176
     description: "Data deposit: raw measurement records and the full census frame (Zenodo, all versions)"
   - type: doi
-    value: "10.5281/zenodo.24865754"
-    description: "Data deposit, version 0.10.0 (Zenodo)"
+    value: "10.5281/zenodo.24912485"
+    description: "Data deposit, version 0.11.0 (Zenodo)"
 license: MIT
 keywords:
   - Model Context Protocol

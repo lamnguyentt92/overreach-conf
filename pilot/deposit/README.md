@@ -2,7 +2,8 @@
 
 Author: Nguyen Tran Thanh Lam (Faculty of Information Technology, Ho Chi Minh City University of Technology
 and Engineering, HCMUTE), ORCID 0000-0003-0991-6157. Code repository: https://github.com/lamnguyentt92/overreach-conf
-(version 0.11.0, tag `v0.11.0`). All versions: DOI 10.5281/zenodo.24422176; version 0.10.0 is
+(version 0.11.0, tag `v0.11.0`). This version of the record: DOI 10.5281/zenodo.24912485. All versions:
+DOI 10.5281/zenodo.24422176; version 0.10.0 is
 DOI 10.5281/zenodo.24865754, version 0.8.0 is
 DOI 10.5281/zenodo.24735839 and version 0.7.0 is DOI 10.5281/zenodo.24422177. Preprint: arXiv:2612.04826.
 

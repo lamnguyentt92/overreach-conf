@@ -7,8 +7,9 @@ Code, frozen pre-registrations, analysis outputs and the paper-number pipeline f
 > ([doi:10.48550/arXiv.2612.04826](https://doi.org/10.48550/arXiv.2612.04826)).
 
 Raw measurement records that are too large for a Git repository are deposited on Zenodo:
-[doi:10.5281/zenodo.24422176](https://doi.org/10.5281/zenodo.24422176) (all versions; version 0.10.0, which matches
-tag `v0.10.0` of this repository, is [doi:10.5281/zenodo.24865754](https://doi.org/10.5281/zenodo.24865754)).
+[doi:10.5281/zenodo.24422176](https://doi.org/10.5281/zenodo.24422176) (all versions; version 0.11.0, which matches
+tag `v0.11.0` of this repository, is [doi:10.5281/zenodo.24912485](https://doi.org/10.5281/zenodo.24912485), and version
+0.10.0 is [doi:10.5281/zenodo.24865754](https://doi.org/10.5281/zenodo.24865754)).
 Version 0.11.0 adds experiment E14 (a request rewrite in front of the gateway, on GitLab and Gitea, with its late-write
 check and its pilot probes), the post hoc recounts and cross-family checks of the revised paper, and the generator of
 the revised paper's remaining numbers (`paper_macros/make_revision_macros.py`); its deposit adds E14's raw records.
