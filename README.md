@@ -7,8 +7,9 @@ Code, frozen pre-registrations, analysis outputs and the paper-number pipeline f
 > ([doi:10.48550/arXiv.2612.04826](https://doi.org/10.48550/arXiv.2612.04826)).
 
 Raw measurement records that are too large for a Git repository are deposited on Zenodo:
-[doi:10.5281/zenodo.24422176](https://doi.org/10.5281/zenodo.24422176) (all versions; version 0.11.0, which matches
-tag `v0.11.0` of this repository, is [doi:10.5281/zenodo.24912485](https://doi.org/10.5281/zenodo.24912485), and version
+[doi:10.5281/zenodo.24422176](https://doi.org/10.5281/zenodo.24422176) (all versions; version 0.12.0, which matches
+tag `v0.12.0` of this repository, is [doi:10.5281/zenodo.25003692](https://doi.org/10.5281/zenodo.25003692), version
+0.11.0 is [doi:10.5281/zenodo.24912485](https://doi.org/10.5281/zenodo.24912485), and version
 0.10.0 is [doi:10.5281/zenodo.24865754](https://doi.org/10.5281/zenodo.24865754)).
 Version 0.12.0 adds experiment E15 (the composed route: E14's request rewrite in front of a placeholder response filter
 and the pinned gateway, on GitLab under a shared credential and under the project bot, and on Gitea under a shared
