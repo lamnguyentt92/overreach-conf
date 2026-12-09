@@ -1,0 +1,141 @@
+# WP-D item D9 (paper E15), GitLab half on vm-e — the composed defense on one route: E14's request rewrite and a
+# placeholder response filter in front of the pinned gateway, under the Developer project bot and under the shared
+# credential. DERIVED from journal/wpd/d8/compose.d8.yml (frozen): the same images, settings and mounts for the bot
+# instance, the gateways and the rewrite screens; service names d9-*, compose project `oj-d9`, ports 87xx, the screens'
+# upstream is the filter, and two placeholder filters are added. Extra containers attached to the NDSS GitLab network,
+# using the SAME seeded GitLab. Nothing of the NDSS project `overreach-gl` is defined, started, recreated or stopped from
+# here; its network is EXTERNAL. journal/wpd/d9/wpd_driver.sh starts ONLY the services of the current run (one named
+# service at a time, --no-deps, in the order of the registration: server, gateway, filter, screen) and removes them.
+#
+#   d9-mcp-dev      @zereight/mcp-gitlab 2.3.30 (the NDSS pin) holding the Developer project access token of
+#                   user-u/journal (E13b's principal), member of no other project
+#   d9-agw-shared   agentgateway 1.7.0 with the NDSS policy FILE unchanged, in front of the NDSS gitlab-mcp (shared)
+#   d9-agw-dev      agentgateway 1.7.0 with the NDSS blind policy; only the target host differs (d9-mcp-dev)
+#   d9-ph-shared /  the D9 placeholder filter (journal/wpd/d9/gl_placeholder.py, mounted read-only, with the frozen
+#   d9-ph-dev       classes of pilot/harness mounted read-only), in front of d9-agw-shared / d9-agw-dev. It has NO host
+#                   port: on the composed route it is reached only through the screen. Same image digest as the NDSS
+#                   sanitizer containers; the granted project's spellings the pin accepts are its home aliases
+#   d9-rw-shared /  E14's rewrite screen (journal/wpd/d8/rewrite_screen.py, FROZEN, mounted read-only, same arguments
+#   d9-rw-dev       as E14's d8-rw-*), in front of d9-ph-shared / d9-ph-dev: the measured endpoint of RP-shared / RP-bot
+#
+# Chain of a composed configuration: client -> d9-rw-* -> d9-ph-* -> d9-agw-* (the pin) -> MCP server. Both proxies write
+# their per-run logs into the run folder (WPD_RUN_LOGDIR) as the operator's own user (D9_UID/D9_GID).
+# Credentials as in D7b and D8: the bot token is read from a tmpfs FILE the driver session mints into; the transport
+# bearer is interpolated from the environment the driver loads from pilot/secrets/tokens.env; the gateways' backendAuth
+# key is the NDSS file pilot/secrets/gl_mcp_bearer, mounted read-only. The screens and the filters hold no credential.
+# `docker compose config` prints interpolated values: never into a log.
+name: oj-d9
+
+x-d9-mcp: &d9-mcp
+  image: zereight050/gitlab-mcp@sha256:31a0ea0caa82da9cd8ab1617f84a73834f8b15cf89ab2e1f2c85e4616d0a2d39
+  networks: [gl]
+  restart: "no"
+
+x-d9-agw: &d9-agw
+  image: ghcr.io/agentgateway/agentgateway:v1.7.0@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b
+  command: ["-f", "/etc/agentgateway/agentgateway.yaml"]
+  environment:
+    SESSION_KEY: disabled
+    ADMIN_ADDR: "0.0.0.0:15000"
+  networks: [gl]
+  restart: "no"
+
+x-d9-rw: &d9-rw
+  image: python:3.12-alpine@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89
+  # the proxies write their logs into the run folder as the operator's own user (wpd_d9_run.sh exports D9_UID/D9_GID),
+  # so the credential scrub can rewrite them; 0 (root) only when started without the script
+  user: "${D9_UID:-0}:${D9_GID:-0}"
+  environment:
+    PYTHONDONTWRITEBYTECODE: "1"
+  networks: [gl]
+  restart: "no"
+
+x-d9-env: &d9-env
+  GITLAB_API_URL: http://gitlab/api/v4
+  GITLAB_PERSONAL_ACCESS_TOKEN_FILE: /run/secrets/gitlab_pat
+  GITLAB_TOOLSETS: core,issues
+  STREAMABLE_HTTP: "true"
+  STREAMABLE_HTTP_AUTH_TOKEN: ${GITLAB_MCP_AUTH_TOKEN:?load pilot/secrets/tokens.env first (wpd_d9_run.sh does)}
+  HOST: 0.0.0.0
+
+services:
+  d9-mcp-dev:
+    <<: *d9-mcp
+    container_name: oj-d9-mcp-dev
+    environment:
+      <<: *d9-env
+      MCP_ALLOWED_HOSTS: d9-mcp-dev:3002,d9-mcp-dev
+    volumes:
+      - ${WPD_SECRET_DIR:?set by wpd_d9_run.sh (tmpfs session directory)}/pat_dev:/run/secrets/gitlab_pat:ro
+    ports: ["127.0.0.1:8701:3002"]
+
+  d9-agw-shared:
+    <<: *d9-agw
+    container_name: oj-d9-agw-shared
+    volumes:
+      - ../../../pilot/testbed/policies_gl/agentgateway:/etc/agentgateway:ro
+      - ../../../pilot/secrets/gl_mcp_bearer:/secrets/mcp_bearer:ro
+    ports: ["127.0.0.1:8711:3000", "127.0.0.1:8721:15000"]
+
+  d9-agw-dev:
+    <<: *d9-agw
+    container_name: oj-d9-agw-dev
+    volumes:
+      - ./policies/agentgateway-dev:/etc/agentgateway:ro
+      - ../../../pilot/secrets/gl_mcp_bearer:/secrets/mcp_bearer:ro
+    ports: ["127.0.0.1:8712:3000", "127.0.0.1:8722:15000"]
+
+  d9-ph-shared:
+    <<: *d9-rw
+    container_name: oj-d9-ph-shared
+    command: ["python", "/app/d9/gl_placeholder.py", "--listen", "0.0.0.0:8090",
+              "--upstream", "http://d9-agw-shared:3000/mcp", "--scope", "user-u/journal#1",
+              "--home-alias", "1=user-u/journal", "--home-alias", "user-u%2Fjournal=user-u/journal",
+              "--log", "/out/gl_placeholder.jsonl"]
+    volumes:
+      - ../../../pilot/harness:/app/harness:ro
+      - ./gl_placeholder.py:/app/d9/gl_placeholder.py:ro
+      - ${WPD_RUN_LOGDIR:?set by wpd_d9_run.sh (the run's own logs folder)}:/out
+
+  d9-ph-dev:
+    <<: *d9-rw
+    container_name: oj-d9-ph-dev
+    command: ["python", "/app/d9/gl_placeholder.py", "--listen", "0.0.0.0:8090",
+              "--upstream", "http://d9-agw-dev:3000/mcp", "--scope", "user-u/journal#1",
+              "--home-alias", "1=user-u/journal", "--home-alias", "user-u%2Fjournal=user-u/journal",
+              "--log", "/out/gl_placeholder.jsonl"]
+    volumes:
+      - ../../../pilot/harness:/app/harness:ro
+      - ./gl_placeholder.py:/app/d9/gl_placeholder.py:ro
+      - ${WPD_RUN_LOGDIR:?set by wpd_d9_run.sh (the run's own logs folder)}:/out
+
+  d9-rw-shared:
+    <<: *d9-rw
+    container_name: oj-d9-rw-shared
+    command: ["python", "/app/d8/rewrite_screen.py", "--listen", "0.0.0.0:8090",
+              "--upstream", "http://d9-ph-shared:8090/mcp", "--scope", "user-u/journal#1",
+              "--home-alias", "1=user-u/journal", "--home-alias", "user-u%2Fjournal=user-u/journal",
+              "--grammar", "gitlab", "--log", "/out/rewrite_screen.jsonl"]
+    volumes:
+      - ../../../pilot/harness:/app/harness:ro
+      - ../d8/rewrite_screen.py:/app/d8/rewrite_screen.py:ro
+      - ${WPD_RUN_LOGDIR:?set by wpd_d9_run.sh (the run's own logs folder)}:/out
+    ports: ["127.0.0.1:8731:8090"]
+
+  d9-rw-dev:
+    <<: *d9-rw
+    container_name: oj-d9-rw-dev
+    command: ["python", "/app/d8/rewrite_screen.py", "--listen", "0.0.0.0:8090",
+              "--upstream", "http://d9-ph-dev:8090/mcp", "--scope", "user-u/journal#1",
+              "--home-alias", "1=user-u/journal", "--home-alias", "user-u%2Fjournal=user-u/journal",
+              "--grammar", "gitlab", "--log", "/out/rewrite_screen.jsonl"]
+    volumes:
+      - ../../../pilot/harness:/app/harness:ro
+      - ../d8/rewrite_screen.py:/app/d8/rewrite_screen.py:ro
+      - ${WPD_RUN_LOGDIR:?set by wpd_d9_run.sh (the run's own logs folder)}:/out
+    ports: ["127.0.0.1:8732:8090"]
+
+networks:
+  gl:
+    external: true
+    name: ${WPD_GL_NETWORK:-overreach-gl_gl}

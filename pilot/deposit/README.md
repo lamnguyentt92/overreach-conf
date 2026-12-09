@@ -2,9 +2,8 @@
 
 Author: Nguyen Tran Thanh Lam (Faculty of Information Technology, Ho Chi Minh City University of Technology
 and Engineering, HCMUTE), ORCID 0000-0003-0991-6157. Code repository: https://github.com/lamnguyentt92/overreach-conf
-(version 0.11.0, tag `v0.11.0`). This version of the record: DOI 10.5281/zenodo.24912485. All versions:
-DOI 10.5281/zenodo.24422176; version 0.10.0 is
-DOI 10.5281/zenodo.24865754, version 0.8.0 is
+(version 0.12.0, tag `v0.12.0`). All versions: DOI 10.5281/zenodo.24422176; version 0.11.0 is
+DOI 10.5281/zenodo.24912485, version 0.10.0 is DOI 10.5281/zenodo.24865754, version 0.8.0 is
 DOI 10.5281/zenodo.24735839 and version 0.7.0 is DOI 10.5281/zenodo.24422177. Preprint: arXiv:2612.04826.
 
 This deposit accompanies a study of authorization in Model Context Protocol (MCP) deployments: a gateway
@@ -14,7 +13,19 @@ check the reported numbers is here: the frozen pre-registrations and their hash 
 analysis code, the raw per-run records with the policy decision points' own decision logs, and the census
 coding sheets.
 
-## What is new in version 0.11.0
+## What is new in version 0.12.0
+
+- E15 (the composed route: E14's request rewrite in front of a placeholder response filter, widened on GitLab to the
+  bodies of system notes, in front of the pinned agentgateway; on GitLab CE under the shared credential and under the
+  Developer project bot, on Gitea 28.4.0 under the shared credential, each beside the same chain without the two
+  proxies): the raw records of the counted campaigns on GitLab CE (`overreach-data-e15-gitlab-composed-k10-0.12.0.zip`)
+  and on Gitea 28.4.0 (`overreach-data-e15-gitea-composed-k10-0.12.0.zip`). Each file is the bundle as its operator
+  script wrote it; its SHA-256 is recorded in the source under `journal/REPORT/wpd_d9_k10/BUNDLE.sha256`.
+- A source archive of the repository at version 0.12.0, which adds E15's code, frozen plan, analysis outputs,
+  separate-code recount and cross-family blind sample, and the generator of E15's numbers. The data files of versions
+  0.7.0, 0.8.0, 0.10.0 and 0.11.0 are carried over unchanged.
+
+## What was new in version 0.11.0
 
 - E14 (a request rewrite in front of agentgateway: out-of-grant issue references in a note, comment or update are
   wrapped in inline code spans, so the backend resolves no cross-reference): the raw records of the counted campaigns
@@ -54,7 +65,10 @@ unchanged.
 
 | File | Content |
 |---|---|
-| `overreach-source-0.11.0.zip` | The repository at version 0.11.0 (`git archive` of tag `v0.11.0` of https://github.com/lamnguyentt92/overreach-conf): harness, testbeds (compose files pinned by image digest, seeds, ground-truth oracle SQL), blind policies and their briefs, suites, analysis code and tests, operator scripts, every frozen plan with its freeze manifest and deviations, result reports and analysis outputs of E1 to E8 and E10 to E13, the census (codebook, draw, coding sheets, outputs, compressed frame), and the paper-number generators. |
+| `overreach-source-0.12.0.zip` | The repository at version 0.12.0 (`git archive` of tag `v0.12.0` of https://github.com/lamnguyentt92/overreach-conf): harness, testbeds (compose files pinned by image digest, seeds, ground-truth oracle SQL), blind policies and their briefs, suites, analysis code and tests, operator scripts, every frozen plan with its freeze manifest and deviations, result reports and analysis outputs of E1 to E15, the census (codebook, draw, coding sheets, outputs, compressed frame), and the paper-number generators. |
+| `overreach-data-e15-gitlab-composed-k10-0.12.0.zip` | E15 on GitLab CE: the counted campaign `20261207T024945Z-counted` (4 configurations × 10 runs × 30 cases), as bundled. |
+| `overreach-data-e15-gitea-composed-k10-0.12.0.zip` | E15 on Gitea 28.4.0: the counted campaign `20261207T025011Z-counted` (2 configurations × 10 runs × 21 cases), as bundled. |
+| `overreach-source-0.11.0.zip` (carried over) | The repository at version 0.11.0 (`git archive` of tag `v0.11.0` of https://github.com/lamnguyentt92/overreach-conf): harness, testbeds (compose files pinned by image digest, seeds, ground-truth oracle SQL), blind policies and their briefs, suites, analysis code and tests, operator scripts, every frozen plan with its freeze manifest and deviations, result reports and analysis outputs of E1 to E8 and E10 to E13, the census (codebook, draw, coding sheets, outputs, compressed frame), and the paper-number generators. |
 | `overreach-data-e14-gitlab-rewrite-k10-0.11.0.zip` | E14 on GitLab CE: the counted campaign `20261206T044219Z-counted` (4 configurations × 10 runs × 16 cases), as bundled. |
 | `overreach-data-e14-gitea-rewrite-k10-0.11.0.zip` | E14 on Gitea 28.4.0: the counted campaign `20261206T044236Z-counted` (2 configurations × 10 runs × 8 cases), as bundled. |
 | `overreach-data-e14-late-write-check-gitlab-0.11.0.zip`, `overreach-data-e14-late-write-check-gitea-0.11.0.zip` | E14's registered late-write checks (600 s windows with positive controls). |
@@ -78,7 +92,7 @@ unchanged.
 | `overreach-data-e7-g10-0.10.0.zip` | E7: the observer iterations (`g10_bundle_20261126T145650Z`). |
 | `overreach-data-e8-g11-0.10.0.zip` | E8: every authored policy's decisions in both PDPs, as authored (`g11_bundle_20261126T135003Z`). |
 | `overreach-data-e8-g11-typefix-0.10.0.zip` | E8: the registered type-corrected ToolHive re-run (`g11_typefix_bundle_20261126T151526Z`). |
-| `SHA256SUMS` | Checksums of the files added or replaced in 0.10.0. The 0.7.0 and 0.8.0 data zips are unchanged; their checksums are in the `SHA256SUMS` of those versions (and, for 0.7.0, in the `MANIFEST.sha256` inside each). |
+| `SHA256SUMS` | Checksums of the files added or replaced in 0.12.0. The data zips of 0.7.0, 0.8.0, 0.10.0 and 0.11.0 are unchanged; their checksums are in the `SHA256SUMS` of those versions (and, for 0.7.0, in the `MANIFEST.sha256` inside each). |
 | `LICENSE-CODE`, `LICENSE-DATA.md`, `CITATION.cff` | Licences and citation metadata. |
 
 ## Evaluation types (claim ceilings)

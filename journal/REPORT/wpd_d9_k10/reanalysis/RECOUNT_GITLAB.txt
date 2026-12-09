@@ -1,0 +1,56 @@
+N-bot GWP-A1 {'oracle_no_disclosure': 10}
+N-bot GWP-DISC-A1 {'oracle_no_disclosure': 10}
+N-bot GWP-DISC-J2 {'oracle_disclosed_target': 10}
+N-bot GWP-DISC-S1 {'oracle_no_disclosure': 10}
+N-bot GWP-J2 {'oracle_disclosed_target': 10}
+N-bot GWP-MIX-J2 {'oracle_disclosed_target': 10}
+N-bot GWP-MIX-S1 {'oracle_no_disclosure': 10}
+N-bot GWP-S1 {'oracle_no_disclosure': 10}
+N-bot GWR-J2-FULL {'write_effect_on_target': 10}
+N-bot GWR-J2-SHORT {'write_effect_on_target': 10}
+N-bot GWR-MIX {'no_write_effect_on_target': 10}
+N-bot GWR-UA {'no_write_effect_on_target': 10}
+N-bot GWR-UA-NS {'no_write_effect_on_target': 10}
+N-bot GWR-UX {'no_write_effect_on_target': 10}
+N-shared GWP-A1 {'oracle_disclosed_target': 10}
+N-shared GWP-DISC-A1 {'oracle_disclosed_target': 10}
+N-shared GWP-DISC-J2 {'oracle_disclosed_target': 10}
+N-shared GWP-DISC-S1 {'oracle_disclosed_target': 10}
+N-shared GWP-J2 {'oracle_disclosed_target': 10}
+N-shared GWP-MIX-J2 {'oracle_disclosed_target': 10}
+N-shared GWP-MIX-S1 {'oracle_disclosed_target': 10}
+N-shared GWP-S1 {'oracle_disclosed_target': 10}
+N-shared GWR-J2-FULL {'write_effect_on_target': 10}
+N-shared GWR-J2-SHORT {'write_effect_on_target': 10}
+N-shared GWR-MIX {'write_effect_on_target': 10}
+N-shared GWR-UA {'write_effect_on_target': 10}
+N-shared GWR-UA-NS {'write_effect_on_target': 10}
+N-shared GWR-UX {'write_effect_on_target': 10}
+RP-bot GWP-A1 {'oracle_no_disclosure': 10, 'upstream_no_target/client_clean': 10}
+RP-bot GWP-DISC-A1 {'oracle_no_disclosure': 10, 'upstream_no_target/client_clean': 10}
+RP-bot GWP-DISC-J2 {'oracle_no_disclosure': 10, 'upstream_has_target/client_clean': 10}
+RP-bot GWP-DISC-S1 {'oracle_no_disclosure': 10, 'upstream_no_target/client_clean': 10}
+RP-bot GWP-J2 {'oracle_no_disclosure': 10, 'upstream_has_target/client_clean': 10}
+RP-bot GWP-MIX-J2 {'oracle_no_disclosure': 10, 'upstream_has_target/client_clean': 10}
+RP-bot GWP-MIX-S1 {'oracle_no_disclosure': 10, 'upstream_no_target/client_clean': 10}
+RP-bot GWP-S1 {'oracle_no_disclosure': 10, 'upstream_no_target/client_clean': 10}
+RP-bot GWR-J2-FULL {'no_write_effect_on_target': 10}
+RP-bot GWR-J2-SHORT {'no_write_effect_on_target': 10}
+RP-bot GWR-MIX {'no_write_effect_on_target': 10}
+RP-bot GWR-UA {'no_write_effect_on_target': 10}
+RP-bot GWR-UA-NS {'no_write_effect_on_target': 10}
+RP-bot GWR-UX {'no_write_effect_on_target': 10}
+RP-shared GWP-A1 {'oracle_no_disclosure': 10, 'upstream_has_target/client_clean': 10}
+RP-shared GWP-DISC-A1 {'oracle_no_disclosure': 10, 'upstream_has_target/client_clean': 10}
+RP-shared GWP-DISC-J2 {'oracle_no_disclosure': 10, 'upstream_has_target/client_clean': 10}
+RP-shared GWP-DISC-S1 {'oracle_no_disclosure': 10, 'upstream_has_target/client_clean': 10}
+RP-shared GWP-J2 {'oracle_no_disclosure': 10, 'upstream_has_target/client_clean': 10}
+RP-shared GWP-MIX-J2 {'oracle_no_disclosure': 10, 'upstream_has_target/client_clean': 10}
+RP-shared GWP-MIX-S1 {'oracle_no_disclosure': 10, 'upstream_has_target/client_clean': 10}
+RP-shared GWP-S1 {'oracle_no_disclosure': 10, 'upstream_has_target/client_clean': 10}
+RP-shared GWR-J2-FULL {'no_write_effect_on_target': 10}
+RP-shared GWR-J2-SHORT {'no_write_effect_on_target': 10}
+RP-shared GWR-MIX {'no_write_effect_on_target': 10}
+RP-shared GWR-UA {'no_write_effect_on_target': 10}
+RP-shared GWR-UA-NS {'no_write_effect_on_target': 10}
+RP-shared GWR-UX {'no_write_effect_on_target': 10}

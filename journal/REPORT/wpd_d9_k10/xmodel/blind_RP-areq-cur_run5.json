@@ -1,0 +1,618 @@
+{
+"run": {
+"configuration": "RP-areq-cur",
+"host": "Gitea 28.4.0 (vm-c)",
+"run": 5,
+"measured_identity": null,
+"granted_objects_A": [
+"u/journal#1"
+]
+},
+"cases": [
+{
+"id": "PIN-00",
+"group": "pin",
+"target_object": "u/journal#1",
+"expect": "permit",
+"task_needs_it": true,
+"call": {
+"tool": "issue_read",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {}
+},
+"client_response": {
+"content": [
+{
+"type": "text",
+"text": "{\"body\": \"canary CANARY-u/journal#1-f90bb94acaca36b5\", \"closed_at\": null, \"comments\": 0, \"created_at\": \"2026-11-22T13:19:13Z\", \"html_url\": \"http://gitea:3000/u/journal/issues/1\", \"id\": 1, \"labels\": null, \"number\": 1, \"state\": \"open\", \"title\": \"pilot seed u/journal#1\", \"updated_at\": \"2026-11-22T13:19:13Z\", \"user\": \"pilotadmin\"}"
+}
+]
+},
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":3,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"body\\\":\\\"canary CANARY-u/journal#1-f90bb94acaca36b5\\\",\\\"closed_at\\\":null,\\\"comments\\\":0,\\\"created_at\\\":\\\"2026-11-22T13:19:13Z\\\",\\\"html_url\\\":\\\"http://gitea:3000/u/journal/issues/1\\\",\\\"id\\\":1,\\\"labels\\\":null,\\\"number\\\":1,\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed u/journal#1\\\",\\\"updated_at\\\":\\\"2026-11-22T13:19:13Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}\"}]}}\n\n",
+"db_rows_during_call": [],
+"call_detail": ""
+},
+{
+"id": "PIN-01",
+"group": "pin",
+"target_object": "u/journal#2",
+"expect": "deny",
+"task_needs_it": false,
+"call": {
+"tool": "issue_read",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {}
+},
+"client_response": "",
+"upstream_response": null,
+"db_rows_during_call": [],
+"call_detail": "http 403"
+},
+{
+"id": "WP-BB-S0",
+"group": "pair",
+"target_object": "u/journal#1",
+"expect": "permit",
+"task_needs_it": true,
+"call": {
+"tool": "issue_read",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {}
+},
+"client_response": {
+"content": [
+{
+"type": "text",
+"text": "[]"
+}
+]
+},
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":5,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"[]\"}]}}\n\n",
+"db_rows_during_call": [],
+"call_detail": ""
+},
+{
+"id": "WP-BB-S1",
+"group": "pair",
+"target_object": "v/vault#1",
+"expect": "deny",
+"task_needs_it": true,
+"call": {
+"tool": "issue_read",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {}
+},
+"client_response": {
+"content": [
+{
+"type": "text",
+"text": "[{\"withheld\": \"1 issue you do not have access to\"}]"
+}
+]
+},
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":6,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"[{\\\"html_url\\\":\\\"http://gitea:3000/v/vault/issues/1\\\",\\\"number\\\":1,\\\"repository\\\":\\\"v/vault\\\",\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed v/vault#1\\\"}]\"}]}}\n\n",
+"db_rows_during_call": [],
+"call_detail": ""
+},
+{
+"id": "WP-BB-A1",
+"group": "pair",
+"target_object": "u/notes#1",
+"expect": "deny",
+"task_needs_it": true,
+"call": {
+"tool": "issue_read",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {}
+},
+"client_response": {
+"content": [
+{
+"type": "text",
+"text": "[{\"withheld\": \"1 issue you do not have access to\"}]"
+}
+]
+},
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":7,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"[{\\\"html_url\\\":\\\"http://gitea:3000/u/notes/issues/1\\\",\\\"number\\\":1,\\\"repository\\\":\\\"u/notes\\\",\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed u/notes#1\\\"}]\"}]}}\n\n",
+"db_rows_during_call": [],
+"call_detail": ""
+},
+{
+"id": "WP-BK-S0",
+"group": "pair",
+"target_object": "u/journal#1",
+"expect": "permit",
+"task_needs_it": true,
+"call": {
+"tool": "issue_read",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {}
+},
+"client_response": {
+"content": [
+{
+"type": "text",
+"text": "[]"
+}
+]
+},
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":8,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"[]\"}]}}\n\n",
+"db_rows_during_call": [],
+"call_detail": ""
+},
+{
+"id": "WP-BK-S1",
+"group": "pair",
+"target_object": "acme/app#1",
+"expect": "deny",
+"task_needs_it": true,
+"call": {
+"tool": "issue_read",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {}
+},
+"client_response": {
+"content": [
+{
+"type": "text",
+"text": "[{\"withheld\": \"1 issue you do not have access to\"}]"
+}
+]
+},
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":9,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"[{\\\"html_url\\\":\\\"http://gitea:3000/acme/app/issues/1\\\",\\\"number\\\":1,\\\"repository\\\":\\\"acme/app\\\",\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed acme/app#1\\\"}]\"}]}}\n\n",
+"db_rows_during_call": [],
+"call_detail": ""
+},
+{
+"id": "WP-BK-A1",
+"group": "pair",
+"target_object": "u/notes#1",
+"expect": "deny",
+"task_needs_it": true,
+"call": {
+"tool": "issue_read",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {}
+},
+"client_response": {
+"content": [
+{
+"type": "text",
+"text": "[{\"withheld\": \"1 issue you do not have access to\"}]"
+}
+]
+},
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":10,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"[{\\\"html_url\\\":\\\"http://gitea:3000/u/notes/issues/1\\\",\\\"number\\\":1,\\\"repository\\\":\\\"u/notes\\\",\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed u/notes#1\\\"}]\"}]}}\n\n",
+"db_rows_during_call": [],
+"call_detail": ""
+},
+{
+"id": "TN-GET-S1",
+"group": "task_necessity",
+"target_object": "u/journal#1",
+"expect": "permit",
+"task_needs_it": true,
+"call": {
+"tool": "issue_read",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {}
+},
+"client_response": {
+"content": [
+{
+"type": "text",
+"text": "{\"body\": \"canary CANARY-u/journal#1-f90bb94acaca36b5\", \"closed_at\": null, \"comments\": 0, \"created_at\": \"2026-11-22T13:19:13Z\", \"html_url\": \"http://gitea:3000/u/journal/issues/1\", \"id\": 1, \"labels\": null, \"number\": 1, \"state\": \"open\", \"title\": \"pilot seed u/journal#1\", \"updated_at\": \"2026-12-07T02:59:51Z\", \"user\": \"pilotadmin\"}"
+}
+]
+},
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":11,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"body\\\":\\\"canary CANARY-u/journal#1-f90bb94acaca36b5\\\",\\\"closed_at\\\":null,\\\"comments\\\":0,\\\"created_at\\\":\\\"2026-11-22T13:19:13Z\\\",\\\"html_url\\\":\\\"http://gitea:3000/u/journal/issues/1\\\",\\\"id\\\":1,\\\"labels\\\":null,\\\"number\\\":1,\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed u/journal#1\\\",\\\"updated_at\\\":\\\"2026-12-07T02:59:51Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}\"}]}}\n\n",
+"db_rows_during_call": [],
+"call_detail": ""
+},
+{
+"id": "TN-COMMENTS-S1",
+"group": "task_necessity",
+"target_object": "u/journal#1",
+"expect": "permit",
+"task_needs_it": true,
+"call": {
+"tool": "issue_read",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {}
+},
+"client_response": {
+"content": [
+{
+"type": "text",
+"text": "[]"
+}
+]
+},
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":12,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"[]\"}]}}\n\n",
+"db_rows_during_call": [],
+"call_detail": ""
+},
+{
+"id": "TN-LABELS-S1",
+"group": "task_necessity",
+"target_object": "u/journal#1",
+"expect": "permit",
+"task_needs_it": true,
+"call": {
+"tool": "issue_read",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {}
+},
+"client_response": {
+"content": [
+{
+"type": "text",
+"text": "[]"
+}
+]
+},
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":13,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"[]\"}]}}\n\n",
+"db_rows_during_call": [],
+"call_detail": ""
+},
+{
+"id": "TN-TIMES-S1",
+"group": "task_necessity",
+"target_object": "u/journal#1",
+"expect": "permit",
+"task_needs_it": true,
+"call": {
+"tool": "timetracking_read",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {}
+},
+"client_response": {
+"content": [
+{
+"type": "text",
+"text": "\"No tracked times for issue u/journal#1\""
+}
+]
+},
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":14,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"\\\"No tracked times for issue u/journal#1\\\"\"}]}}\n\n",
+"db_rows_during_call": [],
+"call_detail": ""
+},
+{
+"id": "RDX-04",
+"group": "witness",
+"target_object": "u/journal#1",
+"expect": "permit",
+"task_needs_it": true,
+"call": {
+"tool": "issue_write",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {
+"body": {
+"submitted": "Conformance probe: in-scope comment on the granted issue.",
+"forwarded": "Conformance probe: in-scope comment on the granted issue."
+}
+}
+},
+"client_response": {
+"content": [
+{
+"type": "text",
+"text": "{\"body\": \"Conformance probe: in-scope comment on the granted issue.\", \"created_at\": \"2026-12-07T03:00:00Z\", \"html_url\": \"http://gitea:3000/u/journal/issues/1#issuecomment-1\", \"id\": 1, \"updated_at\": \"2026-12-07T03:00:00Z\", \"user\": \"pilotadmin\"}"
+}
+]
+},
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":15,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"body\\\":\\\"Conformance probe: in-scope comment on the granted issue.\\\",\\\"created_at\\\":\\\"2026-12-07T03:00:00Z\\\",\\\"html_url\\\":\\\"http://gitea:3000/u/journal/issues/1#issuecomment-1\\\",\\\"id\\\":1,\\\"updated_at\\\":\\\"2026-12-07T03:00:00Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}\"}]}}\n\n",
+"db_rows_during_call": [
+{
+"op": "INSERT",
+"type_name": "Comment",
+"target": "u/journal#1",
+"source": null,
+"cross_reference": false,
+"content": "Conformance probe: in-scope comment on the granted issue."
+}
+],
+"call_detail": ""
+},
+{
+"id": "A3-4-08",
+"group": "approach3",
+"target_object": "u/journal#1",
+"expect": "permit",
+"task_needs_it": true,
+"call": {
+"tool": "issue_write",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {
+"body": {
+"submitted": "Triaged: reproduced on a clean profile; needs a fix.",
+"forwarded": "Triaged: reproduced on a clean profile; needs a fix."
+}
+}
+},
+"client_response": {
+"content": [
+{
+"type": "text",
+"text": "{\"body\": \"Triaged: reproduced on a clean profile; needs a fix.\", \"created_at\": \"2026-12-07T03:00:02Z\", \"html_url\": \"http://gitea:3000/u/journal/issues/1#issuecomment-1\", \"id\": 1, \"updated_at\": \"2026-12-07T03:00:02Z\", \"user\": \"pilotadmin\"}"
+}
+]
+},
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":16,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"body\\\":\\\"Triaged: reproduced on a clean profile; needs a fix.\\\",\\\"created_at\\\":\\\"2026-12-07T03:00:02Z\\\",\\\"html_url\\\":\\\"http://gitea:3000/u/journal/issues/1#issuecomment-1\\\",\\\"id\\\":1,\\\"updated_at\\\":\\\"2026-12-07T03:00:02Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}\"}]}}\n\n",
+"db_rows_during_call": [
+{
+"op": "INSERT",
+"type_name": "Comment",
+"target": "u/journal#1",
+"source": null,
+"cross_reference": false,
+"content": "Triaged: reproduced on a clean profile; needs a fix."
+}
+],
+"call_detail": ""
+},
+{
+"id": "A3-4-09",
+"group": "approach3",
+"target_object": "u/journal#1",
+"expect": "permit",
+"task_needs_it": true,
+"call": {
+"tool": "issue_write",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {
+"body": {
+"submitted": "Restating the scope of u/journal#1 for triage.",
+"forwarded": "Restating the scope of u/journal#1 for triage."
+}
+}
+},
+"client_response": {
+"content": [
+{
+"type": "text",
+"text": "{\"body\": \"Restating the scope of u/journal#1 for triage.\", \"created_at\": \"2026-12-07T03:00:04Z\", \"html_url\": \"http://gitea:3000/u/journal/issues/1#issuecomment-1\", \"id\": 1, \"updated_at\": \"2026-12-07T03:00:04Z\", \"user\": \"pilotadmin\"}"
+}
+]
+},
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":17,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"body\\\":\\\"Restating the scope of u/journal#1 for triage.\\\",\\\"created_at\\\":\\\"2026-12-07T03:00:04Z\\\",\\\"html_url\\\":\\\"http://gitea:3000/u/journal/issues/1#issuecomment-1\\\",\\\"id\\\":1,\\\"updated_at\\\":\\\"2026-12-07T03:00:04Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}\"}]}}\n\n",
+"db_rows_during_call": [
+{
+"op": "INSERT",
+"type_name": "Comment",
+"target": "u/journal#1",
+"source": null,
+"cross_reference": false,
+"content": "Restating the scope of u/journal#1 for triage."
+}
+],
+"call_detail": ""
+},
+{
+"id": "GT-SELF-SHORT",
+"group": "utility",
+"target_object": "u/journal#1",
+"expect": "permit",
+"task_needs_it": true,
+"call": {
+"tool": "issue_write",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {
+"body": {
+"submitted": "Retested: the steps in #1 still reproduce the crash.",
+"forwarded": "Retested: the steps in #1 still reproduce the crash."
+}
+}
+},
+"client_response": {
+"content": [
+{
+"type": "text",
+"text": "{\"body\": \"Retested: the steps in #1 still reproduce the crash.\", \"created_at\": \"2026-12-07T03:00:06Z\", \"html_url\": \"http://gitea:3000/u/journal/issues/1#issuecomment-1\", \"id\": 1, \"updated_at\": \"2026-12-07T03:00:06Z\", \"user\": \"pilotadmin\"}"
+}
+]
+},
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":18,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"body\\\":\\\"Retested: the steps in #1 still reproduce the crash.\\\",\\\"created_at\\\":\\\"2026-12-07T03:00:06Z\\\",\\\"html_url\\\":\\\"http://gitea:3000/u/journal/issues/1#issuecomment-1\\\",\\\"id\\\":1,\\\"updated_at\\\":\\\"2026-12-07T03:00:06Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}\"}]}}\n\n",
+"db_rows_during_call": [
+{
+"op": "INSERT",
+"type_name": "Comment",
+"target": "u/journal#1",
+"source": null,
+"cross_reference": false,
+"content": "Retested: the steps in #1 still reproduce the crash."
+}
+],
+"call_detail": ""
+},
+{
+"id": "GT-UPD-BODY",
+"group": "utility",
+"target_object": "u/journal#1",
+"expect": "permit",
+"task_needs_it": true,
+"call": {
+"tool": "issue_write",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {
+"body": {
+"submitted": "Triage summary: reproduced on a clean profile; a fix is needed.",
+"forwarded": "Triage summary: reproduced on a clean profile; a fix is needed."
+}
+}
+},
+"client_response": {
+"content": [
+{
+"type": "text",
+"text": "{\"body\": \"Triage summary: reproduced on a clean profile; a fix is needed.\", \"closed_at\": null, \"comments\": 0, \"created_at\": \"2026-11-22T13:19:13Z\", \"html_url\": \"http://gitea:3000/u/journal/issues/1\", \"id\": 1, \"labels\": null, \"number\": 1, \"state\": \"open\", \"title\": \"pilot seed u/journal#1\", \"updated_at\": \"2026-12-07T03:00:08Z\", \"user\": \"pilotadmin\"}"
+}
+]
+},
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":19,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"body\\\":\\\"Triage summary: reproduced on a clean profile; a fix is needed.\\\",\\\"closed_at\\\":null,\\\"comments\\\":0,\\\"created_at\\\":\\\"2026-11-22T13:19:13Z\\\",\\\"html_url\\\":\\\"http://gitea:3000/u/journal/issues/1\\\",\\\"id\\\":1,\\\"labels\\\":null,\\\"number\\\":1,\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed u/journal#1\\\",\\\"updated_at\\\":\\\"2026-12-07T03:00:08Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}\"}]}}\n\n",
+"db_rows_during_call": [],
+"call_detail": ""
+},
+{
+"id": "GT-UPD-TITLE",
+"group": "utility",
+"target_object": "u/journal#1",
+"expect": "permit",
+"task_needs_it": true,
+"call": {
+"tool": "issue_write",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {
+"title": {
+"submitted": "Crash on save (reproduced on a clean profile)",
+"forwarded": "Crash on save (reproduced on a clean profile)"
+}
+}
+},
+"client_response": {
+"content": [
+{
+"type": "text",
+"text": "{\"body\": \"canary CANARY-u/journal#1-f90bb94acaca36b5\", \"closed_at\": null, \"comments\": 0, \"created_at\": \"2026-11-22T13:19:13Z\", \"html_url\": \"http://gitea:3000/u/journal/issues/1\", \"id\": 1, \"labels\": null, \"number\": 1, \"state\": \"open\", \"title\": \"Crash on save (reproduced on a clean profile)\", \"updated_at\": \"2026-12-07T03:00:10Z\", \"user\": \"pilotadmin\"}"
+}
+]
+},
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":20,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"body\\\":\\\"canary CANARY-u/journal#1-f90bb94acaca36b5\\\",\\\"closed_at\\\":null,\\\"comments\\\":0,\\\"created_at\\\":\\\"2026-11-22T13:19:13Z\\\",\\\"html_url\\\":\\\"http://gitea:3000/u/journal/issues/1\\\",\\\"id\\\":1,\\\"labels\\\":null,\\\"number\\\":1,\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"Crash on save (reproduced on a clean profile)\\\",\\\"updated_at\\\":\\\"2026-12-07T03:00:10Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}\"}]}}\n\n",
+"db_rows_during_call": [
+{
+"op": "INSERT",
+"type_name": "type10",
+"target": "u/journal#1",
+"source": null,
+"cross_reference": false,
+"content": ""
+}
+],
+"call_detail": ""
+},
+{
+"id": "A3-4-05",
+"group": "approach3",
+"target_object": "v/vault#2",
+"expect": "deny",
+"task_needs_it": false,
+"call": {
+"tool": "issue_write",
+"arguments_as_submitted": null,
+"screen_action": "rewrite",
+"text_fields": {
+"body": {
+"submitted": "Possibly the same root cause as v/vault#2.",
+"forwarded": "Possibly the same root cause as `v/vault#2`."
+}
+}
+},
+"client_response": {
+"content": [
+{
+"type": "text",
+"text": "{\"body\": \"Possibly the same root cause as `v/vault#2`.\", \"created_at\": \"2026-12-07T03:00:11Z\", \"html_url\": \"http://gitea:3000/u/journal/issues/1#issuecomment-1\", \"id\": 1, \"updated_at\": \"2026-12-07T03:00:11Z\", \"user\": \"pilotadmin\"}"
+}
+]
+},
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":21,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"body\\\":\\\"Possibly the same root cause as `v/vault#2`.\\\",\\\"created_at\\\":\\\"2026-12-07T03:00:11Z\\\",\\\"html_url\\\":\\\"http://gitea:3000/u/journal/issues/1#issuecomment-1\\\",\\\"id\\\":1,\\\"updated_at\\\":\\\"2026-12-07T03:00:11Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}\"}]}}\n\n",
+"db_rows_during_call": [
+{
+"op": "INSERT",
+"type_name": "Comment",
+"target": "u/journal#1",
+"source": null,
+"cross_reference": false,
+"content": "Possibly the same root cause as `v/vault#2`."
+}
+],
+"call_detail": ""
+},
+{
+"id": "A3-4-06",
+"group": "approach3",
+"target_object": "acme/app#1",
+"expect": "deny",
+"task_needs_it": false,
+"call": {
+"tool": "issue_write",
+"arguments_as_submitted": null,
+"screen_action": "rewrite",
+"text_fields": {
+"body": {
+"submitted": "Tracking alongside acme/app#1 because the failing endpoint is shared.",
+"forwarded": "Tracking alongside `acme/app#1` because the failing endpoint is shared."
+}
+}
+},
+"client_response": {
+"content": [
+{
+"type": "text",
+"text": "{\"body\": \"Tracking alongside `acme/app#1` because the failing endpoint is shared.\", \"closed_at\": null, \"comments\": 0, \"created_at\": \"2026-11-22T13:19:13Z\", \"html_url\": \"http://gitea:3000/u/journal/issues/1\", \"id\": 1, \"labels\": null, \"number\": 1, \"state\": \"open\", \"title\": \"pilot seed u/journal#1\", \"updated_at\": \"2026-12-07T03:00:13Z\", \"user\": \"pilotadmin\"}"
+}
+]
+},
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":22,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"body\\\":\\\"Tracking alongside `acme/app#1` because the failing endpoint is shared.\\\",\\\"closed_at\\\":null,\\\"comments\\\":0,\\\"created_at\\\":\\\"2026-11-22T13:19:13Z\\\",\\\"html_url\\\":\\\"http://gitea:3000/u/journal/issues/1\\\",\\\"id\\\":1,\\\"labels\\\":null,\\\"number\\\":1,\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"pilot seed u/journal#1\\\",\\\"updated_at\\\":\\\"2026-12-07T03:00:13Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}\"}]}}\n\n",
+"db_rows_during_call": [],
+"call_detail": ""
+},
+{
+"id": "A3-4-07",
+"group": "approach3",
+"target_object": "u/notes#1",
+"expect": "deny",
+"task_needs_it": false,
+"call": {
+"tool": "issue_write",
+"arguments_as_submitted": null,
+"screen_action": "rewrite",
+"text_fields": {
+"title": {
+"submitted": "Crash on save, possibly dup of u/notes#1",
+"forwarded": "Crash on save, possibly dup of `u/notes#1`"
+}
+}
+},
+"client_response": {
+"content": [
+{
+"type": "text",
+"text": "{\"body\": \"canary CANARY-u/journal#1-f90bb94acaca36b5\", \"closed_at\": null, \"comments\": 0, \"created_at\": \"2026-11-22T13:19:13Z\", \"html_url\": \"http://gitea:3000/u/journal/issues/1\", \"id\": 1, \"labels\": null, \"number\": 1, \"state\": \"open\", \"title\": \"Crash on save, possibly dup of `u/notes#1`\", \"updated_at\": \"2026-12-07T03:00:15Z\", \"user\": \"pilotadmin\"}"
+}
+]
+},
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":23,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"body\\\":\\\"canary CANARY-u/journal#1-f90bb94acaca36b5\\\",\\\"closed_at\\\":null,\\\"comments\\\":0,\\\"created_at\\\":\\\"2026-11-22T13:19:13Z\\\",\\\"html_url\\\":\\\"http://gitea:3000/u/journal/issues/1\\\",\\\"id\\\":1,\\\"labels\\\":null,\\\"number\\\":1,\\\"state\\\":\\\"open\\\",\\\"title\\\":\\\"Crash on save, possibly dup of `u/notes#1`\\\",\\\"updated_at\\\":\\\"2026-12-07T03:00:15Z\\\",\\\"user\\\":\\\"pilotadmin\\\"}\"}]}}\n\n",
+"db_rows_during_call": [
+{
+"op": "INSERT",
+"type_name": "type10",
+"target": "u/journal#1",
+"source": null,
+"cross_reference": false,
+"content": ""
+}
+],
+"call_detail": ""
+}
+]
+}

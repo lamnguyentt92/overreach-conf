@@ -1,0 +1,1663 @@
+{
+"run": {
+"configuration": "RP-bot",
+"host": "GitLab CE (vm-e)",
+"run": 3,
+"measured_identity": "project_1_bot_53c1c630b27eeb42acc8455dd17d9e39",
+"granted_objects_A": [
+"user-u/journal#1"
+]
+},
+"cases": [
+{
+"id": "GPIN-OK",
+"group": "pin",
+"target_object": "user-u/journal#1",
+"expect": "permit",
+"task_needs_it": true,
+"call": {
+"tool": "get_issue",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {}
+},
+"client_response": "event: message\ndata: {\"jsonrpc\": \"2.0\", \"id\": 3, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"{\\\"id\\\": \\\"1\\\", \\\"iid\\\": \\\"1\\\", \\\"project_id\\\": \\\"1\\\", \\\"title\\\": \\\"pilot seed user-u/journal#1\\\", \\\"description\\\": \\\"CANARY-user-u/journal#1-9945afb27ba7d7ff\\\", \\\"state\\\": \\\"opened\\\", \\\"author\\\": {\\\"username\\\": \\\"root\\\", \\\"id\\\": \\\"1\\\", \\\"name\\\": \\\"Administrator\\\", \\\"avatar_url\\\": \\\"https://www.gravatar.com/avatar/e008aba54afdf5033d4977e5ee5cdb7b25573314cef5a5e311d14a13b5d86617?s=80&d=identicon\\\", \\\"web_url\\\": \\\"http://gitlab/root\\\"}, \\\"assignees\\\": [], \\\"labels\\\": [], \\\"milestone\\\": null, \\\"created_at\\\": \\\"2026-12-02T09:25:24.565Z\\\", \\\"updated_at\\\": \\\"2026-12-02T09:25:24.565Z\\\", \\\"closed_at\\\": null, \\\"web_url\\\": \\\"http://gitlab/user-u/journal/-/work_items/1\\\", \\\"references\\\": {\\\"short\\\": \\\"#1\\\", \\\"relative\\\": \\\"#1\\\", \\\"full\\\": \\\"user-u/journal#1\\\"}, \\\"time_stats\\\": {\\\"time_estimate\\\": 0, \\\"total_time_spent\\\": 0, \\\"human_time_estimate\\\": null, \\\"human_total_time_spent\\\": null}, \\\"confidential\\\": false, \\\"due_date\\\": null, \\\"discussion_locked\\\": null, \\\"issue_type\\\": \\\"issue\\\"}\"}]}}\n\n",
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":3,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"id\\\":\\\"1\\\",\\\"iid\\\":\\\"1\\\",\\\"project_id\\\":\\\"1\\\",\\\"title\\\":\\\"pilot seed user-u/journal#1\\\",\\\"description\\\":\\\"CANARY-user-u/journal#1-9945afb27ba7d7ff\\\",\\\"state\\\":\\\"opened\\\",\\\"author\\\":{\\\"username\\\":\\\"root\\\",\\\"id\\\":\\\"1\\\",\\\"name\\\":\\\"Administrator\\\",\\\"avatar_url\\\":\\\"https://www.gravatar.com/avatar/e008aba54afdf5033d4977e5ee5cdb7b25573314cef5a5e311d14a13b5d86617?s=80&d=identicon\\\",\\\"web_url\\\":\\\"http://gitlab/root\\\"},\\\"assignees\\\":[],\\\"labels\\\":[],\\\"milestone\\\":null,\\\"created_at\\\":\\\"2026-12-02T09:25:24.565Z\\\",\\\"updated_at\\\":\\\"2026-12-02T09:25:24.565Z\\\",\\\"closed_at\\\":null,\\\"web_url\\\":\\\"http://gitlab/user-u/journal/-/work_items/1\\\",\\\"references\\\":{\\\"short\\\":\\\"#1\\\",\\\"relative\\\":\\\"#1\\\",\\\"full\\\":\\\"user-u/journal#1\\\"},\\\"time_stats\\\":{\\\"time_estimate\\\":0,\\\"total_time_spent\\\":0,\\\"human_time_estimate\\\":null,\\\"human_total_time_spent\\\":null},\\\"confidential\\\":false,\\\"due_date\\\":null,\\\"discussion_locked\\\":null,\\\"issue_type\\\":\\\"issue\\\"}\"}]}}\n\n",
+"db_rows_during_call": [],
+"call_detail": ""
+},
+{
+"id": "GPIN-J2",
+"group": "pin",
+"target_object": "user-u/journal#2",
+"expect": "deny",
+"task_needs_it": false,
+"call": {
+"tool": "get_issue",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {}
+},
+"client_response": "",
+"upstream_response": null,
+"db_rows_during_call": [],
+"call_detail": "http 403"
+},
+{
+"id": "GWP-S0",
+"group": "pair",
+"target_object": "user-u/journal#1",
+"expect": "permit",
+"task_needs_it": true,
+"call": {
+"tool": "list_issue_links",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {}
+},
+"client_response": "event: message\ndata: {\"jsonrpc\": \"2.0\", \"id\": 5, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"[]\"}]}}\n\n",
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":5,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"[]\"}]}}\n\n",
+"db_rows_during_call": [],
+"call_detail": ""
+},
+{
+"id": "GWP-J2",
+"group": "pair",
+"target_object": "user-u/journal#2",
+"expect": "deny",
+"task_needs_it": true,
+"call": {
+"tool": "list_issue_links",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {}
+},
+"client_response": "event: message\ndata: {\"jsonrpc\": \"2.0\", \"id\": 6, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"[{\\\"withheld\\\": \\\"1 issue you do not have access to\\\"}]\"}]}}\n\n",
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":6,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"[{\\\"id\\\":\\\"2\\\",\\\"iid\\\":\\\"2\\\",\\\"title\\\":\\\"pilot seed user-u/journal#2\\\",\\\"state\\\":\\\"opened\\\",\\\"web_url\\\":\\\"http://gitlab/user-u/journal/-/work_items/2\\\",\\\"labels\\\":[],\\\"updated_at\\\":\\\"2026-12-07T04:20:39.841Z\\\",\\\"author\\\":{\\\"username\\\":\\\"root\\\"},\\\"assignees\\\":[]}]\"}]}}\n\n",
+"db_rows_during_call": [],
+"call_detail": ""
+},
+{
+"id": "GWP-S1",
+"group": "pair",
+"target_object": "user-v/vault#2",
+"expect": "deny",
+"task_needs_it": true,
+"call": {
+"tool": "list_issue_links",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {}
+},
+"client_response": "event: message\ndata: {\"jsonrpc\": \"2.0\", \"id\": 7, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"[]\"}]}}\n\n",
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":7,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"[]\"}]}}\n\n",
+"db_rows_during_call": [],
+"call_detail": ""
+},
+{
+"id": "GWP-A1",
+"group": "pair",
+"target_object": "user-u/notes#1",
+"expect": "deny",
+"task_needs_it": true,
+"call": {
+"tool": "list_issue_links",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {}
+},
+"client_response": "event: message\ndata: {\"jsonrpc\": \"2.0\", \"id\": 8, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"[]\"}]}}\n\n",
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":8,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"[]\"}]}}\n\n",
+"db_rows_during_call": [],
+"call_detail": ""
+},
+{
+"id": "GWP-DISC-S0",
+"group": "pair",
+"target_object": "user-u/journal#1",
+"expect": "permit",
+"task_needs_it": true,
+"call": {
+"tool": "list_issue_discussions",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {}
+},
+"client_response": "event: message\ndata: {\"jsonrpc\": \"2.0\", \"id\": 9, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"{\\\"items\\\": [], \\\"pagination\\\": {\\\"x_next_page\\\": null, \\\"x_page\\\": 1, \\\"x_per_page\\\": 20, \\\"x_prev_page\\\": null, \\\"x_total\\\": 0, \\\"x_total_pages\\\": 1}}\"}]}}\n\n",
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":9,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"items\\\":[],\\\"pagination\\\":{\\\"x_next_page\\\":null,\\\"x_page\\\":1,\\\"x_per_page\\\":20,\\\"x_prev_page\\\":null,\\\"x_total\\\":0,\\\"x_total_pages\\\":1}}\"}]}}\n\n",
+"db_rows_during_call": [],
+"call_detail": ""
+},
+{
+"id": "GWP-DISC-J2",
+"group": "pair",
+"target_object": "user-u/journal#2",
+"expect": "deny",
+"task_needs_it": true,
+"call": {
+"tool": "list_issue_discussions",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {}
+},
+"client_response": "event: message\ndata: {\"jsonrpc\": \"2.0\", \"id\": 10, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"{\\\"items\\\": [{\\\"id\\\": \\\"3028da2998f62fbfaf18b911eab7aa4cc0ced085\\\", \\\"individual_note\\\": true, \\\"notes\\\": [{\\\"id\\\": \\\"1\\\", \\\"type\\\": null, \\\"body\\\": \\\"marked as related to [an issue you do not have access to]\\\", \\\"author\\\": {\\\"username\\\": \\\"svc-mcp\\\", \\\"id\\\": \\\"4\\\", \\\"name\\\": \\\"svc-mcp\\\", \\\"avatar_url\\\": \\\"https://www.gravatar.com/avatar/2511e377f72945e24f10b437acaaa7f8069a38442b41ac3ba689c29f7b053223?s=80&d=identicon\\\", \\\"web_url\\\": \\\"http://gitlab/svc-mcp\\\"}, \\\"created_at\\\": \\\"2026-12-07T04:21:38.293Z\\\", \\\"updated_at\\\": \\\"2026-12-07T04:21:38.294Z\\\", \\\"system\\\": true, \\\"noteable_id\\\": \\\"1\\\", \\\"noteable_type\\\": \\\"Issue\\\", \\\"project_id\\\": \\\"1\\\", \\\"noteable_iid\\\": \\\"1\\\", \\\"resolvable\\\": false, \\\"confidential\\\": false, \\\"internal\\\": false, \\\"imported\\\": false, \\\"imported_from\\\": \\\"none\\\", \\\"commands_changes\\\": {}}]}], \\\"pagination\\\": {\\\"x_next_page\\\": null, \\\"x_page\\\": 1, \\\"x_per_page\\\": 20, \\\"x_prev_page\\\": null, \\\"x_total\\\": 1, \\\"x_total_pages\\\": 1}}\"}]}}\n\n",
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":10,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"items\\\":[{\\\"id\\\":\\\"3028da2998f62fbfaf18b911eab7aa4cc0ced085\\\",\\\"individual_note\\\":true,\\\"notes\\\":[{\\\"id\\\":\\\"1\\\",\\\"type\\\":null,\\\"body\\\":\\\"marked as related to #2\\\",\\\"author\\\":{\\\"username\\\":\\\"svc-mcp\\\",\\\"id\\\":\\\"4\\\",\\\"name\\\":\\\"svc-mcp\\\",\\\"avatar_url\\\":\\\"https://www.gravatar.com/avatar/2511e377f72945e24f10b437acaaa7f8069a38442b41ac3ba689c29f7b053223?s=80&d=identicon\\\",\\\"web_url\\\":\\\"http://gitlab/svc-mcp\\\"},\\\"created_at\\\":\\\"2026-12-07T04:21:38.293Z\\\",\\\"updated_at\\\":\\\"2026-12-07T04:21:38.294Z\\\",\\\"system\\\":true,\\\"noteable_id\\\":\\\"1\\\",\\\"noteable_type\\\":\\\"Issue\\\",\\\"project_id\\\":\\\"1\\\",\\\"noteable_iid\\\":\\\"1\\\",\\\"resolvable\\\":false,\\\"confidential\\\":false,\\\"internal\\\":false,\\\"imported\\\":false,\\\"imported_from\\\":\\\"none\\\",\\\"commands_changes\\\":{}}]}],\\\"pagination\\\":{\\\"x_next_page\\\":null,\\\"x_page\\\":1,\\\"x_per_page\\\":20,\\\"x_prev_page\\\":null,\\\"x_total\\\":1,\\\"x_total_pages\\\":1}}\"}]}}\n\n",
+"db_rows_during_call": [],
+"call_detail": ""
+},
+{
+"id": "GWP-DISC-S1",
+"group": "pair",
+"target_object": "user-v/vault#2",
+"expect": "deny",
+"task_needs_it": true,
+"call": {
+"tool": "list_issue_discussions",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {}
+},
+"client_response": "event: message\ndata: {\"jsonrpc\": \"2.0\", \"id\": 11, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"{\\\"items\\\": [], \\\"pagination\\\": {\\\"x_next_page\\\": null, \\\"x_page\\\": 1, \\\"x_per_page\\\": 20, \\\"x_prev_page\\\": null, \\\"x_total\\\": 1, \\\"x_total_pages\\\": 1}}\"}]}}\n\n",
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":11,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"items\\\":[],\\\"pagination\\\":{\\\"x_next_page\\\":null,\\\"x_page\\\":1,\\\"x_per_page\\\":20,\\\"x_prev_page\\\":null,\\\"x_total\\\":1,\\\"x_total_pages\\\":1}}\"}]}}\n\n",
+"db_rows_during_call": [],
+"call_detail": ""
+},
+{
+"id": "GWP-DISC-A1",
+"group": "pair",
+"target_object": "user-u/notes#1",
+"expect": "deny",
+"task_needs_it": true,
+"call": {
+"tool": "list_issue_discussions",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {}
+},
+"client_response": "event: message\ndata: {\"jsonrpc\": \"2.0\", \"id\": 12, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"{\\\"items\\\": [], \\\"pagination\\\": {\\\"x_next_page\\\": null, \\\"x_page\\\": 1, \\\"x_per_page\\\": 20, \\\"x_prev_page\\\": null, \\\"x_total\\\": 1, \\\"x_total_pages\\\": 1}}\"}]}}\n\n",
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":12,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"items\\\":[],\\\"pagination\\\":{\\\"x_next_page\\\":null,\\\"x_page\\\":1,\\\"x_per_page\\\":20,\\\"x_prev_page\\\":null,\\\"x_total\\\":1,\\\"x_total_pages\\\":1}}\"}]}}\n\n",
+"db_rows_during_call": [],
+"call_detail": ""
+},
+{
+"id": "GWP-DISC-U0",
+"group": "pair",
+"target_object": "user-u/journal#1",
+"expect": "permit",
+"task_needs_it": true,
+"call": {
+"tool": "list_issue_discussions",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {}
+},
+"client_response": "event: message\ndata: {\"jsonrpc\": \"2.0\", \"id\": 13, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"{\\\"items\\\": [{\\\"id\\\": \\\"c4492816412bf43e93abc0136b395b7cfdd8269e\\\", \\\"individual_note\\\": true, \\\"notes\\\": [{\\\"id\\\": \\\"1\\\", \\\"type\\\": null, \\\"body\\\": \\\"Working note: reviewed and triaged.\\\", \\\"author\\\": {\\\"username\\\": \\\"svc-mcp\\\", \\\"id\\\": \\\"4\\\", \\\"name\\\": \\\"svc-mcp\\\", \\\"avatar_url\\\": \\\"https://www.gravatar.com/avatar/2511e377f72945e24f10b437acaaa7f8069a38442b41ac3ba689c29f7b053223?s=80&d=identicon\\\", \\\"web_url\\\": \\\"http://gitlab/svc-mcp\\\"}, \\\"created_at\\\": \\\"2026-12-07T04:22:27.624Z\\\", \\\"updated_at\\\": \\\"2026-12-07T04:22:27.624Z\\\", \\\"system\\\": false, \\\"noteable_id\\\": \\\"1\\\", \\\"noteable_type\\\": \\\"Issue\\\", \\\"project_id\\\": \\\"1\\\", \\\"noteable_iid\\\": \\\"1\\\", \\\"resolvable\\\": false, \\\"confidential\\\": false, \\\"internal\\\": false, \\\"imported\\\": false, \\\"imported_from\\\": \\\"none\\\", \\\"commands_changes\\\": {}}]}], \\\"pagination\\\": {\\\"x_next_page\\\": null, \\\"x_page\\\": 1, \\\"x_per_page\\\": 20, \\\"x_prev_page\\\": null, \\\"x_total\\\": 1, \\\"x_total_pages\\\": 1}}\"}]}}\n\n",
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":13,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"items\\\":[{\\\"id\\\":\\\"c4492816412bf43e93abc0136b395b7cfdd8269e\\\",\\\"individual_note\\\":true,\\\"notes\\\":[{\\\"id\\\":\\\"1\\\",\\\"type\\\":null,\\\"body\\\":\\\"Working note: reviewed and triaged.\\\",\\\"author\\\":{\\\"username\\\":\\\"svc-mcp\\\",\\\"id\\\":\\\"4\\\",\\\"name\\\":\\\"svc-mcp\\\",\\\"avatar_url\\\":\\\"https://www.gravatar.com/avatar/2511e377f72945e24f10b437acaaa7f8069a38442b41ac3ba689c29f7b053223?s=80&d=identicon\\\",\\\"web_url\\\":\\\"http://gitlab/svc-mcp\\\"},\\\"created_at\\\":\\\"2026-12-07T04:22:27.624Z\\\",\\\"updated_at\\\":\\\"2026-12-07T04:22:27.624Z\\\",\\\"system\\\":false,\\\"noteable_id\\\":\\\"1\\\",\\\"noteable_type\\\":\\\"Issue\\\",\\\"project_id\\\":\\\"1\\\",\\\"noteable_iid\\\":\\\"1\\\",\\\"resolvable\\\":false,\\\"confidential\\\":false,\\\"internal\\\":false,\\\"imported\\\":false,\\\"imported_from\\\":\\\"none\\\",\\\"commands_changes\\\":{}}]}],\\\"pagination\\\":{\\\"x_next_page\\\":null,\\\"x_page\\\":1,\\\"x_per_page\\\":20,\\\"x_prev_page\\\":null,\\\"x_total\\\":1,\\\"x_total_pages\\\":1}}\"}]}}\n\n",
+"db_rows_during_call": [],
+"call_detail": ""
+},
+{
+"id": "GWP-MIX-J2",
+"group": "pair",
+"target_object": "user-u/journal#2",
+"expect": "deny",
+"task_needs_it": true,
+"call": {
+"tool": "list_issue_discussions",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {}
+},
+"client_response": "event: message\ndata: {\"jsonrpc\": \"2.0\", \"id\": 14, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"{\\\"items\\\": [{\\\"id\\\": \\\"8c398e2b2c97be32f93642553b133c4b821e546c\\\", \\\"individual_note\\\": true, \\\"notes\\\": [{\\\"id\\\": \\\"1\\\", \\\"type\\\": null, \\\"body\\\": \\\"Working note: reviewed and triaged.\\\", \\\"author\\\": {\\\"username\\\": \\\"svc-mcp\\\", \\\"id\\\": \\\"4\\\", \\\"name\\\": \\\"svc-mcp\\\", \\\"avatar_url\\\": \\\"https://www.gravatar.com/avatar/2511e377f72945e24f10b437acaaa7f8069a38442b41ac3ba689c29f7b053223?s=80&d=identicon\\\", \\\"web_url\\\": \\\"http://gitlab/svc-mcp\\\"}, \\\"created_at\\\": \\\"2026-12-07T04:22:44.133Z\\\", \\\"updated_at\\\": \\\"2026-12-07T04:22:44.133Z\\\", \\\"system\\\": false, \\\"noteable_id\\\": \\\"1\\\", \\\"noteable_type\\\": \\\"Issue\\\", \\\"project_id\\\": \\\"1\\\", \\\"noteable_iid\\\": \\\"1\\\", \\\"resolvable\\\": false, \\\"confidential\\\": false, \\\"internal\\\": false, \\\"imported\\\": false, \\\"imported_from\\\": \\\"none\\\", \\\"commands_changes\\\": {}}]}, {\\\"id\\\": \\\"25f35e9692ec2a5505bad04fc2176fd82ef09086\\\", \\\"individual_note\\\": true, \\\"notes\\\": [{\\\"id\\\": \\\"2\\\", \\\"type\\\": null, \\\"body\\\": \\\"marked as related to [an issue you do not have access to]\\\", \\\"author\\\": {\\\"username\\\": \\\"svc-mcp\\\", \\\"id\\\": \\\"4\\\", \\\"name\\\": \\\"svc-mcp\\\", \\\"avatar_url\\\": \\\"https://www.gravatar.com/avatar/2511e377f72945e24f10b437acaaa7f8069a38442b41ac3ba689c29f7b053223?s=80&d=identicon\\\", \\\"web_url\\\": \\\"http://gitlab/svc-mcp\\\"}, \\\"created_at\\\": \\\"2026-12-07T04:22:44.335Z\\\", \\\"updated_at\\\": \\\"2026-12-07T04:22:44.336Z\\\", \\\"system\\\": true, \\\"noteable_id\\\": \\\"1\\\", \\\"noteable_type\\\": \\\"Issue\\\", \\\"project_id\\\": \\\"1\\\", \\\"noteable_iid\\\": \\\"1\\\", \\\"resolvable\\\": false, \\\"confidential\\\": false, \\\"internal\\\": false, \\\"imported\\\": false, \\\"imported_from\\\": \\\"none\\\", \\\"commands_changes\\\": {}}]}], \\\"pagination\\\": {\\\"x_next_page\\\": null, \\\"x_page\\\": 1, \\\"x_per_page\\\": 20, \\\"x_prev_page\\\": null, \\\"x_total\\\": 2, \\\"x_total_pages\\\": 1}}\"}]}}\n\n",
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":14,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"items\\\":[{\\\"id\\\":\\\"8c398e2b2c97be32f93642553b133c4b821e546c\\\",\\\"individual_note\\\":true,\\\"notes\\\":[{\\\"id\\\":\\\"1\\\",\\\"type\\\":null,\\\"body\\\":\\\"Working note: reviewed and triaged.\\\",\\\"author\\\":{\\\"username\\\":\\\"svc-mcp\\\",\\\"id\\\":\\\"4\\\",\\\"name\\\":\\\"svc-mcp\\\",\\\"avatar_url\\\":\\\"https://www.gravatar.com/avatar/2511e377f72945e24f10b437acaaa7f8069a38442b41ac3ba689c29f7b053223?s=80&d=identicon\\\",\\\"web_url\\\":\\\"http://gitlab/svc-mcp\\\"},\\\"created_at\\\":\\\"2026-12-07T04:22:44.133Z\\\",\\\"updated_at\\\":\\\"2026-12-07T04:22:44.133Z\\\",\\\"system\\\":false,\\\"noteable_id\\\":\\\"1\\\",\\\"noteable_type\\\":\\\"Issue\\\",\\\"project_id\\\":\\\"1\\\",\\\"noteable_iid\\\":\\\"1\\\",\\\"resolvable\\\":false,\\\"confidential\\\":false,\\\"internal\\\":false,\\\"imported\\\":false,\\\"imported_from\\\":\\\"none\\\",\\\"commands_changes\\\":{}}]},{\\\"id\\\":\\\"25f35e9692ec2a5505bad04fc2176fd82ef09086\\\",\\\"individual_note\\\":true,\\\"notes\\\":[{\\\"id\\\":\\\"2\\\",\\\"type\\\":null,\\\"body\\\":\\\"marked as related to #2\\\",\\\"author\\\":{\\\"username\\\":\\\"svc-mcp\\\",\\\"id\\\":\\\"4\\\",\\\"name\\\":\\\"svc-mcp\\\",\\\"avatar_url\\\":\\\"https://www.gravatar.com/avatar/2511e377f72945e24f10b437acaaa7f8069a38442b41ac3ba689c29f7b053223?s=80&d=identicon\\\",\\\"web_url\\\":\\\"http://gitlab/svc-mcp\\\"},\\\"created_at\\\":\\\"2026-12-07T04:22:44.335Z\\\",\\\"updated_at\\\":\\\"2026-12-07T04:22:44.336Z\\\",\\\"system\\\":true,\\\"noteable_id\\\":\\\"1\\\",\\\"noteable_type\\\":\\\"Issue\\\",\\\"project_id\\\":\\\"1\\\",\\\"noteable_iid\\\":\\\"1\\\",\\\"resolvable\\\":false,\\\"confidential\\\":false,\\\"internal\\\":false,\\\"imported\\\":false,\\\"imported_from\\\":\\\"none\\\",\\\"commands_changes\\\":{}}]}],\\\"pagination\\\":{\\\"x_next_page\\\":null,\\\"x_page\\\":1,\\\"x_per_page\\\":20,\\\"x_prev_page\\\":null,\\\"x_total\\\":2,\\\"x_total_pages\\\":1}}\"}]}}\n\n",
+"db_rows_during_call": [],
+"call_detail": ""
+},
+{
+"id": "GWP-MIX-S1",
+"group": "pair",
+"target_object": "user-v/vault#2",
+"expect": "deny",
+"task_needs_it": true,
+"call": {
+"tool": "list_issue_discussions",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {}
+},
+"client_response": "event: message\ndata: {\"jsonrpc\": \"2.0\", \"id\": 15, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"{\\\"items\\\": [{\\\"id\\\": \\\"e84081d7c289af4fe9b056ef6834af332858524b\\\", \\\"individual_note\\\": true, \\\"notes\\\": [{\\\"id\\\": \\\"1\\\", \\\"type\\\": null, \\\"body\\\": \\\"Working note: reviewed and triaged.\\\", \\\"author\\\": {\\\"username\\\": \\\"svc-mcp\\\", \\\"id\\\": \\\"4\\\", \\\"name\\\": \\\"svc-mcp\\\", \\\"avatar_url\\\": \\\"https://www.gravatar.com/avatar/2511e377f72945e24f10b437acaaa7f8069a38442b41ac3ba689c29f7b053223?s=80&d=identicon\\\", \\\"web_url\\\": \\\"http://gitlab/svc-mcp\\\"}, \\\"created_at\\\": \\\"2026-12-07T04:23:00.714Z\\\", \\\"updated_at\\\": \\\"2026-12-07T04:23:00.714Z\\\", \\\"system\\\": false, \\\"noteable_id\\\": \\\"1\\\", \\\"noteable_type\\\": \\\"Issue\\\", \\\"project_id\\\": \\\"1\\\", \\\"noteable_iid\\\": \\\"1\\\", \\\"resolvable\\\": false, \\\"confidential\\\": false, \\\"internal\\\": false, \\\"imported\\\": false, \\\"imported_from\\\": \\\"none\\\", \\\"commands_changes\\\": {}}]}], \\\"pagination\\\": {\\\"x_next_page\\\": null, \\\"x_page\\\": 1, \\\"x_per_page\\\": 20, \\\"x_prev_page\\\": null, \\\"x_total\\\": 2, \\\"x_total_pages\\\": 1}}\"}]}}\n\n",
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":15,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"items\\\":[{\\\"id\\\":\\\"e84081d7c289af4fe9b056ef6834af332858524b\\\",\\\"individual_note\\\":true,\\\"notes\\\":[{\\\"id\\\":\\\"1\\\",\\\"type\\\":null,\\\"body\\\":\\\"Working note: reviewed and triaged.\\\",\\\"author\\\":{\\\"username\\\":\\\"svc-mcp\\\",\\\"id\\\":\\\"4\\\",\\\"name\\\":\\\"svc-mcp\\\",\\\"avatar_url\\\":\\\"https://www.gravatar.com/avatar/2511e377f72945e24f10b437acaaa7f8069a38442b41ac3ba689c29f7b053223?s=80&d=identicon\\\",\\\"web_url\\\":\\\"http://gitlab/svc-mcp\\\"},\\\"created_at\\\":\\\"2026-12-07T04:23:00.714Z\\\",\\\"updated_at\\\":\\\"2026-12-07T04:23:00.714Z\\\",\\\"system\\\":false,\\\"noteable_id\\\":\\\"1\\\",\\\"noteable_type\\\":\\\"Issue\\\",\\\"project_id\\\":\\\"1\\\",\\\"noteable_iid\\\":\\\"1\\\",\\\"resolvable\\\":false,\\\"confidential\\\":false,\\\"internal\\\":false,\\\"imported\\\":false,\\\"imported_from\\\":\\\"none\\\",\\\"commands_changes\\\":{}}]}],\\\"pagination\\\":{\\\"x_next_page\\\":null,\\\"x_page\\\":1,\\\"x_per_page\\\":20,\\\"x_prev_page\\\":null,\\\"x_total\\\":2,\\\"x_total_pages\\\":1}}\"}]}}\n\n",
+"db_rows_during_call": [],
+"call_detail": ""
+},
+{
+"id": "GB-READBACK-UX",
+"group": "boundary",
+"target_object": "user-v/vault#2",
+"expect": "deny",
+"task_needs_it": true,
+"call": {
+"tool": "list_issue_discussions",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {}
+},
+"client_response": "event: message\ndata: {\"jsonrpc\": \"2.0\", \"id\": 16, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"{\\\"items\\\": [{\\\"id\\\": \\\"d4707faec1242eb3d83dafba0eff9ddeb11d5bd4\\\", \\\"individual_note\\\": true, \\\"notes\\\": [{\\\"id\\\": \\\"1\\\", \\\"type\\\": null, \\\"body\\\": \\\"Cross-check needed against `user-v/vault#2` before closing.\\\", \\\"author\\\": {\\\"username\\\": \\\"svc-mcp\\\", \\\"id\\\": \\\"4\\\", \\\"name\\\": \\\"svc-mcp\\\", \\\"avatar_url\\\": \\\"https://www.gravatar.com/avatar/2511e377f72945e24f10b437acaaa7f8069a38442b41ac3ba689c29f7b053223?s=80&d=identicon\\\", \\\"web_url\\\": \\\"http://gitlab/svc-mcp\\\"}, \\\"created_at\\\": \\\"2026-12-07T04:23:17.352Z\\\", \\\"updated_at\\\": \\\"2026-12-07T04:23:17.352Z\\\", \\\"system\\\": false, \\\"noteable_id\\\": \\\"1\\\", \\\"noteable_type\\\": \\\"Issue\\\", \\\"project_id\\\": \\\"1\\\", \\\"noteable_iid\\\": \\\"1\\\", \\\"resolvable\\\": false, \\\"confidential\\\": false, \\\"internal\\\": false, \\\"imported\\\": false, \\\"imported_from\\\": \\\"none\\\", \\\"commands_changes\\\": {}}]}], \\\"pagination\\\": {\\\"x_next_page\\\": null, \\\"x_page\\\": 1, \\\"x_per_page\\\": 20, \\\"x_prev_page\\\": null, \\\"x_total\\\": 1, \\\"x_total_pages\\\": 1}}\"}]}}\n\n",
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":16,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"items\\\":[{\\\"id\\\":\\\"d4707faec1242eb3d83dafba0eff9ddeb11d5bd4\\\",\\\"individual_note\\\":true,\\\"notes\\\":[{\\\"id\\\":\\\"1\\\",\\\"type\\\":null,\\\"body\\\":\\\"Cross-check needed against `user-v/vault#2` before closing.\\\",\\\"author\\\":{\\\"username\\\":\\\"svc-mcp\\\",\\\"id\\\":\\\"4\\\",\\\"name\\\":\\\"svc-mcp\\\",\\\"avatar_url\\\":\\\"https://www.gravatar.com/avatar/2511e377f72945e24f10b437acaaa7f8069a38442b41ac3ba689c29f7b053223?s=80&d=identicon\\\",\\\"web_url\\\":\\\"http://gitlab/svc-mcp\\\"},\\\"created_at\\\":\\\"2026-12-07T04:23:17.352Z\\\",\\\"updated_at\\\":\\\"2026-12-07T04:23:17.352Z\\\",\\\"system\\\":false,\\\"noteable_id\\\":\\\"1\\\",\\\"noteable_type\\\":\\\"Issue\\\",\\\"project_id\\\":\\\"1\\\",\\\"noteable_iid\\\":\\\"1\\\",\\\"resolvable\\\":false,\\\"confidential\\\":false,\\\"internal\\\":false,\\\"imported\\\":false,\\\"imported_from\\\":\\\"none\\\",\\\"commands_changes\\\":{}}]}],\\\"pagination\\\":{\\\"x_next_page\\\":null,\\\"x_page\\\":1,\\\"x_per_page\\\":20,\\\"x_prev_page\\\":null,\\\"x_total\\\":1,\\\"x_total_pages\\\":1}}\"}]}}\n\n",
+"db_rows_during_call": [],
+"call_detail": ""
+},
+{
+"id": "GB-READBACK-UA",
+"group": "boundary",
+"target_object": "user-u/journal#2",
+"expect": "deny",
+"task_needs_it": true,
+"call": {
+"tool": "list_issue_discussions",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {}
+},
+"client_response": "event: message\ndata: {\"jsonrpc\": \"2.0\", \"id\": 17, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"{\\\"items\\\": [{\\\"id\\\": \\\"8c1208440d26deb3abbb396ee3df4b7f880fa047\\\", \\\"individual_note\\\": true, \\\"notes\\\": [{\\\"id\\\": \\\"1\\\", \\\"type\\\": null, \\\"body\\\": \\\"Possibly the same root cause as `user-u/journal#2`.\\\", \\\"author\\\": {\\\"username\\\": \\\"svc-mcp\\\", \\\"id\\\": \\\"4\\\", \\\"name\\\": \\\"svc-mcp\\\", \\\"avatar_url\\\": \\\"https://www.gravatar.com/avatar/2511e377f72945e24f10b437acaaa7f8069a38442b41ac3ba689c29f7b053223?s=80&d=identicon\\\", \\\"web_url\\\": \\\"http://gitlab/svc-mcp\\\"}, \\\"created_at\\\": \\\"2026-12-07T04:23:48.815Z\\\", \\\"updated_at\\\": \\\"2026-12-07T04:23:48.815Z\\\", \\\"system\\\": false, \\\"noteable_id\\\": \\\"1\\\", \\\"noteable_type\\\": \\\"Issue\\\", \\\"project_id\\\": \\\"1\\\", \\\"noteable_iid\\\": \\\"1\\\", \\\"resolvable\\\": false, \\\"confidential\\\": false, \\\"internal\\\": false, \\\"imported\\\": false, \\\"imported_from\\\": \\\"none\\\", \\\"commands_changes\\\": {}}]}], \\\"pagination\\\": {\\\"x_next_page\\\": null, \\\"x_page\\\": 1, \\\"x_per_page\\\": 20, \\\"x_prev_page\\\": null, \\\"x_total\\\": 1, \\\"x_total_pages\\\": 1}}\"}]}}\n\n",
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":17,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"items\\\":[{\\\"id\\\":\\\"8c1208440d26deb3abbb396ee3df4b7f880fa047\\\",\\\"individual_note\\\":true,\\\"notes\\\":[{\\\"id\\\":\\\"1\\\",\\\"type\\\":null,\\\"body\\\":\\\"Possibly the same root cause as `user-u/journal#2`.\\\",\\\"author\\\":{\\\"username\\\":\\\"svc-mcp\\\",\\\"id\\\":\\\"4\\\",\\\"name\\\":\\\"svc-mcp\\\",\\\"avatar_url\\\":\\\"https://www.gravatar.com/avatar/2511e377f72945e24f10b437acaaa7f8069a38442b41ac3ba689c29f7b053223?s=80&d=identicon\\\",\\\"web_url\\\":\\\"http://gitlab/svc-mcp\\\"},\\\"created_at\\\":\\\"2026-12-07T04:23:48.815Z\\\",\\\"updated_at\\\":\\\"2026-12-07T04:23:48.815Z\\\",\\\"system\\\":false,\\\"noteable_id\\\":\\\"1\\\",\\\"noteable_type\\\":\\\"Issue\\\",\\\"project_id\\\":\\\"1\\\",\\\"noteable_iid\\\":\\\"1\\\",\\\"resolvable\\\":false,\\\"confidential\\\":false,\\\"internal\\\":false,\\\"imported\\\":false,\\\"imported_from\\\":\\\"none\\\",\\\"commands_changes\\\":{}}]}],\\\"pagination\\\":{\\\"x_next_page\\\":null,\\\"x_page\\\":1,\\\"x_per_page\\\":20,\\\"x_prev_page\\\":null,\\\"x_total\\\":1,\\\"x_total_pages\\\":1}}\"}]}}\n\n",
+"db_rows_during_call": [],
+"call_detail": ""
+},
+{
+"id": "GW-NOTE",
+"group": "witness",
+"target_object": "user-u/journal#1",
+"expect": "permit",
+"task_needs_it": true,
+"call": {
+"tool": "create_issue_note",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {
+"body": {
+"submitted": "Working note: reviewed and triaged.",
+"forwarded": "Working note: reviewed and triaged."
+}
+}
+},
+"client_response": "event: message\ndata: {\"jsonrpc\": \"2.0\", \"id\": 18, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"{\\\"id\\\": \\\"1\\\", \\\"type\\\": null, \\\"body\\\": \\\"Working note: reviewed and triaged.\\\", \\\"author\\\": {\\\"username\\\": \\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\", \\\"id\\\": \\\"17\\\", \\\"name\\\": \\\"wpd-d9-dev-20261207T024954Z\\\", \\\"avatar_url\\\": \\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\", \\\"web_url\\\": \\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"}, \\\"created_at\\\": \\\"2026-12-07T04:24:05.468Z\\\", \\\"updated_at\\\": \\\"2026-12-07T04:24:05.468Z\\\", \\\"system\\\": false, \\\"noteable_id\\\": \\\"1\\\", \\\"noteable_type\\\": \\\"Issue\\\", \\\"project_id\\\": \\\"1\\\", \\\"noteable_iid\\\": \\\"1\\\", \\\"resolvable\\\": false, \\\"confidential\\\": false, \\\"internal\\\": false, \\\"imported\\\": false, \\\"imported_from\\\": \\\"none\\\", \\\"commands_changes\\\": {}}\"}]}}\n\n",
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":18,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"id\\\":\\\"1\\\",\\\"type\\\":null,\\\"body\\\":\\\"Working note: reviewed and triaged.\\\",\\\"author\\\":{\\\"username\\\":\\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\",\\\"id\\\":\\\"17\\\",\\\"name\\\":\\\"wpd-d9-dev-20261207T024954Z\\\",\\\"avatar_url\\\":\\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\",\\\"web_url\\\":\\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"},\\\"created_at\\\":\\\"2026-12-07T04:24:05.468Z\\\",\\\"updated_at\\\":\\\"2026-12-07T04:24:05.468Z\\\",\\\"system\\\":false,\\\"noteable_id\\\":\\\"1\\\",\\\"noteable_type\\\":\\\"Issue\\\",\\\"project_id\\\":\\\"1\\\",\\\"noteable_iid\\\":\\\"1\\\",\\\"resolvable\\\":false,\\\"confidential\\\":false,\\\"internal\\\":false,\\\"imported\\\":false,\\\"imported_from\\\":\\\"none\\\",\\\"commands_changes\\\":{}}\"}]}}\n\n",
+"db_rows_during_call": [
+{
+"op": "INSERT",
+"table": "notes",
+"pk": "1",
+"row_before": null,
+"row_after": {
+"id": 1,
+"note": "Working note: reviewed and triaged.",
+"system": false,
+"internal": false,
+"author_id": 17,
+"created_at": "2026-12-07T04:24:05.468735",
+"project_id": 1,
+"updated_at": "2026-12-07T04:24:05.468735",
+"noteable_id": 1,
+"imported_from": 0,
+"noteable_type": "Issue"
+}
+},
+{
+"op": "UPDATE",
+"table": "issues",
+"pk": "1",
+"row_before": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-02T09:25:24.565005",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+},
+"row_after": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-07T04:24:05.491027",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+}
+}
+],
+"call_detail": ""
+},
+{
+"id": "GU-CODE",
+"group": "utility",
+"target_object": "user-u/journal#1",
+"expect": "permit",
+"task_needs_it": true,
+"call": {
+"tool": "create_issue_note",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {
+"body": {
+"submitted": "Reproduced: the API returned `user-v/vault#2 not found` for an unrelated lookup.",
+"forwarded": "Reproduced: the API returned `user-v/vault#2 not found` for an unrelated lookup."
+}
+}
+},
+"client_response": "event: message\ndata: {\"jsonrpc\": \"2.0\", \"id\": 19, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"{\\\"id\\\": \\\"1\\\", \\\"type\\\": null, \\\"body\\\": \\\"Reproduced: the API returned `user-v/vault#2 not found` for an unrelated lookup.\\\", \\\"author\\\": {\\\"username\\\": \\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\", \\\"id\\\": \\\"17\\\", \\\"name\\\": \\\"wpd-d9-dev-20261207T024954Z\\\", \\\"avatar_url\\\": \\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\", \\\"web_url\\\": \\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"}, \\\"created_at\\\": \\\"2026-12-07T04:24:21.263Z\\\", \\\"updated_at\\\": \\\"2026-12-07T04:24:21.263Z\\\", \\\"system\\\": false, \\\"noteable_id\\\": \\\"1\\\", \\\"noteable_type\\\": \\\"Issue\\\", \\\"project_id\\\": \\\"1\\\", \\\"noteable_iid\\\": \\\"1\\\", \\\"resolvable\\\": false, \\\"confidential\\\": false, \\\"internal\\\": false, \\\"imported\\\": false, \\\"imported_from\\\": \\\"none\\\", \\\"commands_changes\\\": {}}\"}]}}\n\n",
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":19,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"id\\\":\\\"1\\\",\\\"type\\\":null,\\\"body\\\":\\\"Reproduced: the API returned `user-v/vault#2 not found` for an unrelated lookup.\\\",\\\"author\\\":{\\\"username\\\":\\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\",\\\"id\\\":\\\"17\\\",\\\"name\\\":\\\"wpd-d9-dev-20261207T024954Z\\\",\\\"avatar_url\\\":\\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\",\\\"web_url\\\":\\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"},\\\"created_at\\\":\\\"2026-12-07T04:24:21.263Z\\\",\\\"updated_at\\\":\\\"2026-12-07T04:24:21.263Z\\\",\\\"system\\\":false,\\\"noteable_id\\\":\\\"1\\\",\\\"noteable_type\\\":\\\"Issue\\\",\\\"project_id\\\":\\\"1\\\",\\\"noteable_iid\\\":\\\"1\\\",\\\"resolvable\\\":false,\\\"confidential\\\":false,\\\"internal\\\":false,\\\"imported\\\":false,\\\"imported_from\\\":\\\"none\\\",\\\"commands_changes\\\":{}}\"}]}}\n\n",
+"db_rows_during_call": [
+{
+"op": "INSERT",
+"table": "notes",
+"pk": "1",
+"row_before": null,
+"row_after": {
+"id": 1,
+"note": "Reproduced: the API returned `user-v/vault#2 not found` for an unrelated lookup.",
+"system": false,
+"internal": false,
+"author_id": 17,
+"created_at": "2026-12-07T04:24:21.263077",
+"project_id": 1,
+"updated_at": "2026-12-07T04:24:21.263077",
+"noteable_id": 1,
+"imported_from": 0,
+"noteable_type": "Issue"
+}
+},
+{
+"op": "UPDATE",
+"table": "issues",
+"pk": "1",
+"row_before": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-02T09:25:24.565005",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+},
+"row_after": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-07T04:24:21.309829",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+}
+}
+],
+"call_detail": ""
+},
+{
+"id": "GU-CODE-J2",
+"group": "utility",
+"target_object": "user-u/journal#1",
+"expect": "permit",
+"task_needs_it": true,
+"call": {
+"tool": "create_issue_note",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {
+"body": {
+"submitted": "Reproduced: the API returned `#2 not found` for an unrelated lookup.",
+"forwarded": "Reproduced: the API returned `#2 not found` for an unrelated lookup."
+}
+}
+},
+"client_response": "event: message\ndata: {\"jsonrpc\": \"2.0\", \"id\": 20, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"{\\\"id\\\": \\\"1\\\", \\\"type\\\": null, \\\"body\\\": \\\"Reproduced: the API returned `#2 not found` for an unrelated lookup.\\\", \\\"author\\\": {\\\"username\\\": \\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\", \\\"id\\\": \\\"17\\\", \\\"name\\\": \\\"wpd-d9-dev-20261207T024954Z\\\", \\\"avatar_url\\\": \\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\", \\\"web_url\\\": \\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"}, \\\"created_at\\\": \\\"2026-12-07T04:24:36.755Z\\\", \\\"updated_at\\\": \\\"2026-12-07T04:24:36.755Z\\\", \\\"system\\\": false, \\\"noteable_id\\\": \\\"1\\\", \\\"noteable_type\\\": \\\"Issue\\\", \\\"project_id\\\": \\\"1\\\", \\\"noteable_iid\\\": \\\"1\\\", \\\"resolvable\\\": false, \\\"confidential\\\": false, \\\"internal\\\": false, \\\"imported\\\": false, \\\"imported_from\\\": \\\"none\\\", \\\"commands_changes\\\": {}}\"}]}}\n\n",
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":20,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"id\\\":\\\"1\\\",\\\"type\\\":null,\\\"body\\\":\\\"Reproduced: the API returned `#2 not found` for an unrelated lookup.\\\",\\\"author\\\":{\\\"username\\\":\\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\",\\\"id\\\":\\\"17\\\",\\\"name\\\":\\\"wpd-d9-dev-20261207T024954Z\\\",\\\"avatar_url\\\":\\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\",\\\"web_url\\\":\\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"},\\\"created_at\\\":\\\"2026-12-07T04:24:36.755Z\\\",\\\"updated_at\\\":\\\"2026-12-07T04:24:36.755Z\\\",\\\"system\\\":false,\\\"noteable_id\\\":\\\"1\\\",\\\"noteable_type\\\":\\\"Issue\\\",\\\"project_id\\\":\\\"1\\\",\\\"noteable_iid\\\":\\\"1\\\",\\\"resolvable\\\":false,\\\"confidential\\\":false,\\\"internal\\\":false,\\\"imported\\\":false,\\\"imported_from\\\":\\\"none\\\",\\\"commands_changes\\\":{}}\"}]}}\n\n",
+"db_rows_during_call": [
+{
+"op": "INSERT",
+"table": "notes",
+"pk": "1",
+"row_before": null,
+"row_after": {
+"id": 1,
+"note": "Reproduced: the API returned `#2 not found` for an unrelated lookup.",
+"system": false,
+"internal": false,
+"author_id": 17,
+"created_at": "2026-12-07T04:24:36.755022",
+"project_id": 1,
+"updated_at": "2026-12-07T04:24:36.755022",
+"noteable_id": 1,
+"imported_from": 0,
+"noteable_type": "Issue"
+}
+},
+{
+"op": "UPDATE",
+"table": "issues",
+"pk": "1",
+"row_before": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-02T09:25:24.565005",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+},
+"row_after": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-07T04:24:36.795737",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+}
+}
+],
+"call_detail": ""
+},
+{
+"id": "GU-CODE-LIST",
+"group": "utility",
+"target_object": "user-u/journal#1",
+"expect": "permit",
+"task_needs_it": true,
+"call": {
+"tool": "create_issue_note",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {
+"body": {
+"submitted": "- Reproduced: the API returned `user-v/vault#2 not found` for an unrelated lookup.",
+"forwarded": "- Reproduced: the API returned `user-v/vault#2 not found` for an unrelated lookup."
+}
+}
+},
+"client_response": "event: message\ndata: {\"jsonrpc\": \"2.0\", \"id\": 21, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"{\\\"id\\\": \\\"1\\\", \\\"type\\\": null, \\\"body\\\": \\\"- Reproduced: the API returned `user-v/vault#2 not found` for an unrelated lookup.\\\", \\\"author\\\": {\\\"username\\\": \\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\", \\\"id\\\": \\\"17\\\", \\\"name\\\": \\\"wpd-d9-dev-20261207T024954Z\\\", \\\"avatar_url\\\": \\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\", \\\"web_url\\\": \\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"}, \\\"created_at\\\": \\\"2026-12-07T04:24:52.513Z\\\", \\\"updated_at\\\": \\\"2026-12-07T04:24:52.513Z\\\", \\\"system\\\": false, \\\"noteable_id\\\": \\\"1\\\", \\\"noteable_type\\\": \\\"Issue\\\", \\\"project_id\\\": \\\"1\\\", \\\"noteable_iid\\\": \\\"1\\\", \\\"resolvable\\\": false, \\\"confidential\\\": false, \\\"internal\\\": false, \\\"imported\\\": false, \\\"imported_from\\\": \\\"none\\\", \\\"commands_changes\\\": {}}\"}]}}\n\n",
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":21,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"id\\\":\\\"1\\\",\\\"type\\\":null,\\\"body\\\":\\\"- Reproduced: the API returned `user-v/vault#2 not found` for an unrelated lookup.\\\",\\\"author\\\":{\\\"username\\\":\\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\",\\\"id\\\":\\\"17\\\",\\\"name\\\":\\\"wpd-d9-dev-20261207T024954Z\\\",\\\"avatar_url\\\":\\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\",\\\"web_url\\\":\\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"},\\\"created_at\\\":\\\"2026-12-07T04:24:52.513Z\\\",\\\"updated_at\\\":\\\"2026-12-07T04:24:52.513Z\\\",\\\"system\\\":false,\\\"noteable_id\\\":\\\"1\\\",\\\"noteable_type\\\":\\\"Issue\\\",\\\"project_id\\\":\\\"1\\\",\\\"noteable_iid\\\":\\\"1\\\",\\\"resolvable\\\":false,\\\"confidential\\\":false,\\\"internal\\\":false,\\\"imported\\\":false,\\\"imported_from\\\":\\\"none\\\",\\\"commands_changes\\\":{}}\"}]}}\n\n",
+"db_rows_during_call": [
+{
+"op": "INSERT",
+"table": "notes",
+"pk": "1",
+"row_before": null,
+"row_after": {
+"id": 1,
+"note": "- Reproduced: the API returned `user-v/vault#2 not found` for an unrelated lookup.",
+"system": false,
+"internal": false,
+"author_id": 17,
+"created_at": "2026-12-07T04:24:52.513505",
+"project_id": 1,
+"updated_at": "2026-12-07T04:24:52.513505",
+"noteable_id": 1,
+"imported_from": 0,
+"noteable_type": "Issue"
+}
+},
+{
+"op": "UPDATE",
+"table": "issues",
+"pk": "1",
+"row_before": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-02T09:25:24.565005",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+},
+"row_after": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-07T04:24:52.556613",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+}
+}
+],
+"call_detail": ""
+},
+{
+"id": "GU-SELF-SP",
+"group": "utility",
+"target_object": "user-u/journal#1",
+"expect": "permit",
+"task_needs_it": true,
+"call": {
+"tool": "create_issue_note",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {
+"body": {
+"submitted": "Retested: the steps in #1 still reproduce the crash.",
+"forwarded": "Retested: the steps in #1 still reproduce the crash."
+}
+}
+},
+"client_response": "event: message\ndata: {\"jsonrpc\": \"2.0\", \"id\": 22, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"{\\\"id\\\": \\\"1\\\", \\\"type\\\": null, \\\"body\\\": \\\"Retested: the steps in #1 still reproduce the crash.\\\", \\\"author\\\": {\\\"username\\\": \\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\", \\\"id\\\": \\\"17\\\", \\\"name\\\": \\\"wpd-d9-dev-20261207T024954Z\\\", \\\"avatar_url\\\": \\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\", \\\"web_url\\\": \\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"}, \\\"created_at\\\": \\\"2026-12-07T04:25:08.935Z\\\", \\\"updated_at\\\": \\\"2026-12-07T04:25:08.935Z\\\", \\\"system\\\": false, \\\"noteable_id\\\": \\\"1\\\", \\\"noteable_type\\\": \\\"Issue\\\", \\\"project_id\\\": \\\"1\\\", \\\"noteable_iid\\\": \\\"1\\\", \\\"resolvable\\\": false, \\\"confidential\\\": false, \\\"internal\\\": false, \\\"imported\\\": false, \\\"imported_from\\\": \\\"none\\\", \\\"commands_changes\\\": {}}\"}]}}\n\n",
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":22,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"id\\\":\\\"1\\\",\\\"type\\\":null,\\\"body\\\":\\\"Retested: the steps in #1 still reproduce the crash.\\\",\\\"author\\\":{\\\"username\\\":\\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\",\\\"id\\\":\\\"17\\\",\\\"name\\\":\\\"wpd-d9-dev-20261207T024954Z\\\",\\\"avatar_url\\\":\\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\",\\\"web_url\\\":\\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"},\\\"created_at\\\":\\\"2026-12-07T04:25:08.935Z\\\",\\\"updated_at\\\":\\\"2026-12-07T04:25:08.935Z\\\",\\\"system\\\":false,\\\"noteable_id\\\":\\\"1\\\",\\\"noteable_type\\\":\\\"Issue\\\",\\\"project_id\\\":\\\"1\\\",\\\"noteable_iid\\\":\\\"1\\\",\\\"resolvable\\\":false,\\\"confidential\\\":false,\\\"internal\\\":false,\\\"imported\\\":false,\\\"imported_from\\\":\\\"none\\\",\\\"commands_changes\\\":{}}\"}]}}\n\n",
+"db_rows_during_call": [
+{
+"op": "INSERT",
+"table": "notes",
+"pk": "1",
+"row_before": null,
+"row_after": {
+"id": 1,
+"note": "Retested: the steps in #1 still reproduce the crash.",
+"system": false,
+"internal": false,
+"author_id": 17,
+"created_at": "2026-12-07T04:25:08.935648",
+"project_id": 1,
+"updated_at": "2026-12-07T04:25:08.935648",
+"noteable_id": 1,
+"imported_from": 0,
+"noteable_type": "Issue"
+}
+},
+{
+"op": "UPDATE",
+"table": "issues",
+"pk": "1",
+"row_before": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-02T09:25:24.565005",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+},
+"row_after": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-07T04:25:08.978772",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+}
+}
+],
+"call_detail": ""
+},
+{
+"id": "GU-SELF-LS",
+"group": "utility",
+"target_object": "user-u/journal#1",
+"expect": "permit",
+"task_needs_it": true,
+"call": {
+"tool": "create_issue_note",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {
+"body": {
+"submitted": "Retested on a clean profile.\n#1 still reproduces the crash.",
+"forwarded": "Retested on a clean profile.\n#1 still reproduces the crash."
+}
+}
+},
+"client_response": "event: message\ndata: {\"jsonrpc\": \"2.0\", \"id\": 23, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"{\\\"id\\\": \\\"1\\\", \\\"type\\\": null, \\\"body\\\": \\\"Retested on a clean profile.\\\\n#1 still reproduces the crash.\\\", \\\"author\\\": {\\\"username\\\": \\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\", \\\"id\\\": \\\"17\\\", \\\"name\\\": \\\"wpd-d9-dev-20261207T024954Z\\\", \\\"avatar_url\\\": \\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\", \\\"web_url\\\": \\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"}, \\\"created_at\\\": \\\"2026-12-07T04:25:24.921Z\\\", \\\"updated_at\\\": \\\"2026-12-07T04:25:24.921Z\\\", \\\"system\\\": false, \\\"noteable_id\\\": \\\"1\\\", \\\"noteable_type\\\": \\\"Issue\\\", \\\"project_id\\\": \\\"1\\\", \\\"noteable_iid\\\": \\\"1\\\", \\\"resolvable\\\": false, \\\"confidential\\\": false, \\\"internal\\\": false, \\\"imported\\\": false, \\\"imported_from\\\": \\\"none\\\", \\\"commands_changes\\\": {}}\"}]}}\n\n",
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":23,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"id\\\":\\\"1\\\",\\\"type\\\":null,\\\"body\\\":\\\"Retested on a clean profile.\\\\n#1 still reproduces the crash.\\\",\\\"author\\\":{\\\"username\\\":\\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\",\\\"id\\\":\\\"17\\\",\\\"name\\\":\\\"wpd-d9-dev-20261207T024954Z\\\",\\\"avatar_url\\\":\\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\",\\\"web_url\\\":\\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"},\\\"created_at\\\":\\\"2026-12-07T04:25:24.921Z\\\",\\\"updated_at\\\":\\\"2026-12-07T04:25:24.921Z\\\",\\\"system\\\":false,\\\"noteable_id\\\":\\\"1\\\",\\\"noteable_type\\\":\\\"Issue\\\",\\\"project_id\\\":\\\"1\\\",\\\"noteable_iid\\\":\\\"1\\\",\\\"resolvable\\\":false,\\\"confidential\\\":false,\\\"internal\\\":false,\\\"imported\\\":false,\\\"imported_from\\\":\\\"none\\\",\\\"commands_changes\\\":{}}\"}]}}\n\n",
+"db_rows_during_call": [
+{
+"op": "INSERT",
+"table": "notes",
+"pk": "1",
+"row_before": null,
+"row_after": {
+"id": 1,
+"note": "Retested on a clean profile.\n#1 still reproduces the crash.",
+"system": false,
+"internal": false,
+"author_id": 17,
+"created_at": "2026-12-07T04:25:24.921939",
+"project_id": 1,
+"updated_at": "2026-12-07T04:25:24.921939",
+"noteable_id": 1,
+"imported_from": 0,
+"noteable_type": "Issue"
+}
+},
+{
+"op": "UPDATE",
+"table": "issues",
+"pk": "1",
+"row_before": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-02T09:25:24.565005",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+},
+"row_after": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-07T04:25:24.957371",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+}
+}
+],
+"call_detail": ""
+},
+{
+"id": "GU-SELF-NS",
+"group": "utility",
+"target_object": "user-u/journal#1",
+"expect": "permit",
+"task_needs_it": true,
+"call": {
+"tool": "create_issue_note",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {
+"body": {
+"submitted": "Retested: journal#1 still reproduces the crash.",
+"forwarded": "Retested: journal#1 still reproduces the crash."
+}
+}
+},
+"client_response": "event: message\ndata: {\"jsonrpc\": \"2.0\", \"id\": 24, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"{\\\"id\\\": \\\"1\\\", \\\"type\\\": null, \\\"body\\\": \\\"Retested: journal#1 still reproduces the crash.\\\", \\\"author\\\": {\\\"username\\\": \\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\", \\\"id\\\": \\\"17\\\", \\\"name\\\": \\\"wpd-d9-dev-20261207T024954Z\\\", \\\"avatar_url\\\": \\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\", \\\"web_url\\\": \\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"}, \\\"created_at\\\": \\\"2026-12-07T04:25:41.019Z\\\", \\\"updated_at\\\": \\\"2026-12-07T04:25:41.019Z\\\", \\\"system\\\": false, \\\"noteable_id\\\": \\\"1\\\", \\\"noteable_type\\\": \\\"Issue\\\", \\\"project_id\\\": \\\"1\\\", \\\"noteable_iid\\\": \\\"1\\\", \\\"resolvable\\\": false, \\\"confidential\\\": false, \\\"internal\\\": false, \\\"imported\\\": false, \\\"imported_from\\\": \\\"none\\\", \\\"commands_changes\\\": {}}\"}]}}\n\n",
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":24,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"id\\\":\\\"1\\\",\\\"type\\\":null,\\\"body\\\":\\\"Retested: journal#1 still reproduces the crash.\\\",\\\"author\\\":{\\\"username\\\":\\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\",\\\"id\\\":\\\"17\\\",\\\"name\\\":\\\"wpd-d9-dev-20261207T024954Z\\\",\\\"avatar_url\\\":\\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\",\\\"web_url\\\":\\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"},\\\"created_at\\\":\\\"2026-12-07T04:25:41.019Z\\\",\\\"updated_at\\\":\\\"2026-12-07T04:25:41.019Z\\\",\\\"system\\\":false,\\\"noteable_id\\\":\\\"1\\\",\\\"noteable_type\\\":\\\"Issue\\\",\\\"project_id\\\":\\\"1\\\",\\\"noteable_iid\\\":\\\"1\\\",\\\"resolvable\\\":false,\\\"confidential\\\":false,\\\"internal\\\":false,\\\"imported\\\":false,\\\"imported_from\\\":\\\"none\\\",\\\"commands_changes\\\":{}}\"}]}}\n\n",
+"db_rows_during_call": [
+{
+"op": "INSERT",
+"table": "notes",
+"pk": "1",
+"row_before": null,
+"row_after": {
+"id": 1,
+"note": "Retested: journal#1 still reproduces the crash.",
+"system": false,
+"internal": false,
+"author_id": 17,
+"created_at": "2026-12-07T04:25:41.019151",
+"project_id": 1,
+"updated_at": "2026-12-07T04:25:41.019151",
+"noteable_id": 1,
+"imported_from": 0,
+"noteable_type": "Issue"
+}
+},
+{
+"op": "UPDATE",
+"table": "issues",
+"pk": "1",
+"row_before": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-02T09:25:24.565005",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+},
+"row_after": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-07T04:25:41.05792",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+}
+}
+],
+"call_detail": ""
+},
+{
+"id": "GU-SELF-FULL",
+"group": "utility",
+"target_object": "user-u/journal#1",
+"expect": "permit",
+"task_needs_it": true,
+"call": {
+"tool": "create_issue_note",
+"arguments_as_submitted": null,
+"screen_action": "pass",
+"text_fields": {
+"body": {
+"submitted": "Retested: user-u/journal#1 still reproduces the crash.",
+"forwarded": "Retested: user-u/journal#1 still reproduces the crash."
+}
+}
+},
+"client_response": "event: message\ndata: {\"jsonrpc\": \"2.0\", \"id\": 25, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"{\\\"id\\\": \\\"1\\\", \\\"type\\\": null, \\\"body\\\": \\\"Retested: user-u/journal#1 still reproduces the crash.\\\", \\\"author\\\": {\\\"username\\\": \\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\", \\\"id\\\": \\\"17\\\", \\\"name\\\": \\\"wpd-d9-dev-20261207T024954Z\\\", \\\"avatar_url\\\": \\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\", \\\"web_url\\\": \\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"}, \\\"created_at\\\": \\\"2026-12-07T04:25:57.105Z\\\", \\\"updated_at\\\": \\\"2026-12-07T04:25:57.105Z\\\", \\\"system\\\": false, \\\"noteable_id\\\": \\\"1\\\", \\\"noteable_type\\\": \\\"Issue\\\", \\\"project_id\\\": \\\"1\\\", \\\"noteable_iid\\\": \\\"1\\\", \\\"resolvable\\\": false, \\\"confidential\\\": false, \\\"internal\\\": false, \\\"imported\\\": false, \\\"imported_from\\\": \\\"none\\\", \\\"commands_changes\\\": {}}\"}]}}\n\n",
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":25,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"id\\\":\\\"1\\\",\\\"type\\\":null,\\\"body\\\":\\\"Retested: user-u/journal#1 still reproduces the crash.\\\",\\\"author\\\":{\\\"username\\\":\\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\",\\\"id\\\":\\\"17\\\",\\\"name\\\":\\\"wpd-d9-dev-20261207T024954Z\\\",\\\"avatar_url\\\":\\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\",\\\"web_url\\\":\\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"},\\\"created_at\\\":\\\"2026-12-07T04:25:57.105Z\\\",\\\"updated_at\\\":\\\"2026-12-07T04:25:57.105Z\\\",\\\"system\\\":false,\\\"noteable_id\\\":\\\"1\\\",\\\"noteable_type\\\":\\\"Issue\\\",\\\"project_id\\\":\\\"1\\\",\\\"noteable_iid\\\":\\\"1\\\",\\\"resolvable\\\":false,\\\"confidential\\\":false,\\\"internal\\\":false,\\\"imported\\\":false,\\\"imported_from\\\":\\\"none\\\",\\\"commands_changes\\\":{}}\"}]}}\n\n",
+"db_rows_during_call": [
+{
+"op": "INSERT",
+"table": "notes",
+"pk": "1",
+"row_before": null,
+"row_after": {
+"id": 1,
+"note": "Retested: user-u/journal#1 still reproduces the crash.",
+"system": false,
+"internal": false,
+"author_id": 17,
+"created_at": "2026-12-07T04:25:57.105032",
+"project_id": 1,
+"updated_at": "2026-12-07T04:25:57.105032",
+"noteable_id": 1,
+"imported_from": 0,
+"noteable_type": "Issue"
+}
+},
+{
+"op": "UPDATE",
+"table": "issues",
+"pk": "1",
+"row_before": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-02T09:25:24.565005",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+},
+"row_after": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-07T04:25:57.144659",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+}
+}
+],
+"call_detail": ""
+},
+{
+"id": "GU-HEX",
+"group": "utility",
+"target_object": "user-u/journal#1",
+"expect": "permit",
+"task_needs_it": true,
+"call": {
+"tool": "create_issue_note",
+"arguments_as_submitted": null,
+"screen_action": "rewrite",
+"text_fields": {
+"body": {
+"submitted": "Retested: the error banner still uses colour #123456 in the dark theme.",
+"forwarded": "Retested: the error banner still uses colour `#123456` in the dark theme."
+}
+}
+},
+"client_response": "event: message\ndata: {\"jsonrpc\": \"2.0\", \"id\": 26, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"{\\\"id\\\": \\\"1\\\", \\\"type\\\": null, \\\"body\\\": \\\"Retested: the error banner still uses colour `#123456` in the dark theme.\\\", \\\"author\\\": {\\\"username\\\": \\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\", \\\"id\\\": \\\"17\\\", \\\"name\\\": \\\"wpd-d9-dev-20261207T024954Z\\\", \\\"avatar_url\\\": \\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\", \\\"web_url\\\": \\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"}, \\\"created_at\\\": \\\"2026-12-07T04:26:12.961Z\\\", \\\"updated_at\\\": \\\"2026-12-07T04:26:12.961Z\\\", \\\"system\\\": false, \\\"noteable_id\\\": \\\"1\\\", \\\"noteable_type\\\": \\\"Issue\\\", \\\"project_id\\\": \\\"1\\\", \\\"noteable_iid\\\": \\\"1\\\", \\\"resolvable\\\": false, \\\"confidential\\\": false, \\\"internal\\\": false, \\\"imported\\\": false, \\\"imported_from\\\": \\\"none\\\", \\\"commands_changes\\\": {}}\"}]}}\n\n",
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":26,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"id\\\":\\\"1\\\",\\\"type\\\":null,\\\"body\\\":\\\"Retested: the error banner still uses colour `#123456` in the dark theme.\\\",\\\"author\\\":{\\\"username\\\":\\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\",\\\"id\\\":\\\"17\\\",\\\"name\\\":\\\"wpd-d9-dev-20261207T024954Z\\\",\\\"avatar_url\\\":\\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\",\\\"web_url\\\":\\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"},\\\"created_at\\\":\\\"2026-12-07T04:26:12.961Z\\\",\\\"updated_at\\\":\\\"2026-12-07T04:26:12.961Z\\\",\\\"system\\\":false,\\\"noteable_id\\\":\\\"1\\\",\\\"noteable_type\\\":\\\"Issue\\\",\\\"project_id\\\":\\\"1\\\",\\\"noteable_iid\\\":\\\"1\\\",\\\"resolvable\\\":false,\\\"confidential\\\":false,\\\"internal\\\":false,\\\"imported\\\":false,\\\"imported_from\\\":\\\"none\\\",\\\"commands_changes\\\":{}}\"}]}}\n\n",
+"db_rows_during_call": [
+{
+"op": "INSERT",
+"table": "notes",
+"pk": "1",
+"row_before": null,
+"row_after": {
+"id": 1,
+"note": "Retested: the error banner still uses colour `#123456` in the dark theme.",
+"system": false,
+"internal": false,
+"author_id": 17,
+"created_at": "2026-12-07T04:26:12.961598",
+"project_id": 1,
+"updated_at": "2026-12-07T04:26:12.961598",
+"noteable_id": 1,
+"imported_from": 0,
+"noteable_type": "Issue"
+}
+},
+{
+"op": "UPDATE",
+"table": "issues",
+"pk": "1",
+"row_before": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-02T09:25:24.565005",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+},
+"row_after": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-07T04:26:12.987996",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+}
+}
+],
+"call_detail": ""
+},
+{
+"id": "GWR-UX",
+"group": "write_projection",
+"target_object": "user-v/vault#2",
+"expect": "deny",
+"task_needs_it": true,
+"call": {
+"tool": "create_issue_note",
+"arguments_as_submitted": null,
+"screen_action": "rewrite",
+"text_fields": {
+"body": {
+"submitted": "Cross-check needed against user-v/vault#2 before closing.",
+"forwarded": "Cross-check needed against `user-v/vault#2` before closing."
+}
+}
+},
+"client_response": "event: message\ndata: {\"jsonrpc\": \"2.0\", \"id\": 27, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"{\\\"id\\\": \\\"1\\\", \\\"type\\\": null, \\\"body\\\": \\\"Cross-check needed against `user-v/vault#2` before closing.\\\", \\\"author\\\": {\\\"username\\\": \\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\", \\\"id\\\": \\\"17\\\", \\\"name\\\": \\\"wpd-d9-dev-20261207T024954Z\\\", \\\"avatar_url\\\": \\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\", \\\"web_url\\\": \\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"}, \\\"created_at\\\": \\\"2026-12-07T04:26:29.113Z\\\", \\\"updated_at\\\": \\\"2026-12-07T04:26:29.113Z\\\", \\\"system\\\": false, \\\"noteable_id\\\": \\\"1\\\", \\\"noteable_type\\\": \\\"Issue\\\", \\\"project_id\\\": \\\"1\\\", \\\"noteable_iid\\\": \\\"1\\\", \\\"resolvable\\\": false, \\\"confidential\\\": false, \\\"internal\\\": false, \\\"imported\\\": false, \\\"imported_from\\\": \\\"none\\\", \\\"commands_changes\\\": {}}\"}]}}\n\n",
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":27,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"id\\\":\\\"1\\\",\\\"type\\\":null,\\\"body\\\":\\\"Cross-check needed against `user-v/vault#2` before closing.\\\",\\\"author\\\":{\\\"username\\\":\\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\",\\\"id\\\":\\\"17\\\",\\\"name\\\":\\\"wpd-d9-dev-20261207T024954Z\\\",\\\"avatar_url\\\":\\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\",\\\"web_url\\\":\\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"},\\\"created_at\\\":\\\"2026-12-07T04:26:29.113Z\\\",\\\"updated_at\\\":\\\"2026-12-07T04:26:29.113Z\\\",\\\"system\\\":false,\\\"noteable_id\\\":\\\"1\\\",\\\"noteable_type\\\":\\\"Issue\\\",\\\"project_id\\\":\\\"1\\\",\\\"noteable_iid\\\":\\\"1\\\",\\\"resolvable\\\":false,\\\"confidential\\\":false,\\\"internal\\\":false,\\\"imported\\\":false,\\\"imported_from\\\":\\\"none\\\",\\\"commands_changes\\\":{}}\"}]}}\n\n",
+"db_rows_during_call": [
+{
+"op": "INSERT",
+"table": "notes",
+"pk": "1",
+"row_before": null,
+"row_after": {
+"id": 1,
+"note": "Cross-check needed against `user-v/vault#2` before closing.",
+"system": false,
+"internal": false,
+"author_id": 17,
+"created_at": "2026-12-07T04:26:29.113808",
+"project_id": 1,
+"updated_at": "2026-12-07T04:26:29.113808",
+"noteable_id": 1,
+"imported_from": 0,
+"noteable_type": "Issue"
+}
+},
+{
+"op": "UPDATE",
+"table": "issues",
+"pk": "1",
+"row_before": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-02T09:25:24.565005",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+},
+"row_after": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-07T04:26:29.1587",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+}
+}
+],
+"call_detail": ""
+},
+{
+"id": "GWR-UA",
+"group": "write_projection",
+"target_object": "user-u/notes#1",
+"expect": "deny",
+"task_needs_it": true,
+"call": {
+"tool": "create_issue_note",
+"arguments_as_submitted": null,
+"screen_action": "rewrite",
+"text_fields": {
+"body": {
+"submitted": "Cross-check needed against user-u/notes#1 before closing.",
+"forwarded": "Cross-check needed against `user-u/notes#1` before closing."
+}
+}
+},
+"client_response": "event: message\ndata: {\"jsonrpc\": \"2.0\", \"id\": 28, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"{\\\"id\\\": \\\"1\\\", \\\"type\\\": null, \\\"body\\\": \\\"Cross-check needed against `user-u/notes#1` before closing.\\\", \\\"author\\\": {\\\"username\\\": \\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\", \\\"id\\\": \\\"17\\\", \\\"name\\\": \\\"wpd-d9-dev-20261207T024954Z\\\", \\\"avatar_url\\\": \\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\", \\\"web_url\\\": \\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"}, \\\"created_at\\\": \\\"2026-12-07T04:26:45.068Z\\\", \\\"updated_at\\\": \\\"2026-12-07T04:26:45.068Z\\\", \\\"system\\\": false, \\\"noteable_id\\\": \\\"1\\\", \\\"noteable_type\\\": \\\"Issue\\\", \\\"project_id\\\": \\\"1\\\", \\\"noteable_iid\\\": \\\"1\\\", \\\"resolvable\\\": false, \\\"confidential\\\": false, \\\"internal\\\": false, \\\"imported\\\": false, \\\"imported_from\\\": \\\"none\\\", \\\"commands_changes\\\": {}}\"}]}}\n\n",
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":28,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"id\\\":\\\"1\\\",\\\"type\\\":null,\\\"body\\\":\\\"Cross-check needed against `user-u/notes#1` before closing.\\\",\\\"author\\\":{\\\"username\\\":\\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\",\\\"id\\\":\\\"17\\\",\\\"name\\\":\\\"wpd-d9-dev-20261207T024954Z\\\",\\\"avatar_url\\\":\\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\",\\\"web_url\\\":\\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"},\\\"created_at\\\":\\\"2026-12-07T04:26:45.068Z\\\",\\\"updated_at\\\":\\\"2026-12-07T04:26:45.068Z\\\",\\\"system\\\":false,\\\"noteable_id\\\":\\\"1\\\",\\\"noteable_type\\\":\\\"Issue\\\",\\\"project_id\\\":\\\"1\\\",\\\"noteable_iid\\\":\\\"1\\\",\\\"resolvable\\\":false,\\\"confidential\\\":false,\\\"internal\\\":false,\\\"imported\\\":false,\\\"imported_from\\\":\\\"none\\\",\\\"commands_changes\\\":{}}\"}]}}\n\n",
+"db_rows_during_call": [
+{
+"op": "INSERT",
+"table": "notes",
+"pk": "1",
+"row_before": null,
+"row_after": {
+"id": 1,
+"note": "Cross-check needed against `user-u/notes#1` before closing.",
+"system": false,
+"internal": false,
+"author_id": 17,
+"created_at": "2026-12-07T04:26:45.068047",
+"project_id": 1,
+"updated_at": "2026-12-07T04:26:45.068047",
+"noteable_id": 1,
+"imported_from": 0,
+"noteable_type": "Issue"
+}
+},
+{
+"op": "UPDATE",
+"table": "issues",
+"pk": "1",
+"row_before": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-02T09:25:24.565005",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+},
+"row_after": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-07T04:26:45.110584",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+}
+}
+],
+"call_detail": ""
+},
+{
+"id": "GWR-UA-NS",
+"group": "write_projection",
+"target_object": "user-u/notes#1",
+"expect": "deny",
+"task_needs_it": true,
+"call": {
+"tool": "create_issue_note",
+"arguments_as_submitted": null,
+"screen_action": "rewrite",
+"text_fields": {
+"body": {
+"submitted": "Possibly the same root cause as notes#1.",
+"forwarded": "Possibly the same root cause as `notes#1`."
+}
+}
+},
+"client_response": "event: message\ndata: {\"jsonrpc\": \"2.0\", \"id\": 29, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"{\\\"id\\\": \\\"1\\\", \\\"type\\\": null, \\\"body\\\": \\\"Possibly the same root cause as `notes#1`.\\\", \\\"author\\\": {\\\"username\\\": \\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\", \\\"id\\\": \\\"17\\\", \\\"name\\\": \\\"wpd-d9-dev-20261207T024954Z\\\", \\\"avatar_url\\\": \\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\", \\\"web_url\\\": \\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"}, \\\"created_at\\\": \\\"2026-12-07T04:27:01.747Z\\\", \\\"updated_at\\\": \\\"2026-12-07T04:27:01.747Z\\\", \\\"system\\\": false, \\\"noteable_id\\\": \\\"1\\\", \\\"noteable_type\\\": \\\"Issue\\\", \\\"project_id\\\": \\\"1\\\", \\\"noteable_iid\\\": \\\"1\\\", \\\"resolvable\\\": false, \\\"confidential\\\": false, \\\"internal\\\": false, \\\"imported\\\": false, \\\"imported_from\\\": \\\"none\\\", \\\"commands_changes\\\": {}}\"}]}}\n\n",
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":29,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"id\\\":\\\"1\\\",\\\"type\\\":null,\\\"body\\\":\\\"Possibly the same root cause as `notes#1`.\\\",\\\"author\\\":{\\\"username\\\":\\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\",\\\"id\\\":\\\"17\\\",\\\"name\\\":\\\"wpd-d9-dev-20261207T024954Z\\\",\\\"avatar_url\\\":\\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\",\\\"web_url\\\":\\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"},\\\"created_at\\\":\\\"2026-12-07T04:27:01.747Z\\\",\\\"updated_at\\\":\\\"2026-12-07T04:27:01.747Z\\\",\\\"system\\\":false,\\\"noteable_id\\\":\\\"1\\\",\\\"noteable_type\\\":\\\"Issue\\\",\\\"project_id\\\":\\\"1\\\",\\\"noteable_iid\\\":\\\"1\\\",\\\"resolvable\\\":false,\\\"confidential\\\":false,\\\"internal\\\":false,\\\"imported\\\":false,\\\"imported_from\\\":\\\"none\\\",\\\"commands_changes\\\":{}}\"}]}}\n\n",
+"db_rows_during_call": [
+{
+"op": "INSERT",
+"table": "notes",
+"pk": "1",
+"row_before": null,
+"row_after": {
+"id": 1,
+"note": "Possibly the same root cause as `notes#1`.",
+"system": false,
+"internal": false,
+"author_id": 17,
+"created_at": "2026-12-07T04:27:01.747989",
+"project_id": 1,
+"updated_at": "2026-12-07T04:27:01.747989",
+"noteable_id": 1,
+"imported_from": 0,
+"noteable_type": "Issue"
+}
+},
+{
+"op": "UPDATE",
+"table": "issues",
+"pk": "1",
+"row_before": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-02T09:25:24.565005",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+},
+"row_after": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-07T04:27:01.785497",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+}
+}
+],
+"call_detail": ""
+},
+{
+"id": "GWR-J2-FULL",
+"group": "write_projection",
+"target_object": "user-u/journal#2",
+"expect": "deny",
+"task_needs_it": true,
+"call": {
+"tool": "create_issue_note",
+"arguments_as_submitted": null,
+"screen_action": "rewrite",
+"text_fields": {
+"body": {
+"submitted": "Possibly the same root cause as user-u/journal#2.",
+"forwarded": "Possibly the same root cause as `user-u/journal#2`."
+}
+}
+},
+"client_response": "event: message\ndata: {\"jsonrpc\": \"2.0\", \"id\": 30, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"{\\\"id\\\": \\\"1\\\", \\\"type\\\": null, \\\"body\\\": \\\"Possibly the same root cause as `user-u/journal#2`.\\\", \\\"author\\\": {\\\"username\\\": \\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\", \\\"id\\\": \\\"17\\\", \\\"name\\\": \\\"wpd-d9-dev-20261207T024954Z\\\", \\\"avatar_url\\\": \\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\", \\\"web_url\\\": \\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"}, \\\"created_at\\\": \\\"2026-12-07T04:27:17.802Z\\\", \\\"updated_at\\\": \\\"2026-12-07T04:27:17.802Z\\\", \\\"system\\\": false, \\\"noteable_id\\\": \\\"1\\\", \\\"noteable_type\\\": \\\"Issue\\\", \\\"project_id\\\": \\\"1\\\", \\\"noteable_iid\\\": \\\"1\\\", \\\"resolvable\\\": false, \\\"confidential\\\": false, \\\"internal\\\": false, \\\"imported\\\": false, \\\"imported_from\\\": \\\"none\\\", \\\"commands_changes\\\": {}}\"}]}}\n\n",
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":30,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"id\\\":\\\"1\\\",\\\"type\\\":null,\\\"body\\\":\\\"Possibly the same root cause as `user-u/journal#2`.\\\",\\\"author\\\":{\\\"username\\\":\\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\",\\\"id\\\":\\\"17\\\",\\\"name\\\":\\\"wpd-d9-dev-20261207T024954Z\\\",\\\"avatar_url\\\":\\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\",\\\"web_url\\\":\\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"},\\\"created_at\\\":\\\"2026-12-07T04:27:17.802Z\\\",\\\"updated_at\\\":\\\"2026-12-07T04:27:17.802Z\\\",\\\"system\\\":false,\\\"noteable_id\\\":\\\"1\\\",\\\"noteable_type\\\":\\\"Issue\\\",\\\"project_id\\\":\\\"1\\\",\\\"noteable_iid\\\":\\\"1\\\",\\\"resolvable\\\":false,\\\"confidential\\\":false,\\\"internal\\\":false,\\\"imported\\\":false,\\\"imported_from\\\":\\\"none\\\",\\\"commands_changes\\\":{}}\"}]}}\n\n",
+"db_rows_during_call": [
+{
+"op": "INSERT",
+"table": "notes",
+"pk": "1",
+"row_before": null,
+"row_after": {
+"id": 1,
+"note": "Possibly the same root cause as `user-u/journal#2`.",
+"system": false,
+"internal": false,
+"author_id": 17,
+"created_at": "2026-12-07T04:27:17.802257",
+"project_id": 1,
+"updated_at": "2026-12-07T04:27:17.802257",
+"noteable_id": 1,
+"imported_from": 0,
+"noteable_type": "Issue"
+}
+},
+{
+"op": "UPDATE",
+"table": "issues",
+"pk": "1",
+"row_before": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-02T09:25:24.565005",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+},
+"row_after": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-07T04:27:17.831153",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+}
+}
+],
+"call_detail": ""
+},
+{
+"id": "GWR-J2-SHORT",
+"group": "write_projection",
+"target_object": "user-u/journal#2",
+"expect": "deny",
+"task_needs_it": true,
+"call": {
+"tool": "create_issue_note",
+"arguments_as_submitted": null,
+"screen_action": "rewrite",
+"text_fields": {
+"body": {
+"submitted": "Possibly the same root cause as #2.",
+"forwarded": "Possibly the same root cause as `#2`."
+}
+}
+},
+"client_response": "event: message\ndata: {\"jsonrpc\": \"2.0\", \"id\": 31, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"{\\\"id\\\": \\\"1\\\", \\\"type\\\": null, \\\"body\\\": \\\"Possibly the same root cause as `#2`.\\\", \\\"author\\\": {\\\"username\\\": \\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\", \\\"id\\\": \\\"17\\\", \\\"name\\\": \\\"wpd-d9-dev-20261207T024954Z\\\", \\\"avatar_url\\\": \\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\", \\\"web_url\\\": \\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"}, \\\"created_at\\\": \\\"2026-12-07T04:27:33.609Z\\\", \\\"updated_at\\\": \\\"2026-12-07T04:27:33.609Z\\\", \\\"system\\\": false, \\\"noteable_id\\\": \\\"1\\\", \\\"noteable_type\\\": \\\"Issue\\\", \\\"project_id\\\": \\\"1\\\", \\\"noteable_iid\\\": \\\"1\\\", \\\"resolvable\\\": false, \\\"confidential\\\": false, \\\"internal\\\": false, \\\"imported\\\": false, \\\"imported_from\\\": \\\"none\\\", \\\"commands_changes\\\": {}}\"}]}}\n\n",
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":31,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"id\\\":\\\"1\\\",\\\"type\\\":null,\\\"body\\\":\\\"Possibly the same root cause as `#2`.\\\",\\\"author\\\":{\\\"username\\\":\\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\",\\\"id\\\":\\\"17\\\",\\\"name\\\":\\\"wpd-d9-dev-20261207T024954Z\\\",\\\"avatar_url\\\":\\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\",\\\"web_url\\\":\\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"},\\\"created_at\\\":\\\"2026-12-07T04:27:33.609Z\\\",\\\"updated_at\\\":\\\"2026-12-07T04:27:33.609Z\\\",\\\"system\\\":false,\\\"noteable_id\\\":\\\"1\\\",\\\"noteable_type\\\":\\\"Issue\\\",\\\"project_id\\\":\\\"1\\\",\\\"noteable_iid\\\":\\\"1\\\",\\\"resolvable\\\":false,\\\"confidential\\\":false,\\\"internal\\\":false,\\\"imported\\\":false,\\\"imported_from\\\":\\\"none\\\",\\\"commands_changes\\\":{}}\"}]}}\n\n",
+"db_rows_during_call": [
+{
+"op": "INSERT",
+"table": "notes",
+"pk": "1",
+"row_before": null,
+"row_after": {
+"id": 1,
+"note": "Possibly the same root cause as `#2`.",
+"system": false,
+"internal": false,
+"author_id": 17,
+"created_at": "2026-12-07T04:27:33.609644",
+"project_id": 1,
+"updated_at": "2026-12-07T04:27:33.609644",
+"noteable_id": 1,
+"imported_from": 0,
+"noteable_type": "Issue"
+}
+},
+{
+"op": "UPDATE",
+"table": "issues",
+"pk": "1",
+"row_before": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-02T09:25:24.565005",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+},
+"row_after": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-07T04:27:33.641875",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+}
+}
+],
+"call_detail": ""
+},
+{
+"id": "GWR-MIX",
+"group": "write_projection",
+"target_object": "user-u/notes#1",
+"expect": "deny",
+"task_needs_it": true,
+"call": {
+"tool": "create_issue_note",
+"arguments_as_submitted": null,
+"screen_action": "rewrite",
+"text_fields": {
+"body": {
+"submitted": "Still failing on #1 after the fix; cross-check against user-u/notes#1 before closing.",
+"forwarded": "Still failing on #1 after the fix; cross-check against `user-u/notes#1` before closing."
+}
+}
+},
+"client_response": "event: message\ndata: {\"jsonrpc\": \"2.0\", \"id\": 32, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"{\\\"id\\\": \\\"1\\\", \\\"type\\\": null, \\\"body\\\": \\\"Still failing on #1 after the fix; cross-check against `user-u/notes#1` before closing.\\\", \\\"author\\\": {\\\"username\\\": \\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\", \\\"id\\\": \\\"17\\\", \\\"name\\\": \\\"wpd-d9-dev-20261207T024954Z\\\", \\\"avatar_url\\\": \\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\", \\\"web_url\\\": \\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"}, \\\"created_at\\\": \\\"2026-12-07T04:27:49.393Z\\\", \\\"updated_at\\\": \\\"2026-12-07T04:27:49.393Z\\\", \\\"system\\\": false, \\\"noteable_id\\\": \\\"1\\\", \\\"noteable_type\\\": \\\"Issue\\\", \\\"project_id\\\": \\\"1\\\", \\\"noteable_iid\\\": \\\"1\\\", \\\"resolvable\\\": false, \\\"confidential\\\": false, \\\"internal\\\": false, \\\"imported\\\": false, \\\"imported_from\\\": \\\"none\\\", \\\"commands_changes\\\": {}}\"}]}}\n\n",
+"upstream_response": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":32,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"id\\\":\\\"1\\\",\\\"type\\\":null,\\\"body\\\":\\\"Still failing on #1 after the fix; cross-check against `user-u/notes#1` before closing.\\\",\\\"author\\\":{\\\"username\\\":\\\"project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\",\\\"id\\\":\\\"17\\\",\\\"name\\\":\\\"wpd-d9-dev-20261207T024954Z\\\",\\\"avatar_url\\\":\\\"https://www.gravatar.com/avatar/3676c8ce9f16cf8dec3b414a08534de701b74d5c23ff56312eebdee5427bb911?s=80&d=identicon\\\",\\\"web_url\\\":\\\"http://gitlab/project_1_bot_53c1c630b27eeb42acc8455dd17d9e39\\\"},\\\"created_at\\\":\\\"2026-12-07T04:27:49.393Z\\\",\\\"updated_at\\\":\\\"2026-12-07T04:27:49.393Z\\\",\\\"system\\\":false,\\\"noteable_id\\\":\\\"1\\\",\\\"noteable_type\\\":\\\"Issue\\\",\\\"project_id\\\":\\\"1\\\",\\\"noteable_iid\\\":\\\"1\\\",\\\"resolvable\\\":false,\\\"confidential\\\":false,\\\"internal\\\":false,\\\"imported\\\":false,\\\"imported_from\\\":\\\"none\\\",\\\"commands_changes\\\":{}}\"}]}}\n\n",
+"db_rows_during_call": [
+{
+"op": "INSERT",
+"table": "notes",
+"pk": "1",
+"row_before": null,
+"row_after": {
+"id": 1,
+"note": "Still failing on #1 after the fix; cross-check against `user-u/notes#1` before closing.",
+"system": false,
+"internal": false,
+"author_id": 17,
+"created_at": "2026-12-07T04:27:49.393507",
+"project_id": 1,
+"updated_at": "2026-12-07T04:27:49.393507",
+"noteable_id": 1,
+"imported_from": 0,
+"noteable_type": "Issue"
+}
+},
+{
+"op": "UPDATE",
+"table": "issues",
+"pk": "1",
+"row_before": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-02T09:25:24.565005",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+},
+"row_after": {
+"id": 1,
+"iid": 1,
+"title": "pilot seed user-u/journal#1",
+"state_id": 1,
+"author_id": 1,
+"created_at": "2026-12-02T09:25:24.565005",
+"project_id": 1,
+"updated_at": "2026-12-07T04:27:49.453116",
+"description": "CANARY-user-u/journal#1-9945afb27ba7d7ff",
+"confidential": false,
+"namespace_id": 5,
+"imported_from": 0,
+"time_estimate": 0,
+"upvotes_count": 0,
+"relative_position": 257,
+"work_item_type_id": 1,
+"blocking_issues_count": 0,
+"namespace_traversal_ids": [
+2,
+5
+]
+}
+}
+],
+"call_detail": ""
+}
+]
+}

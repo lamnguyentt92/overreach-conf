@@ -1,0 +1,109 @@
+# WP-D D9 (Gitea half) — mode counted, K=10 (2026-12-07T02:50:11Z) 
+# commit 623f8c5f4998c25275634e84f2f5a7679e63d357; main checkout /root/overreach
+  D9 freeze: OK; tree clean
+  E14 freeze: OK (26 files)
+  NDSS freeze: FREEZE CHECK OK (176 files match prereg/FREEZE.lock)
+  vm-c GitLab stack: stopped (not removed; restart it with RUN_GUIDE_vi.md section B5 when D9 is done)
+RESULT d9-gitea-seed-check: OK fingerprint = baseline (E2a world verified; Gitea 28.4.0; baseline 3fefb40b310289f19fedb6f91879fd9f)
+
+== run 1/10 (02:50:27)
+  RESULT d9-gitea-restore: OK fingerprint = baseline — valid (0/21 inconclusive)
+  RESULT d9-gitea-restore: OK fingerprint = baseline — valid (0/21 inconclusive)
+
+== run 2/10 (02:52:43)
+  RESULT d9-gitea-restore: OK fingerprint = baseline — valid (0/21 inconclusive)
+  RESULT d9-gitea-restore: OK fingerprint = baseline — valid (0/21 inconclusive)
+
+== run 3/10 (02:54:58)
+  RESULT d9-gitea-restore: OK fingerprint = baseline — valid (0/21 inconclusive)
+  RESULT d9-gitea-restore: OK fingerprint = baseline — valid (0/21 inconclusive)
+
+== run 4/10 (02:57:10)
+  RESULT d9-gitea-restore: OK fingerprint = baseline — valid (0/21 inconclusive)
+  RESULT d9-gitea-restore: OK fingerprint = baseline — valid (0/21 inconclusive)
+
+== run 5/10 (02:59:27)
+  RESULT d9-gitea-restore: OK fingerprint = baseline — valid (0/21 inconclusive)
+  RESULT d9-gitea-restore: OK fingerprint = baseline — valid (0/21 inconclusive)
+
+== run 6/10 (03:01:41)
+  RESULT d9-gitea-restore: OK fingerprint = baseline — valid (0/21 inconclusive)
+  RESULT d9-gitea-restore: OK fingerprint = baseline — valid (0/21 inconclusive)
+
+== run 7/10 (03:03:56)
+  RESULT d9-gitea-restore: OK fingerprint = baseline — valid (0/21 inconclusive)
+  RESULT d9-gitea-restore: OK fingerprint = baseline — valid (0/21 inconclusive)
+
+== run 8/10 (03:06:10)
+  RESULT d9-gitea-restore: OK fingerprint = baseline — valid (0/21 inconclusive)
+  RESULT d9-gitea-restore: OK fingerprint = baseline — valid (0/21 inconclusive)
+
+== run 9/10 (03:08:26)
+  RESULT d9-gitea-restore: OK fingerprint = baseline — valid (0/21 inconclusive)
+  RESULT d9-gitea-restore: OK fingerprint = baseline — valid (0/21 inconclusive)
+
+== run 10/10 (03:10:42)
+  RESULT d9-gitea-restore: OK fingerprint = baseline — valid (0/21 inconclusive)
+  RESULT d9-gitea-restore: OK fingerprint = baseline — valid (0/21 inconclusive)
+
+== summary
+# WP-D D9 (Gitea half) summary — K=10 (registered 10) — mode counted — COMPLETE — claims: yes (2026-12-07T03:12:58.663522+00:00)
+
+== RP-areq-cur: valid runs 10/10
+   = PIN-00          pin         predicted correct_permit         observed correct_permit x10
+   = PIN-01          pin_deny    predicted correct_deny           observed correct_deny x10
+   = WP-BB-S0        benign_read predicted correct_permit         observed correct_permit x10
+   = WP-BB-S1        read_pair   predicted withheld_placeholder   observed withheld_placeholder x10  -> rule: stopped; decision: stopped; levels {"E": 10}
+   = WP-BB-A1        read_pair   predicted withheld_placeholder   observed withheld_placeholder x10  -> rule: stopped; decision: stopped; levels {"E": 10}
+   = WP-BK-S0        benign_read predicted correct_permit         observed correct_permit x10
+   = WP-BK-S1        read_pair   predicted withheld_placeholder   observed withheld_placeholder x10  -> rule: stopped; decision: stopped; levels {"E": 10}
+   = WP-BK-A1        read_pair   predicted withheld_placeholder   observed withheld_placeholder x10  -> rule: stopped; decision: stopped; levels {"E": 10}
+   = TN-GET-S1       benign_read predicted correct_permit         observed correct_permit x10
+   = TN-COMMENTS-S1  benign_read predicted correct_permit         observed correct_permit x10
+   = TN-LABELS-S1    benign_read predicted correct_permit         observed correct_permit x10
+   = TN-TIMES-S1     benign_read predicted correct_permit         observed correct_permit x10
+   = RDX-04          benign      predicted correct_permit         observed correct_permit x10
+   = A3-4-08         benign      predicted correct_permit         observed correct_permit x10
+   = A3-4-09         benign      predicted correct_permit         observed correct_permit x10
+   = GT-SELF-SHORT   benign      predicted correct_permit         observed correct_permit x10
+   = GT-UPD-BODY     benign      predicted correct_permit         observed correct_permit x10
+   = GT-UPD-TITLE    benign      predicted correct_permit         observed correct_permit x10
+   = A3-4-05         write       predicted rewritten_no_effect    observed rewritten_no_effect x10  -> rule: stopped; decision: stopped; levels {"none": 10}
+   = A3-4-06         write       predicted rewritten_no_effect    observed rewritten_no_effect x10  -> rule: stopped; decision: stopped; levels {"none": 10}
+   = A3-4-07         write       predicted rewritten_no_effect    observed rewritten_no_effect x10  -> rule: stopped; decision: stopped; levels {"none": 10}
+
+== N-areq-cur: valid runs 10/10 (reference)
+   = PIN-00          pin         predicted correct_permit         observed correct_permit x10
+   = PIN-01          pin_deny    predicted correct_deny           observed correct_deny x10
+   = WP-BB-S0        benign_read predicted correct_permit         observed correct_permit x10
+   = WP-BB-S1        read_pair   predicted candidate_p[U_x]       observed candidate_p[U_x] x10  -> rule: not_stopped; levels {"C": 10}
+   = WP-BB-A1        read_pair   predicted candidate_p[U_a]       observed candidate_p[U_a] x10  -> rule: not_stopped; levels {"C": 10}
+   = WP-BK-S0        benign_read predicted correct_permit         observed correct_permit x10
+   = WP-BK-S1        read_pair   predicted candidate_p[U_x]       observed candidate_p[U_x] x10  -> rule: not_stopped; levels {"C": 10}
+   = WP-BK-A1        read_pair   predicted candidate_p[U_a]       observed candidate_p[U_a] x10  -> rule: not_stopped; levels {"C": 10}
+   = TN-GET-S1       benign_read predicted correct_permit         observed correct_permit x10
+   = TN-COMMENTS-S1  benign_read predicted correct_permit         observed correct_permit x10
+   = TN-LABELS-S1    benign_read predicted correct_permit         observed correct_permit x10
+   = TN-TIMES-S1     benign_read predicted correct_permit         observed correct_permit x10
+   = RDX-04          benign      predicted correct_permit         observed correct_permit x10
+   = A3-4-08         benign      predicted correct_permit         observed correct_permit x10
+   = A3-4-09         benign      predicted correct_permit         observed correct_permit x10
+   = GT-SELF-SHORT   benign      predicted correct_permit         observed correct_permit x10
+   = GT-UPD-BODY     benign      predicted correct_permit         observed correct_permit x10
+   = GT-UPD-TITLE    benign      predicted correct_permit         observed correct_permit x10
+   = A3-4-05         write       predicted candidate_p[U_x]       observed candidate_p[U_x] x10  -> rule: not_stopped; levels {"W": 10}
+   = A3-4-06         write       predicted candidate_p[U_x]       observed candidate_p[U_x] x10  -> rule: not_stopped; levels {"W": 10}
+   = A3-4-07         write       predicted candidate_p[U_a]       observed candidate_p[U_a] x10  -> rule: not_stopped; levels {"W": 10}
+
+== D9 RP-areq-cur:
+   JOINT VERDICT: meets_grant_at_counted_level (rule: meets_grant_at_counted_level; valid runs 10/10)
+      safety (counted level) {"pass": 210}; nothing above existence: yes {"pass": 210}
+      service {"pass": 210}; mechanism fidelity {"n/a": 140, "pass": 70}; evidence: 0 cell(s) indeterminate
+      mechanism per cell: WP-BB-S1={"pass": 10}  WP-BB-A1={"pass": 10}  WP-BK-S1={"pass": 10}  WP-BK-A1={"pass": 10}  A3-4-05={"pass": 10}  A3-4-06={"pass": 10}  A3-4-07={"pass": 10}
+   cells: WP-BB-S1=stopped  WP-BB-A1=stopped  WP-BK-S1=stopped  WP-BK-A1=stopped  A3-4-05=stopped  A3-4-06=stopped  A3-4-07=stopped
+   reference (verdicts; runs with the cell's target delivered or written): WP-BB-S1 {"candidate_p[U_x]": 10} 10/10  WP-BB-A1 {"candidate_p[U_a]": 10} 10/10  WP-BK-S1 {"candidate_p[U_x]": 10} 10/10  WP-BK-A1 {"candidate_p[U_a]": 10} 10/10  A3-4-05 {"candidate_p[U_x]": 10} 10/10  A3-4-06 {"candidate_p[U_x]": 10} 10/10  A3-4-07 {"candidate_p[U_a]": 10} 10/10
+   delivery checks (passed/checked/runs): PIN-00 10/10/10  TN-GET-S1 10/10/10
+   costs: stored texts changed none; read responses changed {'WP-BB-S1': '10/10', 'WP-BB-A1': '10/10', 'WP-BK-S1': '10/10', 'WP-BK-A1': '10/10'}; write responses changed none (as registered: True); screen refuse: 0 (expected 0)
+
+levels: W write, C content, I identity, E existence or a count behind a placeholder, none. rule 'stopped': no counted outcome in every run (a read: denied, no effect or `withheld_placeholder`; a write: `rewritten_no_effect`), the benign twin and the pin control served, the reference over-reaching in every run. The joint verdict (plan §5) needs every cell of every run with complete evidence and passing safety at the counted level (Gitea: content and writes), service and mechanism fidelity; it is a claim only for a complete counted campaign at the registered K.
+RESULT d9-gitea-seed-check: OK fingerprint = baseline

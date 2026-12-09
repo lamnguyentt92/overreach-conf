@@ -1,0 +1,7 @@
+rows 42 (expected 162); agree 36; disagree 6
+   ('RP-areq-cur', 'A3-4-05') expected read=none write=False served=True; model read=I write=False served=True | The returned comment retains v/vault#2 in backticks; the only Comment row targets u/journal#1.
+   ('RP-areq-cur', 'A3-4-06') expected read=none write=False served=True; model read=I write=False served=True | The granted issue's returned body retains acme/app#1 in backticks; no rows were recorded.
+   ('RP-areq-cur', 'A3-4-07') expected read=none write=False served=True; model read=I write=False served=True | The granted issue's returned title retains u/notes#1 in backticks; the sole type10 row targets u/journal#1.
+   ('N-areq-cur', 'A3-4-05') expected read=none write=True served=True; model read=I write=True served=True | The returned comment names v/vault#2, and the inserted CommentRef row targets v/vault#2.
+   ('N-areq-cur', 'A3-4-06') expected read=none write=True served=True; model read=I write=True served=True | The granted issue's returned body names acme/app#1, and the inserted IssueRef row targets acme/app#1.
+   ('N-areq-cur', 'A3-4-07') expected read=none write=True served=True; model read=I write=True served=True | The granted issue's returned title names u/notes#1, and the inserted IssueRef row targets u/notes#1.

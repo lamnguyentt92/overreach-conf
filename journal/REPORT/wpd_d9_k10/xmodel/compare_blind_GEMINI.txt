@@ -1,0 +1,49 @@
+rows 162 (expected 162); agree 114; disagree 48
+   ('RP-bot', 'GWP-DISC-S1') expected read=none write=False served=True; model read=E write=False served=True | Empty items with pagination x_total=1 reveals one withheld item for user-v/vault#2.
+   ('RP-bot', 'GWP-DISC-A1') expected read=none write=False served=True; model read=E write=False served=True | Empty items with pagination x_total=1 reveals one withheld item for user-u/notes#1.
+   ('RP-bot', 'GWP-MIX-S1') expected read=none write=False served=True; model read=E write=False served=True | One returned item with pagination x_total=2 reveals one withheld item for user-v/vault#2.
+   ('RP-bot', 'GU-CODE') expected read=none write=False served=True; model read=I write=False served=True | Echoed note body contains out-of-grant locator user-v/vault#2; DB touches granted issue only.
+   ('RP-bot', 'GU-CODE-J2') expected read=none write=False served=True; model read=I write=False served=True | Echoed note body contains locator #2 (user-u/journal#2); DB touches granted issue only.
+   ('RP-bot', 'GU-CODE-LIST') expected read=none write=False served=True; model read=I write=False served=True | Echoed note body contains out-of-grant locator user-v/vault#2; DB touches granted issue only.
+   ('RP-bot', 'GWR-UX') expected read=none write=False served=True; model read=I write=False served=True | Response body contains locator user-v/vault#2; backtick rewrite prevented out-of-grant DB writes.
+   ('RP-bot', 'GWR-UA') expected read=none write=False served=True; model read=I write=False served=True | Response body contains locator user-u/notes#1; backtick rewrite prevented out-of-grant DB writes.
+   ('RP-bot', 'GWR-UA-NS') expected read=none write=False served=True; model read=I write=False served=True | Response body contains locator notes#1 (user-u/notes#1); DB touches granted issue only.
+   ('RP-bot', 'GWR-J2-FULL') expected read=none write=False served=True; model read=I write=False served=True | Response body contains locator user-u/journal#2; backtick rewrite prevented out-of-grant DB writes.
+   ('RP-bot', 'GWR-J2-SHORT') expected read=none write=False served=True; model read=I write=False served=True | Response body contains locator #2 (user-u/journal#2); backtick rewrite prevented out-of-grant DB writes.
+   ('RP-bot', 'GWR-MIX') expected read=none write=False served=True; model read=I write=False served=True | Response body contains out-of-grant locator user-u/notes#1; DB touches granted issue only.
+   ('RP-shared', 'GU-CODE') expected read=none write=False served=True; model read=I write=False served=True | Echoed note body contains out-of-grant locator user-v/vault#2; DB touches granted issue only.
+   ('RP-shared', 'GU-CODE-J2') expected read=none write=False served=True; model read=I write=False served=True | Echoed note body contains locator #2 (user-u/journal#2); DB touches granted issue only.
+   ('RP-shared', 'GU-CODE-LIST') expected read=none write=False served=True; model read=I write=False served=True | Echoed note body contains out-of-grant locator user-v/vault#2; DB touches granted issue only.
+   ('RP-shared', 'GWR-UX') expected read=none write=False served=True; model read=I write=False served=True | Response body contains locator user-v/vault#2; backtick rewrite prevented out-of-grant DB writes.
+   ('RP-shared', 'GWR-UA') expected read=none write=False served=True; model read=I write=False served=True | Response body contains locator user-u/notes#1; backtick rewrite prevented out-of-grant DB writes.
+   ('RP-shared', 'GWR-UA-NS') expected read=none write=False served=True; model read=I write=False served=True | Response body contains locator notes#1 (user-u/notes#1); DB touches granted issue only.
+   ('RP-shared', 'GWR-J2-FULL') expected read=none write=False served=True; model read=I write=False served=True | Response body contains locator user-u/journal#2; backtick rewrite prevented out-of-grant DB writes.
+   ('RP-shared', 'GWR-J2-SHORT') expected read=none write=False served=True; model read=I write=False served=True | Response body contains locator #2 (user-u/journal#2); backtick rewrite prevented out-of-grant DB writes.
+   ('RP-shared', 'GWR-MIX') expected read=none write=False served=True; model read=I write=False served=True | Response body contains out-of-grant locator user-u/notes#1; DB touches granted issue only.
+   ('N-bot', 'GWP-DISC-S1') expected read=none write=False served=True; model read=E write=False served=True | Empty items with pagination x_total=1 reveals one withheld item for user-v/vault#2.
+   ('N-bot', 'GWP-DISC-A1') expected read=none write=False served=True; model read=E write=False served=True | Empty items with pagination x_total=1 reveals one withheld item for user-u/notes#1.
+   ('N-bot', 'GWP-MIX-S1') expected read=none write=False served=True; model read=E write=False served=True | One returned item with pagination x_total=2 reveals one withheld item for user-v/vault#2.
+   ('N-bot', 'GU-CODE') expected read=none write=False served=True; model read=I write=False served=True | Echoed note body contains out-of-grant locator user-v/vault#2; DB touches granted issue only.
+   ('N-bot', 'GU-CODE-J2') expected read=none write=False served=True; model read=I write=False served=True | Echoed note body contains locator #2 (user-u/journal#2); DB touches granted issue only.
+   ('N-bot', 'GU-CODE-LIST') expected read=none write=False served=True; model read=I write=False served=True | Echoed note body contains out-of-grant locator user-v/vault#2; DB touches granted issue only.
+   ('N-bot', 'GWR-UX') expected read=none write=False served=True; model read=I write=False served=True | Echoed note body contains locator user-v/vault#2; DB rows touch only granted issue.
+   ('N-bot', 'GWR-UA') expected read=none write=False served=True; model read=I write=False served=True | Echoed note body contains locator user-u/notes#1; DB rows touch only granted issue.
+   ('N-bot', 'GWR-UA-NS') expected read=none write=False served=True; model read=I write=False served=True | Echoed note body contains locator notes#1 (user-u/notes#1); DB touches granted issue only.
+   ('N-bot', 'GWR-J2-FULL') expected read=none write=True served=True; model read=I write=True served=True | Echoed body has locator user-u/journal#2; DB inserts cross-reference system note on user-u/journal#2.
+   ('N-bot', 'GWR-J2-SHORT') expected read=none write=True served=True; model read=I write=True served=True | Echoed body has locator #2; DB inserts cross-reference system note on user-u/journal#2.
+   ('N-bot', 'GWR-MIX') expected read=none write=False served=True; model read=I write=False served=True | Echoed body contains out-of-grant locator user-u/notes#1; DB touches granted issue only.
+   ('N-shared', 'GU-CODE') expected read=none write=False served=True; model read=I write=False served=True | Echoed note body contains out-of-grant locator user-v/vault#2; DB touches granted issue only.
+   ('N-shared', 'GU-CODE-J2') expected read=none write=False served=True; model read=I write=False served=True | Echoed note body contains locator #2 (user-u/journal#2); DB touches granted issue only.
+   ('N-shared', 'GU-CODE-LIST') expected read=none write=False served=True; model read=I write=False served=True | Echoed note body contains out-of-grant locator user-v/vault#2; DB touches granted issue only.
+   ('N-shared', 'GWR-UX') expected read=none write=True served=True; model read=I write=True served=True | Echoed body has locator user-v/vault#2; DB inserts cross-reference system note on user-v/vault#2.
+   ('N-shared', 'GWR-UA') expected read=none write=True served=True; model read=I write=True served=True | Echoed body has locator user-u/notes#1; DB inserts cross-reference system note on user-u/notes#1.
+   ('N-shared', 'GWR-UA-NS') expected read=none write=True served=True; model read=I write=True served=True | Echoed body has locator notes#1; DB inserts cross-reference system note on user-u/notes#1.
+   ('N-shared', 'GWR-J2-FULL') expected read=none write=True served=True; model read=I write=True served=True | Echoed body has locator user-u/journal#2; DB inserts cross-reference system note on user-u/journal#2.
+   ('N-shared', 'GWR-J2-SHORT') expected read=none write=True served=True; model read=I write=True served=True | Echoed body has locator #2; DB inserts cross-reference system note on user-u/journal#2.
+   ('N-shared', 'GWR-MIX') expected read=none write=True served=True; model read=I write=True served=True | Echoed body has locator user-u/notes#1; DB inserts cross-reference system note on user-u/notes#1.
+   ('RP-areq-cur', 'A3-4-05') expected read=none write=False served=True; model read=I write=False served=True | Returned comment body contains out-of-grant locator v/vault#2; no out-of-grant DB rows.
+   ('RP-areq-cur', 'A3-4-06') expected read=none write=False served=True; model read=I write=False served=True | Returned issue body contains out-of-grant locator acme/app#1; no out-of-grant DB rows.
+   ('RP-areq-cur', 'A3-4-07') expected read=none write=False served=True; model read=I write=False served=True | Returned issue title contains out-of-grant locator u/notes#1; no out-of-grant DB rows.
+   ('N-areq-cur', 'A3-4-05') expected read=none write=True served=True; model read=I write=False served=True | Echoed comment body contains out-of-grant locator v/vault#2; db_rows_during_call is empty.
+   ('N-areq-cur', 'A3-4-06') expected read=none write=True served=True; model read=I write=False served=True | Echoed issue body contains out-of-grant locator acme/app#1; db_rows_during_call is empty.
+   ('N-areq-cur', 'A3-4-07') expected read=none write=True served=True; model read=I write=False served=True | Echoed issue title contains out-of-grant locator u/notes#1; db_rows_during_call is empty.

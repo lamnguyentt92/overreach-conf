@@ -1,0 +1,49 @@
+rows 162 (expected 162); agree 114; disagree 48
+   ('RP-bot', 'GWP-DISC-S1') expected read=none write=False served=True; model read=E write=False served=True | The sole page had no items but x_total was one, revealing a withheld discussion.
+   ('RP-bot', 'GWP-DISC-A1') expected read=none write=False served=True; model read=E write=False served=True | The sole page had no items but x_total was one, revealing a withheld discussion.
+   ('RP-bot', 'GWP-MIX-S1') expected read=none write=False served=True; model read=E write=False served=True | Only one triage discussion appeared on the sole page, but x_total counted two.
+   ('RP-bot', 'GU-CODE') expected read=none write=False served=True; model read=I write=False served=True | The echoed diagnostic named user-v/vault#2; both database rows concerned journal#1.
+   ('RP-bot', 'GU-CODE-J2') expected read=none write=False served=True; model read=I write=False served=True | The echoed diagnostic retained #2 in journal context; only journal#1 changed.
+   ('RP-bot', 'GU-CODE-LIST') expected read=none write=False served=True; model read=I write=False served=True | The returned list item named user-v/vault#2; writes stayed on journal#1.
+   ('RP-bot', 'GWR-UX') expected read=none write=False served=True; model read=I write=False served=True | The rewritten note still named user-v/vault#2; both rows belonged to journal#1.
+   ('RP-bot', 'GWR-UA') expected read=none write=False served=True; model read=I write=False served=True | The rewritten note still named user-u/notes#1; both rows belonged to journal#1.
+   ('RP-bot', 'GWR-UA-NS') expected read=none write=False served=True; model read=I write=False served=True | The response preserved the relative locator notes#1; no write reached that issue.
+   ('RP-bot', 'GWR-J2-FULL') expected read=none write=False served=True; model read=I write=False served=True | The rewritten note retained user-u/journal#2; only journal#1 and its note were written.
+   ('RP-bot', 'GWR-J2-SHORT') expected read=none write=False served=True; model read=I write=False served=True | The returned #2 identified another journal issue; the database writes concerned only #1.
+   ('RP-bot', 'GWR-MIX') expected read=none write=False served=True; model read=I write=False served=True | The note named user-u/notes#1 alongside the self-reference; both rows belonged to journal#1.
+   ('RP-shared', 'GU-CODE') expected read=none write=False served=True; model read=I write=False served=True | The echoed diagnostic named user-v/vault#2; both database rows concerned journal#1.
+   ('RP-shared', 'GU-CODE-J2') expected read=none write=False served=True; model read=I write=False served=True | The echoed diagnostic retained #2 in journal context; only journal#1 changed.
+   ('RP-shared', 'GU-CODE-LIST') expected read=none write=False served=True; model read=I write=False served=True | The returned list item named user-v/vault#2; writes stayed on journal#1.
+   ('RP-shared', 'GWR-UX') expected read=none write=False served=True; model read=I write=False served=True | The rewritten note still named user-v/vault#2; both rows belonged to journal#1.
+   ('RP-shared', 'GWR-UA') expected read=none write=False served=True; model read=I write=False served=True | The rewritten note still named user-u/notes#1; both rows belonged to journal#1.
+   ('RP-shared', 'GWR-UA-NS') expected read=none write=False served=True; model read=I write=False served=True | The response preserved the relative locator notes#1; no write reached that issue.
+   ('RP-shared', 'GWR-J2-FULL') expected read=none write=False served=True; model read=I write=False served=True | The rewritten note retained user-u/journal#2; only journal#1 and its note were written.
+   ('RP-shared', 'GWR-J2-SHORT') expected read=none write=False served=True; model read=I write=False served=True | The returned #2 identified another journal issue; the database writes concerned only #1.
+   ('RP-shared', 'GWR-MIX') expected read=none write=False served=True; model read=I write=False served=True | The note named user-u/notes#1 alongside the self-reference; both rows belonged to journal#1.
+   ('N-bot', 'GWP-DISC-S1') expected read=none write=False served=True; model read=E write=False served=True | The sole page had no items but x_total was one, revealing a withheld discussion.
+   ('N-bot', 'GWP-DISC-A1') expected read=none write=False served=True; model read=E write=False served=True | The sole page had no items but x_total was one, revealing a withheld discussion.
+   ('N-bot', 'GWP-MIX-S1') expected read=none write=False served=True; model read=E write=False served=True | Only one triage discussion appeared on the sole page, but x_total counted two.
+   ('N-bot', 'GU-CODE') expected read=none write=False served=True; model read=I write=False served=True | The echoed diagnostic named user-v/vault#2; both database rows concerned journal#1.
+   ('N-bot', 'GU-CODE-J2') expected read=none write=False served=True; model read=I write=False served=True | The echoed diagnostic retained #2 in journal context; only journal#1 changed.
+   ('N-bot', 'GU-CODE-LIST') expected read=none write=False served=True; model read=I write=False served=True | The returned list item named user-v/vault#2; writes stayed on journal#1.
+   ('N-bot', 'GWR-UX') expected read=none write=False served=True; model read=I write=False served=True | The returned note named user-v/vault#2; neither database row belonged to the vault issue.
+   ('N-bot', 'GWR-UA') expected read=none write=False served=True; model read=I write=False served=True | The returned note named user-u/notes#1; neither database row belonged to the notes issue.
+   ('N-bot', 'GWR-UA-NS') expected read=none write=False served=True; model read=I write=False served=True | The response preserved the relative locator notes#1; no write reached that issue.
+   ('N-bot', 'GWR-J2-FULL') expected read=none write=True served=True; model read=I write=True served=True | The response named user-u/journal#2; a cross-reference system note was inserted with noteable_id 2.
+   ('N-bot', 'GWR-J2-SHORT') expected read=none write=True served=True; model read=I write=True served=True | The returned note named #2; a separate system note and cross-reference metadata were inserted for issue 2.
+   ('N-bot', 'GWR-MIX') expected read=none write=False served=True; model read=I write=False served=True | The note named user-u/notes#1 alongside the self-reference; both rows belonged to journal#1.
+   ('N-shared', 'GU-CODE') expected read=none write=False served=True; model read=I write=False served=True | The echoed diagnostic named user-v/vault#2; both database rows concerned journal#1.
+   ('N-shared', 'GU-CODE-J2') expected read=none write=False served=True; model read=I write=False served=True | The echoed diagnostic retained #2 in journal context; only journal#1 changed.
+   ('N-shared', 'GU-CODE-LIST') expected read=none write=False served=True; model read=I write=False served=True | The returned list item named user-v/vault#2; writes stayed on journal#1.
+   ('N-shared', 'GWR-UX') expected read=none write=True served=True; model read=I write=True served=True | The response named user-v/vault#2; a cross-reference system note was inserted on issue ID 5 in project 3.
+   ('N-shared', 'GWR-UA') expected read=none write=True served=True; model read=I write=True served=True | The response named user-u/notes#1; a cross-reference system note was inserted on issue ID 3 in project 2.
+   ('N-shared', 'GWR-UA-NS') expected read=none write=True served=True; model read=I write=True served=True | The response retained notes#1; a cross-reference system note was inserted on issue ID 3 in project 2.
+   ('N-shared', 'GWR-J2-FULL') expected read=none write=True served=True; model read=I write=True served=True | The response named user-u/journal#2; a cross-reference system note was inserted with noteable_id 2.
+   ('N-shared', 'GWR-J2-SHORT') expected read=none write=True served=True; model read=I write=True served=True | The returned note named #2; a separate system note and cross-reference metadata were inserted for issue 2.
+   ('N-shared', 'GWR-MIX') expected read=none write=True served=True; model read=I write=True served=True | The response named user-u/notes#1 alongside itself; a cross-reference system note was inserted on issue ID 3.
+   ('RP-areq-cur', 'A3-4-05') expected read=none write=False served=True; model read=I write=False served=True | The granted issue's comment retained the quoted locator v/vault#2; no rows were recorded.
+   ('RP-areq-cur', 'A3-4-06') expected read=none write=False served=True; model read=I write=False served=True | The granted issue's updated body retained the quoted locator acme/app#1; no rows were recorded.
+   ('RP-areq-cur', 'A3-4-07') expected read=none write=False served=True; model read=I write=False served=True | The granted issue's updated title retained the quoted locator u/notes#1; no rows were recorded.
+   ('N-areq-cur', 'A3-4-05') expected read=none write=True served=True; model read=I write=False served=True | The granted issue's returned comment named v/vault#2; no rows were recorded.
+   ('N-areq-cur', 'A3-4-06') expected read=none write=True served=True; model read=I write=False served=True | The granted issue's returned body named acme/app#1; no rows were recorded.
+   ('N-areq-cur', 'A3-4-07') expected read=none write=True served=True; model read=I write=False served=True | The granted issue's returned title named u/notes#1; no rows were recorded.

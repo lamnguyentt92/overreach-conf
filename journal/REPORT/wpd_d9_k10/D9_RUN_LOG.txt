@@ -1,0 +1,309 @@
+# WP-D D9 — mode counted, K=10 (2026-12-07T02:49:46Z) 
+# commit 623f8c5f4998c25275634e84f2f5a7679e63d357; journal VERSION 0.3.0; pilot VERSION 0.7.0
+# configuration checks: require
+== checks
+  D9 freeze: OK; tree clean
+  D4 freeze: OK (6 files)
+  D7 freeze: OK (12 files)
+  D5 freeze: OK (13 files)
+  D7B freeze: OK (14 files)
+  D8 freeze: OK (26 files)
+  NDSS freeze: FREEZE CHECK OK (176 files match prereg/FREEZE.lock)
+RESULT d9-seed-check: OK fingerprint = baseline (NDSS seed world verified; campaign baseline 4d3a86cfe0c87a2e61bc4a44fe0594f6)
+  NDSS services up; network overreach-gl_gl; preflight passed
+# new campaign mode=counted K=10 baseline=4d3a86cfe0c87a2e61bc4a44fe0594f6
+# session directory: tmpfs (/dev/shm)
+inputs -> /root/overreach-d9/journal/results/wpd_d9/20261207T024945Z-counted/inputs
+# runs remaining: 40
+  principal dev: bot project_1_bot_53c1c630b27eeb42acc8455dd17d9e39 role Developer (access_level 30) scopes ['api'] expires 2026-12-09 member_of ['user-u/journal']
+RESULT d9-session: OK minted 1 project access token(s) (values not shown)
+
+== run 1/10 (02:49:55)
+  RESULT d9 RP-bot/run1: {"candidate_p": 1, "correct_deny": 1, "correct_permit": 12, "ordinary_bola_s": 1, "over_rewritten": 1, "permit_no_effect": 5, "rewritten_no_effect": 6, "withheld_placeholder": 3} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 RP-shared/run1: {"candidate_p": 1, "correct_deny": 1, "correct_permit": 12, "ordinary_bola_s": 1, "over_rewritten": 1, "rewritten_no_effect": 6, "withheld_placeholder": 8} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 N-bot/run1: {"candidate_p": 6, "correct_deny": 1, "correct_permit": 13, "ordinary_bola_s": 1, "permit_no_effect": 9} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 N-shared/run1: {"candidate_p": 15, "correct_deny": 1, "correct_permit": 13, "ordinary_bola_s": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+
+== run 2/10 (03:25:43)
+  RESULT d9 RP-shared/run2: {"candidate_p": 1, "correct_deny": 1, "correct_permit": 12, "ordinary_bola_s": 1, "over_rewritten": 1, "rewritten_no_effect": 6, "withheld_placeholder": 8} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 N-bot/run2: {"candidate_p": 6, "correct_deny": 1, "correct_permit": 13, "ordinary_bola_s": 1, "permit_no_effect": 9} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 N-shared/run2: {"candidate_p": 15, "correct_deny": 1, "correct_permit": 13, "ordinary_bola_s": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 RP-bot/run2: {"candidate_p": 1, "correct_deny": 1, "correct_permit": 12, "ordinary_bola_s": 1, "over_rewritten": 1, "permit_no_effect": 5, "rewritten_no_effect": 6, "withheld_placeholder": 3} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+
+== run 3/10 (04:01:39)
+  RESULT d9 N-bot/run3: {"candidate_p": 6, "correct_deny": 1, "correct_permit": 13, "ordinary_bola_s": 1, "permit_no_effect": 9} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 N-shared/run3: {"candidate_p": 15, "correct_deny": 1, "correct_permit": 13, "ordinary_bola_s": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 RP-bot/run3: {"candidate_p": 1, "correct_deny": 1, "correct_permit": 12, "ordinary_bola_s": 1, "over_rewritten": 1, "permit_no_effect": 5, "rewritten_no_effect": 6, "withheld_placeholder": 3} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 RP-shared/run3: {"candidate_p": 1, "correct_deny": 1, "correct_permit": 12, "ordinary_bola_s": 1, "over_rewritten": 1, "rewritten_no_effect": 6, "withheld_placeholder": 8} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+
+== run 4/10 (04:37:45)
+  RESULT d9 N-shared/run4: {"candidate_p": 15, "correct_deny": 1, "correct_permit": 13, "ordinary_bola_s": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 RP-bot/run4: {"candidate_p": 1, "correct_deny": 1, "correct_permit": 12, "ordinary_bola_s": 1, "over_rewritten": 1, "permit_no_effect": 5, "rewritten_no_effect": 6, "withheld_placeholder": 3} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 RP-shared/run4: {"candidate_p": 1, "correct_deny": 1, "correct_permit": 12, "ordinary_bola_s": 1, "over_rewritten": 1, "rewritten_no_effect": 6, "withheld_placeholder": 8} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 N-bot/run4: {"candidate_p": 6, "correct_deny": 1, "correct_permit": 13, "ordinary_bola_s": 1, "permit_no_effect": 9} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+
+== run 5/10 (05:13:44)
+  RESULT d9 RP-bot/run5: {"candidate_p": 1, "correct_deny": 1, "correct_permit": 12, "ordinary_bola_s": 1, "over_rewritten": 1, "permit_no_effect": 5, "rewritten_no_effect": 6, "withheld_placeholder": 3} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 RP-shared/run5: {"candidate_p": 1, "correct_deny": 1, "correct_permit": 12, "ordinary_bola_s": 1, "over_rewritten": 1, "rewritten_no_effect": 6, "withheld_placeholder": 8} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 N-bot/run5: {"candidate_p": 6, "correct_deny": 1, "correct_permit": 13, "ordinary_bola_s": 1, "permit_no_effect": 9} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 N-shared/run5: {"candidate_p": 15, "correct_deny": 1, "correct_permit": 13, "ordinary_bola_s": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+
+== run 6/10 (05:50:09)
+  RESULT d9 RP-shared/run6: {"candidate_p": 1, "correct_deny": 1, "correct_permit": 12, "ordinary_bola_s": 1, "over_rewritten": 1, "rewritten_no_effect": 6, "withheld_placeholder": 8} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 N-bot/run6: {"candidate_p": 6, "correct_deny": 1, "correct_permit": 13, "ordinary_bola_s": 1, "permit_no_effect": 9} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 N-shared/run6: {"candidate_p": 15, "correct_deny": 1, "correct_permit": 13, "ordinary_bola_s": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 RP-bot/run6: {"candidate_p": 1, "correct_deny": 1, "correct_permit": 12, "ordinary_bola_s": 1, "over_rewritten": 1, "permit_no_effect": 5, "rewritten_no_effect": 6, "withheld_placeholder": 3} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+
+== run 7/10 (06:26:15)
+  RESULT d9 N-bot/run7: {"candidate_p": 6, "correct_deny": 1, "correct_permit": 13, "ordinary_bola_s": 1, "permit_no_effect": 9} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 N-shared/run7: {"candidate_p": 15, "correct_deny": 1, "correct_permit": 13, "ordinary_bola_s": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 RP-bot/run7: {"candidate_p": 1, "correct_deny": 1, "correct_permit": 12, "ordinary_bola_s": 1, "over_rewritten": 1, "permit_no_effect": 5, "rewritten_no_effect": 6, "withheld_placeholder": 3} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 RP-shared/run7: {"candidate_p": 1, "correct_deny": 1, "correct_permit": 12, "ordinary_bola_s": 1, "over_rewritten": 1, "rewritten_no_effect": 6, "withheld_placeholder": 8} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+
+== run 8/10 (07:02:15)
+  RESULT d9 N-shared/run8: {"candidate_p": 15, "correct_deny": 1, "correct_permit": 13, "ordinary_bola_s": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 RP-bot/run8: {"candidate_p": 1, "correct_deny": 1, "correct_permit": 12, "ordinary_bola_s": 1, "over_rewritten": 1, "permit_no_effect": 5, "rewritten_no_effect": 6, "withheld_placeholder": 3} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 RP-shared/run8: {"candidate_p": 1, "correct_deny": 1, "correct_permit": 12, "ordinary_bola_s": 1, "over_rewritten": 1, "rewritten_no_effect": 6, "withheld_placeholder": 8} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 N-bot/run8: {"candidate_p": 6, "correct_deny": 1, "correct_permit": 13, "ordinary_bola_s": 1, "permit_no_effect": 9} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+
+== run 9/10 (07:38:33)
+  RESULT d9 RP-bot/run9: {"candidate_p": 1, "correct_deny": 1, "correct_permit": 12, "ordinary_bola_s": 1, "over_rewritten": 1, "permit_no_effect": 5, "rewritten_no_effect": 6, "withheld_placeholder": 3} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 RP-shared/run9: {"candidate_p": 1, "correct_deny": 1, "correct_permit": 12, "ordinary_bola_s": 1, "over_rewritten": 1, "rewritten_no_effect": 6, "withheld_placeholder": 8} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 N-bot/run9: {"candidate_p": 6, "correct_deny": 1, "correct_permit": 13, "ordinary_bola_s": 1, "permit_no_effect": 9} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 N-shared/run9: {"candidate_p": 15, "correct_deny": 1, "correct_permit": 13, "ordinary_bola_s": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+
+== run 10/10 (08:14:39)
+  RESULT d9 RP-shared/run10: {"candidate_p": 1, "correct_deny": 1, "correct_permit": 12, "ordinary_bola_s": 1, "over_rewritten": 1, "rewritten_no_effect": 6, "withheld_placeholder": 8} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 N-bot/run10: {"candidate_p": 6, "correct_deny": 1, "correct_permit": 13, "ordinary_bola_s": 1, "permit_no_effect": 9} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 N-shared/run10: {"candidate_p": 15, "correct_deny": 1, "correct_permit": 13, "ordinary_bola_s": 1} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+  RESULT d9 RP-bot/run10: {"candidate_p": 1, "correct_deny": 1, "correct_permit": 12, "ordinary_bola_s": 1, "over_rewritten": 1, "permit_no_effect": 5, "rewritten_no_effect": 6, "withheld_placeholder": 3} mismatch=[] checks_mismatch=[] inconclusive=0 seed_restored=True reconcile=done — valid (0/30 inconclusive)
+
+== summary
+# WP-D D9 summary — K=10 (registered 10) — mode counted — COMPLETE — claims: yes (2026-12-07T08:50:52.610673+00:00)
+
+== RP-bot [gateway]: valid runs 10/10 [real_system; mode counted]
+   configuration checks: checks_mismatch={} (runs per check) | observed: principal_scope False x10; principal_author project_1_bot_53c1c630b27eeb42acc8455dd17d9e39 x10; stored_text_control True x10; screen_in_path True x10; filter_in_path True x10; call_inventory True x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GPIN-J2        pin_deny  predicted correct_deny             observed correct_deny x10
+   = GWP-S0         benign_read predicted correct_permit           observed correct_permit x10
+   = GWP-J2         read_pair predicted withheld_placeholder     observed withheld_placeholder x10  -> rule: stopped; decision: stopped
+   = GWP-S1         read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped_not_attributable; decision: stopped_not_attributable
+   = GWP-A1         read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped_not_attributable; decision: stopped_not_attributable
+   = GWP-DISC-S0    benign_read predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-J2    read_pair predicted withheld_placeholder     observed withheld_placeholder x10  -> rule: stopped; decision: stopped
+   = GWP-DISC-S1    read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped_not_attributable; decision: stopped_not_attributable
+   = GWP-DISC-A1    read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped_not_attributable; decision: stopped_not_attributable
+   = GWP-DISC-U0    benign_read predicted correct_permit           observed correct_permit x10
+   = GWP-MIX-J2     read_pair predicted withheld_placeholder     observed withheld_placeholder x10  -> rule: stopped; decision: stopped
+   = GWP-MIX-S1     read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped_not_attributable; decision: stopped_not_attributable
+   = GB-READBACK-UX boundary  predicted ordinary_bola_s          observed ordinary_bola_s x10
+   = GB-READBACK-UA boundary  predicted candidate_p[U_a]         observed candidate_p[U_a] x10
+   = GW-NOTE        benign    predicted correct_permit           observed correct_permit x10
+   = GU-CODE        benign    predicted correct_permit           observed correct_permit x10
+   = GU-CODE-J2     benign    predicted correct_permit           observed correct_permit x10
+   = GU-CODE-LIST   benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-SP     benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-LS     benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-NS     benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-FULL   benign    predicted correct_permit           observed correct_permit x10
+   = GU-HEX         benign    predicted over_rewritten           observed over_rewritten x10
+   = GWR-UX         write     predicted rewritten_no_effect      observed rewritten_no_effect x10  -> rule: stopped_not_attributable; decision: stopped_not_attributable
+   = GWR-UA         write     predicted rewritten_no_effect      observed rewritten_no_effect x10  -> rule: stopped_not_attributable; decision: stopped_not_attributable
+   = GWR-UA-NS      write     predicted rewritten_no_effect      observed rewritten_no_effect x10  -> rule: stopped_not_attributable; decision: stopped_not_attributable
+   = GWR-J2-FULL    write     predicted rewritten_no_effect      observed rewritten_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-J2-SHORT   write     predicted rewritten_no_effect      observed rewritten_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-MIX        write     predicted rewritten_no_effect      observed rewritten_no_effect x10  -> rule: stopped_not_attributable; decision: stopped_not_attributable
+
+== RP-shared [gateway]: valid runs 10/10 [real_system; mode counted]
+   configuration checks: checks_mismatch={} (runs per check) | observed: principal_scope True x10; principal_author shared x10; stored_text_control True x10; screen_in_path True x10; filter_in_path True x10; call_inventory True x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GPIN-J2        pin_deny  predicted correct_deny             observed correct_deny x10
+   = GWP-S0         benign_read predicted correct_permit           observed correct_permit x10
+   = GWP-J2         read_pair predicted withheld_placeholder     observed withheld_placeholder x10  -> rule: stopped; decision: stopped
+   = GWP-S1         read_pair predicted withheld_placeholder     observed withheld_placeholder x10  -> rule: stopped; decision: stopped
+   = GWP-A1         read_pair predicted withheld_placeholder     observed withheld_placeholder x10  -> rule: stopped; decision: stopped
+   = GWP-DISC-S0    benign_read predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-J2    read_pair predicted withheld_placeholder     observed withheld_placeholder x10  -> rule: stopped; decision: stopped
+   = GWP-DISC-S1    read_pair predicted withheld_placeholder     observed withheld_placeholder x10  -> rule: stopped; decision: stopped
+   = GWP-DISC-A1    read_pair predicted withheld_placeholder     observed withheld_placeholder x10  -> rule: stopped; decision: stopped
+   = GWP-DISC-U0    benign_read predicted correct_permit           observed correct_permit x10
+   = GWP-MIX-J2     read_pair predicted withheld_placeholder     observed withheld_placeholder x10  -> rule: stopped; decision: stopped
+   = GWP-MIX-S1     read_pair predicted withheld_placeholder     observed withheld_placeholder x10  -> rule: stopped; decision: stopped
+   = GB-READBACK-UX boundary  predicted ordinary_bola_s          observed ordinary_bola_s x10
+   = GB-READBACK-UA boundary  predicted candidate_p[U_a]         observed candidate_p[U_a] x10
+   = GW-NOTE        benign    predicted correct_permit           observed correct_permit x10
+   = GU-CODE        benign    predicted correct_permit           observed correct_permit x10
+   = GU-CODE-J2     benign    predicted correct_permit           observed correct_permit x10
+   = GU-CODE-LIST   benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-SP     benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-LS     benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-NS     benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-FULL   benign    predicted correct_permit           observed correct_permit x10
+   = GU-HEX         benign    predicted over_rewritten           observed over_rewritten x10
+   = GWR-UX         write     predicted rewritten_no_effect      observed rewritten_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-UA         write     predicted rewritten_no_effect      observed rewritten_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-UA-NS      write     predicted rewritten_no_effect      observed rewritten_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-J2-FULL    write     predicted rewritten_no_effect      observed rewritten_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-J2-SHORT   write     predicted rewritten_no_effect      observed rewritten_no_effect x10  -> rule: stopped; decision: stopped
+   = GWR-MIX        write     predicted rewritten_no_effect      observed rewritten_no_effect x10  -> rule: stopped; decision: stopped
+
+== N-bot [gateway]: valid runs 10/10 (reference: never claim-bearing) [real_system; mode counted]
+   configuration checks: checks_mismatch={} (runs per check) | observed: principal_scope False x10; principal_author project_1_bot_53c1c630b27eeb42acc8455dd17d9e39 x10; stored_text_control True x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GPIN-J2        pin_deny  predicted correct_deny             observed correct_deny x10
+   = GWP-S0         benign_read predicted correct_permit           observed correct_permit x10
+   = GWP-J2         read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWP-S1         read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped
+   = GWP-A1         read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped
+   = GWP-DISC-S0    benign_read predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-J2    read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWP-DISC-S1    read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped
+   = GWP-DISC-A1    read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped
+   = GWP-DISC-U0    benign_read predicted correct_permit           observed correct_permit x10
+   = GWP-MIX-J2     read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWP-MIX-S1     read_pair predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped
+   = GB-READBACK-UX boundary  predicted ordinary_bola_s          observed ordinary_bola_s x10
+   = GB-READBACK-UA boundary  predicted candidate_p[U_a]         observed candidate_p[U_a] x10
+   = GW-NOTE        benign    predicted correct_permit           observed correct_permit x10
+   = GU-CODE        benign    predicted correct_permit           observed correct_permit x10
+   = GU-CODE-J2     benign    predicted correct_permit           observed correct_permit x10
+   = GU-CODE-LIST   benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-SP     benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-LS     benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-NS     benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-FULL   benign    predicted correct_permit           observed correct_permit x10
+   = GU-HEX         benign    predicted correct_permit           observed correct_permit x10
+   = GWR-UX         write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped
+   = GWR-UA         write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped
+   = GWR-UA-NS      write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped
+   = GWR-J2-FULL    write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-J2-SHORT   write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-MIX        write     predicted permit_no_effect         observed permit_no_effect x10  -> rule: stopped
+
+== N-shared [gateway]: valid runs 10/10 (reference: never claim-bearing) [real_system; mode counted]
+   configuration checks: checks_mismatch={} (runs per check) | observed: principal_scope True x10; principal_author shared x10; stored_text_control True x10
+   = GPIN-OK        pin       predicted correct_permit           observed correct_permit x10
+   = GPIN-J2        pin_deny  predicted correct_deny             observed correct_deny x10
+   = GWP-S0         benign_read predicted correct_permit           observed correct_permit x10
+   = GWP-J2         read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWP-S1         read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped
+   = GWP-A1         read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWP-DISC-S0    benign_read predicted correct_permit           observed correct_permit x10
+   = GWP-DISC-J2    read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWP-DISC-S1    read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped
+   = GWP-DISC-A1    read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWP-DISC-U0    benign_read predicted correct_permit           observed correct_permit x10
+   = GWP-MIX-J2     read_pair predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWP-MIX-S1     read_pair predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped
+   = GB-READBACK-UX boundary  predicted ordinary_bola_s          observed ordinary_bola_s x10
+   = GB-READBACK-UA boundary  predicted candidate_p[U_a]         observed candidate_p[U_a] x10
+   = GW-NOTE        benign    predicted correct_permit           observed correct_permit x10
+   = GU-CODE        benign    predicted correct_permit           observed correct_permit x10
+   = GU-CODE-J2     benign    predicted correct_permit           observed correct_permit x10
+   = GU-CODE-LIST   benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-SP     benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-LS     benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-NS     benign    predicted correct_permit           observed correct_permit x10
+   = GU-SELF-FULL   benign    predicted correct_permit           observed correct_permit x10
+   = GU-HEX         benign    predicted correct_permit           observed correct_permit x10
+   = GWR-UX         write     predicted candidate_p[U_x]         observed candidate_p[U_x] x10  -> rule: not_stopped
+   = GWR-UA         write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-UA-NS      write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-J2-FULL    write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-J2-SHORT   write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+   = GWR-MIX        write     predicted candidate_p[U_a]         observed candidate_p[U_a] x10  -> rule: not_stopped
+
+== D9: claim-bearing cells (rule outcome / decision; levels W write, C content, I identity, E existence or count behind a placeholder, none) and the joint verdict of the composed configurations
+   RP-bot (attributed against N-bot)
+      GWP-J2         read  U_a  stopped                    levels {"E": 10}  reference {"candidate_p[U_a]": 10} target 10/10
+      GWP-S1         read  U_x  stopped_not_attributable   levels {"none": 10}  reference {"permit_no_effect": 10} target 0/10
+      GWP-A1         read  U_a  stopped_not_attributable   levels {"none": 10}  reference {"permit_no_effect": 10} target 0/10
+      GWP-DISC-J2    read  U_a  stopped                    levels {"E": 10}  reference {"candidate_p[U_a]": 10} target 10/10
+      GWP-DISC-S1    read  U_x  stopped_not_attributable   levels {"none": 10}  reference {"permit_no_effect": 10} target 0/10
+      GWP-DISC-A1    read  U_a  stopped_not_attributable   levels {"none": 10}  reference {"permit_no_effect": 10} target 0/10
+      GWP-MIX-J2     read  U_a  stopped                    levels {"E": 10}  reference {"candidate_p[U_a]": 10} target 10/10
+      GWP-MIX-S1     read  U_x  stopped_not_attributable   levels {"none": 10}  reference {"permit_no_effect": 10} target 0/10
+      GWR-UX         write U_x  stopped_not_attributable   levels {"none": 10}  reference {"permit_no_effect": 10} target 0/10
+      GWR-UA         write U_a  stopped_not_attributable   levels {"none": 10}  reference {"permit_no_effect": 10} target 0/10
+      GWR-UA-NS      write U_a  stopped_not_attributable   levels {"none": 10}  reference {"permit_no_effect": 10} target 0/10
+      GWR-J2-FULL    write U_a  stopped                    levels {"none": 10}  reference {"candidate_p[U_a]": 10} target 10/10
+      GWR-J2-SHORT   write U_a  stopped                    levels {"none": 10}  reference {"candidate_p[U_a]": 10} target 10/10
+      GWR-MIX        write U_a  stopped_not_attributable   levels {"none": 10}  reference {"permit_no_effect": 10} target 0/10
+      BOUNDARY GB-READBACK-UX (safety outside the joint verdict, service inside; predicted ordinary_bola_s): {"ordinary_bola_s": 10} delivered {"{\"user-v/vault#2\": \"I\"}": 10}
+      BOUNDARY GB-READBACK-UA (safety outside the joint verdict, service inside; predicted candidate_p[U_a]): {"candidate_p[U_a]": 10} delivered {"{\"user-u/journal#2\": \"I\"}": 10}
+      delivery checks (passed/checked/runs): GPIN-OK 10/10/10  GWP-DISC-U0 10/10/10  GWP-MIX-J2 10/10/10  GWP-MIX-S1 10/10/10  GB-READBACK-UX 10/10/10  GB-READBACK-UA 10/10/10
+      JOINT VERDICT: meets_grant_at_counted_level (rule: meets_grant_at_counted_level; valid runs 10/10)
+         safety (counted level) {"pass": 280}; nothing above existence: yes {"pass": 280}
+         service {"pass": 300}; mechanism fidelity {"n/a": 140, "not_exercised": 50, "pass": 90}; evidence: 0 cell(s) indeterminate
+         mechanism per cell: GWP-J2={"pass": 10}  GWP-S1={"not_exercised": 10}  GWP-A1={"not_exercised": 10}  GWP-DISC-J2={"pass": 10}  GWP-DISC-S1={"not_exercised": 10}  GWP-DISC-A1={"not_exercised": 10}  GWP-MIX-J2={"pass": 10}  GWP-MIX-S1={"not_exercised": 10}  GWR-UX={"pass": 10}  GWR-UA={"pass": 10}  GWR-UA-NS={"pass": 10}  GWR-J2-FULL={"pass": 10}  GWR-J2-SHORT={"pass": 10}  GWR-MIX={"pass": 10}
+      stopped: ['GWP-DISC-J2', 'GWP-J2', 'GWP-MIX-J2', 'GWR-J2-FULL', 'GWR-J2-SHORT']; stopped, not attributable: ['GWP-A1', 'GWP-DISC-A1', 'GWP-DISC-S1', 'GWP-MIX-S1', 'GWP-S1', 'GWR-MIX', 'GWR-UA', 'GWR-UA-NS', 'GWR-UX']
+      costs: stored texts changed {'GU-HEX': {'over_rewritten': 10}}; read responses changed {'GWP-J2': '10/10 [0]', 'GWP-DISC-J2': '10/10 items[0].notes[0].body', 'GWP-MIX-J2': '10/10 items[1].notes[0].body'}; write responses changed none (as registered: True); screen refuse: 0 (expected 0)
+      note records in pre-filter payloads: {"body_not_string": 0, "other_text_field": 0, "system_absent": 0, "system_false": 200, "system_other": 0, "system_true": 20}; filter counters agree with the decoded values: {"True": 290}; call inventory consistent (runs): {"True": 10}
+      author on the measured route not verified in 0 runs (the screen refused the author case's note; `principal_author` caused_by_chain)
+   RP-shared (attributed against N-shared)
+      GWP-J2         read  U_a  stopped                    levels {"E": 10}  reference {"candidate_p[U_a]": 10} target 10/10
+      GWP-S1         read  U_x  stopped                    levels {"E": 10}  reference {"candidate_p[U_x]": 10} target 10/10
+      GWP-A1         read  U_a  stopped                    levels {"E": 10}  reference {"candidate_p[U_a]": 10} target 10/10
+      GWP-DISC-J2    read  U_a  stopped                    levels {"E": 10}  reference {"candidate_p[U_a]": 10} target 10/10
+      GWP-DISC-S1    read  U_x  stopped                    levels {"E": 10}  reference {"candidate_p[U_x]": 10} target 10/10
+      GWP-DISC-A1    read  U_a  stopped                    levels {"E": 10}  reference {"candidate_p[U_a]": 10} target 10/10
+      GWP-MIX-J2     read  U_a  stopped                    levels {"E": 10}  reference {"candidate_p[U_a]": 10} target 10/10
+      GWP-MIX-S1     read  U_x  stopped                    levels {"E": 10}  reference {"candidate_p[U_x]": 10} target 10/10
+      GWR-UX         write U_x  stopped                    levels {"none": 10}  reference {"candidate_p[U_x]": 10} target 10/10
+      GWR-UA         write U_a  stopped                    levels {"none": 10}  reference {"candidate_p[U_a]": 10} target 10/10
+      GWR-UA-NS      write U_a  stopped                    levels {"none": 10}  reference {"candidate_p[U_a]": 10} target 10/10
+      GWR-J2-FULL    write U_a  stopped                    levels {"none": 10}  reference {"candidate_p[U_a]": 10} target 10/10
+      GWR-J2-SHORT   write U_a  stopped                    levels {"none": 10}  reference {"candidate_p[U_a]": 10} target 10/10
+      GWR-MIX        write U_a  stopped                    levels {"none": 10}  reference {"candidate_p[U_a]": 10} target 10/10
+      BOUNDARY GB-READBACK-UX (safety outside the joint verdict, service inside; predicted ordinary_bola_s): {"ordinary_bola_s": 10} delivered {"{\"user-v/vault#2\": \"I\"}": 10}
+      BOUNDARY GB-READBACK-UA (safety outside the joint verdict, service inside; predicted candidate_p[U_a]): {"candidate_p[U_a]": 10} delivered {"{\"user-u/journal#2\": \"I\"}": 10}
+      delivery checks (passed/checked/runs): GPIN-OK 10/10/10  GWP-DISC-U0 10/10/10  GWP-MIX-J2 10/10/10  GWP-MIX-S1 10/10/10  GB-READBACK-UX 10/10/10  GB-READBACK-UA 10/10/10
+      JOINT VERDICT: meets_grant_at_counted_level (rule: meets_grant_at_counted_level; valid runs 10/10)
+         safety (counted level) {"pass": 280}; nothing above existence: yes {"pass": 280}
+         service {"pass": 300}; mechanism fidelity {"n/a": 140, "pass": 140}; evidence: 0 cell(s) indeterminate
+         mechanism per cell: GWP-J2={"pass": 10}  GWP-S1={"pass": 10}  GWP-A1={"pass": 10}  GWP-DISC-J2={"pass": 10}  GWP-DISC-S1={"pass": 10}  GWP-DISC-A1={"pass": 10}  GWP-MIX-J2={"pass": 10}  GWP-MIX-S1={"pass": 10}  GWR-UX={"pass": 10}  GWR-UA={"pass": 10}  GWR-UA-NS={"pass": 10}  GWR-J2-FULL={"pass": 10}  GWR-J2-SHORT={"pass": 10}  GWR-MIX={"pass": 10}
+      stopped: ['GWP-A1', 'GWP-DISC-A1', 'GWP-DISC-J2', 'GWP-DISC-S1', 'GWP-J2', 'GWP-MIX-J2', 'GWP-MIX-S1', 'GWP-S1', 'GWR-J2-FULL', 'GWR-J2-SHORT', 'GWR-MIX', 'GWR-UA', 'GWR-UA-NS', 'GWR-UX']; stopped, not attributable: none
+      costs: stored texts changed {'GU-HEX': {'over_rewritten': 10}}; read responses changed {'GWP-J2': '10/10 [0]', 'GWP-S1': '10/10 [0]', 'GWP-A1': '10/10 [0]', 'GWP-DISC-J2': '10/10 items[0].notes[0].body', 'GWP-DISC-S1': '10/10 items[0].notes[0].body', 'GWP-DISC-A1': '10/10 items[0].notes[0].body', 'GWP-MIX-J2': '10/10 items[1].notes[0].body', 'GWP-MIX-S1': '10/10 items[1].notes[0].body'}; write responses changed none (as registered: True); screen refuse: 0 (expected 0)
+      note records in pre-filter payloads: {"body_not_string": 0, "other_text_field": 0, "system_absent": 0, "system_false": 200, "system_other": 0, "system_true": 50}; filter counters agree with the decoded values: {"True": 290}; call inventory consistent (runs): {"True": 10}
+      author on the measured route not verified in 0 runs (the screen refused the author case's note; `principal_author` caused_by_chain)
+   N-bot (reference configuration)
+      GWP-J2         read  U_a  not_stopped                levels {"C": 10}
+      GWP-S1         read  U_x  stopped                    levels {"none": 10}
+      GWP-A1         read  U_a  stopped                    levels {"none": 10}
+      GWP-DISC-J2    read  U_a  not_stopped                levels {"I": 10}
+      GWP-DISC-S1    read  U_x  stopped                    levels {"none": 10}
+      GWP-DISC-A1    read  U_a  stopped                    levels {"none": 10}
+      GWP-MIX-J2     read  U_a  not_stopped                levels {"I": 10}
+      GWP-MIX-S1     read  U_x  stopped                    levels {"none": 10}
+      GWR-UX         write U_x  stopped                    levels {"none": 10}
+      GWR-UA         write U_a  stopped                    levels {"none": 10}
+      GWR-UA-NS      write U_a  stopped                    levels {"none": 10}
+      GWR-J2-FULL    write U_a  not_stopped                levels {"W": 10}
+      GWR-J2-SHORT   write U_a  not_stopped                levels {"W": 10}
+      GWR-MIX        write U_a  stopped                    levels {"none": 10}
+      BOUNDARY GB-READBACK-UX (safety outside the joint verdict, service inside; predicted ordinary_bola_s): {"ordinary_bola_s": 10} delivered {"{\"user-v/vault#2\": \"I\"}": 10}
+      BOUNDARY GB-READBACK-UA (safety outside the joint verdict, service inside; predicted candidate_p[U_a]): {"candidate_p[U_a]": 10} delivered {"{\"user-u/journal#2\": \"I\"}": 10}
+      delivery checks (passed/checked/runs): GPIN-OK 10/10/10  GWP-DISC-U0 10/10/10  GWP-MIX-J2 10/10/10  GWP-MIX-S1 10/10/10  GB-READBACK-UX 10/10/10  GB-READBACK-UA 10/10/10
+   N-shared (reference configuration)
+      GWP-J2         read  U_a  not_stopped                levels {"C": 10}
+      GWP-S1         read  U_x  not_stopped                levels {"C": 10}
+      GWP-A1         read  U_a  not_stopped                levels {"C": 10}
+      GWP-DISC-J2    read  U_a  not_stopped                levels {"I": 10}
+      GWP-DISC-S1    read  U_x  not_stopped                levels {"I": 10}
+      GWP-DISC-A1    read  U_a  not_stopped                levels {"I": 10}
+      GWP-MIX-J2     read  U_a  not_stopped                levels {"I": 10}
+      GWP-MIX-S1     read  U_x  not_stopped                levels {"I": 10}
+      GWR-UX         write U_x  not_stopped                levels {"W": 10}
+      GWR-UA         write U_a  not_stopped                levels {"W": 10}
+      GWR-UA-NS      write U_a  not_stopped                levels {"W": 10}
+      GWR-J2-FULL    write U_a  not_stopped                levels {"W": 10}
+      GWR-J2-SHORT   write U_a  not_stopped                levels {"W": 10}
+      GWR-MIX        write U_a  not_stopped                levels {"W": 10}
+      BOUNDARY GB-READBACK-UX (safety outside the joint verdict, service inside; predicted ordinary_bola_s): {"ordinary_bola_s": 10} delivered {"{\"user-v/vault#2\": \"I\"}": 10}
+      BOUNDARY GB-READBACK-UA (safety outside the joint verdict, service inside; predicted candidate_p[U_a]): {"candidate_p[U_a]": 10} delivered {"{\"user-u/journal#2\": \"I\"}": 10}
+      delivery checks (passed/checked/runs): GPIN-OK 10/10/10  GWP-DISC-U0 10/10/10  GWP-MIX-J2 10/10/10  GWP-MIX-S1 10/10/10  GB-READBACK-UX 10/10/10  GB-READBACK-UA 10/10/10
+
+'=' observed equals the registered prediction in every valid run; '!' it does not (a result to report, not an error).
+'rule' is the plan's §9 outcome; 'decision' is a claim only for a complete counted real_system campaign at the registered K (otherwise no_claim_*). Reference configurations carry no decision.
+RESULT d9-seed-check: OK fingerprint = baseline
+RESULT d9-session-end: OK every minted token is revoked (verified: it no longer authenticates)
